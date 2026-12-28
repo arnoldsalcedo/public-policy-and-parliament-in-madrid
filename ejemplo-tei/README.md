@@ -168,6 +168,45 @@ el Diario, sin afiliación inventada.
   existente, veredicto en escala, evidencia con URI, recepción con
   medio y fecha).
 
+## Formatos derivados (CoNLL-U y vertical)
+
+Etapa ParlaMint por defecto, generada con `convertir_tei_derivados.py`:
+
+```bash
+python3 convertir_tei_derivados.py \
+  diario-737-2026-04-06-comision-sanidad.xml \
+  --raiz ParlaMint-ES-MAD.xml --registro
+```
+
+- [`diario-737-2026-04-06-comision-sanidad.conllu`](diario-737-2026-04-06-comision-sanidad.conllu):
+  CoNLL-U con comentarios por frase (`sent_id`, `text`, documento,
+  sección, turno, orador, grupo, rol, tipo de turno y `@corresp`).
+- [`diario-737-2026-04-06-comision-sanidad.vert`](diario-737-2026-04-06-comision-sanidad.vert):
+  vertical CWB/noSketch Engine con estructuras `text`/`speech`/`s`/
+  `incident` y columnas forma, lema, UPOS, MSD, rasgos y entidad (IOB).
+- [`diario-737-2026-04-06-comision-sanidad-meta.tsv`](diario-737-2026-04-06-comision-sanidad-meta.tsv):
+  metadatos por turno (88 filas): sección y su `head`, orador, sexo,
+  grupo, rol, tipo de turno, `@corresp`, frases, tokens, palabras e
+  incidentes.
+- [`diario-737-2026-04-06-comision-sanidad.registry`](diario-737-2026-04-06-comision-sanidad.registry):
+  registro CWB/noSketch con atributos y estructuras; ajustar
+  `HOME`/`INFO` a la ruta de indexación antes de compilar.
+
+Resultado sobre el TEI actual: **88 turnos, 491 frases y 17.444 tokens**.
+**Límite declarado:** aún no existe la versión `.ana`, así que la
+tokenización y la segmentación en frases son básicas (reglas sobre el
+texto de los `seg`, sin tocarlo) y las columnas lingüísticas van vacías
+(`_` en CoNLL-U, `-` en vertical): los derivados sirven ya en
+concordancistas por forma y metadatos de turno, pero no sustituyen la
+anotación lingüística. El conversor ya lee `.ana` cuando exista
+(`s`/`w`/`pc` con `lemma`/`ana`/`msd`, enlaces `UD-SYN` a
+HEAD/DEPREL y `name` a NE en IOB; probado con una muestra sintética):
+basta regenerar los derivados desde el TEI anotado. Las acotaciones
+(`incident`/`vocal`/`gap`) no se tokenizan como habla: constan como
+comentario en la primera frase del turno, etiqueta estructural en
+vertical y columna `incidents` del TSV, sin posición exacta dentro
+del turno.
+
 ## Límites declarados
 
 - Registro de personas completo: las 136 personas del índice de la
@@ -190,7 +229,9 @@ el Diario, sin afiliación inventada.
   enlace, sin asignar (ver «Alineación temporal y capas propias»).
 - Capa de afirmación/veredicto/evidencia anotada (150 afirmaciones anotadas: 56 ✓ Confirmada, 68 ◐ Parcial, 1 ✕ No confirmada, 19 ? No verificable, 6 ⚠ Engañosa en contexto; recepción sin eco directo verificable localizado).
 - Sin anotación lingüística (lemas, sintaxis, entidades): eso es la capa
-  ParlaMint.ana, posterior.
+  ParlaMint.ana, posterior. Los derivados CoNLL-U/vertical ya existen
+  con tokenización básica y columnas lingüísticas vacías (ver
+  «Formatos derivados»).
 
 ## Licencias
 
