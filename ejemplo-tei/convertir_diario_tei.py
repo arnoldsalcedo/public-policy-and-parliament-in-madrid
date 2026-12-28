@@ -1,19 +1,29 @@
 #!/usr/bin/env python3
 """Convierte el texto (pdftotext -layout) de un Diario de Sesiones de la
-Asamblea de Madrid a XML TEI siguiendo las recomendaciones Parla-CLARIN:
-sesión (div type=session), debate por punto del orden del día
-(div type=debate), turno (u who=...), notas del transcriptor (note) y
-saltos de página impresa (pb n=...).
+Asamblea de Madrid a un componente TEI de sesión válido contra el esquema
+estricto ParlaMint-TEI.rng (personalización Parla-CLARIN de CLARIN ERIC):
+cabecera ParlaMint completa, div type=debateSection por punto del orden
+del día, turno (u who=... ana=#chair|#regular|#guest), notas del
+transcriptor (note) y saltos de página impresa (pb n=...).
 
-Uso: convertir_diario_tei.py diario.txt salida.xml --numero 284 \
-     --fecha 2024-09-16 --organo "Comisión de Sanidad"
+Las listas de personas y organizaciones no van en el componente: en
+ParlaMint viven en la cabecera de la raíz teiCorpus. El conversor las
+imprime por stdout para construir ese registro.
+
+Uso: convertir_diario_tei.py diario.txt salida.xml --numero 737 \
+     --fecha 2026-04-06 --organo "Comisión de Sanidad" \
+     --fuente-url "https://mediateca.asambleamadrid.es/watch?id=..."
+Validación: python3 validar_tei.py salida.xml
 """
 import argparse, re, unicodedata
+from collections import Counter
+from datetime import date
 import xml.etree.ElementTree as ET
 
 TEI = "http://www.tei-c.org/ns/1.0"
+XML = "http://www.w3.org/XML/1998/namespace"
 ET.register_namespace("", TEI)
-ET.register_namespace("xml", "http://www.w3.org/XML/1998/namespace")
+ET.register_namespace("xml", XML)
 
 SPEAKER = re.compile(r"^\s*(La Sra\.|El Sr\.)\s+([A-ZÁÉÍÓÚÜÑ][^:]{2,90}):\s*(.*)$")
 AGENDA = re.compile(r"^\s*((?:PCOC|PCOP|PNL|C|PL|PROP\.?L)-[\d/]+(?:\s+RGEP\.[\d.]+)?\..*)$")
@@ -28,12 +38,137 @@ GROUPS = {
     "MARBÁN DE FRUTOS": "Popular",
 }
 
+PROJECT = "Public Policy and Parliament in Madrid"
+REPO_URL = "https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid"
+LICENCE = "http://creativecommons.org/licenses/by/4.0/"
+
 def slug(name):
     s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
     return re.sub(r"[^A-Za-z0-9]+", "-", s).strip("-").lower()
 
 def q(tag):
     return f"{{{TEI}}}{tag}"
+
+def el(parent, tag, text=None, **attrs):
+    """Crea un elemento TEI; lang/id se traducen a xml:lang/xml:id."""
+    fixed = {}
+    for k, v in attrs.items():
+        if v is None:
+            continue
+        fixed[{ "lang": f"{{{XML}}}lang", "id": f"{{{XML}}}id"}.get(k, k)] = str(v)
+    e = ET.SubElement(parent, q(tag), fixed)
+    if text:
+        e.text = text
+    return e
+
+def role(name):
+    """Rol ParlaMint del turno (@ana): presidencia, compareciente o resto."""
+    if name.startswith("PRESIDENT"):
+        return "#chair"
+    if "DIRECTOR" in name:  # director/a general compareciente del Gobierno
+        return "#guest"
+    return "#regular"
+
+def fill_tags_decl(root, namespace_el):
+    """Rellena tagsDecl con el recuento real de elementos del documento."""
+    counts = Counter(e.tag.split("}")[1] for e in root.iter())
+    # tagUsage aún no existe: habrá uno por cada tipo de elemento distinto,
+    # incluidos tagsDecl/namespace/tagUsage ya presentes o por crear.
+    counts["tagUsage"] = len(set(counts) | {"tagUsage"})
+    for gi in sorted(counts):
+        el(namespace_el, "tagUsage", gi, gi=gi, occurs=counts[gi])
+
+def build_tei(a, debates, persons):
+    n_turns = sum(1 for _, items in debates for kind, _ in items if kind == "u")
+    n_words = sum(len(re.sub(r"\s+", " ", para).split())
+                  for _, items in debates for kind, data in items if kind == "u"
+                  for para in data[1] if para)
+    today = date.today().isoformat()
+
+    root = ET.Element(q("TEI"), {
+        f"{{{XML}}}id": f"ParlaMint-ES-MAD_{a.fecha}-{slug(a.organo)}-{a.numero}",
+        f"{{{XML}}}lang": "es", "ana": "#parla.sitting"})
+    header = el(root, "teiHeader")
+    fd = el(header, "fileDesc")
+    ts = el(fd, "titleStmt")
+    el(ts, "title", f"Diario de Sesiones núm. {a.numero}, {a.organo}, {a.fecha} "
+                    f"({a.legislatura} Legislatura) — codificación TEI Parla-CLARIN",
+       type="main", lang="es")
+    el(ts, "title", f"Asamblea de Madrid, {a.organo}", type="sub", lang="es")
+    el(ts, "meeting", f"Sesión de la {a.organo}, {a.fecha}",
+       ana="#parla.sitting", corresp="#asamblea-madrid", lang="es")
+    el(ts, "meeting", f"{a.legislatura} Legislatura",
+       ana="#parla.term", corresp="#asamblea-madrid", n=a.legislatura, lang="es")
+    es = el(fd, "editionStmt")
+    el(es, "edition", "1.0")
+    extent = el(fd, "extent")
+    el(extent, "measure", f"{n_turns} intervenciones",
+       unit="speeches", quantity=n_turns, lang="es")
+    el(extent, "measure", f"{n_words} palabras",
+       unit="words", quantity=n_words, lang="es")
+    ps = el(fd, "publicationStmt")
+    pub = el(ps, "publisher", lang="es")
+    el(pub, "orgName", PROJECT, lang="es")
+    el(ps, "idno", REPO_URL, type="URI")
+    avail = el(ps, "availability", status="free")
+    el(avail, "licence", LICENCE)
+    el(avail, "p", "Texto oficial del Diario de Sesiones de la Asamblea de "
+                   "Madrid; codificación TEI según Parla-CLARIN/ParlaMint, "
+                   "licencia CC BY 4.0 con atribución.", lang="es")
+    el(ps, "date", today, when=today)
+    sd = el(fd, "sourceDesc")
+    bibl = el(sd, "bibl")
+    el(bibl, "title", f"Diario de Sesiones de la Asamblea de Madrid núm. {a.numero}",
+       lang="es")
+    spub = el(bibl, "publisher", lang="es")
+    el(spub, "orgName", "Asamblea de Madrid", lang="es")
+    el(bibl, "idno", a.fuente_url, type="URI")
+    el(bibl, "date", a.fecha, when=a.fecha)
+
+    enc = el(header, "encodingDesc")
+    proj = el(enc, "projectDesc")
+    el(proj, "p", "Componente de sesión TEI válido contra ParlaMint-TEI.rng. "
+                  "Un debateSection por punto del orden del día y un u por "
+                  "turno literal, con @who enlazando a la persona y @ana con "
+                  "su rol (#chair presidencia, #guest compareciente, "
+                  "#regular resto). Las listas de personas y organizaciones "
+                  "van en la cabecera de la raíz teiCorpus, no en el "
+                  "componente, según ParlaMint.", lang="es")
+    tags = el(enc, "tagsDecl")
+    namespace_el = el(tags, "namespace", name=TEI)
+
+    pd = el(header, "profileDesc")
+    setting = el(el(pd, "settingDesc"), "setting")
+    el(setting, "name", "Asamblea de Madrid", type="parliament", lang="es")
+    el(setting, "name", a.organo, type="committee", lang="es")
+    el(setting, "date", a.fecha, when=a.fecha)
+
+    rev = el(header, "revisionDesc")
+    el(rev, "change", "Conversión del Diario a TEI con convertir_diario_tei.py; "
+                      "validado contra ParlaMint-TEI.rng.", when=today)
+
+    text_el = el(root, "text", ana="#parla.sitting", lang="es")
+    body = el(text_el, "body")
+    n = 0
+    for i, (title, items) in enumerate((d for d in debates if d[1]), 1):
+        has_turns = any(kind == "u" for kind, _ in items)
+        div = el(body, "div", type="debateSection" if has_turns else "commentSection",
+                 id=f"debate-{i}")
+        el(div, "head", title)
+        for kind, data in items:
+            if kind == "note":
+                el(div, "note", data, type="transcriber")
+            else:
+                name, paras, pg = data
+                n += 1
+                u = el(div, "u", who="#" + slug(name), ana=role(name), id=f"u{n}")
+                if pg:
+                    el(u, "pb", n=pg)
+                for para in paras:
+                    if para:
+                        el(u, "seg", re.sub(r"\s+", " ", para))
+    fill_tags_decl(root, namespace_el)
+    return root, n
 
 def main():
     ap = argparse.ArgumentParser()
@@ -42,6 +177,8 @@ def main():
     ap.add_argument("--fecha", required=True)
     ap.add_argument("--organo", required=True)
     ap.add_argument("--legislatura", default="XIII")
+    ap.add_argument("--fuente-url", default="https://mediateca.asambleamadrid.es/",
+                    help="URL de la sesión en la mediateca o del Diario")
     a = ap.parse_args()
 
     lines = open(a.txt, encoding="utf-8").read().splitlines()
@@ -107,62 +244,14 @@ def main():
             current = debates[-1]
     flush()
 
-    root = ET.Element(q("TEI"))
-    header = ET.SubElement(root, q("teiHeader"))
-    fd = ET.SubElement(header, q("fileDesc"))
-    ts = ET.SubElement(fd, q("titleStmt"))
-    ET.SubElement(ts, q("title")).text = (
-        f"Diario de Sesiones núm. {a.numero}, {a.organo}, {a.fecha} "
-        f"({a.legislatura} Legislatura) — codificación TEI Parla-CLARIN")
-    ps = ET.SubElement(fd, q("publicationStmt"))
-    ET.SubElement(ps, q("p")).text = (
-        "Ejemplo de codificación TEI según Parla-CLARIN; texto oficial del "
-        "Diario de Sesiones de la Asamblea de Madrid.")
-    sd = ET.SubElement(fd, q("sourceDesc"))
-    ET.SubElement(sd, q("p")).text = (
-        f"Asamblea de Madrid, Diario de Sesiones núm. {a.numero}, "
-        f"{a.organo}, sesión de {a.fecha}.")
-    pd = ET.SubElement(header, q("profileDesc"))
-    part = ET.SubElement(pd, q("particDesc"))
-    lp = ET.SubElement(part, q("listPerson"))
-    for name, group in persons.items():
-        p = ET.SubElement(lp, q("person"), {f"{{http://www.w3.org/XML/1998/namespace}}id": slug(name)})
-        ET.SubElement(p, q("persName")).text = name.title()
-        if group:
-            ET.SubElement(p, q("affiliation")).text = f"Grupo Parlamentario {group}"
-    setting = ET.SubElement(pd, q("settingDesc"))
-    st = ET.SubElement(setting, q("setting"))
-    ET.SubElement(st, q("name")).text = f"Asamblea de Madrid, {a.organo}"
-    ET.SubElement(st, q("date"), {"when": a.fecha}).text = a.fecha
-
-    text_el = ET.SubElement(root, q("text"))
-    body = ET.SubElement(text_el, q("body"))
-    session = ET.SubElement(body, q("div"), {"type": "session"})
-    ET.SubElement(session, q("head")).text = f"{a.organo}, {a.fecha}"
-    n_turns = 0
-    for title, items in debates:
-        if not items:
-            continue
-        div = ET.SubElement(session, q("div"), {"type": "debate"})
-        ET.SubElement(div, q("head")).text = title
-        for kind, data in items:
-            if kind == "note":
-                ET.SubElement(div, q("note"), {"type": "transcriber"}).text = data
-            else:
-                name, paras, pg = data
-                n_turns += 1
-                u = ET.SubElement(div, q("u"),
-                                  {"who": "#" + slug(name),
-                                   f"{{http://www.w3.org/XML/1998/namespace}}id": f"u{n_turns}"})
-                if pg:
-                    ET.SubElement(u, q("pb"), {"n": pg})
-                for para in paras:
-                    if para:
-                        seg = ET.SubElement(u, q("seg"))
-                        seg.text = re.sub(r"\s+", " ", para)
+    root, n_turns = build_tei(a, debates, persons)
     ET.indent(root)
     ET.ElementTree(root).write(a.xml, encoding="utf-8", xml_declaration=True)
-    print(f"turnos={n_turns} oradores={len(persons)} debates={sum(1 for _, i in debates if i)}")
+    print(f"turnos={n_turns} oradores={len(persons)} "
+          f"debates={sum(1 for _, i in debates if i)}")
+    for name, group in persons.items():
+        print(f"  #{slug(name)} {name.title()}"
+              + (f" — Grupo Parlamentario {group}" if group else ""))
 
 if __name__ == "__main__":
     main()

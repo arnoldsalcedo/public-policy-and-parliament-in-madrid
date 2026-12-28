@@ -35,6 +35,17 @@ Componentes y tradiciones:
 
 Hueco que deja la matriz frente a esta metodología: ningún estudio de los 20 combina censo completo de sesiones y turnos literales, fact checking afirmación a afirmación, triangulación presupuestaria y recepción en medios.
 
+## Ejemplo TEI Parla-CLARIN
+
+Primer ejemplo de codificación TEI según Parla-CLARIN/ParlaMint en
+[`ejemplo-tei/`](ejemplo-tei/README.md): Comisión de Sanidad del
+06-04-2026 (Diario 737), 83 turnos en 9 `debateSection`, **válido contra
+el esquema estricto `ParlaMint-TEI.rng`** con la puerta de validación
+reproducible en la propia carpeta (`validar_tei.py` + esquemas oficiales
+CC BY 4.0). Es la capa de datos propuesta bajo la metodología: la skill
+`analisis_intervencion_parlamentaria` no se altera por este proyecto
+paralelo.
+
 ## Procedencia
 
 Glosario extraído de una búsqueda profunda en papers y journals relacionados con políticas públicas, con fuentes leídas el 2026-12-28 (confianza `index`: búsqueda y lectura de resúmenes/textos indexados; sin verificación en vivo de mediatecas ni de paywalls). Las referencias son verificables por autor, revista/editorial, año y URL/DOI cuando la fuente indexada lo daba.
