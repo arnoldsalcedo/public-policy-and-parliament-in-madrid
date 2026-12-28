@@ -228,10 +228,21 @@ del turno.
 - Sin tiempos por turno: solo anclas de sesión y el `start=4885` del
   enlace, sin asignar (ver «Alineación temporal y capas propias»).
 - Capa de afirmación/veredicto/evidencia anotada (150 afirmaciones anotadas: 56 ✓ Confirmada, 68 ◐ Parcial, 1 ✕ No confirmada, 19 ? No verificable, 6 ⚠ Engañosa en contexto; recepción sin eco directo verificable localizado).
-- Sin anotación lingüística (lemas, sintaxis, entidades): eso es la capa
-  ParlaMint.ana, posterior. Los derivados CoNLL-U/vertical ya existen
-  con tokenización básica y columnas lingüísticas vacías (ver
-  «Formatos derivados»).
+- Anotación lingüística .ana hecha (ver «Anotación lingüística»):
+  508 frases, 15.319 palabras, 2.012 signos, 600 entidades y 17.331
+  dependencias UD, válida contra `ParlaMint-TEI.ana.rng`.
+
+## Anotación lingüística (.ana)
+
+Etapa ParlaMint por defecto, generada con `anotar_linguistico_ana.py`
+(spaCy `es_core_news_sm`, herramienta abierta): tokenización,
+segmentación en frases, lematización, categorías gramaticales, rasgos
+morfológicos UD, sintaxis Universal Dependencies (`linkGrp` UD-SYN) y
+entidades nombradas (`name` PER/LOC/ORG/MISC), codificados como en los
+corpus ParlaMint publicados (`seg > s > w/pc` con `@lemma @pos @msd`).
+Salida: `diario-737-2026-04-06-comision-sanidad.ana.xml`, **válida
+contra `ParlaMint-TEI.ana.rng`** (esquema oficial CC BY 4.0 en la
+carpeta). Sin capas propias nuevas.
 
 ## Licencias
 
