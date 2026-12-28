@@ -26,7 +26,7 @@ Uso: convertir_diario_tei.py diario.txt salida.xml --numero 737 \
      --fuente-url "https://mediateca.asambleamadrid.es/watch?id=..."
 Validación: python3 validar_tei.py salida.xml
 """
-import argparse, re, unicodedata
+import argparse, json, re, unicodedata
 from collections import Counter
 from datetime import date
 import xml.etree.ElementTree as ET
@@ -166,6 +166,21 @@ def build_tei(a, debates, persons):
     el(spub, "orgName", "Asamblea de Madrid", lang="es")
     el(bibl, "idno", a.fuente_url, type="URI")
     el(bibl, "date", a.fecha, when=a.fecha)
+    if a.mediateca_url:
+        # Alineación temporal: la grabación de la mediateca consta en
+        # sourceDesc/recordingStmt (media = página de visionado, no un
+        # flujo directo inventado). Las horas son apertura y
+        # levantamiento según el Diario, no duración verificada de la
+        # grabación. Sin tiempos por turno verificados no se asigna
+        # @source a ningún u: ver --tiempos-turnos.
+        rec = el(el(sd, "recordingStmt"), "recording", type="video")
+        el(rec, "media", mimeType="text/html", url=a.mediateca_url)
+        if a.hora_inicio or a.hora_fin:
+            el(rec, "time",
+               f"{a.hora_inicio or '?'}–{a.hora_fin or '?'} "
+               "(apertura y levantamiento según el Diario)",
+               **{"from": f"{a.fecha}T{a.hora_inicio}" if a.hora_inicio else None,
+                  "to": f"{a.fecha}T{a.hora_fin}" if a.hora_fin else None})
 
     enc = el(header, "encodingDesc")
     proj = el(enc, "projectDesc")
@@ -179,7 +194,11 @@ def build_tei(a, debates, persons):
                   "pregunta, #turno.duplica turnos posteriores de quien "
                   "comparece). Las listas de personas y organizaciones "
                   "van en la cabecera de la raíz teiCorpus, no en el "
-                  "componente, según ParlaMint.", lang="es")
+                  "componente, según ParlaMint. La grabación de la "
+                  "mediateca consta en sourceDesc/recordingStmt; un "
+                  "turno solo lleva @source con start= cuando su "
+                  "tiempo de inicio está verificado "
+                  "(--tiempos-turnos), nunca estimado.", lang="es")
     tags = el(enc, "tagsDecl")
     namespace_el = el(tags, "namespace", name=TEI)
 
@@ -197,7 +216,9 @@ def build_tei(a, debates, persons):
                       "reconocidos aunque se partan entre líneas, ruegos "
                       "y preguntas en sección propia y pie editorial "
                       "fuera del texto, sin tocar el texto literal; "
-                      "validado contra ParlaMint-TEI.rng.",
+                      "grabación de la mediateca en recordingStmt y "
+                      "alineación por turno solo con tiempos "
+                      "verificados; validado contra ParlaMint-TEI.rng.",
        when=today)
 
     text_el = el(root, "text", ana="#parla.sitting", lang="es")
@@ -218,8 +239,14 @@ def build_tei(a, debates, persons):
                 n += 1
                 tipo = turn_type(name, title, seen)
                 types[tipo] += 1
+                fuente = None
+                if a.tiempos.get(f"u{n}") is not None and a.mediateca_url:
+                    sep = "&" if "?" in a.mediateca_url else "?"
+                    fuente = (f"{a.mediateca_url}{sep}"
+                              f"start={int(a.tiempos[f'u{n}'])}")
                 u = el(div, "u", who="#" + slug(name),
-                       ana=f"{role(name)} #turno.{tipo}", id=f"u{n}")
+                       ana=f"{role(name)} #turno.{tipo}", id=f"u{n}",
+                       source=fuente)
                 if pg:
                     el(u, "pb", n=pg)
                 for para in paras:
@@ -237,7 +264,21 @@ def main():
     ap.add_argument("--legislatura", default="XIII")
     ap.add_argument("--fuente-url", default="https://mediateca.asambleamadrid.es/",
                     help="URL de la sesión en la mediateca o del Diario")
+    ap.add_argument("--mediateca-url", default=None,
+                    help="URL de visionado en la mediateca, sin start=")
+    ap.add_argument("--hora-inicio", default=None,
+                    help="hora de apertura según el Diario (HH:MM:SS)")
+    ap.add_argument("--hora-fin", default=None,
+                    help="hora de levantamiento según el Diario (HH:MM:SS)")
+    ap.add_argument("--tiempos-turnos", default=None,
+                    help='JSON {"turnos": {"u10": segundos}} con inicios '
+                         "verificados por turno; sin él, ningún u lleva "
+                         "@source temporal")
     a = ap.parse_args()
+    a.tiempos = {}
+    if a.tiempos_turnos:
+        datos = json.load(open(a.tiempos_turnos, encoding="utf-8"))
+        a.tiempos = datos.get("turnos", {})
 
     lines = open(a.txt, encoding="utf-8").read().splitlines()
     # Encabezados de orador partidos entre líneas (cargo largo, nombre

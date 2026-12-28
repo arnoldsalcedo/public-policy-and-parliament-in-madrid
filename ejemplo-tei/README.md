@@ -125,6 +125,32 @@ el Diario, sin afiliación inventada.
 | `director-general-de-gestion-economico-financiera-nieves-gonzalez` | Director General de Gestión Económico-Financiera (Nieves González) | — |
 | `directora-general-de-inspeccion-y-ordenacion-sanitaria-jimeno-alcalde` | Directora General de Inspección y Ordenación Sanitaria (Jimeno Alcalde) | — |
 
+## Alineación temporal y capas propias
+
+- **Grabación:** `sourceDesc/recordingStmt` del componente enlaza la
+  página de visionado de la mediateca (`media`, sin flujo directo
+  inventado) con apertura 16:01 y levantamiento 17:28 según el Diario.
+- **Tiempos por turno:** [`tiempos-diario-737.json`](tiempos-diario-737.json)
+  recoge las anclas conocidas. El enlace pedido traía `start=4885`
+  (1 h 21 min 25 s), pero sin turno asignado: no consta que la grabación
+  empiece en la apertura y la página devuelve HTTP 400 a la lectura de
+  texto disponible, así que no hay marcas por intervención verificadas
+  y ningún `u` lleva tiempo estimado. Cuando consten, se rellenan en el
+  JSON y el conversor (`--tiempos-turnos`) pone en cada turno su
+  `@source` con la URL de visionado y `start=`; mecanismo probado y
+  válido contra `ParlaMint-TEI.rng`.
+- **Afirmación/veredicto/evidencia/recepción:**
+  [`anotaciones-diario-737.xml`](anotaciones-diario-737.xml) es la capa
+  stand-off enlazada por `xml:id` de turno (`target="…xml#u10"`), fuera
+  del componente porque el esquema estricto ParlaMint no admite
+  `standOff` en él. Taxonomía con la escala cerrada (✓ Confirmada,
+  ◐ Parcial, ✕ No confirmada, ? No verificable, ⚠ Engañosa en
+  contexto), plantilla de anotación y reglas en el propio archivo.
+  Estado: estructura preparada, **cero anotaciones**, ningún veredicto
+  inventado. Puerta: `python3 verificar_anotaciones.py` (target
+  existente, veredicto en escala, evidencia con URI, recepción con
+  medio y fecha).
+
 ## Límites declarados
 
 - Registro de personas completo: las 136 personas del índice de la
@@ -139,9 +165,11 @@ el Diario, sin afiliación inventada.
   al pie de cada página del Diario, así que puede ir una página por detrás
   del inicio real del turno. Precisión de página exacta: pendiente.
 - Réplica/dúplica se marcan por tipo de turno, pero sin relación
-  explícita de respuesta a un turno anterior concreto. La siguiente
-  capa es afirmación/veredicto/evidencia enlazados por `xml:id` de
-  turno.
+  explícita de respuesta a un turno anterior concreto.
+- Sin tiempos por turno: solo anclas de sesión y el `start=4885` del
+  enlace, sin asignar (ver «Alineación temporal y capas propias»).
+- Capa de afirmación/veredicto/evidencia/recepción preparada pero sin
+  anotaciones todavía.
 - Sin anotación lingüística (lemas, sintaxis, entidades): eso es la capa
   ParlaMint.ana, posterior.
 

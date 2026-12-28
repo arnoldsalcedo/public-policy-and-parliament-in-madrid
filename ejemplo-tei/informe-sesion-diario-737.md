@@ -484,8 +484,15 @@ La siguiente capa mínima sería:
 4. Convertir pausas, rumores y demás acotaciones en `incident`.
 5. Separar ruegos y preguntas y el pie editorial del último turno.
 6. Añadir alineación temporal con la mediateca cuando sea posible.
+   *(Hecho en lo verificable: grabación enlazada en `recordingStmt`,
+   anclas 16:01/17:28 del Diario y `start=4885` sin asignar en
+   `tiempos-diario-737.json`; tiempos por turno solo cuando consten,
+   vía `@source` del conversor.)*
 7. Enlazar después, por `xml:id`, las capas propias de afirmación, veredicto,
-   evidencia y recepción.
+   evidencia y recepción. *(Estructura preparada en
+   `anotaciones-diario-737.xml`, verificable con
+   `verificar_anotaciones.py`; cero anotaciones, ningún veredicto
+   inventado.)*
 
 Con eso, el corpus pasaría de ser una transcripción estructurada a una base
 reproducible para análisis parlamentario longitudinal y comparable.

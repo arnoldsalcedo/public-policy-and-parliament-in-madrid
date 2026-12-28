@@ -35,11 +35,17 @@
           <idno type="URI">https://mediateca.asambleamadrid.es/watch?id=OGViMWU0MzItZjU1YS00M2E0LWFlMzctOTg4YTY4ZDkwNTQ0&amp;start=4885</idno>
           <date when="2026-04-06">2026-04-06</date>
         </bibl>
+        <recordingStmt>
+          <recording type="video">
+            <media mimeType="text/html" url="https://mediateca.asambleamadrid.es/watch?id=OGViMWU0MzItZjU1YS00M2E0LWFlMzctOTg4YTY4ZDkwNTQ0" />
+            <time from="2026-04-06T16:01:00" to="2026-04-06T17:28:00">16:01:00–17:28:00 (apertura y levantamiento según el Diario)</time>
+          </recording>
+        </recordingStmt>
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
       <projectDesc>
-        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint.</p>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
       </projectDesc>
       <tagsDecl>
         <namespace name="http://www.tei-c.org/ns/1.0">
@@ -59,6 +65,7 @@
           <tagUsage gi="idno" occurs="2">idno</tagUsage>
           <tagUsage gi="licence" occurs="1">licence</tagUsage>
           <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="media" occurs="1">media</tagUsage>
           <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
           <tagUsage gi="name" occurs="2">name</tagUsage>
           <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
@@ -70,15 +77,18 @@
           <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
           <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
           <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="recording" occurs="1">recording</tagUsage>
+          <tagUsage gi="recordingStmt" occurs="1">recordingStmt</tagUsage>
           <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
           <tagUsage gi="seg" occurs="157">seg</tagUsage>
           <tagUsage gi="setting" occurs="1">setting</tagUsage>
           <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
           <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
-          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagUsage" occurs="43">tagUsage</tagUsage>
           <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
           <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
           <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="time" occurs="1">time</tagUsage>
           <tagUsage gi="title" occurs="3">title</tagUsage>
           <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
           <tagUsage gi="u" occurs="88">u</tagUsage>
@@ -95,7 +105,7 @@
       </settingDesc>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-28">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; validado contra ParlaMint-TEI.rng.</change>
+      <change when="2026-12-28">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
     </revisionDesc>
   </teiHeader>
   <text ana="#parla.sitting" xml:lang="es">
