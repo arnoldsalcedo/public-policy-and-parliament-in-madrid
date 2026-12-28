@@ -1,0 +1,579 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-11-16-comision-de-sanidad-889-en" xml:lang="en" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="en">Diario de Sesiones (official record) No. 889, Health Committee, 2026-11-16 (13th Legislature) — machine translation into English (OPUS-MT) of the TEI Parla-CLARIN encoding</title>
+        <title type="sub" xml:lang="en">Assembly of Madrid, Health Committee</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="en">Meeting of the Committee on Health, 2026-11-16</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="en">XIII Legislature</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="96" xml:lang="en">96 speeches</measure>
+        <measure unit="words" quantity="13201" xml:lang="en">13201 words</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="en">Official text of the Diario de Sesiones of the Assembly of Madrid, machine-translated into English with OPUS-MT (Helsinki-NLP/opus-mt-es-en, University of Helsinki); TEI encoding following Parla-CLARIN/ParlaMint, CC BY 4.0 licence with attribution. The Spanish version is authoritative.</p>
+        </availability>
+        <date when="2026-12-28">2026-12-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 889</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/watch?id=MTQ5NmJiZWQtYTZkZi00NDM1LWE5ZjUtMjc4MTIxMTY4NjQx</idno>
+          <date when="2026-11-16">2026-11-16</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="en">English machine translation of the Spanish ParlaMint session component, following the ParlaMint-en stage: sentence-level translation with OPUS-MT models (Helsinki-NLP/opus-mt-es-en, CTranslate2 int8 conversion verified by SHA-256), including speeches, headings and transcriber notes. Structure and turn xml:ids are preserved for alignment with the Spanish version. No proper-noun post-processing was applied. Machine translation contains typical NMT errors, including factual errors; the Spanish version is authoritative.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage><tagUsage gi="availability" occurs="1">availability</tagUsage><tagUsage gi="bibl" occurs="1">bibl</tagUsage><tagUsage gi="body" occurs="1">body</tagUsage><tagUsage gi="change" occurs="2">change</tagUsage><tagUsage gi="date" occurs="3">date</tagUsage><tagUsage gi="div" occurs="10">div</tagUsage><tagUsage gi="edition" occurs="1">edition</tagUsage><tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage><tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage><tagUsage gi="extent" occurs="1">extent</tagUsage><tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage><tagUsage gi="head" occurs="10">head</tagUsage><tagUsage gi="idno" occurs="2">idno</tagUsage><tagUsage gi="licence" occurs="1">licence</tagUsage><tagUsage gi="measure" occurs="2">measure</tagUsage><tagUsage gi="meeting" occurs="2">meeting</tagUsage><tagUsage gi="name" occurs="2">name</tagUsage><tagUsage gi="namespace" occurs="1">namespace</tagUsage><tagUsage gi="note" occurs="2">note</tagUsage><tagUsage gi="orgName" occurs="2">orgName</tagUsage><tagUsage gi="p" occurs="2">p</tagUsage><tagUsage gi="pb" occurs="87">pb</tagUsage><tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage><tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage><tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage><tagUsage gi="publisher" occurs="2">publisher</tagUsage><tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage><tagUsage gi="seg" occurs="202">seg</tagUsage><tagUsage gi="setting" occurs="1">setting</tagUsage><tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage><tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage><tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage><tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage><tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage><tagUsage gi="text" occurs="1">text</tagUsage><tagUsage gi="title" occurs="3">title</tagUsage><tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage><tagUsage gi="u" occurs="96">u</tagUsage></namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="en">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="en">Health Committee</name>
+          <date when="2026-11-16">2026-11-16</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-28">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    <change when="2026-12-28">Machine translation into English with OPUS-MT (Helsinki-NLP/opus-mt-es-en; CTranslate2 int8 conversion sankity/opus-mt-es-en-ct2-int8, SHA-256 verified), sentence by sentence, including headings and transcriber notes, with traducir_diario_tei_en.py; structure and turn xml:ids preserved. Attribution: OPUS-MT by the University of Helsinki (CC BY 4.0 where applicable; the Helsinki-NLP model card declares Apache-2.0).</change></revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="en">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Opening and agenda</head>
+        <note type="transcriber">(The sitting was opened at 4 p.m. and 1 minute).</note>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Good afternoon, Your Honor. The meeting is now open. As a first preliminary issue, the spokespersons of the parliamentary groups are requested to communicate the replacements, in accordance with the third paragraph of Rule 64(2) of the Rules of Procedure. For the Vox Parliamentary Group in Madrid?</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Good afternoon. None. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>For the Socialist Parliamentary Group?</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Good afternoon. None. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>For the More Madrid Parliamentary Group?</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>There are no substitutions. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>For the People's Parliamentary Group?</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Good afternoon. There are no substitutions. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Thank you all. As a second point, the following change in the agenda is proposed: Oral Question 5047/26, which appears as a sixth item, will become the fourth item, and Oral Question 4662/26, which appears as the fourth item, becomes the sixth item. Is it accepted by assent? (Pause.) Well, the change is accepted.</seg>
+          <seg>The first item on the agenda was opened after the preliminary question had been concluded.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-2959/2025 RGEP.11092. Oral reply to the Commission, at the initiative of Mrs Sara Bonmati García, Member of the Socialist Parliamentary Group, to the Government, with the following aim: What assessment does the regional Government make of the number of complaints lodged by users to the Madrileno Health Service? The Director General of Humanization, Care and Patient Security, Ms.Celia García Menéndez, is present to answer on behalf of the Government, and I ask that she join the table. As you know, and in accordance with Rule 196 of the Rules of Procedure, the maximum time for the handling of the question is 10 minutes, which are equally divided between the Member and the Government for their three respective shifts. (Pause.) If the Director-General is prepared, we begin. All right. Mrs Bonmati, you have the floor.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u10">
+          <pb n="40873"/>
+          <seg>Thank you, President. Good afternoon, Madam Director General. I would like to ask what assessment the regional government makes of the number of claims filed by users directed at Sermas.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="40873"/>
+          <seg>Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-de-humanizacion-atencion-y-seguridad-del-paciente-garcia-menendez" ana="#guest #turno.intervencion" xml:id="u12">
+          <pb n="40873"/>
+          <seg>Thank you, President. Good afternoon, Your Honor. Complaints are a fundamental source of information to learn about the experience of citizens, identify the difficulties encountered in the care and initiate the necessary improvement actions. I would like to highlight one particularly important aspect: patient care does not start when a complaint is filed, of course. The information and patient care services of hospitals and primary care units carry out important information, counselling and support on a daily basis. Many doubts and incidents are resolved directly thanks to this attention without becoming a formal complaint. It is a relevant activity that is not always reflected in statistics. When the citizen decides to complain, these services are responsible for managing their communication, collecting the necessary information and providing an adequate response, because we are well aware that behind each complaint there is a person with a problem or difficulty that we must listen carefully and solve in an agile way.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="40873"/>
+          <seg>Thank you very much. Mrs Bonmati, you have the floor on second shift.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="40873"/>
+          <seg>Thank you, President. There are two ways to look at a healing: one is the window, the one in the photo, the one in the headline, the one in the chosen statistic, and the other is the one in real life, the one in the waiting rooms, the one in the waiting rooms, the one in the waiting room, the one in the waiting room, the one in the waiting room, the one in the waiting room, the one in the waiting room, the one in the waiting room, the one in the waiting room, the person who claims because he feels that the system has turned his back. 87.494; that is the figure. It is a number of written complaints against the Madrid Health Service in a single year, in 2025; almost ten every hour, every day, every night, all year. Behind each one is someone who waited, called, called back and one day took the pen to write it down.</seg>
+          <seg>No one claims for pleasure - that is what we agree with - and it is claimed when there is nothing left to do. And this is not said by the opposition; it is said, indeed, by the Sermas' own memoirs, published by their own council. And what they say is serious. Hospital complaints have risen by 12.4 percent in one year, to 59,090. It is the highest number since 2009, if we do not fail the information.</seg>
+          <seg>And I ask you to look at a technical detail, because I think it also matters: since 2024, your memory takes out of the complaints column what she calls complaints of delay or anomalies when it is enough, for example, to change an appointment. Now they're called applications. In 2025 there were another 67,128. According to his own memory, this represents a significant rebound of 35.5 percent. And what do you want me to say, change the name to the thermometer doesn't lower the fever.</seg>
+          <seg>Why do the Madriders claim in this case? For his memory also explains it: in hospitals, the first reason is the delay in consultations or diagnostic tests, almost a third. If we add delays, summonses, delays, suspensions, surgical waiting lists and disagreement with the organization, 2 out of 3 hospital complaints point to the system's organization. And suspensions of assistance, that is, operations, consultations and evidence cancelled, have multiplied by more than four in just one year.</seg>
+          <seg>Madam Director General, I regret to say that the thanks also reflected in these statistics are for professionals, but the complaints are for your management, for yours. So, do you guys have anything to say about it? Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="40874"/>
+          <seg>Thank you. Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-de-humanizacion-atencion-y-seguridad-del-paciente-garcia-menendez" ana="#guest #turno.duplica" xml:id="u16">
+          <pb n="40874"/>
+          <seg>Your Honor, it's true. In 2025, 87,494 complaints were registered in the Madrid Health Service compared to 82,484 complaints in 2024, which is 6.7 percent more, not the data you have given.</seg>
+          <seg>To properly assess these figures, we must relate them to the volume of activity developed in each of the care areas, and not look at the gross numbers but see, according to the volume of care activity, how many claims we have had in these two periods. Thus, in Primary Care, the complaints rate has dropped from 4.83 per 10,000 consultations in 2024 to 4.46 in 2025. The emergency assistance of Summa 112 also maintains a favourable trend, with 4.02 complaints for every 10,000 assistance acts in 2025. In Hospital Care, this indicator is true to have increased from 22.25 to 24.87 complaints for every 10,000 care events.</seg>
+          <seg>If we look at the most frequent reasons, in hospitals, the main reason for the complaint - and you said it - 31 percent, have been delays in diagnostic consultations or tests. Therefore, the Madrid Health Service has initiated actions to improve accessibility, reduce waiting times, improve coordination between healthcare levels and referral circuits, communication between professionals with the e-consultation with Primary Care and the prioritization of patients according to clinical criteria, reorganizing the agendas, increasing the care offer and promoting high-resolution consultations. In this way, we have an average wait in first hospital consultations of 68 days compared to 102 days in Spain as a whole, and we continue to put in place measures to reduce it even more, because we believe that it needs to be reduced further. Likewise, the Community of Madrid presents the lowest times of surgical waiting list for the fourth consecutive year, 50 days, compared to 122 of the national average.</seg>
+          <seg>In Primary Care, the main reason for complaint was non-conformity with attendance, with 29.76 percent. Therefore, actions are being developed to improve the organization of the resources of the centres, the agendas and the access channels, maintaining specific circuits to address situations that do not admit delay.</seg>
+          <seg>I would like to point out in this area that human resources claims have fallen from 2025 to 2024 by a significant percentage, from 18.58 percent in 2024 to 11.38 percent in 2025.</seg>
+          <seg>In addition, we have improved our management systems, differentiating between claims and requests; that is what you said is not improvement. Not all communications express a disagreement. Many respond to the need for specific management, for example, related to an appointment. In 2025, it is true, 67,128 applications were registered, mainly in the hospital setting, which have been dealt with to improve specifically those correct and specific requests that citizens asked us to.</seg>
+          <seg>We have also expanded communication channels by incorporating into the virtual health card access to the presentation of complaints, suggestions and thanks, as well as the possibility to consult the status of complaints and access their response through this virtual health card.</seg>
+          <seg>Our aim is to facilitate citizens' ability to transfer their experiences and disagreements to us to use this information to always improve and adapt our system and our attention to the real needs of the people we serve. To do this, we analyze the complaints, identify the reasons and trends and transfer this information to the Madrid Health Service and the bodies responsible for taking the corresponding measures, which are the ones I have indicated to them.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="40875"/>
+          <seg>Thank you very much. Mrs Bonmati, you have the floor on your last shift.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="40875"/>
+          <seg>Thank you very much, President. Well, consultations. Indeed, it is not only called, for example... you can call to make the change of an appointment, but also to complain about the delay, and you have exactly changed this barometer so that it is reflected in this way and can make up the data, as you also make up the waiting lists; we have already talked about it many times in this committee. They say a lot about the lowest waiting list in all of Spain. Well, I'd like to ask you if the waiting list has really come down since Mrs. Ayuso is president. It's easy: yes or no? I'm telling you, no, though that's not what you're going to say.</seg>
+          <seg>I would like to ask you two specific questions: what percentage of these 87,494 claims was answered within thirty days of the law and the response from the Administration? And, on the other hand, a question of inequality. Look, in 2024, the Hospital de Móstoles registered almost 111 complaints for every 10,000 care events. Villalba's 2.5. More than 40 times apart. Do you consider that here there is a difference in the postal code? That, on the one hand.</seg>
+          <seg>And on the other hand, there are claims that are waiting and there are others that demand something more serious, and that is for the Administration to answer for damage. In 2025, 684 people claimed compensation from Sermas for damage to public health, 10 percent more than the previous year,</seg>
+          <seg>also within the complaints block. And look at what is growing: complaints for diagnosis, treatment and follow-up rise 45 percent, from 90 to 136; complaints for administrative management and organization are multiplied by more than three; complaints for injuries to workers go from two to 34. What happened, Madam Director General? Have you analyzed this aspect? Do you think, for example, that the 33 per cent increase in complaints about pregnancy and childbirth has something to do with the lack of midwives and follow-up during pregnancy, as we have denounced by this parliamentary group during the summer? I tell you, even with regard to professionals: the claims of Sermas professionals themselves for injuries and damage to their jobs have increased by 1,600 percent in a single year. Is this the Administration that takes care of its professionals? Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="40876"/>
+          <seg>Madam Director General, you have eleven seconds left.</seg>
+        </u>
+        <u who="#directora-general-de-humanizacion-atencion-y-seguridad-del-paciente-garcia-menendez" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="40876"/>
+          <seg>Okay. The claims are not just figures, as we have seen. They are valuable information that citizens provide us with about their experience and concerns about the attention we give them. We are fully committed to them. We know that behind each of those claims there is a person with a need that we must listen, understand and attend to and, of course, we are answering in time; not only that: we have put a goal in the program contract...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="40876"/>
+          <seg>It has to end.</seg>
+        </u>
+        <u who="#directora-general-de-humanizacion-atencion-y-seguridad-del-paciente-garcia-menendez" ana="#guest #turno.duplica" xml:id="u22">
+          <pb n="40876"/>
+          <seg>Yeah. Let that answer diminish, which now has to be in thirty working days and now it will be in thirty calendar days. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="40876"/>
+          <seg>Thank you very much. After the process of this initiative, we will move on to the second item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-3640/2026 RGEP.16824. Oral reply to the Commission, at the initiative of Mrs Lorena Morales Porro, Member of the Socialist Parliamentary Group, to the Government, with the following aim: measures to facilitate access to voluntary termination of pregnancy in public hospitals in the Community of Madrid. The General Director, Ms Almudena Quintana Morgado, is present to answer for the Government. I ask her to join the table. (Pause.) Good afternoon, Madam Director General. Mrs. Morales Porro, you have the floor.</head>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u24">
+          <pb n="40876"/>
+          <seg>Thank you. Good afternoon, Mrs. Quintana. I ask you about the measures you intend to take to ensure that women can stop our pregnancy in the public hospitals of Madrid, because the 2025 data are devastating. I'm talking about 2025 because</seg>
+          <seg>We are denied the 2026s; indeed, all the deadlines of the Transparency Council are being missed, which are already dealing with the appropriate claims.</seg>
+          <seg>Look, in 2025, 18,221 women living in Madrid interrupted their pregnancy. Do you know how many were taken care of in public hospitals? 92, barely 0.5 percent; and of those 92 abortions, only one, one, was surgical, when the vast majority of Madrid women - as you well know - 96 percent, choose this method.</seg>
+          <seg>I also want to ask you about women who have to stop their pregnancy from medically causing them after week 14. Of the seven accredited centres to deal with these cases in Madrid, only one is hospital. And what happens when this hospital is not available to care for these women after week fourteen? I would like you to explain to us whether you continue to force women to go to a private clinic to stop the heartbeat of the fetus and then return to the public hospital to extract the fetus or induce them to deliver. Because this is not a hypothesis. This is happening in the Community of Madrid and several women, despite the emotional pain they had, dared to raise their voices to denounce it in the media and that it would not happen again, but it continues to happen. I would like you to get yourself ever, for a moment even if it were, on the skin of these women, because they were desired pregnancies, women who have received the worst news, and you make them pass through a journey that adds more pain to the suffering that is already going on.</seg>
+          <seg>And in the meantime, I would also like to ask you about the situation of the accredited clinics, since they do not allow us to abort in public hospitals, and we return to the same bartender that I have been repeating for years in this community: they have them with frozen rates for 22 years, the lowest in Spain, without agreement or stable agreement, resorting to hundreds of minor contracts and with delays in payments that can reach a year. Recently they went to the press to demand dignified conditions from the clinics themselves, because they are desperate. So you are suffocating those who are really upholding this right in the Community of Madrid.</seg>
+          <seg>And since everything is spinning, I would like to ask you about the tool that the government had in place to facilitate abortion in public health hospitals, which is the register of objectors. The courts forced them to immediately initiate proceedings. You published the public consultation on the Transparency Portal in the middle of Holy Week, a consultation that ended on May 19, and since then, silence. I would like to know, Mrs Quintana, what you are waiting for: if you are waiting for the elections to pass, to see if you are burdening yourself with the state sexual and reproductive health law, and then you change the law and we will no longer have the record of objectors; because, if not, you do not understand that you are jumping to the very obligations that are being imposed on you by Justice.</seg>
+          <seg>Look, we have the right to exercise this health care in public hospitals. We are assisted by the law and are in a decades-long struggle to conquer this freedom, which is to be able to decide on our body and our motherhood; and we are not going to accept that because of their ideological sectarianism we are in this situation, which is unprecedented throughout Spain, because in other communities, in all, they have the</seg>
+          <seg>The register of objectors and no one has figures like those of the Community of Madrid. So if you're trying to get the clinics to close down with a little luck and, since you don't let us have an abortion in the public, we have to go to an abortion elsewhere, as Mrs Ayuso said, because I already tell you that you won't get it, because women have the right to have an abortion in public health with all the guarantees and without adding pain. So I would like you to please answer the questions I have asked you. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="40878"/>
+          <seg>Thank you very much. Mrs Quintana, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u26">
+          <pb n="40878"/>
+          <seg>Thank you, President. Your Honor, voluntary termination of pregnancy is a legally recognized health care and your care must be organised with the same requirements of clinical responsibility, safety and respect as any other provision of our health system, always taking into account the specific guarantees that its regulation establishes. From this responsibility, the organization of their care must respond to a single clinical reality, and that the women who apply for it can present very different circumstances both at the time of pregnancy and because of their health conditions and the characteristics of the intervention. This requires that the care resources be used according to the particularities of each situation, with an adequate identification of the situations requiring specialized assessment and those in which the intervention of hospital services is necessary.</seg>
+          <seg>Public hospitals play an absolutely relevant clinical role in this area. Its services are involved in dealing with situations requiring specialized resources, especially when maternal or fetal pathologies occur, circumstances of particular complexity or needs requiring the participation of different professionals. The Hospital Care Management Department coordinates with the IVE unit the management of these cases and the actions that require the participation of the corresponding hospital resources. A specific example is the intervention of clinical committees in the cases provided for in article 15.c of Organic Law 2/2010, in which specialized diagnostic confirmation and a specific assessment procedure are required. In these cases, hospital care responds to a defined clinical need and guarantees that must be applied regardless of the circuit through which the application has been initiated.</seg>
+          <seg>However, facilitating access also requires that women know where to go and that the necessary actions can be handled without losing sight of the time limits of this benefit, and for this purpose the Madrid Health Service, through this IVE unit, provides individualized information, manages the recognition of public funding and coordinates access to the centres involved in the execution of the procedures. Its role does not replace clinical care but allows for reconciliation of applications with the corresponding health resources and for the management of situations requiring additional intervention.</seg>
+          <seg>This benefit also includes the participation of health centres accredited under the conditions laid down by law. His intervention is part of the organization</seg>
+          <seg>the provision of care resources, maintaining the responsibilities of the public health service.</seg>
+          <seg>Moreover, the organisation must also respect the individual respect for conscientious objection of each and every professional directly involved, compatible with the obligation to guarantee access to this service.</seg>
+          <seg>In short, the responsibility of the General Assistance Directorate is not only to have resources but to organize its intervention in accordance with the assistance needs and guarantees established by law. The criterion guiding our action is that each woman can access the benefit by an identified procedure, that situations requiring hospital care receive the corresponding clinical assessment and that the different resources intervene in a coordinated way with respect to the time limits and the rights legally recognized. This is the area of responsibility from which the Madrid Health Service and my general management work. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="40879"/>
+          <seg>Thank you very much. Mrs Morales, you have the floor in your turn of reply.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u28">
+          <pb n="40879"/>
+          <seg>Mrs Quintana, you say that clinics operate safely and respectfully and in accordance with the law. Man! Well, you're gonna let me, as a jurist, tell you that you guys are doing a manual contract split. They have been on hundreds of contracts a year for more than ten years – last year, almost 360 contracts, many of them one-day contracts – because they don't want to sign an agreement or contract with clinics, which they have already had to go to the press. It is a fractionation of manual contract and what the law requires is precisely to have these clinics in condition, and you yourself told me in spring that there was going to be a solution, and the solution we still await, because the documents that took out two hospitals were removed in summer and we have never heard of it again.</seg>
+          <seg>You talk about coordination and hospital care, but you don't tell me how voluntary terminations of pregnancy are performed in hospitals. Sure, because they're not done. They're not done in hospitals, Mrs. Quintana. There's only been one surgical abortion. Dare to say here and now publicly how women's abortions are performed beyond the fourteenth week, that they have to go to a clinic to stop their heartbeat and then go back to the hospital to finish the voluntary termination of pregnancy there, with the pain you are causing women. And you're skipping the legislation of the clinical committee to the bullfighter, and you know it.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="40879"/>
+          <seg>Thank you. Mrs Quintana, you have the floor; you have two minutes left.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u30">
+          <pb n="40879"/>
+          <seg>Thank you, President. The Madrid Health Service has a responsibility which it cannot delegate, which is to ensure that women can exercise the rights granted to them by law under the established care and temporary conditions, and that responsibility must be examined in the light of the</seg>
+          <seg>specific obligations of the Administration and not only to a certain interpretation of how this activity is distributed.</seg>
+          <seg>Effective access is not presumed, but it cannot be assessed solely from the number of procedures performed in one centre or another. Care should be assessed whether barriers exist, whether deadlines are respected, whether women receive adequate information and whether clinical situations requiring specific intervention find a care response. These are relevant issues that require their own evaluation criteria and should not be confused with activity records.</seg>
+          <seg>Your Honor, voluntary termination of pregnancy is a health care benefit whose access must be guaranteed in accordance with the legislation in force and with all the necessary care guarantees. This responsibility falls to the Madrid Health Service and includes the organization of resources, the participation of public hospitals and coordination with accredited centres, as well as the care of the various clinical needs. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="40880"/>
+          <seg>Thank you very much. After the initiative has been completed, we turn to the third item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-4515/2026 RGEP.20197. Oral reply to the Commission, at the initiative of Mrs Marta Carmona Osorio, Member of the More Madrid Parliamentary Group, to the Government, with the following aim: plans to preserve the longitudinality of primary care in the process of opening new health centres. The Director General of the Office of the General Assistant, Mrs Quintana Morgado, is present to answer on behalf of the Government. Mrs Carmona, you have the floor.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u32">
+          <pb n="40880"/>
+          <seg>Thank you, President. Welcome, Madam General Manager. I read: “The board of directors of the Madrileña Society of Family and Community Medicine expresses its deep discomfort at the way in which the contest for the transfer of primary care doctors has been resolved. The resolution has been published without notice and at the very beginning of the flu campaign, one of the most stress-bearing times of the year. This decision shows a lack of planning by the Primary Care Management and the Health Department. Its consequences fall directly on the primary care teams, which are altered their organization overnight, and on the quality of care and continuity of care received by patients. It also affects the health and the ability of professionals to reconcile, which are required to reorganize their professional and family life within a time frame incompatible with any reasonable expectations. SoMaMFyC has repeatedly transferred its concern to the Primary Care Care Management without a response from it. We call for flexible transposition deadlines and for the justified postponements to be ensured, especially in cases of serious impact on the staff of a health centre or difficulties in conciliation. We also asked for a</seg>
+          <seg>advance planning of mobility and transfer processes respecting continuity of care and equipment. Fidelizing health professionals is the way forward, as reflected in different national and international reports, such as the recently published by the Ministry of Health Fidelization and return of talent in Primary Care: situation analysis and strategies for the national health system, or the one published by WHO Europe, From great attrition to great attraction: counting the great resignation of health and care workers. And this organization of human resources goes the opposite way.”</seg>
+          <seg>Of course, Madam Director General, if even something that depends 100% on the Health Department, such as the resolution of a transfer contest, is done without the slightest care of patients and professionals - and this I do not say: says the SoMaMFyC, which I believe you and I consider it ... I do not know, an organization that knows what it is talking about - how will you look after the fundamental values of Primary Care?</seg>
+          <seg>I repeat this, Madam Director General. I know that you know this perfectly; whatever it is, it doesn't matter and it doesn't govern according to this knowledge. Longitudinality is the greatest strength of primary care; it is the virtue from which emanates the rest of the virtues of primary care. Being fifteen years old, the same family doctor decreases mortality by 25 percent, and you, with your way of managing it, are systematically denying this benefit to Madriders. “Longitudeinality” still doesn’t go out once in the 782 pages of the Health Budget Book; we’ll talk about it next week. I'm fascinated that, even if it's just for shutting my mouth, don't put it in for a year and remember... I don't know, to mention it in 312.b).</seg>
+          <seg>But come on, you are continually demonstrating that longitudinality matters absolutely nothing. They have refused to encourage it financially, refused to harmonize stabilizations and transfers so that they would be as minor as possible to the care organization and... I don't know... so that doctors can say goodbye to their chronic patients, for example, who can arrange the relief.</seg>
+          <seg>If they are unable to manage health centres that are already functioning with respect, what will they do with the new opening centres so that there is, I do not know, a minimal operating structure?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="40881"/>
+          <seg>Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u34">
+          <pb n="40881"/>
+          <seg>Thank you, President. The opening of new health centres is a care planning activity that responds to the population's evolution and the organizational needs and capacity of primary care. The aim is not only to provide new facilities but also to bring assistance closer to citizens, improve accessibility, expand available resources and ensure professional teams to provide adequate care for the population. And in this process, preserving longitudinality is a relevant planning criterion.</seg>
+          <seg>In this sense, from the Health Department we differentiate two situations, because their organizational implications are different. In the case of replacement or renovation of an existing centre, professional teams and patient assignments are maintained, incorporating improvements in spaces and resources that allow for a new infrastructure. When a centre is built to cater for a population that had previously depended on other devices, it is necessary to plan the territorial redistribution, the configuration of the teams and the assignment of reference professionals, which is carried out on the basis of the analysis of the population and the census sections and which will integrate the scope of attention of the new centre. On this occasion, and whenever circumstances permit, professionals who regularly serve this population can join the new system, promoting the continuity of existing care relationships, or new professionals will be incorporated and corresponding assignments made in an organized and coordinated manner. Citizens receive individualized information on these changes and maintain their right to exercise the free choice of family doctor, pediatrician or nursing professional according to the current regulations, always respecting the procedures and guarantees applicable to the mobility of professionals.</seg>
+          <seg>Your Honor, expanding the network of health centres and preserving longitudinality are not conflicting objectives. Our responsibility is to integrate them into the planning of each opening, making the proximity and accessibility of services compatible, the organization of the teams and the continuity of the care relationship. The transfers you spoke of earlier are a right of professionals, not related to the opening of new centres and are agreed at the sectoral table. What you suggest is that we limit the rights of professionals to access such transfers? Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="40882"/>
+          <seg>Mrs Carmona, you have the floor.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="40882"/>
+          <seg>No, I don't suggest you limit the rights of professionals. I suggest you better warn and plan the resolution of the transfer contests so that family medical societies do not have to protest because more than 150 family doctors have been moved without warning overnight. I think it's a fairly reasonable claim, Mrs Quintana.</seg>
+          <seg>Of course, you in this legislature have finally decided to build some of the health centres that you owed for decades. Let us remember that one of those who pretend to inaugurate, the first time it was announced, the announcement of the budget that it had was in pesetas, which is the health center of Quinta de los Molinos. They finally do things they should have done for decades. But of course, what they are going to do is build buildings, put on a label of “Health Center, Primary Care Management”, but, of course, if they don’t have doctors inside, as for example it happens in Parla Este, which is already inaugurated, in theory it is working and day yes, day also, you don’t have a single family doctor, there, neither longitudinality nor “longitudeinalidod”, you will understand. So, if you're not able to plan even something that you control all the elements, like it's a transfer contest, where the professionals are already, you know what the dates are that you can do, and</seg>
+          <seg>they are not even able to warn and do so with minimal respect to the professionals, we have to believe that they will be able to open several health centers and hire the professionals and ensure that there is a longitudinality in the follow-up of the patients. So, if you're able to do that, why aren't you doing what should be easier and better? Because if they're failing in the supposedly easy, are they trying to convince us that they're going to make it the hardest?</seg>
+          <seg>Because at the same time they will talk to me about a human resources crisis that may have to do with the continued abuse of primary care professionals for decades. Maybe that's one of the keys. It is said in national and international reports, that when you treat professionals badly, professionals leave you, and that the key is to be able to loyalty talent. Do you believe that this resolution of this transfer contest, you believe that this null planning of opening health centers counts as loyalty of professionals?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="40883"/>
+          <seg>Mrs Quintana, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u38">
+          <pb n="40883"/>
+          <seg>Thank you, President. Your Honor, the opening of a new health centre cannot be assessed solely by the number of professionals who join but by how care is organised and what capacity is made available to the population, even if you do not think so.</seg>
+          <seg>When a new center is opened to respond to a growth zone, it may be necessary to expand the equipment, redistribute the population or transfer professionals who already care for their neighbours, but in this case it does not necessarily mean a loss of continuity; on the contrary: it may allow certain professionals to continue to care for their patients in closer and more suitable facilities. Longitudinality does not mean keeping the distribution of professionals and centers unchanged, but rather favouring stable and continuous clinical relationships. To this end, the stability of the teams, the availability of professionals and an adequate care organisation are essential.</seg>
+          <seg>That is precisely why we in the Community of Madrid have made progress in the stabilization processes, so that more than 80 percent of family doctors and more than 70 percent of pediatricians hold the places they occupy. In addition, we have introduced incentive measures for deficit categories, jobs with difficult coverage, rural centres and certain shifts, aimed at encouraging the retention of professionals.</seg>
+          <seg>However, we are aware that the availability of medical professionals remains a challenge and that the needs are not the same in all centres. Therefore planning cannot be limited to an arithmetical distribution of templates. It must take into account the population, activity, accessibility and needs of the centre of origin and destination, and it must do so, in addition, respecting the mobility rights of professionals, because the stability of the equipment is not achieved by preventing mobility but by generating conditions that favour its permanence and by properly organizing changes when necessary.</seg>
+          <seg>Your Honor, our aim is to ensure that the expansion of the network of health centres translates into greater accessibility and healthcare capacity while preserving continuity of care, and that is the balance we seek to guide in our planning. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="40884"/>
+          <seg>Thank you very much. After the initiative has been completed, we turn to the fourth item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-5047/2026 RGEP.21898. Oral reply to the Commission, at the initiative of Mrs Raquel Barrero Alba, Member of the Vox Parliamentary Group in Madrid, to the Government, with the following aim: What assessment does the Governing Council make of the impact of the new regulation of involuntary psychiatric detention in the Community of Madrid? The Director General of the Office of the General Assistant, Mrs Quintana Morgado, is present to answer on behalf of the Government. Mrs Barrero, you have the floor.</head>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u40">
+          <pb n="40884"/>
+          <seg>Thank you, President. Thank you, Mrs. Quintana; good afternoon. Before I ask you the question, I want to make a small reference to what this question is about. As you are aware, all involuntary psychiatric detentions, as a fundamental right which is individual liberty, are regulated by the Civil Procedure Act, specifically article 763, which provides for judicial guarantees. I insist, involuntary psychiatric detentions, whether urgent or not.</seg>
+          <seg>But recently, the ministry has passed Law 4/2026 of October 1, which has introduced an amendment. He has put up a small school that says that only involuntary psychiatric detentions involving a life-threatening risk will be legal. Well, this created important legal and also assistance doubts - that is why I bring it to this committee - because it seems a lie to be legislated in this way, with so little rigour. Specifically, article 13 of this General Law on the Rights of Persons with Disabilities establishes, as I have mentioned, this prohibition of involuntary detention with the exception of situations of vital urgency.</seg>
+          <seg>Automatically, the law, the Spanish Society of Psychiatry and Mental Health and numerous scientific societies warn of the risks of care and legal uncertainty that this new legislation creates for doctors, to the point that the same day that it entered into force had to leave the Ministry of Health to clarify the law. A sloppy woman, because I don't know if the ministry knows that a clarification of a law has no legal rank. But he did make a clarification saying that involuntary detentions were still allowed, but urgent detentions only when there was a vital risk.</seg>
+          <seg>The problem is that it brings to the practice not only the legal security of our doctors, but also the situation that many patients with severe mental disorders have,</seg>
+          <seg>First, because we cannot confuse vital urgency with the need for psychiatric hospitalization. We don't know who the ministry advisory committee will be. I hope it's not the expert committee we once didn't meet. It seems a lie that you do not know that a person with severe psychotic decompensation, who has altered the judgment of reality, may necessarily need an income and not be at a life risk, that is, at a risk of death. Hence the importance of knowing how they are applying this in our hospitals.</seg>
+          <seg>And the second issue to be assessed is that the law transfers new obligations to our professionals, of justification and documentation, as if they no longer had enough work. And I'm not referring to a thing that the law says, that there must be an individualized assessment. I don't know if they think doctors value patients in groups. The individualized evaluation is in psychiatry, gynaecology, pediatrics and all medical specialties, as far as I know. And, on the other hand, they also say they have to value the patient's ability to decide - man! It would be more! They're in psychiatry!- and consider therapeutic alternatives. I don't know if the Ministry of Health believes that our Spanish psychiatrists are arbitrarily inducing patients, because that's what we can deduce. What is true is that these revenues now require a lot of additional documentation. I mean, I don't know if they know there are clinical criteria, legal requirements, and judicial control. This has happened now and has always happened, at least in the last thirty years or more than thirty years in which I have practiced medicine, but it seems that the ministry does not know. So, this demand for so much documentation, I wanted to ask you... Because, as you know, the quality of care is certainly not measured by the number of forms that require a doctor to fill in, but by the results of his care, and a greater administrative burden, of course, takes time away from patient care.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="40885"/>
+          <seg>Mrs Barrero, ask the question, because you have five seconds left.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="40885"/>
+          <seg>The question is therefore what assessment you make of this regulation of psychiatric detentions in the Community of Madrid. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="40885"/>
+          <seg>Mrs Quintana, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u44">
+          <pb n="40885"/>
+          <seg>Thank you, President. Your Honor, attention to people with severe mental disorder may pose particularly complex clinical situations, where the health system must ensure both the protection of their health and respect for their rights and autonomy.</seg>
+          <seg>Involuntary psychiatric admissions are measures that are taken when valid consent is not possible and must always be supported by individualized optional assessment, as you rightly said, and subject to corresponding judicial guarantees. The recent incorporation of article 13 bis had introduced new requirements for such interventions and, of course, also some doubts as to how they should be interpreted and applied in practice.</seg>
+          <seg>However, as clarified by the Ministry of Health and the Attorney General ' s Office, this amendment does not repeal article 763 of the Civil Procedure Act. Therefore, both urgent and non-urgent involuntary admission procedures are maintained. In other words, the new regulation does not prevent these measures from being taken when they are clinically justified, but rather reinforces the guarantees that must accompany their indication and application.</seg>
+          <seg>From the care point of view, this requires an individualized and justified assessment, considering the available alternatives and ensuring adequate patient information. In this regard, recommendations have been disseminated from the Health Department to guide professionals and the interpretative criteria established by the competent authorities are being followed. In addition, on 6 November, we held a meeting with representatives of judicial bodies, the Office of the Prosecutor and the forensic medical profession to share implementation criteria, identify difficulties and improve coordination between health centres and the administration of justice. These actions are particularly relevant for the emergency services and psychiatric hospitalization units, where decisions should be made in the light of the clinical seriousness and individual circumstances of each patient. Mental health professionals address situations of enormous complexity where serious mental condition impairment, difficulties in giving consent or significant risks to the health or integrity of the person may occur, but also serious psychiatric decompensation that may lead to significant deterioration, severe suffering or situations of lack of protection requiring specialized clinical evaluation. It is therefore essential that the application of the regulations does not hinder a care intervention when clinically justified.</seg>
+          <seg>We are also addressing the implications of the new regulation on physical containment, continuing the actions of prevention, monitoring and reduction of these measures that we have developed since 2019, and are working to incorporate into healthcare practice the new requirements related to clinical documentation, information and support to the patient and judicial communications, always without introducing burdens or difficulties that may unnecessarily interfere with care.</seg>
+          <seg>The implementation of the new regulation also requires the adaptation of certain clinical and coordination procedures, while preserving the capacity to respond to serious psychiatric situations, and the Community of Madrid is following this approach from the point of view of care, with special attention to patient safety, professional practice and compliance with the guarantees established.</seg>
+          <seg>As for the number of involuntary incomes, it would not be rigorous at this point to attribute to the new regulation a reduction or a deterioration of health care, but that does not mean that we should ignore the difficulties that may arise. Our obligation is to identify, analyse and adopt the necessary organisational measures within our competence.</seg>
+          <seg>Involuntary admission must remain a clinically justified measure and subject to the corresponding judicial guarantees, but available when necessary to protect the patient's health. It is therefore essential that the application of the regulations does not hinder a care intervention when clinically justified. The Community of Madrid is addressing the implementation of the new regulation with responsibility and rigour, working so that its adaptation does not compromise health care or create unnecessary difficulties in clinical practice, and in this direction work is done from the Madrid Health Service. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="40887"/>
+          <seg>Thank you very much, Mrs Quintana. After this initiative, we turn to the next item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-4724/2026 RGEP.20866. Question of Oral Response in the Commission, at the initiative of Mr Carlos Moreno Vinués, Member of the Socialist Parliamentary Group, to the Government, with the following aim: To what does the Community of Madrid attribute that no tenderer should be presented to the contract of "hospitalization for the provision of palliative care to patients with advanced and progressive diseases and limited life prognosis"? The Director General of Economic and Financial Management, Mr José Nieves González, is present to answer for the Government. I ask him to join the table. (Pause.) Good afternoon, Mr Director General. Mr Moreno, you have the floor.</head>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u46">
+          <pb n="40887"/>
+          <seg>Thank you. Mr Director, you have tendered a first contract to try to outsource the hospitalization of palliative care and it was a failure - it has been deserted - and you have presented a second contract whose term was due to expire last Thursday. So tell us which bidders have submitted to this second contract, if they have managed to incorporate any new ones compared to 2017 and if the bidders who have submitted themselves will cover all of the twenty lots that you offered of ten beds of hospitalization for palliative care.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="40887"/>
+          <seg>Thank you. Mr. Director General, you have the floor.</seg>
+        </u>
+        <u who="#suplente-por-vacante-del-titular-de-la-direccion-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="40887"/>
+          <seg>To your specific question, six have been put.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="40887"/>
+          <seg>Mr Moreno, you have the floor.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.replica" xml:id="u50">
+          <pb n="40887"/>
+          <seg>My specific question was whether it was the same six as in 2017 or there is any new ones, and whether they cover all the assigned lots that you offered.</seg>
+        </u>
+        <u who="#suplente-por-vacante-del-titular-de-la-direccion-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#regular #turno.replica" xml:id="u51">
+          <pb n="40887"/>
+          <seg>Cover, remember. I don't have the</seg>
+          <seg>data, but they do cover all the lots and six have been presented. There's a new one... but I don't know if it's new or it's a company that's joined another. It's the only thing I don't remember.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.replica" xml:id="u52">
+          <pb n="40888"/>
+          <seg>Well, Mr. Director, my feeling is that you are the six usual bidders and I don't know if you will cover all the lots that you have offered; that is, that this second contract can end in a second failure.</seg>
+          <seg>I, first of all, wanted to highlight the importance that the Socialist Group attaches to palliative care, both from the Spanish Government - where Spain has passed since 2018 from 260 specific palliative care teams to 435, we have about 4,000 professionals and we have implemented a new national palliative care strategy, in front of a outdated document from the Community of Madrid, 2017, which I do not know why you have not updated yet - as from the Socialist Group, in which we have a position very favourable to palliative care. We defended it in a Senate commission and also in our election program for the next elections. We advocate universal access to comprehensive and quality palliative care.</seg>
+          <seg>But let's land in Madrid. According to the national map, Madrid does not go badly in basic home care teams - what happens is that many of them rest in patient associations, such as the Spanish Association against Cancer-, is already a little regular in complete teams, with social worker and psychologist, and goes very badly in hospitalization units for palliative care, both acute and half-stay. Specifically, they have 90 public beds and 160 concerted beds for a population of seven million. Madrid has 4 beds for palliative care for every 100,000 inhabitants, when the Ministry of Health and international recommendations double the needs. It is surprising that in an autonomous community like Madrid, with so many tax reductions from the IRPF, we continue to rest palliative care in home teams funded and organized by patient associations and have this deficit of beds and professionals, Mr. Director.</seg>
+          <seg>In short, you did a first contest that was deserted, and it can only be due to two things: or that the amount you offered was absolutely insufficient for such an important thing as palliative care or that the greed of private companies for the complex hospitalized patients who need much care unfortunately is much lower than that shown by simple, fast, economically profitable outpatient tests, in case you hadn't yet realized this issue, lordships of the People's Party.</seg>
+          <seg>In short, you have not built any new public hospital for the medium and long term. If we have 1,300 beds for half and long stay in Madrid, compared to 8,200 in Catalonia! 1,300 in front of 8,200! And now they're surprised that the waiting list for a palliative care bed is being fired and they tell us that the hospital supply has been overwhelmed by demand. This is a joke! No, sir? This poses a major care problem. Some patients who need palliative care stay in acute hospitals for a long time and may even die there. Are they</seg>
+          <seg>Are you currently in Madrid guaranteeing an adequate care alternative for patients who need palliative half-stay hospitalization and do not find a bed available in Madrid?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="40889"/>
+          <seg>Mr Director General, you have the floor to close the debate.</seg>
+        </u>
+        <u who="#suplente-por-vacante-del-titular-de-la-direccion-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#regular #turno.replica" xml:id="u54">
+          <pb n="40889"/>
+          <seg>Thank you very much. Your Honor, the question I was asking was what we were attributing to not... and I answered it.</seg>
+          <seg>First, I would like to answer one of the questions you have raised. First of all, this procedure... if it is a failure to present six of the most fundamental and accredited companies on palliative care, I would always like to have failures of this entity and with this quality.</seg>
+          <seg>Secondly, the procedure for the framework agreement which we drew up in 2026 not only makes a rigorous and consistent study of the economic amount, which is called economic memory, but also improves the definition and the very provision of services which formed the previous competition: first, it increases the number of beds, from 19 lots, 190, to 20, 200; second, it increases the requirement for training and specialization of the people who have to be part of and with which the different companies who carry out it; and thirdly, it reinforces - as the previous one, but this time it is reinforced - the increase in the number of people who have to intervene in hours in relation to the ratios established by the previous competition, in 2025. Therefore, from 2025 to 2026, in this new competition, one, an increase in places has been assessed and tendered to 200 - that is, it can be seen perfectly -; two, the ratio of professionals to care for patients is increased and is therefore a higher requirement; and three, in addition, they are required to have more training and quality, as well as an increased participation in psychology, rehabilitation, etc., that is, of increasing the overall healthcare capacity, holistic, that these patients need. The second of the procedures we have now put out, which has a tender and which has been attended by all companies, has therefore been rigorously, in an enlarged way, so as to improve the quality of the provision, the participation of professionals and the number of beds. I think that's objective enough to discuss whether or not the previous contest has improved. And, by the way, as we do everything before, now and tomorrow, we act rigorously in the care provision that was in force - the contract is in force and still in force within its frameworks - it has led and leads to patients being assisted in an ordinary, adequate and correct manner.</seg>
+          <seg>Moreover, and in conclusion, the provision and care also in palliative care at the Madrid Health Service in the Community of Madrid is excellent, adequate and sufficient. By the way, I don't know the decades you haven't made a tertiary hospital. It is being built, as you will remember and you know, the Hospital of the North, which will extend the care of those patients.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="40890"/>
+          <seg>Thank you very much. After the initiative has been processed, we turn to the next item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>PCOC-4662/2026 RGEP.20680. Oral reply to the Commission, at the initiative of Mrs Raquel Barrero Alba, Member of the Vox Parliamentary Group in Madrid, to the Government, with the following aim: What impact does the changes made to the sex of patients in SIP-CIBELES have on the clinical information systems of the Madrid health service? The Director General of Health Insurance, Adaptation and Supervision, Victoria Buezas Díaz-Merino, is present to answer on behalf of the Government, and I ask her to join the table. (Pausa.) Good afternoon, Mrs Buezas. Mrs Barrero, you have the floor; go ahead.</head>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u56">
+          <pb n="40890"/>
+          <seg>Thank you, President. Good afternoon, Director General. On October 14, changes were made to SIP-Cibeles, changes that affect the identification of the sex of patients. Specifically, a new field called “sex at birth” has been incorporated, with four responses: “male”, “woman”, “intersexual” and “unreported”. At the same time, the “sex” field that already existed has been modified, incorporating the possibility of recording the “undetermined” value.</seg>
+          <seg>As we have been able to know, these changes are in response to agreements adopted in the national health system between the Ministry of Health and the Autonomous Communities and raise an issue that I consider to be important from the medical point of view, but it is worth recalling a little bit of the background: Law 4/2023, which allows for changes in the sex register without the need to prove a medical report, a hormonal treatment, a surgical intervention of body modification. He knows that we, our group, deeply question this legislative approach, and in this case we understand that it introduces a confusion between what is the registral identity and biological reality, especially when it is transferred to medical care. In fact, the Bioethics Committee of Spain itself, in a report of June 2023 prepared because it was requested by the Ministry of Health, has already warned the importance of maintaining biological sex because it has a great importance in the prevention, in the diagnosis and in the treatment of certain diseases. Man, it took a long time to introduce common sense, but this is an administrative fact, the SIP-Cibeles. So, as you can imagine, sex is a very relevant clinical data, because we have to interpret analytical results, which is not the same; we have to indicate screening tests - we can be sending a screening screening for cervical cancer to a person who has prostate and testicles - or in the assessment of diagnostic and therapeutic risks. So, the sex perceived from a clinical point of view is irrelevant to any medical specialty... well, except for one. The legislator may therefore modify administrative records to his liking, but what he cannot modify are the biological characteristics</seg>
+          <seg>of patients. Hence the importance of this fact reaching the doctors, and hence our question. The Community of Madrid has modified this structure in the IAPA-Cibeles. What we need to know is whether these fields have been moved to the medical records and information that doctors have. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="40891"/>
+          <seg>Thank you. Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-de-aseguramiento-adecuacion-y-supervision-sanitaria-buezas-diaz-merino" ana="#guest #turno.intervencion" xml:id="u58">
+          <pb n="40891"/>
+          <seg>Thank you, President. The fundamental impact of this amendment is very concrete: the information available in the Cibeles population information system is expanded and ordered, distinguishing two data that so far did not appear separate: sex and sex at birth.</seg>
+          <seg>I should like to begin by clarifying one important point: we are not dealing with a unilateral decision by the Community of Madrid. The amendment is in line with the criteria established in the common framework of the national health system and with the agreements of the complete population database working group, in which the Ministry of Health and the Autonomous Communities participate. Therefore, Madrid is adapting its information systems to the common criteria established for the national health system as a whole, with the aim of homogenizing data, improving its quality and facilitating its interoperability.</seg>
+          <seg>And what is the modification? The “sex” field is maintained; it does not disappear or be replaced. This field, the “sex” field, collects the current identification data that, according to the criterion transferred by the ministry, must correspond with the information of the Civil Registry and the national identity document. And next to this field is incorporated a new differentiated data, which is “sex to birth”, which specifically collects the information referring to the time of birth. We are therefore talking about two different data and for different purposes, which should not be confused or used interchangeably. The “sex” field contemplates the values “man”, “woman”, “undetermined” and “valueless”. For its part, the “sex to birth” field includes the values “male”, “woman”, “intersexual” and “uninformed”. Furthermore, it is important to clarify that the existence of the field does not require attributing an unknown fact. Where valid information on sex at birth is not available, it is maintained as “unreported”.</seg>
+          <seg>Why has this information been incorporated? As the Ministry of Health has forwarded to us, the data from “sex at birth” will be used, among other purposes, for the population screening campaigns that you have commented. This allows for the availability of such information in a differentiated manner where necessary without confusing the current identification data of the person. Therefore, Your Honor, we are not replacing information or deleting clinical information at all. We are expanding and differentiating the information available so that our systems can properly interoperate with the rest of the national health system. And above all, we should not confuse a change in the structure of population data with a change in clinical criteria for care. That is exactly the scope of this adaptation. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="40892"/>
+          <seg>Thank you. Mrs Barrero, you have the floor.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.replica" xml:id="u60">
+          <pb n="40892"/>
+          <seg>Thank you. I am not accusing you of deleting information, but quite the contrary: that doctors lack information. Maybe that screened information is the one they lack. Because what a doctor cannot be required to do is to adapt biological reality to political decisions. Medicine responds to science, not ideology. Therefore, the doctor and not the legislator assume responsibility for a medical diagnosis error.</seg>
+          <seg>There are very important biological differences according to sex. It is not the same as a hematocrit value, it is not the same as a hemoglobin, it is not the same as a creatinine in a male as in a female, nor in a person who is undergoing hormonal treatment. Because if it's only for screenings, man!, that's how far we could go!, that it would get, like I said, into the screening of uterine or prostate cancer to a man or a woman who has no uterus or has no prostate. I mean, it would be the thing that's already absolutely crazy. But that's why I'm saying that a computer system that uses exclusively an administrative sex to include a patient for a screening and that this data cannot be arranged by the doctor is what strikes me. Because when primary care doctors get into the medical history and click on the top left, and the patient's data comes out, where his name, ID, address and sex comes out, he only puts “man” and “woman,” but now he's telling me it's the sex of the registry, which is what worries us the most. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="40892"/>
+          <seg>Thank you. Madam Director General, you have the floor to close the debate.</seg>
+        </u>
+        <u who="#directora-general-de-aseguramiento-adecuacion-y-supervision-sanitaria-buezas-diaz-merino" ana="#guest #turno.duplica" xml:id="u62">
+          <pb n="40892"/>
+          <seg>I think it is important to specify a technical issue in order to avoid misinterpretation. The fields “sex” and “sex at birth” are different and neither replaces the other, and both can be seen by the doctor. In fact, sex at birth is collected by health personnel, because it is sensitive information that cannot be taken by an administrative in front of the rest of the staff; it is collected by health personnel. When there is no valid information regarding sex at birth, the system collects “without informing”, because it may not provide us with that information; then, we cannot invent it by doctors or nurses.</seg>
+          <seg>And obviously, what the Ministry of Health is transmitting to us is that this new data will be used for population screening campaigns, but doctors know how to read a medical history and administrative data and data collected in the clinical history, which is both of use for health personnel and of administrative value.</seg>
+          <seg>However, I would like to conclude with three very, very clear ideas: first, the Community of Madrid has not unilaterally adopted that decision; we are applying the instructions and criteria established in the common framework of the national health system. Secondly, the “sex” field does not disappear under any circumstances: it is maintained and incorporated, in addition, a differentiated field of use of healthcare personnel, which is the “sex at birth”, which is what you are asking me for and is what is done. I don't understand the controversy. And therefore, no information is deleted: it is expanded and it is</seg>
+          <seg>difference. And thirdly, as the Ministry of Health has informed us, this new data will be used, among other purposes - other-, for population screening campaigns: as you know, cervical cancer or breast cancer for women...</seg>
+          <seg>In short, your honor, we are facing an adaptation of information systems to improve the quality, differentiation and interoperability of data, not a change in clinical criteria of care.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="40893"/>
+          <seg>It has to end.</seg>
+        </u>
+        <u who="#directora-general-de-aseguramiento-adecuacion-y-supervision-sanitaria-buezas-diaz-merino" ana="#guest #turno.duplica" xml:id="u64">
+          <pb n="40893"/>
+          <seg>That is the real scope of the measure. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="40893"/>
+          <seg>Thank you very much, Director. After the initiative has been completed, we turn to the seventh item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>PCOC-5063/2026 RGEP.21990. Oral reply to the Commission, at the initiative of Mrs Marta Carmona Osorio, Member of the More Madrid Parliamentary Group, to the Government, with the following aim: Does the Health Department have any internal reports on the current human resources needs in the Madrid Health Service? The Director General of Human Resources and Labour Relations, Miguel Ángel Rodríguez Roiloa, is present to answer on behalf of the Government. (Pause.) Good afternoon, Mr. Director General; welcome. You have the floor, Mrs Carmona; go ahead.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u66">
+          <pb n="40893"/>
+          <seg>Thank you, Madam President. Welcome, Mr Director General, to this commission where we must remember that intersex people are part of biological reality, even if some do not like it.</seg>
+          <seg>Ubi homines, ibi succesus. This phrase, which means in Latin “where there are people there is success”, is on the first page of an internal report of the Health Department dated 30 June 2026 entitled La casita. This report explicitly states that the health budget of the Community of Madrid does not cover even the authorized staff; this is another textual quotation. It's a report that records and keeps the chief of staff of the Health Councillor. According to the council, this report has not been presented or validated, but, man! I say that if the chief of staff files it and keeps it, I understand that she knows what is moving through the council and has some knowledge, that for that she is the chief of staff of the councillor.</seg>
+          <seg>Eye!, the creator of the document is not listed in the organizational chart of the council or in the corporate mail. I understand that it is someone external or someone from the People's Party; I don't know, but the truth is that this report has circulated through the Health Department with this information I tell you.</seg>
+          <seg>In any case, this report, come out of wherever it comes out, openly recognizes what more Madrid has been telling them since the beginning of the legislature: that despite being the richest autonomous community in Spain, the investment in health care in the Community of Madrid if we adjust it per inhabitant is in line with the whole of Spain, that it is budgeted less than what is spent and that there is not enough budget to carry out ordinary activity.</seg>
+          <seg>This report also has a very interesting part, and I am certifying that the purchasing power of doctors in the Community of Madrid is the worst in all of Spain, because if we adjust the wages they receive - which is low - to the price of life and, in particular, to the housing situation in the Community of Madrid, we find frankly bad conditions.</seg>
+          <seg>Can you give us some more information about this report or if you have others that have not been circulated and have not been published, and if you intend to do something about the purchasing power of the doctors, which is the worst in Madrid?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="40894"/>
+          <seg>Mr. Director General, you have the floor.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.intervencion" xml:id="u68">
+          <pb n="40894"/>
+          <seg>Good afternoon. Thank you, Madam President. Thank you, Your Honor. In reply to the question put, which says that if the council has any internal report on the current human resources needs in the Madrid Health Service, I must tell you that the Health Department has updated and ongoing information on the evolution of the personnel and staff, as well as, to your question, the human resources needs in the health centres of the Madrid Health Service.</seg>
+          <seg>However, the human resources planning of an organization with the dimension of the Sermas is not a static process but requires continuous analysis, planning and decision-making, in coordination always with the care directorates and management of our centers, since organizational and care needs evolve on a permanent basis. Therefore, we are continuously analysing the staffing tables and available personnel, vacancies, anticipated retirements, difficulties in coverage and the needs that the centres themselves bring to us, together with those resulting from the implementation of new programmes or assistance plans in the Sermas.</seg>
+          <seg>This analysis allows us to anticipate needs and differentiate those that have a structural character from those that respond to conjunctural or temporal situations. The former, structural, may require the creation or adaptation of places and their incorporation into staff;</seg>
+          <seg>and the latter are addressed through specific recruitment, replacement or reinforcement measures, taking into account the care activity and the specific circumstances of each moment.</seg>
+          <seg>It is precisely here that the preparation of the preliminary draft budgets, which is drawn up each year as a planning and governance instrument, takes on special importance, enabling us to anticipate structural needs, link them to the priorities of assistance and to the creation of new places.</seg>
+          <seg>This, Your Honor, healthcare planning, budget planning and human resources planning is a single process that translates into concrete results. To give an example, in this legislature we have created 3,200 new places and increased the professionals of Sermas by 2,639. In short, we identify needs, plan them and transform them into concrete actions to have the information and the necessary professionals and respond adequately to care needs. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="40895"/>
+          <seg>Thank you. Mrs Carmona, you have the floor.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u70">
+          <pb n="40895"/>
+          <seg>Were you aware, Mr Director General, of the preparation of this report called The House and signed by the Chief of Staff of the Health Council? Do you agree with the conclusions? Do you agree with this that fewer than spent is systematically budgeted, that the real investment needs of Madrid's health care are not taken into account when these budgets are drawn up, and that the purchasing power of doctors in the Community of Madrid is the worst in all of Spain?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="40895"/>
+          <seg>Mr. CEO, you know what the question is. You have to answer, if you want. Go ahead.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.duplica" xml:id="u72">
+          <pb n="40895"/>
+          <seg>Okay, thank you very much, Madam President. As I pointed out a moment ago in the first intervention, our human resources policy is based on a very simple premise: the needs of the Madrileño Health Service are not static and therefore planning cannot be static either. That is why we are working on a permanent basis by combining anticipation and adaptability, first of all through budgetary planning.</seg>
+          <seg>The preparation of the preliminary draft is one of the main planning and governance instruments. It allows us to analyse the current needs to be incorporated in the following year: new places, service extensions, new devices, investments, assistance plans, needs of certain categories or programmes that have acquired a permanent character and that must be consolidated, because it is not enough to identify the need but it must be analysed, justified, prioritized and provided with a budget. We have very clear examples. In recent years, this study and this planning have resulted in the creation of places linked to the plan for the comprehensive improvement of primary care, the plan for mental health and addictions, and the plan for the improvement of the</seg>
+          <seg>Natality, Hospital Emergency Plan, screening and prevention programs, high-tech equipment investment plan, waiting lists and other assistance actions.</seg>
+          <seg>But, Your Honor, proper planning also needs adaptability during the exercise. Not all needs are structural; there are also conjunctural needs. In that sense, I can give you the example of the winter plan and the summer replacement plan; they are short-term needs.</seg>
+          <seg>Therefore, Your Honor, we have information, planning and management systems that allow us to identify, analyze and prioritize and, in this way, to know what is the subject of your question, the assistance and staffing needs we have. One part, the structural ones, are anticipated with the preliminary draft, and the other part, the conjunctural ones are dealt with by contracting, substitutions, reinforcements, etc., taking into account each situation.</seg>
+          <seg>Your Honor, knowing needs is important, but our responsibility as managers goes beyond that. It consists of anticipating them, prioritizing them, providing them with a very important budget and making them places and professionals at the service of the citizens, and the results show a favourable and sustained evolution in both the growth of the workforce and the growth of the workforce. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="40896"/>
+          <seg>Thank you very much. Mrs Carmona, you have the floor.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u74">
+          <pb n="40896"/>
+          <seg>Okay. They have internal reports of their counseling saying that this development is clearly not enough because it is budgeted below requirements. Here are two options: that this report was done by the councillor's office without the Human Resources Directorate, which I think would be ugly, because, in the end, it is you who is responsible for human resources in the Madrid Health Service; or that you are actually aware of that report and that it is a report that uses both your general management and the councillor's office to try to explain to the Treasury that they need more budget. If that is the case, count on our axe, as they would say in El Señor de los Ringes, because we agree with what is said in that report: that Madrid's public health needs a lot more budget and that the purchasing power of doctors in the Community of Madrid - not just doctors, eye; of the rest of healthcare professionals too - is the worst in Spain precisely because of the high cost of living and for the poor remuneration.</seg>
+          <seg>Now, there's a difference... If I ask you, Mr Director General, whether doctors - and I am speaking specifically of doctors now - charge a lot or little, you, who know of human resources, know that there is a key question to ask next, and that is in what range of professional life we are talking about; because doctors in Spain in the various autonomous health services, by the structure of wages, when they have many years of professional life, do have more reasonable salaries, but both during residency and in the first years as specialists they are getting much lower salaries and they really put us in line with Europe. In the autonomous communities where the cost of living is high, as is the Community of Madrid, this is the case.</seg>
+          <seg>Suffer. Precisely for this reason, the Ministry of Health, when reforming the royal decree regulating the working conditions of residents, has taken into account it by increasing the remuneration supplement between 18 and 58 percent precisely to improve that purchasing power.</seg>
+          <seg>I'm going to give them the benefit of the doubt. Assuming that you did have information from that report called La casita and that you agree with More Madrid and with the content of that report, that in reality the health budget in the Community of Madrid is frankly short, if you agree with this that the purchasing power of residents in the Community of Madrid compared to the rest of Spain is clearly the worst, do you plan to make any specific pay increase for residents and for doctors who have just finished the specialty, which is the clearly worst-paying range compared to the rest? If you share that analysis that the purchasing power in the Community of Madrid of healthcare professionals - and now I am not just telling you about doctors: I am telling you absolutely of everyone - ... because of the high cost of living you need precisely higher wages to be able to afford to live...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="40897"/>
+          <seg>It has to be over, please.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u76">
+          <pb n="40897"/>
+          <seg>Do they plan to do some kind of action precisely aimed at increasing the purchasing power of those good specialties, or moments of professional life in which purchasing power is worse? Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="40897"/>
+          <seg>Mr. CEO, you have 18 seconds left, if you want to use them.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.duplica" xml:id="u78">
+          <pb n="40897"/>
+          <seg>Thank you. In response to the written question, I confirm that the council has permanent information on human resources needs and incorporates them into its planning instruments, and the objective results are more structural, more effective and more stable staff. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="40897"/>
+          <seg>Thank you very much. After the initiative has been processed, we turn to the next item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-9">
+        <head>PCOC-5067/2026 RGEP.21994. Oral reply to the Commission, at the initiative of Mrs Marta Carmona Osorio, Member of the More Madrid Parliamentary Group, to the Government, with the following aim: she wondered why a new confidentiality agreement had been introduced for medical staff in the Madrileno Health Service. The Director General of Human Resources and Labour Relations, Mr Rodríguez Roiloa, is present to answer on behalf of the Government. Mrs Carmona, you have the floor.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u80">
+          <pb n="40898"/>
+          <seg>Thank you, Madam President. I am not quite clear whether you were aware of the House report or not. I would say yes, Mr Roiloa, but well, this is intuition.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="40898"/>
+          <seg>On the subject, Mrs Carmona.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u82">
+          <pb n="40898"/>
+          <seg>You guys have decided this year to get all healthcare professionals to sign confidentiality agreements that say the following... And I'm going to read you excerpts from Alcala's confidentiality agreement, which is the one I had to sign, but basically the text is the same in the rest of hospitals: in Getafe, in Lafora, in José Germain, etcetera. One: “it is expressly obliged to maintain absolute confidentiality and reservation on any information that it may know when performing its function”; any data. It then specifies those of a personal nature, but it is well said “any data”. And in the second point, it says: “the exit of information from the University Hospital Prince of Asturias obtained from its information systems or from other sources by any physical or telematic means is prohibited.” Any, any information.</seg>
+          <seg>Of course, you are doing here, what you are doing is deliberately mixing patient data, which is the most protected type of data that there is and about which we all professionals have a duty of confidentiality that is absolutely sacred and no one questions, with any other kind of information. Of course, talking about how public health centers are working is not as protected as patients' clinical data, but you have made us sign the professionals that are.</seg>
+          <seg>According to this confidentiality agreement, which is forcing us to sign all of them, if the roof of a hospital plant falls during a few rains, for example, or if the professionals of a service have abusive shifts or if there are situations that systematically put patients at risk... I know what, repeated breakdowns in the elevators in centers where patients with high dependency status are hospitalized, for example, in the mid-stay ones, or if the professionals complain that the humanization plans consist of an absolute bureaucratization of the work that buryes professionals in paperwork but they do not humanize anything... if the professionals report any of these situations, they are violating the confidentiality agreement and they can be dismissed. And, moreover, you intend to have your records filed with you just as if you had, I don't know, exposed clinical data on patients. I would say that when a roof falls down by rain it is not exactly the same as counting the diagnosis a patient has in open. I think that's what anyone understands. However, the confidentiality agreement does not distinguish. Remember that the Health Department has tried to punish a kitchen prick for telling on a blog that, making a rule of three, the people who had died from their work service, from their hospital kitchen, exceeded the mortality rate of the general population; and just to say that - that, I don't know, a rule of three doesn't seem something like very dangerous for the Madrileño Health Service - you have intended to give him an expedition.</seg>
+          <seg>Of course, the wording of this agreement is such that if a health professional suffers a violation of his labour rights and goes to the union or a labor lawyer to explain what the violation is to make use of his democratic right to defend his labour rights, he is in breach of the confidentiality agreement. That is, if, for example, any of the people we have had to litigate against the Sermas - and those we have won - because our rights have been violated, we are going to a lawyer to explain it, we are failing to do so.</seg>
+          <seg>Can you explain to me what the point is? Because clinical data on patients are secret, but the conditions under which they operate in public health are not a secret; indeed, it should be something that can be told. Why do they treat professionals as enemies and why do they make us sign this confidentiality commitment, which is made exclusively and uniquely to be able to give us away?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="40899"/>
+          <seg>Mr. Director General, you have the floor.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.intervencion" xml:id="u84">
+          <pb n="40899"/>
+          <seg>Thank you, President. Now, Your Honor, the documentation on confidentiality and secrecy duty is not new in the Sermas. For years now - and in particular the last document updated is from June 2021 - when a professional joins, he receives information about his obligations in the areas of confidentiality, data protection, secrecy duty, proper use of information systems, custody of documentation and communication of security incidents. These are important obligations, as you know, in the health field because of the sensitivity of the information we handle.</seg>
+          <seg>In this regard, as with other technical and organizational documents that are handled in Sermas centres and are regularly reviewed, it has been considered appropriate to update the existing document and include references to regulatory changes produced since the last update, for example, those of Law 2/2023 of 20 February, which strengthens the protection of persons reporting possible violations, homogenizing it to unify its use in all centers of Sermas. The result is a common document for all centres adapted to the current regulations and, above all, informational, where no new obligations are created and the professional is not asked to make a new commitment. He is simply informed of the rights and duties already established by our legal system and is recorded as having received such information. Therefore, we are facing a technical update, clarifying and homogenizing, which provides greater legal certainty for both professionals and the Sermas.</seg>
+          <seg>I am surprised that you said that you had to sign in Alcalá, because I have the last document here and that text is not really so. I am telling you because perhaps there has been a mistake or you have signed something else, but this one, anyway, I will give it to you later, if you want, because it is the one we have, of course, updated and distributed to all Sermas centers so that it is an updated and homogeneous document for everyone. Nothing more. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="40899"/>
+          <seg>Thank you. Mrs Carmona, you have the floor.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u86">
+          <pb n="40900"/>
+          <seg>Now she shows me. I have signed it with a “non-conforming” as a castle next door, obviously, as I recommend to all health professionals to do, because, sorry, but mixing personal health data of patients, which are absolutely confidential, with any other information is lying and it is tortuous information.</seg>
+          <seg>Look, I think what you are trying to do with that agreement, which you now say is merely informative - you are not told that to the professionals; in fact, you are told that if you do not sign it, you cannot take possession of your place or that you cannot join your contract. That is not just a purely informative thing - what it seeks is that images like this cannot be obtained, for example. This is a glimpse of a medical history program where you see a series of rows of patients cited without a single personal data, without violating anything, but not in breach of the confidentiality agreement. This screen showed that the priority of patients in the emergency room was being changed in the Hospital de Torrejón, reducing their severity so that so many delays did not accumulate. I think that's what you're trying to avoid. You seek to prevent health professionals from teaching collapse in the emergency room, screened from a piece of medical history where it is seen that at 6 o'clock on a winter day there are 42 pending income... You claim that, when a traumatologist from Ramón y Cajal denounces that the priority order of patients on the surgical waiting list is being altered, he cannot present evidence and, if he presents it, he can be sent... I mean, I think what you guys are looking for is, knowing that the Madrilean Health Service has a number of problems...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u87">
+          <pb n="40900"/>
+          <seg>You have to finish, Mrs Carmona.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u88">
+          <pb n="40900"/>
+          <seg>That is, for example, collapses every Christmas, that doctors and healthcare professionals cannot report it, under threat of file.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u89">
+          <pb n="40900"/>
+          <seg>Finish, please.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u90">
+          <pb n="40900"/>
+          <seg>And what do you want me to say?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u91">
+          <pb n="40900"/>
+          <seg>Finish, please.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u92">
+          <pb n="40900"/>
+          <seg>Because instead of covering up the problems, they should solve them.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u93">
+          <pb n="40900"/>
+          <seg>Mr. Director General, you have the floor.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.duplica" xml:id="u94">
+          <pb n="40900"/>
+          <seg>Thank you, President. Your Honor, I think we should differentiate here two perfectly compatible issues. On the one hand, we have an obligation to protect the confidentiality of the information that our professionals access and, on the other hand, we have to guarantee the right of any professional to communicate possible irregularities through the legally established channels. And I want to be clear on this point: no instruction from the Health Department is intended to limit that freedom of expression of our professionals or to prevent any communication of any irregularity, because to protect the data of patients and protect those who communicate a possible</seg>
+          <seg>irregularity are not incompatible objectives. We have the need and the obligation to ensure both. Our professionals work every day with very sensitive health information, and precisely why they are subject to the confidentiality and secrecy duties established by the regulations.</seg>
+          <seg>Having said that, as I pointed out in my previous speech, what we have done from the general direction is in line with two objectives: to update the documentation and to homogenize its use in all Sermas centres. The new text is an information document that does not create new obligations, Your Honor. I do not know why he says - I have noted - that it seems that professionals are not told the reality. This is the document, Your Honor, and it says here - it is in green - “information report”. It's just in the headline. And where he signed the receipt he says “I declare having received this information report by this date”. It's just an information report, Your Honor. That is why I believe that the document you are talking about is not the one we sent us, but good.</seg>
+          <seg>The new text, as I was saying, is informative. The professional receives the information; he signs only I received it as an annex to his appointment, stating that he has been informed. The document clearly identifies key issues, such as access to and use of information, its protection and custody, system security, protection of personal data, the duty of secrecy and legally protected communications. In addition, we establish a common unique criterion for all Sermas centers, preventing different models or interpretations from exist. Perhaps - excuse me - that model is not the one we sent.</seg>
+          <seg>I therefore believe that we are dealing with a fundamentally technical and organisational action, where we have updated the documentation and clarified it, and have homogenized that model for the whole Sermas; and we have done so with a very simple and very clear objective: to provide greater clarity and legal certainty to both our professionals and the organisation itself. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u95">
+          <pb n="40901"/>
+          <seg>Thank you very much. (Rumores.) Keep quiet, Your Honor. Thank you very much, Mr. Director-General. We turn to the next item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-10">
+        <head>Requests and questions</head>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u96">
+          <pb n="40901"/>
+          <seg>Any pleas? Questions? (Pause.) After this point too, the sitting is adjourned. Thank you all very much.</seg>
+        </u>
+        <note type="transcriber">(The sitting was closed at 5 p.m. and 24 minutes).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

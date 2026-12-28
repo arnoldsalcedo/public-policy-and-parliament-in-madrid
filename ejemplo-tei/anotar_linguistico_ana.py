@@ -74,7 +74,7 @@ def annotate(src, dst):
                     el = etree.SubElement(parent, T + tag)
                     el.set(XML_ID, wid[tok.i])
                     if tag == 'w':
-                        el.set('lemma', tok.lemma_)
+                        el.set('lemma', tok.lemma_.strip())
                     el.set('pos', tok.pos_)
                     feats = str(tok.morph)
                     el.set('msd', f'UPosTag={tok.pos_}' + (f'|{feats}' if feats else ''))

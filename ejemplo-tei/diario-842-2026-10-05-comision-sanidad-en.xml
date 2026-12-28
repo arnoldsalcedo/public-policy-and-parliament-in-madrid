@@ -1,0 +1,881 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-10-05-comision-de-sanidad-842-en" xml:lang="en" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="en">Diario de Sesiones (official record) No. 842, Health Committee, 2026-10-05 (13th Legislature) — machine translation into English (OPUS-MT) of the TEI Parla-CLARIN encoding</title>
+        <title type="sub" xml:lang="en">Assembly of Madrid, Health Committee</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="en">Meeting of the Health Committee, 2026-10-05</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="en">XIII Legislature</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="166" xml:lang="en">166 speeches</measure>
+        <measure unit="words" quantity="21909" xml:lang="en">21909 words</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="en">Official text of the Diario de Sesiones of the Assembly of Madrid, machine-translated into English with OPUS-MT (Helsinki-NLP/opus-mt-es-en, University of Helsinki); TEI encoding following Parla-CLARIN/ParlaMint, CC BY 4.0 licence with attribution. The Spanish version is authoritative.</p>
+        </availability>
+        <date when="2026-12-28">2026-12-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 842</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/watch?id=MzI5Y2RiNGItN2VkNS00NDc5LTljYjMtYzlkNzc4ZTAyYmRi</idno>
+          <date when="2026-10-05">2026-10-05</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="en">English machine translation of the Spanish ParlaMint session component, following the ParlaMint-en stage: sentence-level translation with OPUS-MT models (Helsinki-NLP/opus-mt-es-en, CTranslate2 int8 conversion verified by SHA-256), including speeches, headings and transcriber notes. Structure and turn xml:ids are preserved for alignment with the Spanish version. No proper-noun post-processing was applied. Machine translation contains typical NMT errors, including factual errors; the Spanish version is authoritative.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage><tagUsage gi="availability" occurs="1">availability</tagUsage><tagUsage gi="bibl" occurs="1">bibl</tagUsage><tagUsage gi="body" occurs="1">body</tagUsage><tagUsage gi="change" occurs="2">change</tagUsage><tagUsage gi="date" occurs="3">date</tagUsage><tagUsage gi="div" occurs="9">div</tagUsage><tagUsage gi="edition" occurs="1">edition</tagUsage><tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage><tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage><tagUsage gi="extent" occurs="1">extent</tagUsage><tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage><tagUsage gi="head" occurs="9">head</tagUsage><tagUsage gi="idno" occurs="2">idno</tagUsage><tagUsage gi="licence" occurs="1">licence</tagUsage><tagUsage gi="measure" occurs="2">measure</tagUsage><tagUsage gi="meeting" occurs="2">meeting</tagUsage><tagUsage gi="name" occurs="2">name</tagUsage><tagUsage gi="namespace" occurs="1">namespace</tagUsage><tagUsage gi="note" occurs="2">note</tagUsage><tagUsage gi="orgName" occurs="2">orgName</tagUsage><tagUsage gi="p" occurs="2">p</tagUsage><tagUsage gi="pb" occurs="157">pb</tagUsage><tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage><tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage><tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage><tagUsage gi="publisher" occurs="2">publisher</tagUsage><tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage><tagUsage gi="seg" occurs="297">seg</tagUsage><tagUsage gi="setting" occurs="1">setting</tagUsage><tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage><tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage><tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage><tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage><tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage><tagUsage gi="text" occurs="1">text</tagUsage><tagUsage gi="title" occurs="3">title</tagUsage><tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage><tagUsage gi="u" occurs="166">u</tagUsage></namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="en">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="en">Health Committee</name>
+          <date when="2026-10-05">2026-10-05</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-28">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    <change when="2026-12-28">Machine translation into English with OPUS-MT (Helsinki-NLP/opus-mt-es-en; CTranslate2 int8 conversion sankity/opus-mt-es-en-ct2-int8, SHA-256 verified), sentence by sentence, including headings and transcriber notes, with traducir_diario_tei_en.py; structure and turn xml:ids preserved. Attribution: OPUS-MT by the University of Helsinki (CC BY 4.0 where applicable; the Helsinki-NLP model card declares Apache-2.0).</change></revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="en">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Opening and agenda</head>
+        <note type="transcriber">(The sitting was opened at 3 p.m. and 59 minutes).</note>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Good afternoon, Your Honor. The meeting is now open. As a first point, the spokespersons of the parliamentary groups are asked to communicate to this Bureau the replacements, in accordance with the third paragraph of Rule 64(2) of the Rules of Procedure. For the Vox Parliamentary Group in Madrid?</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Good afternoon, President. None. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>For the Socialist Parliamentary Group?</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Good afternoon. The question about hospital financing is being defended by Mrs Bonmati, although it is registered in my name; the rest, unchanged. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>For the More Madrid Parliamentary Group?</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>There are no substitutions. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>For the People's Parliamentary Group?</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Good afternoon, President. There are no substitutions.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>After this preliminary question, this presidency opens the first item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-1869/2025 RGEP.6599. Oral reply to the Commission, at the initiative of Mrs Marta Carmona Osorio, Member of the More Madrid Parliamentary Group, to the Government, with the following aim: What measures are being envisaged to strengthen the staff of the Ramón y Cajal University Hospital to optimize patient care and the working conditions of health personnel? This is the oral question, at the initiative of Mrs Marta Carmona Osorio, Member of the Parliamentary Group More Madrid, on the measures being contemplated to strengthen the staff of the Ramón y Cajal University Hospital to optimize the care of patients and the working conditions of health personnel. The Director General of Human Resources and Labour Relations, Miguel Ángel Rodríguez Roiloa, is present to answer on behalf of the Government, and I ask him to join the table. You know that, under Rule 196 of the Rules of Procedure, the maximum time for handling the question is ten minutes, which will be divided equally between the Member and the Government. (Pause.) Good afternoon, Mr Director-General, welcome. If you are prepared, I now give the floor to Mrs Carmona; go ahead.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u10">
+          <pb n="38886"/>
+          <seg>Thank you, President. Welcome, Mr. CEO. I ask what measures are being considered to strengthen the Ramón y Cajal staff to optimize both patient care and the working conditions of health personnel. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="38886"/>
+          <seg>Thank you. Mr. Director General, you have the floor.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.intervencion" xml:id="u12">
+          <pb n="38886"/>
+          <seg>Good afternoon. Thank you very much, Madam President. Your Honor, improving the working conditions of health professionals and all Sermas workers is a priority for the Health Department and a strategic decision to strengthen our public health system, attract and bind professionals in our region. This policy is developed from an integral perspective, acting on job stability, on remuneration, on the organization of work and also on conciliation and professional development, and is also developed through dialogue and consensus-building with workers' representatives in the Health Sectoral Table, which is the area of negotiation, as you know, of the Sermas staff.</seg>
+          <seg>In recent years, a structural effort has been made in the Sermas staff: since 2023, more than 3,600 new statutory places have been created to develop new actions and consolidate assistance programmes, while by the end of this exercise, more than 32,600 professionals have consolidated their employment in Sermas. This evolution is also reflected in the Ramón y Cajal University Hospital, where you ask, where the places of statutory health personnel in organic staff have increased significantly, and since 2021, 1,688 health professionals have taken possession as permanent statutory staff from the different selective processes; of these, 478 are doctors.</seg>
+          <seg>Moreover, it is not only a question of increasing the number of places, it is also a question of adapting human resources to the needs of care, consolidating as structural activities that were previously temporary, improving the stability of professionals, improving their remunerations and ensuring that the hospital continues to provide high quality health care. Therefore, Your Honors, we will continue to work on strengthening and proper planning of the human resources of the Ramón y Cajal University Hospital, in response to the care and organizational needs that we are identifying. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="38886"/>
+          <seg>Thank you very much. Mrs Carmona Osorio, you have the turn of the word; I cannot tell you the time because the clocks do not work, but, come on, you have used very little.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="38886"/>
+          <seg>Let me see, Mr. Roiloa, please don't cheat me, because he tells me: a lot of doctors have joined, and they were doctors who were already working at Ramón and Cajal and they were just in a temporary situation, signing contracts once a year, at best, or every six months. It is that, as you put it, it seems that more staff have been incorporated, that there are more doctors than there were last year by these dates, or two years ago by these dates, and the truth is that no, the templates have not grown. So, I think it's okay that the templates have stabilized, it's okay to recognize that it's been</seg>
+          <seg>because Europe has forced us and because there is a state law that has forced us. Even so, it is well done - I, as one of those stabilized, also appreciate it - but please do not count it as having increased the templates when it is not, it has simply changed the legal nature of those doctors' connection with the Sermas.</seg>
+          <seg>I registered this question - you see the date - last year, quite a long time ago, to talk about something that the professionals count and that the unions count in the hospital and is that there is a certain disparity of criteria of which services are given more muscle and which are given less. So, one example that they give me is: in the neurosurgery plant, there are twenty-one patients in high demand, who are practically semicritical, or in a surveillance coma, tracheostomized, paraplegic, because there are two nurses and two ASDs per shift, when, for example, in vascular surgery, where patients usually have a lower load of complexity, they have more endowment, they have three and three, which would be their thing for neurosurgery. Here the question would be what is the criterion being taken to see which services are given more personal and which are given less. But here it is that, suddenly, a few weeks ago, the case of traumatology in Ramón y Cajal comes to light where a doctor has had to report outside, to denounce via the press, that the waiting lists were being artificially modified, lowering the patients' priority because there were not enough resources within their service to operate on all the preferred patients that wanted to operate. Then, of course, in the Community of Madrid, the Health Department and the president immediately go out to the clash to slander this doctor - it is a very dangerous maneuver of the Sermas to intimidate those who denounce -, despite the fact that this man had tried to turn to all the internal channels and had been blocked. But note that I am not limited to what he says, but to the explanations given by the head of the traumatology service of Ramón y Cajal, who says textually in an interview of El País that, of course, he has eight operating rooms and would need fifteen, and that since the fifteen will not give them, what he will do, since he has to change the priority of the patients, recognizing that what the complainant doctor denounces is strictly true.</seg>
+          <seg>And I ask you as the Director General of Human Resources, who is, in the end, the one who has the last word on what size the templates have, which is not, and who actually defines what they can do and what they can't do services, because it puts the stop and it is the one who opens or closes the tap of muscle that the services can have, if you think it reasonable that it has reached this end and, if there is really such a large bag of patients in traumatology, the way to compensate that there are insufficient resources is to artificially lower the clinical priority of patients.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="38887"/>
+          <seg>Thank you. Mr. CEO, you have about three and a half minutes left.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.duplica" xml:id="u16">
+          <pb n="38887"/>
+          <seg>Very well, thank you very much, Madam President. Thank you, Your Honor, for your contributions. As I pointed out in my first intervention, the reinforcement of the human resources of the Ramón y Cajal Hospital is not an isolated action, but is part of a continuous policy of planning and adapting staff. The data are numbers and clearly demonstrate a positive and sustained evolution, where it is not only effective, but also the organizational workforce of the</seg>
+          <seg>different categories has passed - and I will give you the data - from 3,747 statutory places in December 2022 to 3,940 places in August 2026. I'm talking about sanitary places, and that aside from non-health care, because in 2026 we have 5,311 places in the hospital. This means an increase of 193 structural places for health personnel linked to new actions linked to health care plans and linked to consolidation processes.</seg>
+          <seg>What specific actions, for example, have we had? Well, look, we have incorporated effective personnel into the Mental Health and Addiction Plan; we have incorporated into the Natality Plan; investment in high-tech equipment, which logically carries its staff; the Hospital Emergency Plan and screening and prevention programs, in addition to the High-Complejity Diagnostic and Genetic Plan. In addition, professionals have been effectively consolidated and previously unestablished, and the waiting list has also been improved. I would also like to highlight this last performance. The management of the diagnostic surgical waiting list had required the recruitment of temporary staff in recent years, but a particularly relevant step was taken in 2025 by transforming these consolidated care needs into structural positions. In the Sermas as a whole, 407 places were created for the adjustment of the waiting list and 839 places were consolidated for professionals linked to temporary programs. In particular, in the Ramón y Cajal Hospital, these processes allowed the incorporation of a total of 104 places of health personnel into its organizational staff. Look, all this without counting the non-sanitary. Therefore, your honor, strengthening the workforce does not mean just making spot contracts, which also means converting stable care needs into structural positions, providing greater stability for professionals and facilitating lasting and effective planning of the activity. These measures, of course, have led to an eventual improvement of Sermas, but also in the Hospital Ramón y Cajal, where it is demonstrated that the Community of Madrid is acting on both the number of professionals and the quality and stability of its working environment.</seg>
+          <seg>However, when we look at this activity and at the evaluation of waiting lists, we must do so rigorously, because there are other factors that have influenced it. In that sense, the planned care activity was affected in 2026, as well as I do, by the days of strikes of doctors called in the national health system regarding the framework status proposed by the ministry; this is a conflict at the national level.</seg>
+          <seg>In any case, without losing sight of the objective data, the Ramón y Cajal University Hospital now has more tutorial places, more effective, more stability and, above all, better working conditions for its workers than a few years ago. In any case, we will continue to work to strengthen the workforce and improve the working and organisational conditions of the workers in this centre and others. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="38888"/>
+          <seg>Thank you. Mrs Carmona, you have the floor.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="38888"/>
+          <seg>Let's see, Mr Roiloa, of the 193 health-care statutory regulations that say that Ramón and Cajal have increased, can you tell me how many doctors are?, because, for example, this is one of the issues. In handling waiting lists to match indicators,</seg>
+          <seg>forgetting the patients, the head of service himself who manipulated those lists recognizes that the problem is a lack of resources. You say: no, no, we've increased a lot in the template. Can you tell us exactly, of these 193, how many doctors and, in particular, how many were traumatologists? Because I understand that they probably have the disaggregated data; I would appreciate it if you could specify them to me.</seg>
+          <seg>It also just made as a display of the performances they want to perform and they say that, of course, the increase in templates is for new performances. But if you have service chiefs openly acknowledging that they manipulate waiting lists because they don't have enough resources to get out of baseline activity!, and you tell me that reinforcements have them for new performances. So, for the ordinary activity of the service, don't you plan to increase the workforce? And I totally agree that we must not take out ordinary activity from a service based on peonadas or on temporary contracts, we must do so by increasing the organic workforce. But the problem is that you just told me that you just want to fund new actions, or that that's the plan, right?, that hiring is for new plans. And it's like: if there aren't enough traumatologists to be able to operate what you have to operate without having to cheat and say that patients who are preferred are not really..., this is already forgetting the part of trying to destroy the complainant's life for not wanting to listen and for not paying attention where they should put it. If you're telling me that you only fund new actions, how the hell are you going to increase the organic staffing of the services? And here, now, you'll tell me the trick again: no, but we've stabilized a lot. The fact is that the workforces do not grow, the ordinary activity of the services is absolutely stuck, among other things, because the hospitals do not stop increasing the population attended, and there is no reinforcement and there is no proportional increase of the workforce. And what he has is service chiefs hacking waiting lists. And you really don't find this worrying?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="38889"/>
+          <seg>You have five seconds to go; go ahead.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="38889"/>
+          <seg>Thank you. Well, Your Honor, what I have just explained to you is that the data show a favourable and sustained evolution of both staff and organic staff or improvements in working conditions and confidence in workers. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="38889"/>
+          <seg>Thank you very much, Mr Rodríguez Roiloa. We turn to the second item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-3501/2026 RGEP.16378. Question of Oral Response to the Commission, at the initiative of Mr Carlos Moreno Vinués, Member of the Socialist Group, to the Government, with the following aim: during this current legislature, have health infrastructures been adapted to a growing population in the Community of Madrid? This is the oral question at the initiative of Mr Moreno Vinués, Member of the Socialist Parliamentary Group, and it is about whether health infrastructures have been adapted to a growing population in the Community of Madrid during this legislature. The Director General of Health Infrastructures, Mrs. Cabrero López, is present to answer on behalf of the Government. (Pause.) Good afternoon, Madam Director General, welcome. Mr Moreno has the floor.</head>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u22">
+          <pb n="38890"/>
+          <seg>Thank you, President. Good afternoon, Director. The Community of Madrid had in 2019, when Ayuso was named president, 6.7 million inhabitants and now, in 2026, we are already 7.2. The population of Madrid has grown by almost 7 percent, almost half a million more inhabitants over a period of seven years. If we know that every health center in the Community of Madrid pays attention to an average of 25,000 inhabitants, then, if Madrid has grown by half a million during these years of Ayuso's government, at least twenty new health centers should have been implemented. Well, do you know how many health centers Ayuso has opened since she was president? Eight, and good thing we can include in the count the last three that have opened their doors this last month; a few figures, Your Honors, far from the thirty-four promised and the twenty that we have calculated as essential. I don't know, this has a hard explanation, or maybe I want to make an opposition.</seg>
+          <seg>And, if we talk about adapting, it is not enough to build, we must provide new services, new professionals, new hiring, because it is useless to have modern but private infrastructures of professionals who promised themselves to be assigned to them, or worse, filled with professionals who have been split up from neighboring centers, which causes dysfunction in the donor center and the receiving center, and permanently and structurally breaks a longitudinality of the medical care, that is, of that increasingly infrequent fate in the Community of Madrid that patients have of owning an assigned doctor who knows you and always attends you. This has happened in Las Tablas with professionals who have taken you from Sanchinarro; or in Parque Oeste, Alcorcon, with professionals who have stolen from Miguel Servet; or Navalcarnero 2, with professionals who have moved from Navalcarnero 1. Finally, a haircut for the neighbors, who follow many of them without doctors, without a doctor assigned and with long waits to get an appointment in Primary where to tell the first symptom of the disease. You expect, by the way, that you do not quantify in the process even of surgery, and that is why a waiting list law is so important that it also takes into account the delays even for an appointment in Primary.</seg>
+          <seg>And, with regard to the last two centres opened, because they are empty, which are ghost health centers, in many cases, many days; that of Parla, a single doctor, last week, of the eight assigned, caring for patients. These patients are referred to neighboring centers where the doctor treats them, dismisses urgency and returns them back to their root center because they cannot be cared for. Or the PAU 4 of Móstoles, which you have opened without pediatric service, despite being a young residential neighborhood, with high density of families. Open your doors without pediatricians! They are talking about incorporating new support units that are virtual!, because having a dentist for 50,000 Madrid is like not having it. But they don't incorporate support units, they're subtracting</seg>
+          <seg>These are as important and basic as pediatrics. Anyway, the truth is that it's very painful and difficult to explain this, or, I don't know, maybe I want to oppose it.</seg>
+          <seg>Not to mention hospitals. That is, you, the last hospital that you built was in 2014, Collado Villalba, privately run, by the way, and since then, from 2014 until now, is that we are one million more Madriders and there is no more public hospital, either in the east, or in Carabanchel, anywhere. Well, yes, there is the Zendal, but it is the example of the nefarious management, that is, an infrastructure that cannot be labeled as a hospital: without patients admitted, without IVI, not even with isolation centers to sell it as a pandemic hospital, and also, with a phenomenon of tremendous cost/opportunity: 300 million euros that we have wasted all the Madriders, with which we could have built and already have available the thirty health centers that you promised. In short, its management is a cluster of chained errors, and priority errors. You have prioritized debt settlement with Quiron ahead of everything and have led universities to become indebted; you have led public hospitals to have them stopped in the afternoons; you have led promised health centers to not land in time and in a manner consistent with population growth.</seg>
+          <seg>And worst of all, Madam Director, is that the context in which you are doing this is a context of economic prosperity, with record-accounting by the Government of Spain to the Community of Madrid, which results from sustained growth, from record employment data. So, I mean, if you had done this in a context of crisis, well, then I would have a pass, but what are you spending this money coming from the Spanish Government? Because they don't settle debt either. The debt has grown from 33 billion to 43 billion since Mrs. Ayuso's rule. The only explanation is that you pay off the deliveries on behalf of the Spanish Government with tax reductions that only favor the pockets of the most privileged. And, of course, after several decades of tax cuts, in which resources have not been allocated to public services, but to the pockets of the most privileged Madridans, because now there are no spaces for hospitals to maintain their activity in the afternoon; now we lack health centers; now we lack public housing in Madrid; now we cannot climate the classrooms; it is now time to cry to Papa Estado and denounce a lack of state funding to justify the situation of public services that are the competence of the Community of Madrid. It's just that you guys are taking our hairs in a sustained way.</seg>
+          <seg>And the icing on the cake is already being put on by you when you are looking for external guilty people so that the people of Madrid do not realize how expensive you are paying for this fiscal irresponsibility of the Community of Madrid. I mean, we have to have... we're going to say courage to blame immigration, like Vox does, or the medical strike, like the People's Party does, for this lack of fiscal co-responsibility that has led you to abandon our public services. Look, it's not immigration or a medical strike, it's the lack of sufficient health infrastructure, it's the disadjustment of the current infrastructure to a growing population in the Community of Madrid. Anyway, all this stuff we're going to talk about and try to explain to the Madrid people during the next few months.</seg>
+          <seg>weeks, to try to get them to go to the next election contest, at least, without being taken to the plenary. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="38892"/>
+          <seg>Thank you. Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.intervencion" xml:id="u24">
+          <pb n="38892"/>
+          <seg>Your Honor, if you want, we're talking about health infrastructure, which is what I came here for. I'll tell him. To your question of whether we are adapting health infrastructures in the Community of Madrid to the needs of the population, to this question, the answer is: yes, the Community of Madrid is adapting its health infrastructures to the growth of the population, and above all the transformation of its care needs.</seg>
+          <seg>When we talk about health infrastructure, we must first ask ourselves what population we are building or equipping and what needs that population has. Madrid is one of the most vibrant regions in Spain, you said. Official projections of the Community of Madrid show a growing evolution of the population over the next few years, together with a progressive transformation of the demographic structure. In 2026, people over 65 years of age accounted for 19.2 per cent of the Madrid population, and projections suggest that this percentage will continue to increase in the coming decades, a direct consequence of the increase in life expectancy and the process of population ageing. In short, in Madrid, we are more inhabitants, we live longer and we have an increasingly aging population. This reality requires a different health response; not only do more resources, but also different resources, more proximity care, more capacity to treat chronic diseases, more mental health, more outpatient hospitalization and more home care are needed. The 21st century health care is precisely aimed at avoiding unnecessary income, reducing hospital stays when clinically possible and bringing care closer to the patient's usual environment. The actions carried out during this legislature have therefore been aimed at strengthening the capacity of the Madrid health system in an integrated manner, combining the new infrastructures, the modernization of existing ones and a profound technological renewal.</seg>
+          <seg>Your Honor, we are building 34 health centres during the legislature, bringing assistance to new urban developments and to the municipalities that grow the most. The centers of Sevilla la Nueva, Navalcarnero, Parque Oeste, Las Tablas, Collado Villalba, Parla, Nurse Carmen Vázquez in Móstoles, as well as the local office of Tielmes, have already been put into service. The health centres of Montecarmelo, Butarque, Cáceres and Prosperity are also close to their opening. At the same time, the new health infrastructure in many municipalities of the region continues to be implemented, until the 34th, some more, with an estimated investment of around 200 million euros. And this can go see him, because he is. We are modernizing and expanding the region's large public hospitals with such important actions as the new Hospital 12 of October, the comprehensive reform of La Paz, investments in Gregorio Marañón, the Clinic San Carlos, the Hospital of Móstoles, the Infanta Sofia, the Infanta Leonor, the Hospital of the Southeast. We are developing new mental health resources, new mid-stay centers</seg>
+          <seg>and functional recovery and improving the technological capacity of the entire health network, incorporating more humanized spaces, more technology and better conditions for patients and professionals.</seg>
+          <seg>New infrastructure adapted to the needs of ageing populations, including medium-term resources, functional recovery and rehabilitation, is being promoted. Special mention deserves the boost given to mental health infrastructures. During this legislature, new specific infrastructures have been promoted, such as the future mental health centres of Majadahonda and Alcobendas, the dual pathology unit of Rodríguez Lafora Hospital, or the day-care hospital of José Germain, thus strengthening a network of care that is particularly relevant to citizens.</seg>
+          <seg>The Community of Madrid is resolutely promoting home hospitalization, day-care hospitals, high-resolution outpatient facilities and the incorporation of new technologies that allow monitoring, monitoring and treatment outside the conventional hospital. The aim is to ensure that the patient receives adequate care in the most appropriate place, maintaining his autonomy and quality of life, provided that clinical conditions allow. This strategy is particularly relevant in a more aged population with a higher prevalence of chronic diseases, which is the same as the population of Madrid.</seg>
+          <seg>In short, the Community of Madrid is not only increasing and modernizing its health infrastructure to cater for a growing population, but is transforming the care model to adapt it to the current demographic challenges: more inhabitants, longer longevity, more chronicity and a growing demand for personalized care close to home and supported by technological innovation. This is the real challenge of 21st century health and the direction in which the investments of this legislature are being directed...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="38893"/>
+          <seg>You have to finish, Madam Director General.</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.duplica" xml:id="u26">
+          <pb n="38893"/>
+          <seg>We are developing new mental health resources, new mid-stay and functional recovery centers and improving the technological capacity of the entire health network, incorporating more humanized spaces, more technology in better conditions for patients and professionals. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="38893"/>
+          <seg>Thank you very much, Madam Director-General. We turn to the third item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-3520/2026 RGEP.16411616. Question of Oral Response to the Commission, at the initiative of Mr Carlos Moreno Vinués, Member of the Socialist Group, to the Government, with the following aim: Does the Government consider that the public hospitals in our region are adequately funded? This is the oral question, at the initiative of Mr Moreno Vinués, which will be put to the House by Mrs Bonmati of the Socialist Parliamentary Group, and it is about whether the Government considers that the public hospitals in our region have sufficient funding. The Director General of Economic and Financial Management, Mr Nieves González, is present to answer for the Government. I ask him to join the table. (Pause.) Good afternoon, Mr Director General, welcome. Mrs Bonmati, you have the floor.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u28">
+          <pb n="38894"/>
+          <seg>Thank you, President. Good afternoon, Mr. Snows. There are figures that explain a budget and there are figures that expose a policy. In June of this year something happened that should concern us: the Madrid Health Service needed to ask for an additional EUR 588 million to be able to meet ordinary commitments to health expenditure, and the Government of the Community of Madrid itself acknowledges in the file that the appropriations budgeted for 2026 were insufficient to process the bills of health centres and guarantee adequate deadlines for the payment of suppliers. We are not talking about an extraordinary investment or responding to an unforeseeable emergency, we are talking about paying public health bills, about their ordinary activity. Can there be a clearer sign of budget shortfall? Because when a public hospital needs Treasury to look for money under the stones in the middle of the year to be able to face ordinary spending, the problem is not on the last bill, but on original planning. And here's the particularly serious part. To deal with this situation, the Governing Council approved on 24 June an exceptional operation of EUR 262 million from the liquid availability of various public bodies. The file says it clearly; the money comes out: 32 million, from social care; 17 million, from Madrid 112 emergencies; 124 million, from the Regional Transport Consortium; 22 million, from the Agency for the Reintegration of Minors; and 59 million from the Health Recruitment Agency. Aren't you ashamed to take money out of the homes, from the ill-treated residences, from the emergency services, including the fire department? All this to cover up a financial need for health that the government itself recognizes that it could not cover with... well, with ordinary budgetary instruments. And yet the sum of all these amounts reaches 262 million euros. But I repeat: 326 million remain, and you do not know where you will get them. The file itself says - and I read it literally - that the remaining amount will be financed in due course - in due course - from centralised appropriations. The problem is that they no longer have money left in the centralised appropriations. Do you know why? I know you do. Because basically they've all been spent paying last year's health bills. The truth is that, in terms of management, well, because it's quite original how you deal with this. So, can you clarify whether next year's budgets are already going with $326 million outstanding to pay this year's bills?</seg>
+          <seg>Finally, I would like to ask you: from when does good budgetary planning consist of waiting until June and finding out that it is not enough money and starting to look for available balances for the rest of the counseling? Do you therefore consider that the Government adequately manages and finances public hospitals in the region?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="38895"/>
+          <seg>Mr. Director General, you have the floor.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.intervencion" xml:id="u30">
+          <pb n="38895"/>
+          <seg>Madam President, Madam Member, good afternoon. In order to assess adequately whether public hospitals have sufficient funding, three very basic aspects should be analysed: the evolution of resources, the evolution of debt, the average payment period, and the results obtained from that financing. Funding involves and carries much more than budgeting, as I am sure the honourable Member knows. Answering the specific question that is asked to me, if you consider that the funding of public hospitals is sufficient, I understand that it is sufficient within which any budget and any spending on public policies have material limitations.</seg>
+          <seg>Why do I think that's enough? I'm gonna try and explain it precisely. First, and following the three basic issues of a funding analysis, resources. Expenditure from the Madrid Health Service has increased from approximately €10,213 million in 2021 to €12,778 million in 2025. The important thing, in percentage, is that it assumes that there has been a cumulative increase of more than 25 percent. But this evolution is not only seen in the global figures, it is also clearly observed in the public hospitals of the region, which have had an increase - for example, on October 12, which I remember precisely - of approximately 18 percent, and in the last two/three years has had an increase of 12, of 9, of 8 percent, of 12, that is to say that they have a gradual and cumulative increase in spending.</seg>
+          <seg>Secondly, we should look at the evolution of debt. If I do an activity, I have a budget; the debt will definitely mark me if the financial management is adequate and sufficient. And it turns out that, no more or less, debt has fallen from about 2023 onwards, about 48 percent. And, as we would say, the sponge that cleans or credits the average payment period -of course, the payment period gives a reflection exactly in relation to the debt and the financing - has gone from 26 days in 2024 and 2025 to 18 days in 2026, and improving well above -of course- the maximums that establish this...</seg>
+          <seg>I believe that the fundamental thing about any public policy, about any public funding of health care, is the result that is achieved from these resources.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="38895"/>
+          <seg>Thank you very much. Mrs Bonmati, you have the floor again.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u32">
+          <pb n="38895"/>
+          <seg>Thank you. Mr Snows, I could believe that answer if you didn't do a very basic thing, which is that you budget for less origin than you executed last year. Then, from there, everything you're telling me, it's a wonderful story, but, for that, calleja!</seg>
+          <seg>This is not only an example of poor budgetary management, but also makes the whole Sermas go with water around the neck throughout the year and de facto converts the budget of the whole Community of Madrid into a kind of yincan in which it is impossible to make a traceability of the</seg>
+          <seg>budget lines, because you make a number of budget changes that is impressive. The reality is that the approved budget is not enough to meet the ordinary obligations of Sermas and Madrid remains the autonomous community with the lowest health expenditure per inhabitant, so again I ask: how is this agreement of the Governing Council justified by asking for these 588 million euros? How do you assess that Ramón y Cajal needs 48 million and La Princesa 25 million, in June, to pay for oncological medicines? Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="38896"/>
+          <seg>Mr. Director General, you have the floor.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.duplica" xml:id="u34">
+          <pb n="38896"/>
+          <seg>The question he asked was: does the Government consider that public hospitals in our region are adequately funded? I will repeat: sufficient funding. I would like to reply once again: I believe that it has sufficient purpose in relation to the three factors I have said to you. If I have said to you - I affirm this - with conviction and knowledge that the debt has fallen by 48 percent, that the debt is less, for example, in the 25th year than half a month of expenditure; if I say to you that the average payment period in the year 2026 is in eighteen days and we ended up well below the thirty days that they are authorizing, it means that we have paid all the suppliers, that all the services that had to be provided have been given and that, therefore, the financial adequacy has been adequate.</seg>
+          <seg>If you are referring to me as a problem, it is that budgetary changes take place throughout the budget year, I would say that there are three reasons: the first, the important thing for this to happen is that there is a budget, of great weight and value, which is the fundamental policy. The second is that in health policy, budgetary changes are not ordinary, they are appropriate and good. Why? For three reasons: one, as has been said this afternoon, has seen a very noticeable increase in the population, but there is a very noticeable increase in pharmaceutical innovation. By the way, the Community of Madrid is the one that invests the most in pharmaceutical innovation. There is an innovation - and this one does come with important impacts - technology and there is procedural and assistance innovation that often obliges, not in this community, in all the autonomous communities, to adapt budgets through the budget changes, which are legal, adequate, necessary and sufficient.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="38896"/>
+          <seg>Mrs Bonmati, you have one minute left; you have the floor.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="38896"/>
+          <seg>Thank you very much, President. Look, honestly, Mr. Nieves, I admire your argumentative flexibility, but if you ask other counseling for money, I understand that funding is not enough. I think that anyone understands, you don't need to know much about budget. Of course, and more so if we are talking about mid-June, which is that we are not talking about you coming in with water around your neck in November, we are talking about June. And I'm going back to the same thing, we're talking about implants, we're talking about oncological drugs, I mean, really... Has the demand for oncological drugs increased exponentially from one year to another, or is it more or less maintained in a stable way? And don't talk to me about the</seg>
+          <seg>I also include innovation medicines, but you also have to include them, because that is your role as a government.</seg>
+          <seg>When hundreds of millions are missing to sustain the ordinary functioning of public hospitals, should the priority really be to continue, from its policy, to lower taxes? Well, of course, we think this shouldn't be the case. And I ask you again the last question that remains unanswered: what assessment does it make that Ramón y Cajal needs 48 million euros to pay for oncological medicines? Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="38897"/>
+          <seg>Mr Snows, I remind you, as you have said well before, what is the question that is registered. Members have the right to ask as many questions as they want, but there is a procedure, as everyone knows, which is to register them, they pass through the Bureau and then they are placed on the agenda or not, and then the question you have is the one you have read before and it is the one you must answer, unless you want to do something else, so you have the floor; you have 20 seconds left.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.duplica" xml:id="u38">
+          <pb n="38897"/>
+          <seg>I understand that yes, that it seems sufficient and that there has been an increase - which I said - percentage in all aspects: in results, I think health outcomes are magnificent; there has been an increase in investment; there has been an increase in spending; there has been a decrease in debt; there has been a decrease in the average payment period. And from the financial point of view, which covers much more than the budgetary implementation which implies, unimplicit!, the modifications to it, I think and repeat that it is adequate, sufficient, and to the tests of the results of the health system I refer.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="38897"/>
+          <seg>Thank you very much, Mr. Director-General. After this initiative, we will move on to agenda item 4.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-3633/2026 RGEP 16817. Oral reply to the Commission, at the initiative of Mrs Lorena Morales Porro, Member of the Socialist Parliamentary Group, to the Government, with the following aim: measures to improve the prevention of cancers linked to women. This is the oral question, at the initiative of Mrs Lorena Morales Porro, Member of the Socialist Parliamentary Group, on measures to improve the prevention of cancers linked to women. I would like to take this opportunity to respond on behalf of the Government to Mrs General Ayuttaire-General - whom we have already missed - Mrs Quintana, who I ask you to join the table. (Pause.) Good afternoon, Mrs Quintana, welcome. Mrs Morales, you have the floor to ask the question.</head>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u40">
+          <pb n="38898"/>
+          <seg>Thank you. Good afternoon, Mrs. Quintana. I will go directly to the data - and these are the few data we have obtained, they are official data - because they are unacceptable. I'm going to start with Cervicam, which was your big promise last year. You have been announcing for eight years that you were going to launch a cervical cancer screening program for the entire community, eight years. When Cervicam was a pilot program, between January and October 2025, 3,173 women were invited per month. Do you know how many women they invite when they've spread it to the whole community? A 3,615, that is, from 3,173 to 3,615; your data, Mrs Quintana. The number of women mentioned has increased from 11,294 to 1,459 per month. And in screenings we don't go any better, because they've gone from 4,935 screened women to 1,432 a month. I would like you to explain to me how it is possible that a program will work worse when it extends to the whole community than when it was piloted in a single hospital. I find it striking, because this is not just a slight misadjustment, it is that they are screening less than a third of the women who screened when it was a pilot program. And you can't say, Mrs. Quintana, that they've had time to go, because Cervicam was announced in 2018, the pilot program started in 2023. So they've had, I think, more than years to prepare it. And to this it is added that the test they chose for the expansion of the program was the one that obtained the worst technical valuation of the five offers. But, of course, it was the cheapest, because you prioritized the economic downturn by 70 percent.</seg>
+          <seg>So I have some very specific questions: why does Cervicam's capacity fall in the face when it has been extended to the whole region? Do you think it's only eight years to have it planned? And there is another problem that I think is very important: professionals. How will they approach Cervicam for the whole community if midwives, who are an essential part, have for years denounced that they are not enough? In September of this year they have put it back on the table publicly. We have a lot of health centers with more than 20,000 women - their data - assigned to a single midwife, even some reach 25,000. So you will tell me how you will add to the management of Cerviam. And yet, to curl the curl more, we arrive at the lists of gynecology. Gynaecologists also have to see, or gynecologists, in Cervicam and it turns out that in 2023 you had 44,000 women waiting for a gynecology consultation and in 2025 we have 67,000, and, in addition, many of them without even a date to get to the gynecology consultation. Structural waiting list, but which impacts Cervicam. So how are they going to take on Cervicam? Because it is one thing to announce a program in a press release, or here, in the plenary, with a drum and a saucer, and another very different thing is to have midwives, gynecologists and real ability to be able to put it into practice.</seg>
+          <seg>And the same is true of Deprecam, which you announced was going to expand the target population not a little bit, hundreds of thousands of women, but we have 19,500 on the structural waiting list for a mammogram. Is screening ahead of the mammogram?, because, of course, it is that, for mammography, on a structural waiting list, they have passed, from 671 women who did not have an appointment, to 9,073; 9,073 women without an appointment to have a mammogram. And you have also recognized that you have a 40-day delay in breast cancer screening. So the question is also simple but difficult to answer on your part: how do you intend to extend the Deprecam to more women if you are not able to attend in time to those already inside and, on the other hand, to the women who are not able to attend to the women who are already inside and on the other hand, to the women who are not able to attend to the women who are in the</seg>
+          <seg>Everything, the ones you have on the structural waiting list? The first thing would have to be to care for those who are already, of course.</seg>
+          <seg>So I would like you to answer a few very simple questions: how many professionals are you going to incorporate? What economic capacity will they have, what budgetary capacity, what additional capacity will they make available to Cervicam and Deprecam? Why have we been denied the data we asked for? We had to take them to the Administrative Court because they have denied us, and they have already admitted us to the complaint and we have ratified it only a few days ago. If the data were so wonderful, you would give them to us. This is very serious. It's not gonna advertise screenings, that's very easy, it's gonna work. Today they don't work and Madrid women are paying a very high price, because we are going to live on it, that with cancer you can't be late because you can take many lives ahead. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="38899"/>
+          <seg>Thank you very much. Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u42">
+          <pb n="38899"/>
+          <seg>Thank you, President. Mr President, cancer prevention is a priority for this Government and must be tackled with rigour, continuity and ongoing evaluation. Improving prevention in women requires action in two areas: reducing preventable risk factors and strengthening early detection. In 2025, among women with a malignant tumor registered in public hospitals, breast cancer accounted for 30.3 percent of the cases, followed by colorectal cancer, with 10.6 percent, and lung cancer, with 8.4 percent. Therefore, cancer prevention in women must be addressed from a holistic perspective and early detection of all tumors affecting their health is essential.</seg>
+          <seg>In primary prevention, the actions are aimed at vaccination against the human papillomavirus, prevention of smoking, reduction of alcohol consumption, promotion of healthy lifestyles and prevention of obesity. And in early detection we are strengthening population programs. In breast cancer, Deprecam has had a target population of 542,000 women since 2026, almost 543; 156,293 have participated as of September; 178,723 have been studied; and 1,591 cancers have been detected so far in round 25-26.</seg>
+          <seg>In cervical cancer we are developing Cervicam, as you have said, as an organized population program. Its target population is approximately 2 million women between 25 and 65 years of age. As of 30 September, 364,210 have been invited and 2,429 high-risk, derived for colposcopy evaluation, have been identified. It also integrates the entire care process.</seg>
+          <seg>In colorectal cancer, women account for 54 percent of Prevecolon's share. Between January and September 2026, 334,102 citizens participated and the participation rate was 51.67 per cent, also improving accessibility through Primary and the incorporation of pharmacy offices.</seg>
+          <seg>Your Honor, our line of work is clear: we must act on risk factors, identify them first and make prevention programmes more and more accessible to women so that they can benefit from them. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="38900"/>
+          <seg>Thank you very much. Mrs. Morales, you have 15 seconds left.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u44">
+          <pb n="38900"/>
+          <seg>How will prevention improve with Cervicam in free fall and with the waiting lists of mammograms and gynecology fired? How many professionals and how many resources will you make available to Deprecam and Cervicam? It's very simple, because everything else is smoke, which is what you sell us, Mrs Quintana.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="38900"/>
+          <seg>Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u46">
+          <pb n="38900"/>
+          <seg>Thank you, President. Your Honor, when we talk about prevention, it is not enough to have a screening programme, we must also ensure that it reaches the population, that women participate and that when we detect risk there is continuity of care. And that is precisely where we have concentrated much of our work. In breast cancer, Deprecam maintains an 81 percent adherence among women who have previously participated, relevant data because it demonstrates the ability to keep linked to screening to women entering it. But we also need to continue working on participation and on those women who find it harder to reach them.</seg>
+          <seg>In cervical cancer we are making an even deeper change. Cervicam allows the transition from a fundamentally opportunistic prevention to an organized population programme. Until September, we have identified 2,429 high-risk women, who have been referred for this assessment by colposcopy. This is prevention with resolution capacity, not only to test, but to identify the risk and always guarantee the next care step.</seg>
+          <seg>And we are also acting on accessibility. In Prevecolon we have incorporated in the pharmacy offices the distribution of blood tests hidden in feces and facilitated the delivery of samples in Primary. Between January and September, participation has reached almost 52 percent, compared to 45 previously registered, in 2025.</seg>
+          <seg>As for the information on mammograms, we must correctly differentiate the two care circuits. Deprecam is one thing and mammograms requested by a professional for a specific clinical indication are different. The waiting list figures to which some means have referred fall within this second area and cannot be transferred to the operation of the programme. That does not mean that we do not have to work on those delays, which, for that, we are already doing. And when there is a suspicion of malignancy, the system has specific circuits that allow to accelerate the diagnostic and therapeutic process. In urgent cases, care has been established in 72 hours and in the event of suspicion of malignancy the aim is to start the treatment process in less than fifteen days, because our responsibility is to continue to improve</seg>
+          <seg>accessibility, reduce delays and preserve fast circuits for women at higher risk.</seg>
+          <seg>Mr President, a rigorous assessment of management requires two things to be done: to recognize where we need to continue to improve and to assess what is working and what results we are getting. We do not deny that we have to continue working to reduce waiting lists, we do so every day, but it would not be fair to turn these difficulties into a global assessment of the cancer prevention of the Community of Madrid, because the data show another reality that is not yours. In breast cancer, as of September, 156,000 women have participated in Deprecam and 179,000 studies have been conducted, detecting 1,591 cancers in round 25-26. In cervical cancer, we have invited more than 364,000 women and identified 2,429 women with a high-risk lesion, who have continued their study through colposcopy. And in colorectal cancer, 334,000 citizens participated between January and September, with a rate of 52 percent higher than that previously recorded.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="38901"/>
+          <seg>It has to end.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u48">
+          <pb n="38901"/>
+          <seg>We have consolidated programmes. We intend to continue to improve, but our aim is not only to perform more tests, to prevent better, increase participation, identify risk first and ensure that a suspicion has diagnostic and care continuity. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="38901"/>
+          <seg>Thank you very much. After the initiative has been completed, we turn to agenda item 5.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-3840/2026 RGEP.17697. Oral reply to the Commission, at the initiative of Mrs Marta Carmona Osorio, Member of the More Madrid Parliamentary Group, to the Government, with the following aim: plans for the renewal of the SUMMA 112 fleet of vehicles. Oral reply, at the initiative of Mrs Marta Carmona Osorio, Member of the Parliamentary Group More Madrid, on plans for the renewal of the fleet of vehicles of Summa 112. The Director General of the Office of the General Assistant, Mrs Quintana Morgado, is present to answer on behalf of the Government. And, Mrs Carmona, you have the floor to ask your question.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u50">
+          <pb n="38901"/>
+          <seg>Thank you, President. Welcome, Madam General Manager. The professionals of Summa 112 keep reporting vehicle incidents, mainly from the IVI, but also from the IRVs: leakages in the cooling circuit, charging failures, electrical breakdowns of the auxiliary battery, and so on by hundreds. The failures go in a spectrum of the most everyday: from UVI that have not had air conditioning in summer, that, going a critical or working in a UVI, does not want to be much 40 degrees inside an ambulance, the truth; UVI with fire extinguishers</seg>
+          <seg>expired, or ICU with the punctured wheels, to much more serious failures such as engine failures that leave the vehicle immobilized during a service, failures in the stretcher that cause a patient to stay suspended in the air because the stretcher does not rise or fall, patients who then end up admitted to critics and who have wasted valuable time having them hanging from a stretcher because it does not work. In addition, breakdowns that are occurring in the middle of transfers, such as heart attack code, and that result in a delay with a huge impact on time-dependent pathologies, in which one, two or three minutes of delay mark a markedly worse outcome. IVI 4, 24, 19, 20 and 30 are systematically flawed. Lozoyuela's helicopter, directly, is more rare than the one that's not there. The ICU 1, one of the breakdowns that it reports repeatedly is that it enters the cabin, which, I don't know, neither the workers who are there nor a patient who enters with respiratory compromise has to be very much in the mood of inhaling carbon monoxide. Or ICU with the floor holed in which the boots of the professionals get hooked, with the risk of fracture that has for both the physical integrity of the professionals and while they are mobilizing patients.</seg>
+          <seg>What do you do when you receive these notifications?Because I know that professionals are reporting them and are reporting them through the regulatory channels, both via Cisem and reporting them to their duty chiefs. And the truth is, it doesn't look like Summa 112 does anything. On September 23 and 24, two ICUs with patients were left on the road, which had to come on a crane. Of course, when a UVI is thrown out, a basic life support comes and the equipment is changed and then it becomes an IVI, or a VIR comes and goes, and you can make a deal, but, of course, that is at the cost of greatly delaying response times, leaving areas uncovered and that patients, who, I insist, are patients who need advanced life support, are experiencing delays in their attention that make no sense. What do they intend to do? Because, I don't know, it gives the feeling that neither counseling nor the management of Summa 112 give any kind of response. What are you going to do?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="38902"/>
+          <seg>Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u52">
+          <pb n="38902"/>
+          <seg>Thank you, President. Well, I hope we'll agree once and for all, Your Honor. The Community of Madrid has begun the renewal of the main assistance fleets of Summa 112 within an orderly planning that includes the replacement of vehicles to their contractual cycles and at the same time guarantees the operational continuity of the service; a renewal of the three great types of mobile assistance resources, such as advanced life support, home care units and fast intervention vehicles.</seg>
+          <seg>First, the advanced life support fleet, which entered service in March 2021 and which after five years we have already started its renewal process. On 27 May, the Summa 112, as a body promoting the new dossier, submitted a proposal for prior authorization from the Governing Council, and at this time it is awaiting such authorization to continue its public tender later, I hope, in this quarter. The second is the</seg>
+          <seg>home care, a fleet of vehicles incorporated in July 2021, also with the renewal process initiated and whose proposal for a new file was raised on 24 July and is also pending prior authorization to continue its processing. Thirdly, the renewal of the rapid intervention vehicles incorporated in March 2022, the next planned dossier, which is being prepared to start processing.</seg>
+          <seg>As for resources for special capacities, four vehicles for disasters, coordination and transplantation were renovated in 2024; four others were renovated in 2025, and two new Class C ambulances were awarded on 23 September for high-complexity transfers. We therefore have the renovation already carried out in certain resources, initiated in the two main fleets and the next block prepared to start its procedure.</seg>
+          <seg>Your Honor, renewing a fleet is not simply about replacing vehicles, it is about mobile care resources in which the vehicle, the coach and the equipment on board are part of the same capacity to provide healthcare that is unique, and that is why the current contracts also incorporate its maintenance throughout the period of use. Therefore, our responsibility has a dual dimension: to plan the renewal of the fleet and to ensure the full operation and proper maintenance of the vehicles currently in service. That is the approach we are following: progressive renewal, planning and operational continuity. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="38903"/>
+          <seg>Thank you very much. Mrs Carmona, you have the floor.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u54">
+          <pb n="38903"/>
+          <seg>Well, Mrs Quintana, I am glad to know that they are going to renew a fleet that falls into pieces, literally, sometimes on patients, sometimes on professionals. I am also reassured that this time they did think that they have to include vehicle maintenance. What strikes me very much is that they are putting the contractual cycle above them and that, as these contracts were made in 2021, because we have to wait for them to end even if the ambulances are as they are, endangering the patients and the professionals, because it turns out that one of those UVIs, namely Summa 02, which is the helicopter of Lozoyuela, that we know that it is broken every two by three, in that specific contract, that being a helicopter is hired with Allianz and is a separate contract, there is a clause in which the company is obliged to put helicopter yes or yes and the truth is that the company does not comply, and you give exactly the same, you have done absolutely nothing. And when the company has recognized that you are more aware of paying the fine for not having the operating helicopter to lend it, because you are getting more money from it by giving it other uses, you have decided that nothing was happening. So, in these new contracts and in this fleet renewal and in this vehicle maintenance coverage, what do they intend to do with the breakdowns? Because, of course, in cycle 21-26, with the breakdowns they have done absolutely nothing, because many of these vehicles do not replace them, or when they come to replenish them they come with a vehicle that is even worse. There are multiple incidents of Summa 112 personnel who record that after the third vehicle change in the day they no longer report and risk leaving as they are. But in this, you openly recognize that the fleet</seg>
+          <seg>is in poor condition and need much better maintenance clauses, what is this maintenance going to consist of? That is, in 2028, in 2029, if you are ruling, I hope not, of course, but, if it depends on you, if a ICU breaks down, what do you intend to do? That is to say, in that contract they are going to draw now, what answer will there be? Because, of course, the current one is absolutely insufficient.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="38904"/>
+          <seg>Thank you. Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u56">
+          <pb n="38904"/>
+          <seg>Thank you, President. As you well know, Mrs Carmona, the documents that are in the process of being tendered cannot be publicly commented on until they are published, so on that subject of maintenance I cannot tell you.</seg>
+          <seg>Planning the renewal of a fleet does not mean that the fleet currently in service is no longer operational, but rather anticipates the completion of its contractual cycle and prepares its replacement in time. The main fleets of Summa 112 were incorporated between 2021 and 2022 and their contracts include the maintenance of vehicles, their carriage and the equipment on board. And now we're taking the next step. In May we started the process to renew the advanced life support; in July, the one corresponding to the home care vehicles, and at this moment we are preparing the renewal of the vehicles of rapid intervention. All of these are mobile care resources whose renovation is already planned and is being addressed in a phased manner. We are not starting from scratch, because over the last three exercises we have renovated eight vehicles destined for catastrophes, coordination and transplants, and we have just awarded two new ambulances for high complexity transfers. And it is our responsibility to do both simultaneously, to ensure the operationality of the current fleet and to work on its renewal.</seg>
+          <seg>Your Honor, renewing the Summa 112 fleet means continuing to strengthen a capacity that is essential within the regional emergency and emergency system and to continue to make available to its professionals the mobile resources necessary to enable them to provide assistance safely and with guarantees throughout the territory of the Community of Madrid. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="38904"/>
+          <seg>Thank you very much. Mrs Carmona, you have a little more than half a minute left.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="38904"/>
+          <seg>Thank you, President. We will see, Mrs Quintana, during the process of drawing up a public contract, no details will be given, but, man, the commitment on your part that in the technical clauses statement it will be that, obviously, ambulances cannot fall apart with patients inside I think that does not break any kind of confidentiality and you could compromise here. It seems he doesn't, because the truth is, between 2021 and 2026 they haven't, because literally ambulances fall apart; that is, we're sick of seeing Summa professionals horrified at how they're working,</seg>
+          <seg>sharing images of their vehicles, getting on cranes and having to treat patients in very poor condition. Don't you think there might be a little more engagement on your part?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="38905"/>
+          <seg>Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u60">
+          <pb n="38905"/>
+          <seg>Thank you, President. Your Honor, the renewal of the Summa 112 fleet is not a timely action, but a permanent responsibility for planning and continuity of care. We have renovation in special resources, advanced life support vehicles, home care, with their renewal procedures initiated and rapid intervention vehicles as next planned block. And as these procedures progress, we guarantee the maintenance and operationality of the current fleet, because our commitment is very concrete, that the professionals of Summa 112 have the necessary mobile resources to continue to provide urgent and safe emerging care and guarantees throughout the community. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="38905"/>
+          <seg>Thank you very much. After the initiative has been processed, we turn to the sixth item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>PCOC-3844/2026 RGEP.17703. Oral reply to the Commission, at the initiative of Ms Marta Carmona Osorio, Member of the More Madrid Parliamentary Group, to the Government, with the following aim: reasons for the modification of the transport system for the home palliative care support teams (ESAPD) in the Centro Care Directorate. This is the oral answer also at the initiative of Mrs Carmona Osorio, Member of the More Madrid Parliamentary Group, on the reasons for the modification of the transport system for home palliative care support equipment in the Centro Care Centre. Appear to answer General Assistant Director Quintana Morgado. Mrs Carmona, you have the floor.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u62">
+          <pb n="38905"/>
+          <seg>Look, here we are going to agree, Mrs Quintana, and it is in the extraordinary work done by ESAPD, that is, the primary care home palliative teams give invaluable attention to people in the last moments of their lives, and to their families and their environments, and give a huge quality of care and a quietness and accompaniment to be able to die at home and be able to die in good condition which is, probably... Public health has very good things, Sermas has very good things, and ESAPD are probably the best there is. I believe that you and I will agree absolutely.</seg>
+          <seg>Now, can you explain to me why in the Centre Care Directorate, in June of this year, someone in a firm comes up with the happy idea that four bitches should be saved and</seg>
+          <seg>You decide to change the transport system and take the taxi with wait for these equipment? Thus, the teams that go from home to home caring for these palliative care patients no longer have a taxi that waits for them with the equipment they need in that house inside and waiting for them to minimize the time between homes and maximize the time of intervention with patients and families, a taxi that the professionals also used to write on the computer and go doing things, that is, that was a very efficient use of time. Well, in June, someone in an office decides that this is very expensive and that it is much better for the teams of house palliatives to carry the 30 kilos that weigh the equipment, to climb them on foot - if they go to a fifth without elevator, then good luck - or that they have to be on the street waiting for ten, fifteen, forty or fifty minutes to a taxi show up. And with this not only having professionals, then, wasting a valuable time of intervention to wait for a taxi, but also subjecting them to quite tense situations to wait in the street at high temperatures in summer or even to having incidents with people who, knowing that they are doctors and knowing that they are carrying cartoons, suddenly create uncomfortable situations and put them at risk precisely trying to take away that material.</seg>
+          <seg>At what point has it occurred to someone in that care address that it was a very good idea to save a few euros of taxi and waste time on hyperqualified staff like palliative staff? Can you explain to me why that decision has been made?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="38906"/>
+          <seg>Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u64">
+          <pb n="38906"/>
+          <seg>Thank you, President. On 1 June, the new mobility contract with drivers for primary care professionals entered into force. This contract amends the general service used by different devices of this level of care. It is not a specific modification aimed at the home palliative care support teams of the Centro Care Directorate, but the new contract maintains the coverage of the ESAPD movements, although it fundamentally changes the operation and the form of programming by means of a system organized by routes from the centre to the home, between homes and back to the home.</seg>
+          <seg>As with the start-up of any service, a change requires an initial period of adjustment between planned planning and actual needs, and this takes on special importance in home palliative care. The activity of these teams has a care schedule, but also needs flexibility to respond to changes in the clinical situation of patients with advanced disease, reorganise visits occasionally or meet needs that may arise during the day. During the implementation period, there have been identified incidents in certain movements within the Centre ' s Assistance Directorate, mainly delays in collection, difficulties in availability in certain areas or reassignment of services. We know these incidents and their impact on the planning of some home visits and that is precisely why we have been working to adapt the operation to the needs of the professionals. Mechanisms have been established to immediately report incidents and facilitate a solution at the time they occur, monitoring of the</seg>
+          <seg>compliance with the terms of the contract, and possibilities for direct contact with the lending companies have been strengthened.</seg>
+          <seg>The contract also establishes mechanisms for any breaches. Driver service is not the only alternative available, because professionals can use different modes of travel, and teams have been offered the possibility of having corporate vehicles that allow greater autonomy and flexibility by not requiring prior programming; therefore, your honor, the change has not meant a reduction of the mobility modalities available to ESAPDs, but a new form of provision in whose implementation we are identifying those aspects that need to be adjusted. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="38907"/>
+          <seg>Mrs Carmona, you have the floor.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u66">
+          <pb n="38907"/>
+          <seg>Mrs Quintana, the change has meant a situation that ESAPD professionals have said is unsustainable, that torpedoes them and makes work very difficult for them. They have contacted you and have written perfectly reasonable complaints saying that the quality of the work you do is deteriorating because of a bad management decision. By the way, no answer has been given to them absolutely, and I would like to know when this has come to your knowledge, because I have the feeling that this had been blocked in the care direction, notice, and that neither the Primary Care Management had knowledge, nor that you had knowledge. Note that last week, at the plenary of the city hall, our colleagues from More Madrid took him and the argument that the councillors have -which is true that the city council does not have competence in this, but the neighbors affected by this limitation and by this cut of service are neighbours of Madrid and, obviously, in the city hall it was interesting to treat him also because of the affection that the users did -, what the Popular Party of the City Council of Madrid said was, apart from a speech about whether Cercanías and if I do not know what had nothing to do, they ended up saying that, well, that nothing happened because it affected few professionals and that in reality this had happened to all the palliative teams of the Community of Madrid at the same time, that it is like you believe that ESAPDs do not speak among themselves and do not know perfectly that who is suffering this particular format is the City Assistance Directorate, where there are also several areas in which it is particularly difficult to get a taxi, because, look, the ones of the ESAPD of Espronceda, when you are going to a home in Chamberí, because in Chamberí there are taxis with some ease and that they solve the problem of 30</seg>
+          <seg>So, you describe this as incidences that one day have taken a little longer, but it is that you have neither feet nor head this decision, is that what was before June worked infinitely better. Someone thought this was gonna be better, it's been seen not to. Professionals, through the official channel, have repeatedly reiterated that this is not working well; they have received no response. And you tell me what you've done is speed up the collection of incidents. I think that we should seriously consider going back to the previous format. And, uh,</seg>
+          <seg>I'm sorry, but the car itself is no better than the... I mean, it's certainly better than what you have, having to wait 45 minutes for a taxi, but in any case, you waste time parking, you waste time doing vehicle maintenance. And I honestly don't understand why a hyper-qualified home palliative care professional has to be taking care of a car when that can be done by a driver or a taxi driver hired to do so. I'm sorry, but it just seems like a practical master's degree exercise in a plan... well, describe to me the ten bad features of this management decision. And I think that absolutely no one can defend this! So why haven't the professionals responded and why are they tarnishing to maintain a system that doesn't work?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="38908"/>
+          <seg>Thank you, Mrs Carmona. Madam Director General, you have the floor.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u68">
+          <pb n="38908"/>
+          <seg>Thank you, President. I will check that the professionals have not been answered, that it is not the information that has been transferred to me, and I will see that they contact and do so.</seg>
+          <seg>Your Honor, if an incidence affects the ability of our professionals to care for a patient at home, we have to identify, analyze and act on it, and that is what we are doing. We will not deny the incidents, but we are not taking action to solve them, and in this sense an immediate channel of communication has been established with the companies awarded to solve all the incidents that occur. When that first response is not sufficient, there is a second level of communication for follow-up. And breaches of the terms of the contract can be verified and result in the corresponding actions.</seg>
+          <seg>We are also working on mobility alternatives, because I have already told you by ESAPD that they are not exclusively dependent on the driver service, they can have corporate vehicles, use the private vehicle with the corresponding compensation and, in exceptional situations where care is not delayed, resort to the taxi with subsequent reimbursement. In addition, the three teams of the Centro Care Directorate have been offered the possibility of having a corporate vehicle, because it provides greater autonomy to reorganize travel when the schedule changes during the day.</seg>
+          <seg>We also know that certain movements have conditioned the schedule of some days and that professionals have chosen prudently to adjust some planned visits to avoid generating expectations for patients and families who could later be altered; precisely why we are acting, and I want to expressly recognize the responsibility of all these professionals, who have reorganized their agendas trying to minimize the impact on particularly vulnerable patients and have transferred their difficulties to us. We certainly do not minimize this impact, we use it precisely to identify where the operational should be adjusted.</seg>
+          <seg>And, as for your proposal to return to the previous system, I think we should be rigorous in that, and it is not responsible to anticipate a concrete organised solution before completing all of this.</seg>
+          <seg>the evaluation. We have different modalities available and what we need to determine is which combination allows us to ensure better agility, flexibility and continuity of care. We have no interest in defending a modality for ourselves, no interest in ourselves; the only interest of ours is that this works and we will therefore evaluate the functioning, listen to professionals and take appropriate measures.</seg>
+          <seg>He also referred to the lack of listening to professionals by this general management, but it is precisely the incidents reported by them that allow us to know how the service is working in the actual assistance activity and to get to work on it. Listening to professionals does not necessarily mean automatically adopting a single organizational solution, but it means incorporating your experience to decide which response works best, and that is our approach, listening, measuring the actual functioning and adapting the organization when necessary so that they can provide assistance in the best possible conditions.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="38909"/>
+          <seg>You have to finish, Mrs. Quintana.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u70">
+          <pb n="38909"/>
+          <seg>I'm done right now. This, in home palliative care, mobility is part of the teams' care capacity. We agree that they are exceptional professionals who provide a service that is absolutely necessary and our commitment will be that they can do so with all means at their disposal. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="38909"/>
+          <seg>Thank you very much, Madam Director-General. After the initiative has been completed, we turn to agenda item 7.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>C-882/2026 RGEP.15082. Appearance of Mr Javier Borrego Borrego, State Advocate and Judge of the European Court of Human Rights for Spain (2003-2008), at the request of the Vox Parliamentary Group in Madrid, with the following aim: to inform on the legal reality of conscientious objection in cases of euthanasia in Madrid public health (by Article 211 of the Rules of Procedure of the Assembly). It is the Appearance 882/26, by Mr Javier Borrego Borrego, whom I welcome to this House and this committee. He has been a lawyer of the State and judge of the European Court of Human Rights for Spain from 2003 to 2008, and it is at the request of the Vox Parliamentary Group in Madrid, to inform about the legal reality of conscientious objection in cases of euthanasia in Madrid public health; please, I ask him to join the table. (Pause.) Mr Borrego, I do not know if you know, your first intervention is fifteen minutes, then the groups will take a ten-minute turn each, and you will close with a ten-minute turn too; please, everyone who is in accordance with the times that are set. When you're ready, you can start.</head>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u72">
+          <pb n="38910"/>
+          <seg>Thank you very much. “I’m scared. What, are you scared? You haven't said it till now! Yeah, I'm scared this morning. Don't worry, we'll be very close to you. Now I explain.”</seg>
+          <seg>Good afternoon. First of all, I would like to thank Raquel Barrero for her invitation, the chairman of this committee who accepted her, and all of you who are here to listen to someone who... well, she has been defending human rights for many years and working in the world of law. I would like to discuss three points here. First, it is not normal for us to have a euthanasia case before the European Court of Human Rights today - my former court - in a situation of a notified complaint; then I would like to inform you on three specific points concerning conscientious objection in Organic Law 3/2021, both as it appears from the law itself and from comparative law in relation to national and case law; and, thirdly and lastly, I would like to comment on something that, in my opinion, is incorrectly called institutional conscientious objection, in view of comparative national law, doctrine and national, foreign and international jurisprudence.</seg>
+          <seg>I have an initial problem, Madam President of the committee, the agenda says: “In order to inform about the legal reality of conscientious objection in cases of euthanasia in Madrid public health”...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="38910"/>
+          <seg>Yes, that's the subject of the appearance.</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u74">
+          <pb n="38910"/>
+          <seg>Of course, I am honest; I, of concrete factual cases of euthanasia in Madrid's public health care, cannot speak.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="38910"/>
+          <seg>But the appearance requested by the Vox Group and approved by this House is exactly that.</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u76">
+          <pb n="38910"/>
+          <seg>Well, then, I'm talking about possible theoretical cases, which is fine, if you will, Madam President.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="38910"/>
+          <seg>Of course I do.</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u78">
+          <pb n="38910"/>
+          <seg>What happens is that I cannot go into specific cases because I don't know them.</seg>
+          <seg>First, I started the intervention by talking about the fear Noelia Castillo had, at 25, the morning on which the lethal injection was to be given. He had never expressed fear, but, of course, the proximity of that did give him a certain sense of panic, which he told his sister, and his sister replied that she should not worry, that they would be next door, in the room</seg>
+          <seg>next door, at the door, and anything, that she screamed and would come in and make the matter easier. The Noelia case is well known to everyone, and I would just like to say that it is in Strasbourg today with a request notified and communicated in August, with a series of questions that ask the two parties, the Government and the Kingdom of Spain, which is born of a curious practice, because the request for euthanasia, in this particular case, is made by an intensive doctor and the firm the interested woman, who was 23 years old when the request was made; she says she wants to donate the organs. Interestingly, the intensive physician was a transplant coordinator within the Hospital San Camilo, the Camilo Fathers, or Religious Camilos, in San Pedro del Río, or Sant Pere de Riu, in Barcelona. And, well, the duple that exists for euthanasia is processed, he doubts whether Noelia is in full capacity. But the Committee on Evaluation and Guarantee says yes, that it is perfectly and it authorizes it. Then there are a series of incidents that everyone knows: that is suspended, that is not suspended... The point is that Noelia was only seen at the beginning by the intensive who asked for it, the others are not. So all that is what the European Commission is interested in today, on 20 August, when it admits and communicates the demand with specific questions to Javier Castillo. I wanted to say that there is this matter pending because it is important, because there are nothing more than five or six issues about the right to..., I prefer to say as it is said, of helping to die, not as the Statute of Andalusia says - and forgiveness -, the right to live with full dignity the process of death, which seems a little corny, but well, it is a text that is there. And since “Pretty v. United Kingdom” there have been five cases, and then four, of inadmissibility decisions; among them, a Spanish case that you will all know, “Sanles Sanles v. Spain”. And if they don't know the name of Sanles, they will hear Ramón Sampedro; she was Ramón Sampedro's sister-in-law, who was not allowed to sue. And if you want to ask, we can get into that.</seg>
+          <seg>The second point I wanted to say are some aspects that the organic law raises with me, some of the points it has. Firstly - I very briefly conclude - can the pharmacist invoke conscientious objection? The law only says “the health professional”, does not speak of the pharmacist, in article 16. But you all know the ruling of the plenary of our Constitutional Court, Article 145, which says that pharmacists have conscientious objection to the dispensation of the pill called the day after. And besides the ruling of our Constitutional Court, I wanted to comment on the very recent law of help to die, as the French call it, the law of euthanasia of France, which does not mention pharmacists either, but which, however, the French Constitutional Council has pronounced itself emphatically saying that, of course, in the law, when it speaks of the healthcare professional, as in Spain, it is necessary to include the pharmacist, because it is the one who elaborates the formula, etc., etc., which constitutes the lethal consequence for the person who asks for euthanasia; it is paragraph 16 of a very recent decision of the Conseil Constitucionnel, of August 14.</seg>
+          <seg>The second point I wanted to address is whether there is the so-called conscientious objection that has occurred. Well, on this, in principle, anyone, in my modest opinion, who sees the law, article 16, the explanatory statement and the initial preamble, etc., thinks that, of course, there is the objection of conscience that has occurred. But it is also that the objection of conscience that has occurred is admitted in the manual of good practices on euthanasia, on the application of LORE, which says that conscientious objection is a dynamic process that can be practiced at any time and that there is</seg>
+          <seg>I want to say enough to the intervention. I therefore believe that, as regards the previous point, the pharmacist can have conscientious objection and declare it as such. Secondly, the so-called objection that has occurred is clearly established, because, based on the sixth additional provision of Organic Law 3/2021, the Ministry of Health, in the manual of good practices, regulates it.</seg>
+          <seg>And thirdly, I would like to talk about a subject that is always very controversial, which is the register of conscientious objectors. Well, this is a subject that can be discussed. There is a ruling of our Constitutional Court, in article 151/2014, which deals with a problem of the Navarre Law for the Foreigners, which creates the register of conscientious objectors. I am struck by the fact that the Constitutional ruling of 2014 annuls article 5 of this law, because it says that the head of health can authorize the knowledge of the registry to whomever he deems appropriate, within the necessity of the service. I'm going to read it to him literally, because I don't like... I would like, as a lawyer... we're not Exact, but I'd like to be more accurate than the Professors of Exact Sciences. The Foral Law then literally says: “A person who expressly authorizes the holder of the management of the Navarro Health Service—Osasunbidea—can access the registration data in the legitimate exercise of his functions.” It is declared unconstitutional by the Constitutional Court for lack of absolute precision. And so, since I am in the Assembly of Madrid, I would like, if you will allow me, to say that chapeau to the Community of Madrid, which has published Decree 225/2021, of aid for dying and the registration of objectors, because its seventh article is very precise: “Only the persons holding the vice-consejería and the competent general directorates in the field of health care of the Madrid Health Service will be able to access the register. Any access to the registry will generate a footprint that will be recorded.” I therefore do not know who wrote this, but I think that is a very accurate point on this subject.</seg>
+          <seg>However, apart from the Constitutional ruling, we have no record in the United Kingdom, France, Germany, or the United States. Is it an ideological control mechanism? Well, it's opposable. What article can come into play? We could talk about this, but this is the reality.</seg>
+          <seg>And I wanted to finish, to adjust to the time that the President points out to me, with the incorrectly called institutional conscientious objection. Come on, consciousness is individual, it's not collective. But we have a law, Organic Law 3/21, which says that the provision of the aid will be done in public or private health centers, at home, etc., the help to die must be provided. And it says in the second additional provision that all this, any infringement, without prejudice to civil, criminal, etcetera, etcetera. Well, what do I mean? That a religious center, for example, St. John of God, St. John of God Hospital, or a residence of old-age sisters of the Poor, would they be obliged to provide the facilities for the provision of help to die or euthanasia? The French law, nor the Euthanasia Act of August of this year, also did it regulate the exception to health centres which are religious organizations or with certain values and principles that oppose euthanasia, and a few former judges of the European Court, professors and others, we wrote an external declaration to the French Constitutional Council in which we were happy with comparative law, both subject of the European Convention and in the</seg>
+          <seg>The European Union, like the Opinion of the Human Rights Committee's General Comment No. 22, etc., etc., so that such organizations could be exempted and that they would not be punished much less and were allowed to do otherwise in law. On what principles? Those of religious freedom and freedom of association, and citing all the jurisprudence. Tell you what we've had? The French Constitutional Council said yes, that there is an exception in centres with values, principles. I would like to say to you, as I have been very interested, that the French Constitutional Council, a secular country, says that, based on the principles of association, freedom of association; it avoids the principle of religious freedom and speaks of the principle of freedom of enterprise. Very lay, very French and very fine. Therefore, I believe that in Spain one could try and sustain not conscientious objection...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="38913"/>
+          <seg>It must end.</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u80">
+          <pb n="38913"/>
+          <seg>... but the exception is also available to the institutions. Boom! Nailed, president.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="38913"/>
+          <seg>No, we've gone too far. It just stops...</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u82">
+          <pb n="38913"/>
+          <seg>But I've been a few seconds, haven't I?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="38913"/>
+          <seg>Don't worry. I now give the floor to the groups. When they are finished, you can use ten minutes, if you want, or not, which is the time you would have in any case when you finish talking groups. Mrs Barrero has the floor for the Vox Parliamentary Group.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u84">
+          <pb n="38913"/>
+          <seg>Thank you very much, President. Thank you very much, Mr Javier Borrego, for coming to this House, where you are welcome, of course. I have a battery of questions prepared, but I wanted to start with a reflection based on my experience. Years ago I worked in the first court specialized in internment and capacity and among the matters that this court carried were the requests for sterilization of psychic and neurological patients who could not give consent. The role of the forensic doctor was only to make a report so that the judge would then make the decision whether or not to sterilize. I find what he said interesting, because at that time it was asked whether the forensic doctor could object and it was said that no, it was not possible because it was understood that the forensic doctor was not a person who was directly involved in sterilization, that his involvement was exclusively to make a report.</seg>
+          <seg>And I want to link all this because there are a number of practices that we find very reasonable, very socially convenient, very legally correct, but over time, perhaps, they seem to us to be inconceivable and we put the word right first, or progress, and with that we have already solved everything. And in this area comes the awareness of professionals. The Organic Law of Regulation of Euthanasia recognizes only the objection, as you have said,</seg>
+          <seg>to professionals directly involved in the benefit. So, I want to connect my experience at that time with this topic. So, in the case at hand, I already say that they are people who are going to either administer the lethal drug, or they are going to provide the drug so that the patient then consumes it directly and kills himself. So, as you have said, the Community of Madrid regulates the organic law with the decree that - I believe that the 200..., I do not remember the number- of 2021 where it states at present that the objection does not extend to assistance, administrative, information, transfer, etc. That's why I'm asking you this. From your legal point of view, do you think that the expression “directly involved” should be interpreted solely in the light of the last material act? Or can all acts aimed at preparing, enabling or performing euthanasia be included?</seg>
+          <seg>Another question concerning the obligations of the objector, which is partly linked to the previous question, is that the information published by the Community of Madrid indicates that the objector receiving the request must inform the patient that he is an objector, something logical, and refer the patient to another professional, because he is an objector, logically. However, this derivation is not a neutral act, it is a cooperation aimed at making possible what is objected to. My question is therefore: Can the doctor who is the objector be imposed a personal and active referral obligation? Or could the professional simply be limited to communicating the application to an administrative body?</seg>
+          <seg>There is a third question - I will ask you several questions, and you answer later to those - because we are four groups, of course - and it is that the objection is required to be formulated in advance and in writing. But, as you have said, a doctor may pose a situation when he receives a specific situation. One may not be objector and, in the face of a doubt, for example, about the capacity of a patient, one may be a moral conflict and not agree and be unbearable. So, can a professional be required to intervene in euthanasia simply because he did not sign up for that registration in advance? I do not know, should the objection that has occurred in all medical codes of ethics be expressly recognized in the law, or in that decree of the Community of Madrid, provided that it is communicated, logically, immediately?</seg>
+          <seg>Question 4. The law obliges the health authorities to create this register to which it referred and which was regulated by the Community of Madrid. The usefulness of this register has always been defended. The truth is that this register, in general, its usefulness, I see no other - and it has ever been heard - that, in a health centre, if all doctors were objectors, as is happening, for example, with the subject of abortion, it would be necessary to hire non-objective personnel to provide that service. So, this record, then, is not a neutral tool. It means that if the registration as an objector determines that another candidate has a preference for a job, it becomes a disadvantage for work, and that has a name, it is called discrimination on the basis of convictions. So would we be, therefore, with that record, in the face of a diverted use of a register under the pretext of an organizational purpose? In other words, what specific legal guarantees should be in place to prevent a registration from influencing, for example, recruitment, renewal, treatment, guards, a head of service?</seg>
+          <seg>You have referred to yourself, and I agree very much if that has been established by the European courts on institutional conscientious objection. Logically, a building cannot object, but it is that a religious institution is not a building without identity, it is an institution that is founded on principles, principles of care, accompaniment and relief to the suffering of a sick person and is therefore totally incompatible with deliberately causing death. I therefore ask you how the Community of Madrid can respect the idea of these health institutions without violating state law, whether it is necessary to have recourse to a higher court, perhaps the European Court of Human Rights, because, as you have rightly said, if the Little Sisters of the Poor, who are dedicated to caring for the elderly who are particularly vulnerable, are to apply to their euthanasia facilities, because it really goes against their ideology.</seg>
+          <seg>And I have another question. The Constitutional Court says that it justified the registration by saying that the administration needs to know, as we said before, how many professionals it has. But case law itself speaks and recognizes, apart from the reversible objection, even depending on a particular case... I ask you whether this would be legally feasible, whether the purpose of a register of conscientious objectors is exclusively organizational and to ensure that the Administration can provide a certain service, would it be legally possible to achieve this same purpose by means of a voluntary register - I am saying, voluntary - of professionals who express their willingness to participate in this service? That is, instead of administratively identifying those who exercise conscientious objection, professionals who had no difficulty in performing this service would voluntarily sign up; read, for example, euthanasia. That is, do you consider that there is a principle of proportionality in which the legislator should have shown that there was no less restrictive alternative to freedom of conscience, such as a voluntary relationship of available professionals, before opting for a nominal register of objectors?</seg>
+          <seg>And I'm done. I would just like to think that, if you want to just identify the objectors, maybe the purpose is not organizational, maybe it is to bend the consciences of young doctors. Thank you.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="38915"/>
+          <seg>Thank you. I believe that Mr Moreno has the floor for the Socialist Group. (Pause.) Mrs Bonmati, go ahead.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u86">
+          <pb n="38915"/>
+          <seg>Thank you, President. Good afternoon, Mr Borrego, welcome to this committee. First of all, I would like to make some considerations on this matter. I would like to begin by indicating that, of course, the Organic Law of Regulation of Euthanasia establishes a guarantee procedure. A person must meet legal requirements, must make his application freely, voluntarily and consciously. There is therefore a deliberative process. The disease, prognosis, therapeutic alternatives and palliative care are reported. A medical consultant is involved and there is also a Commission for Guarantees and Evaluation which verifies compliance with these requirements. I would like to make this reference - it is true that we have come here to deal with this subject on several occasions - to people who may be connected by seeing</seg>
+          <seg>This session. And this is important to review because part of the public debate has on certain occasions intended to present euthanasia as if it simply consisted in someone, well, showing their desire to die, the health system responds positively and that is it. And this is not so. In fact, this process is so guaranteed that what different reports do point out is precisely the opposite situation, that is, those cases in which the person had already initiated his request for euthanasia but died before it was approved, precisely because of the delay in that process. And this part does seem to us to be relevant when discussing this issue. Because, if one in three people whose trials ended in 2024 died during the process, we also have a political obligation to study the times, identify the obstacles and correct what can be corrected. Not to irresponsibly accelerate this process, but precisely to ensure the exercise of this right.</seg>
+          <seg>Some people present this debate as a duel or a duality that is also confronted within the law, as if each patient treated was a defeated conscience or as if each objector were an obstacle. My group believes that this is not the case and that is what we have defended in all instances. And more importantly, neither do the Constitutional Court, among others. We believe in the defence of two rights, the right of a person to decide on the end of his life when illness is incurable and suffering is unbearable, and to do so on the basis of his conscience, and the right of a professional not to participate in a medical act, also by conscience, for intimate and moral reasons that prevent him; both at the same time and without discounts. In the Socialist Party we consider that cutting back on the exercise of either of them would be a personal and social setback. And from that perspective, we understand that the only way for both rights to live together is for the Administration to do its job. The Constitutional Court, in its judgement 19/2023, in deciding the appeal filed by Vox deputies against the organic law, beyond their individual votes, rejected the challenges against this law. And he did so again with regard to the appeal filed by the People's Party deputies in judgement 94 of 2023. And I want to highlight this because it simply means that the organic law that regulates euthanasia is part of our current constitutional order and has overcome constitutional control. And yet groups like Vox on many occasions seem to want to bring the abstract dispute over euthanasia to this debate, or to raise doubts about the subjection of this regulation to law. And nothing further from reality.</seg>
+          <seg>The political question, because we are in a Chamber, is how we guarantee that the law is enforced simultaneously by protecting the freedom of conscience of professionals and the freedom of individuals to end their lives, when they come to a certain moment, to die in a dignified way. How can we improve the framework for this to take place without conflict between rights? For our group this is the debate, and even more so in a Committee on Health as it is.</seg>
+          <seg>And if we talk about conscientious objection and the Community of Madrid, it is inevitable to refer to the double treatment that the autonomous government dispenses according to the case, for example, of voluntary termination of pregnancy and euthanasia. Although in this matter the</seg>
+          <seg>It is clear that we will not agree, but we will agree with each other that we are facing a documented contradiction. The same Government that in 2021 created a register of objectors for euthanasia, which you yourself have referred to, confidential, without public access, guaranteeing the confidentiality, in fact, of health professionals and endorsed by the Constitutional, calls a blacklist a similar instrument for abortion. Either the euthanasia register is a blacklist or this government is running a blacklist. Either it's one thing, or it's the other, but at the same time it seems a little contradictory.</seg>
+          <seg>The organic law on euthanasia expressly recognizes the conscientious objection of health professionals directly involved in the provision of help to die. The objection must be made in advance in writing and the registration is confidential. The Madrid Community has this register and the Madrid Administration itself explains that it is an individual, personal, non-transferable and concrete right. It cannot be exercised by an institution, hospital, service or entire unit. Nor can it become a technical, labour or administrative objection. This must also be defended as a guarantee for health professionals and as an instrument of the health institution to organize the service and guarantee precisely this right. Do you not consider that, beyond the inconsistency, the creation of this register does not constitute a stronger guarantee mechanism for the exercise of this right, also by professionals? And, on the other hand, what legal difference do you consider to justify treating in a different way to a registry or another depending on the object to which we are referring, in this case, the voluntary termination of pregnancy or the right to die in dignity?</seg>
+          <seg>As regards what you are raising about the objection of conscience that has occurred, the truth is that I have difficulty imagining that scenario, because, as far as I know, health professionals know that they will participate precisely in a medical act that involves the provision of help to die, precisely because of the regulations governing this whole process. So, I have a hard time imagining that assumption. But even so, accepting it, what do you propose? How could this issue be resolved?</seg>
+          <seg>As for what he has raised about religious centers and so on, I don't know if rights, from a legal point of view... I believe that fundamental rights apply whether or not they do in the private law world or in the public law world; they apply, because they are rights, and I believe that from that perspective we could - of course my parliamentary group - build the debate. But, in any case, there it is.</seg>
+          <seg>In view of the cases that have been publicly transcended in recent months by those of us who defend the right to die in dignity, which have been of deep concern to us, and I am speaking specifically of the Supreme Court's ruling recognizing the legitimation of family members with a particularly close connection to judicial recourse to already authorized euthanasia procedures, the truth is that I must take this route, this microphone, this commission to say again that we are being asked serious questions. Family members deserve to be listened to and accompanied in this process that is obviously hyper-painful, with which we sympathize, but we</seg>
+          <seg>We understand that the centre of the gravity of the law must remain the free, conscious and informed will of those who apply for the benefit and who have the right to act. As we have said before, we understand that, if we recognize the freedom to live according to our convictions, we must also recognize the freedom to face the end of our lives according to those same convictions.</seg>
+          <seg>Finally, these are some of the issues that we want to raise with you by our group, and we are waiting for your second shift. Thank you very much.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u87">
+          <pb n="38918"/>
+          <seg>Thank you very much. For the Parliamentary Group More Madrid, I give the floor to Mrs Carmona; go ahead.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u88">
+          <pb n="38918"/>
+          <seg>Thank you, Madam President. Welcome, Mr. Borrego. I just want to start by thanking you for the work you have done defending Cristina Fernández de Kirchner from the right-wing Argentina lawfare, where I think you have done a very good job. Having said this, and focusing on matter, there are like many things to talk about within the concept of euthanasia; They tend to mix many, too. So, I'm gonna try to go in pieces.</seg>
+          <seg>Starting with the register of objectors, which is the most concrete, it is the management tool and where one sees best the discursive instrumentalization that they make and others, sometimes from more extreme ideological positions, sometimes from, apparently, technical requirements that in reality what they hide is an extreme ideological position as well. The objector registers are in place, standardized, and management tools. I think it is not the same thing to argue that they have declared themselves unconstitutional because anyone can access them to say that in the specific wording of Osasunbidea the Health Service was asked to be more explicit in its sentence and that the wording of the record of the benefit of help to die in Madrid, which is very well done, has a better wording because it is more closed; it is not the same to say that this wording is better than this one than to say that the records are ready to be accessed by anyone and that they are not guarantors. I believe that we must be rigorous in this respect, and that is fine, because Madrid, in that sense, is also an example of good practice of registers, in the register of objectors to the provision of aid to die and, in general, in practice also of the provision of aid to die. The only thing we put More Madrid on how they are managed and how euthanasia is being practiced in Madrid is that there is a lack of an urgent lane for those processes in which the person has a few days to live and wants to resort to euthanasia and the Community of Madrid does not have a method in which absolutely all the requirements are maintained and that are done in a more accelerated way. That's the only stick we put on him, because otherwise it's being done.</seg>
+          <seg>What is not understood, however, is why the Community of Madrid, which has a well-functioning register of objectors, refuses to register abortion objectors, to the extent that it has been necessary for the Ministry of Health to articulate all legal springs to compel the Community of Madrid to do so. Because the argument given by the Community of Madrid is that the register of objectors would be used as a blacklist. And that's absurd for two reasons: first, because</seg>
+          <seg>The Community of Madrid already has a register of objectors and does not use it as a blacklist and, secondly, because the Community of Madrid makes black lists of professionals without the need for registration of objectors, see Mr. Luis Alberto Martos, the doctor of Traumatology of Ramón y Cajal, whom they have had no problem defaming in public and discrediting using all the institutional machinery of the Community of Madrid, and there is nothing more to see how they use the records in the workers at their discretion.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u89">
+          <pb n="38919"/>
+          <seg>Please, Mrs. Carmona, go to the subject and leave...</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u90">
+          <pb n="38919"/>
+          <seg>No, I'm talking about the blacklists of the objectors.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u91">
+          <pb n="38919"/>
+          <seg>No, you're talking about what you're talking about.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u92">
+          <pb n="38919"/>
+          <seg>I'm talking about how the Community of Madrid...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u93">
+          <pb n="38919"/>
+          <seg>You talk about what the man who appeared here has said and do to him...</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u94">
+          <pb n="38919"/>
+          <seg>Blacklists are something that has been mentioned.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u95">
+          <pb n="38919"/>
+          <seg>Let me finish, please, that you interrupt all the time, all the time. Okay, read the rules. The Rules of Procedure say that this shift...</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u96">
+          <pb n="38919"/>
+          <seg>I know him.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u97">
+          <pb n="38919"/>
+          <seg>Well, if you know him, it seems you haven't read him well; maybe you have a little bit of difficulty in reading.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u98">
+          <pb n="38919"/>
+          <seg>I have no difficulty understanding, don't worry. You do not have to insult Members, Madam President.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u99">
+          <pb n="38919"/>
+          <seg>Will you please let me speak, Mrs Carmona?</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u100">
+          <pb n="38919"/>
+          <seg>Yeah, and you don't have to insult me.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u101">
+          <pb n="38919"/>
+          <seg>I didn't insult her.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u102">
+          <pb n="38919"/>
+          <seg>Man, you just told me I have difficulty understanding reading.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u103">
+          <pb n="38919"/>
+          <seg>Please be quiet and let others speak.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u104">
+          <pb n="38919"/>
+          <seg>I remind you that you are chairing the whole committee.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u105">
+          <pb n="38919"/>
+          <seg>You are always interrupting, here, in plenary, permanently.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u106">
+          <pb n="38920"/>
+          <seg>It's just my turn.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u107">
+          <pb n="38920"/>
+          <seg>Well, it's your turn. Now I'll give you your time. And I say the same again, stop interrupting and go to the question, please. (Rumores).</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u108">
+          <pb n="38920"/>
+          <seg>In the object register...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u109">
+          <pb n="38920"/>
+          <seg>Go to the question and ask questions, which is what the Rules of Procedure say.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u110">
+          <pb n="38920"/>
+          <seg>Does the objector register have nothing to do with conscientious objection?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u111">
+          <pb n="38920"/>
+          <seg>Look at the rules, Mrs. Carmona.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u112">
+          <pb n="38920"/>
+          <seg>Conscientious objection, objector registration. As far as I know, there is a connection. (Pause.) (Rumores.) Of course, because they are taking away my time, evidently.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u113">
+          <pb n="38920"/>
+          <seg>No one is taking anything away from you, Mrs Carmona, you will have your time now.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u114">
+          <pb n="38920"/>
+          <seg>Man, I don't know, the clock's ticking.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u115">
+          <pb n="38920"/>
+          <seg>Do not worry, if time will have it. (Pause.) Well, Rule 211, third point, paragraph (b): Intervention by representatives of parliamentary groups for a maximum time of ten minutes each for the sole purpose of seeking clarification.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u116">
+          <pb n="38920"/>
+          <seg>Of course, I would ask for clarification on this matter which I am saying.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u117">
+          <pb n="38920"/>
+          <seg>You always turn it around.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u118">
+          <pb n="38920"/>
+          <seg>I'm not turning him around, I'm sticking to the Rules of Procedure.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u119">
+          <pb n="38920"/>
+          <seg>What the man who appeared here has spoken about.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u120">
+          <pb n="38920"/>
+          <seg>I'm sticking to the Rules of Procedure, as I said.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u121">
+          <pb n="38920"/>
+          <seg>Mrs Carmona, continue with your time and comply with the Rules of Procedure; go ahead.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u122">
+          <pb n="38920"/>
+          <seg>As I have said, Madam President, I know the Rules of Procedure and I am sticking to them and I am asking for clarification as to why there is an assimilation between objectors' registration and blacklist when we have examples of objectors' registration that is not used as a blacklist and blacklist that does not need objectors' registration. It is a clarification I ask of the person present.</seg>
+          <seg>Just as I ask the presenter to clarify this comment made by Vox's spokesman that, of course, these records could lead to discrimination between professionals. I wonder if also technical profile places discriminate between professionals, that is, if a traumatology service needs someone who knows how to operate the knee is not discriminating traumatologists who do not know how to operate the knee, because they are profiled places that are made to cover a specific need. Obviously, if a gynecology service needs to fill the position of someone who performs IVE, they will have to make a profiled position, which is something that can be done perfectly, and precisely the register of objectors serves to organize that assistance.</seg>
+          <seg>Of course, you said, Mr Borrego, too, that perhaps a hospital in St. John of God does not have to practice euthanasia. Of course, here the problem we have with what is understood as an institutional conscientious objection, which is miscalled, because conscientious objection is by definition individual and never of the institution, is why the San Carlos clinical hospital, which although it has “San Carlos” in the name is a public and secular hospital, makes conscientious objection in full to providing voluntary interruptions of pregnancy, even when there are professionals of the gynaecology service who want to do it, but there are orders from the head of service not to do so because they come from above, from the Health Department. And with regard to the hospitals of San Juan de Dios or other religious orders, perhaps, what they have to consider is whether they can access public tenders if they are not willing to provide all the benefits of the entire portfolio of services of the National Health System. Not all professionals have to do so, of course not, but if they have a public contract and if they are performing benefits from the National Health System, they should not be cut off or they should not be mutilated.</seg>
+          <seg>There is a very widespread and very wrong idea, in my opinion, that the left is against conscientious objection. And it's not like that. On the left we defend the right to individual conscientious objection, among other things, because historically conscientious objection has been much more at the service of the left than at the service of the right. There was conscientious objection to Fujimori's forced sterilizations in Peru; conscientious objection to forced feeding to IRA prisoners on hunger strike against Margaret Thatcher's Government; conscientious objection by doctors to apartheid policies in South Africa; and conscientious objection from a progressive base for a long time.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u123">
+          <pb n="38921"/>
+          <seg>Mrs Carmona, ask for clarification. Comply with the Rules of Procedure. You're just telling us a story. Then, please abide by the Rules of Procedure.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u124">
+          <pb n="38921"/>
+          <seg>Are you going to do it with the other spokesmen, Madam President? Will you do it with the rest of the spokesmen, will you ask them to make clarifications? Because he only does it to me. Yes, yes, I am asking you a question, it is a clarification I ask you. (Rumores.) Of course, because you do not know how to answer me, because you cannot, obviously. He only wants to do it with me because he's upset that the spokesman for an opposition parliamentary group is expressing herself, because the democratic quality...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u125">
+          <pb n="38922"/>
+          <seg>Please comply with Rule 211 of the Rules of Procedure.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u126">
+          <pb n="38922"/>
+          <seg>The democratic quality here is being regulated.</seg>
+          <seg>You mentioned the case... (Rumores.) Mr Brabezo, I don't know, maybe you can shut up. (Rumores).</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u127">
+          <pb n="38922"/>
+          <seg>You don't have the floor.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u128">
+          <pb n="38922"/>
+          <seg>No, and neither does Mr Brabezo, and you are not acting, Madam President. (Rumores.) But you do not have the floor!</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u129">
+          <pb n="38922"/>
+          <seg>Mr. Brabezo, Mr. Brabezo, I call you to order!</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u130">
+          <pb n="38922"/>
+          <seg>Thank you. Well, I was asking the person I was looking at because he was talking about the case of Noelia Castillo, which is an instrumentalized case even the nausea of a lot of different people, which strikes me because, moreover, it is usually talked about as if it was a euthanasia for psychiatric reasons, when it wasn't. The euthanasia of Noelia Castillo is motivated by incoercible pain secondary to a spinal injury. Vox continually instrumentalizes this case, omitting that for them the case of Noelia Castillo would be the case of a false complaint for rape; because in the case of this woman who suffered multiple sexual assault there was never a conviction and that Vox, by definition, calls it a false complaint. It is striking that here, as it does not fit for the story, they omit it, because they want to make a sweet account and suddenly, here, they forget their logic. And what we have in the case of Noelia Castillo is a paradigmatic example of how the family, supported by far right organizations, tries to torpedo the euthanasia process and tries to obstruct it and try to obstruct it. I am a psychiatrist and, then, I know quite well this trap of saying that because someone has a mental disorder, or even because the reason for their euthanasia is psychic suffering, is a mental disorder, they no longer have the right to receive euthanasia, when that is not so. The truth is that a capacity assessment is necessary, but if the person knows, understands, reasons and chooses freely, regardless of the clinic he may have in the past, he is entitled and can receive such a benefit. And in fact this is specifically studied not in the case of Noelia, which is a euthanasia due to incoercible pain, but when euthanasia is requested by a mental disorder and by the psychological suffering derived from a psychiatric diagnosis; that what is absolutely deleterious and what is absolutely harmful is obstructing them, is preventing these people from developing that process, and that even people who receive a favorable opinion and negative opinion experience a psychic benefit and a well-being and an improvement regarding their symptoms, whether they make use of euthanasia or not, but who always systematically experience a worsening of those people who are blocked by that right to ask for euthanasia because of having had a mental disorder. So, I wanted to ask him what he thinks is the role of these organizations that are dedicated to doing something that science has shown is harmful and harmful to these people, that is to obstruct the realization or the request of a person of a euthanasia, at the moment that we know that this obstruction, that obstruction, is done, moreover, in the name of a close relative, which comes to legitimize a</seg>
+          <seg>The process of emotional abuse, with legal aparatage and judicial aparatism; it is to use family relationships to harm, for something we know is harmful to people who request euthanasia.</seg>
+          <seg>And I wanted to ask him, as an expert, what is his opinion on using legal artillery and the loopholes of theoretical debate that may exist in society about euthanasia or about anything else that somehow or other touches freedom of conscience. And I say freedom, I do not object, for doing so on broader criteria, because the debate on freedom of conscience must be in any society, I agree there completely, but conscientious objection is regulated legally. So, I want to ask you what you think these institutions have that they're doing practices that we know are harmful and that we know they're hurting these people. Because, somehow, whoever sells that what he is doing is defending rights, but does one thing that is reliably known to be harmful and destructive, I don't know, has a rather particular account. So, those are the things I'd like to be cleared up. Thank you.</seg>
+          <seg>And I would ask the president not to comment on this: she has no ability to understand, or no capacity to understand, because they are absolutely out of place.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u131">
+          <pb n="38923"/>
+          <seg>Thank you very much, Your Honor. (Rumores.) What do you want now, Mrs Barrero?</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u132">
+          <pb n="38923"/>
+          <seg>I would like to know from the Member of Más Madrid at what point this Member or any other Member of Vox said that a complaint that has not been convicted by the courts means that it is false. (Mrs. CARMONA OSORIO: In the Committee on Women's Rights systematically.) (Pausa.) You have thirty seconds to answer.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u133">
+          <pb n="38923"/>
+          <seg>Thank you, President. Systematically, in the Women's Committee, Vox's speech on complaints of gender-based violence is those who do not have a conviction because it has been filed, or because it has not been proved, or because it has not been denounced, you systematically label it as false, and with sexual violence exactly the same. So I'm sorry, be a little consistent and consistent in your speech.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u134">
+          <pb n="38923"/>
+          <seg>I now give the floor to Mrs Pérez Bordejé, the Group of the People's Parliament.</seg>
+        </u>
+        <u who="#perez-bordeje" ana="#regular #turno.intervencion" xml:id="u135">
+          <pb n="38923"/>
+          <seg>Thank you, President. Ladies and gentlemen, good afternoon. I should like to begin by welcoming Mr Javier Borrego Borrego to this committee. Thank you very much, Mr Javier, for appearing today at the Madrid Assembly and, above all, for your impeccable and tireless record in the service of the rule of law, public freedoms and human rights, both within and outside our borders. Hearing a jurist of his stature - he is a judge of the European Court of Human Rights and a judge of the Supreme Court - is not only a privilege in the political times that are now, it is an exercise of democratic sanity and legal rigour.</seg>
+          <seg>Today we are gathered here a matter of absolute human, ethical and legal significance: to evaluate the reality of conscientious objection to the provision of euthanasia in our public health. And we do so from a position that this Popular Parliamentary Group proudly defends without complexity. And it is that we believe in the dignity of human life from its beginning to its last breath. In the face of those who understand compassion as a surrender of the State, to those who seek to resolve moments of extreme vulnerability by facilitating the way towards the end, this parliamentary group and the Government of the Community of Madrid defend a radically different policy. We believe that the response of an advanced and mature society to illness, old age and suffering cannot be disconnected. The true answer, the most human response and the one that truly dignifies us as a society is care, accompaniment and protection. That is why our ideological and managerial approach is very clear: where others offer an early end, the Community of Madrid offers protection, relief from the pain and warmth of public services that sustain life.</seg>
+          <seg>In his speech, Mr Borrego, he reminded us of something that we in this autonomous Parliament must never forget, and that conscientious objection is not a corporate whim of doctors, nor an administrative obstacle that laws must limit or circumvent. Conscientious objection is the most intimate and sacred expression of ideological and religious freedom enshrined in our Constitution in its article 16. It is the ethical shield that protects the health care professional from imposing acts that violate his moral principles or the own Hippocratic oath that he once pronounced to save lives, not to end them.</seg>
+          <seg>I would like to ask you a question, drawing on your presence and your extensive legal experience. First, in the light of your experience in Strasbourg, how do you appreciate the pressure being exerted by certain sectors of the central government to narrow or limit the margins of individual conscientious objection in public health? Do you consider that state guidelines and good practice manuals are frivolous with the violation of our health care rights?</seg>
+          <seg>Secondly, we are particularly concerned about the use of objector registers. In Madrid we defend its strict confidentiality for the organization of the service, but what real legal risks do there exist if these records are ultimately used at the national level as lists of political control or indirect labor discrimination for providida doctors?</seg>
+          <seg>I propose these reflections because the government of Isabel Díaz Ayuso has the ideas very clear. Since Madrid, the law has been complied with at the administrative level, as it could not otherwise be in a rule of law, but it has been done with an inalienable principle: protecting confidentiality, shielding health professionals and ensuring that conscientious objection is an inalienable constitutional right and not an uncomfortable exception. From Madrid we say it loud and clear: the doctors and nurses of the Madrid health care will not be persecuted for defending the life and the ethics of their profession.</seg>
+          <seg>And at this point, Your Honors of the Left, More Madrid, of the Socialist Party, it is appropriate to clarify the concepts. You systematically confuse freedom with ideological imposition; you fill your speeches by speaking of supposed advances in rights, but the sad reality is that the only alternative they offer to a terminally ill person is to speed up the end. They are disturbed that the Community of Madrid defends the conscientious objection of doctors, because they are disturbed that there are professionals with ethical criteria, who resist their ideological roll. His compassion is purely utilitarian. They find it cheaper to finance a fast process than to invest in caring for and sustaining the most vulnerable lives.</seg>
+          <seg>And, in the face of its model of abandonment and ideological haste, we are betting on a model of investment and real humanity. That is why the regional government does not remain in rhetoric, but in fact and in public budgets. This same year, the Government of the region has proved a record investment of 53 million euros, entirely dedicated to increasing the care in palliative care in half-stay units, a decided commitment with 190 concerted beds dedicated exclusively to the relief of suffering. We know that a person's greatest fear at the end of his life is not just physical pain, it is loneliness, uprooting, the cold of a hospital room disconnected from his personal history. This quarter has therefore reached 56 palliative care teams at home in the region thanks to the incorporation of new devices and professionals, raising the Sermas network to 171 dedicated body and soul workers.</seg>
+          <seg>And, if we talk about dignity and caring for life, I cannot help but mention the pride that the unprecedented impulse to pediatric palliative care represents in this region, because the pain of a sick child and the suffering of his parents requires the highest scientific excellence, but also the greatest institutional tenderness. Madrid is demonstrating its pioneering role in developing specific care networks and comprehensive palliative care referral centres for children, ensuring that children and their families have psychologists, doctors and nurses for the hardest process of their lives, and that they go through their homes, their families, or in humanized environments without pain.</seg>
+          <seg>Palliative care, Your Honor, is not the prelude to death, it is the ultimate expression of respect for life at its most fragile moment. We do not want anyone in our region to be pushed to ask for the end of their lives simply because the system fails to alleviate their suffering or to relieve the burden on their families. We thank you, Mr Javier, for coming to the Assembly today to remind us that law must always be at the service of the individual and of his deepest freedoms. Their reflections reaffirm us on the path taken by our regional Government, a path that does not turn its back on pain, but embraces it with medical science, compassion and with the utmost respect for the objection of professionals who choose to take care of themselves until the last breath.</seg>
+          <seg>I conclude, ladies and gentlemen, by saying that this People's Parliamentary Group will not take a step backwards in defending humanized medicine and in sacred respect for the conscience of our health care providers. We will continue to work tirelessly for a Madrid that cares, protects and accompanies, always ensuring that the end of life is not an act of loneliness and administrative despair,</seg>
+          <seg>but a peaceful, painless, free passage, and wherever possible, under the irreplaceable heat of home and the love of the family. This is our conviction and our ethical commitment to Madrid. Thank you very much.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u136">
+          <pb n="38926"/>
+          <seg>Thank you very much... Yeah?</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u137">
+          <pb n="38926"/>
+          <seg>Madam Vice-President, I would like to ask for the floor on Rule 113.5, to refute misinformation; as generous, I will say wrong. The representative of the Popular Party said that her commitment to palliative care in budgetary funding is demonstrated, and I would like to remind you that in 2023 you... (Rumores.) It is a concrete fact that she gave on budgetary funding, and what I say is that the almost 6 million that were destined for palliative care you dedicated to the Jiménez Díaz Foundation for free choice. (Protests).</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u138">
+          <pb n="38926"/>
+          <seg>But the Rules of Procedure say I can give you time to speak and I have given you time to speak. (Pause.) I give you time to speak.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u139">
+          <pb n="38926"/>
+          <seg>Thank you very much, Vice President. I would simply like to correct the comment made by the MP of the People's Party, who said that her commitment to palliative care is demonstrated by budgetary funding, and I would simply like to point out that in the past year, as far as we have it, the almost 6 million euros that were intended for palliative care were entirely allocated to the Jiménez Díaz Foundation, as well as that the strategic plan for palliative care has been outdated for several years. So, I would like you to at least use truthful arguments. Thank you very much.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u140">
+          <pb n="38926"/>
+          <seg>Vice-President, I too would like to speak for the same article as a spokesman for the Socialist Group.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u141">
+          <pb n="38926"/>
+          <seg>Okay.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u142">
+          <pb n="38926"/>
+          <seg>What I wanted to refute are serious accusations... (Rumores).</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u143">
+          <pb n="38926"/>
+          <seg>Quiet, please. Quiet, please.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u144">
+          <pb n="38926"/>
+          <seg>I wanted to refute accusations about this Socialist Group by the spokesman for the People's Party, who said that we are against palliative care, that we want to lower the end of life. It is a first-rate accusation against this group; against a doctor who is dedicated to saving lives, as is my case, and against a group that defends the compatibility of palliative care with the right to die worthyly based on the will of patients. So... (Rumores.) It's very easy, we wouldn't ask for the word if you didn't say real barbarities. Thank you.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u145">
+          <pb n="38926"/>
+          <seg>(Rumores.) Mrs Marbán, you do not have the floor. (Ms Marbán de Frutos: I therefore ask for 113, for the third...) It says in the Regulation that</seg>
+          <seg>I do not give you the floor, Mrs Marbán. Shame on you, huh?</seg>
+          <seg>Mr Borrego, you have ten minutes to complete the initiative.</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u146">
+          <pb n="38927"/>
+          <seg>Thank you very much for this. I'm actually having a good time. (Laughter.) I love it. I'll tell them. Dr. Barrero -forgive me, I call you a doctor because I have known you - as to the objection of conscience that has occurred, I have only to say that the sixth additional provision reads: “In order to ensure equality and quality of care for the provision of aid to die the Interterritorial Council of the National Health System must prepare within three months, to count from the entry into force, a manual of good practices that will serve to guide”. Well, the Ministry of Health has published a manual of good practices in euthanasia -MBPE, horrible - and has introduced the figure of the objection of conscience that has occurred saying: The objection that has occurred and the revisibility in the decision will be accepted, since life is a dynamic process in which the opinions of the subjects can change, regardless of whether a previously generated objection of conscience could have been declared in writing. It can be declared, it can be erased, it can be done, because it is that we are still free and in consciousness no one forces me to belong to a certain religion and to think of a certain form today and tomorrow not. I mean, if I say I am an objector today and tomorrow I do not want to be an objector, because I am not, but if I say nothing and tomorrow I do want to be an objector because, by my conscience or whatever, I have become an objector, I declare freedom, first and foremost, individual. Therefore, there is clearly freedom.</seg>
+          <seg>As for the exception for the centres in freedom of enterprise, which the French say, which makes me very excited about the application of the secular, and also religious freedom, as we say a lot, and also freedom of association, it is something that is unanimously considered this possibility of exclusion both in the European Court of Human Rights, the freedom and autonomy of the religious of the centres, as in the judgment, indeed, in Spain, Fernández Martínez v. Spain; in the European Union based on Directive 2000 of the year 78, which specifically repeals in favour of all this the principle of non-discrimination; also in the case law, the judgment -forgiven by my German pronunciation - Rommelfanger v. Germany, of the European Court of Justice; in the Human Rights Committee, General Comment 22 recognizes these exceptions to the principles of non-discrimination; in the Council of Security and European Cooperation, after the Vienna Declaration, expressly states this; it has also been pronounced in the same sense by the German Constitutional Court, Karlsruhe, the French Court of Cassation and the Supreme Court of the United States in the case of Prince Kedroff v. So, it's one thing that's there; we can agree or not, etcetera. I therefore believe that there is no objection that could be claimed, raised and even brought to court.</seg>
+          <seg>As for the possibility of changing the register of conscientious objectors by registering professionals in favor, since everything can be thought, and politicians will decide, because I do not enter this social group.</seg>
+          <seg>As for the question that the Socialist Party is asking me, I am sorry, I am what I am, but I am not a politician, I do not know why there is abortion registration on one side and why there is no registration about euthanasia. Everyone can think of anything. I'm so sorry, but I think, in my opinion... I am not, I confess, personally, in favour of the records, but well, it is a very personal opinion of me. But I accept that there are records, because that's why I'm a jurist who's been practicing for over fifty-five years. I'm 77 years old; 7+7=14. If you want, I say 60 and 17, that there's more...</seg>
+          <seg>As for the intervention and questions of More Madrid, I thank you very much for your initiation, but, as you know, Jean- François Revel, a brilliant French philosopher, said that in a democracy there can be no just cause, because everyone says that his cause is the just one. What must necessarily be there is fair procedures, because if there is no fair procedure, there is no democracy. That is why I collaborate - I do not defend, I collaborate - in the defense of Cristina Fernández Kirchner, who, by the way, I enjoy every time I go to Buenos Aires and know more that wonderful city. I can also tell you, in case you are interested, that I am helping to defend a presidential candidate from a nearby country - you don't need to say her name - and that I am also helping to defend a former socialist prime minister from another nearby country. But I'm not going to make a list of what I do here, because this is what I'm not for.</seg>
+          <seg>So, as for the Noelia case and what you have raised, we call that legalization, that is, the possibility of going to court representing or defending the interests of a person. In the case of Noelia, I can tell you that, by the ruling of the High Court of Justice of Catalonia since September 19 last year, he recognized full legitimation to his father, Jerome Castillo, to intervene on behalf..., a legitimation that has also, of course, been recognized by the European Court.</seg>
+          <seg>As for the Group of the European People's Party, I thank you for your words, because I thank you for being so strange. I do not know whether there is pressure or not in Strasbourg, but I have a hard time thinking about it, because I have been in Strasbourg for a few years and I have not felt pressured by anyone at all; it is that they do not even think about pressuring anyone. I don't know if there's any kind of pressure. Well, yes, on some political issue, but that's not it. It's not a Health Committee, is it? It would be another commission, and I could tell an anecdote.</seg>
+          <seg>Nothing more. Madam Vice President, thank you very much. I've had three minutes left!</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u147">
+          <pb n="38928"/>
+          <seg>Thank you very much, Mr Borrego. After the initiative has been processed, we turn to the eighth item on the agenda.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-9">
+        <head>Requests and questions</head>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u148">
+          <pb n="38929"/>
+          <seg>Does anyone wish to ask for the floor? (Pause.) Mrs Marbán has the floor.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u149">
+          <pb n="38929"/>
+          <seg>Ladies and gentlemen, I believe it is true that it is not easy sometimes to order the debate, but the Rules of Procedure need to be applied correctly. Rule 113.5 of the Rules of Procedure of the Madrid Assembly states: “Once per plenary session or committee each parliamentary group shall have the right to speak”. In the Socialist Party, you as Vice-President have given the floor for the same article to two different Members and on two different occasions. And, on top of that, he denied me. I will ask the House to follow up on these arbitrarinesses, because there is no point in any. And above all, you must order the debate and comply expressly with the Rules of Procedure. Let the record be recorded, please.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u150">
+          <pb n="38929"/>
+          <seg>We take note. (Pause.) Mrs. Marta.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u151">
+          <pb n="38929"/>
+          <seg>Two things. Under no circumstances does Article 113.5 say that only one person can intervene per group, not specified, not put... (Rumores.) It says: once per parliamentary group. It does not speak of how many interveners, it does not speak of how many interveners. Two speakers spoke at the same time and in the same article, just as the intervention can be divided between two participants. And by 113.5 have spoken the two interveners.</seg>
+          <seg>Having said that, I would ask those who are going to speak in this committee to please read the agenda and find out what initiatives are going to be activated, because it has been said in this committee that we are not concerned with palliatives, in the same committee in which a control question had been asked to the Government about the quality of home palliative care in the Community of Madrid. So I think it's nice to know what's being discussed in committee, even if you're a little bit into your stuff. I think it's something interesting for everyone.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u152">
+          <pb n="38929"/>
+          <seg>(Pause.) Yeah?</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u153">
+          <pb n="38929"/>
+          <seg>I wanted to first regret the absence of the president during the debate, which forced the vice president to take the lead in the debate. And I would ask the spokesmen of this committee to refrain from making such serious accusations as the People's Party has done today, which we are in favour of euthanasia for cutting the death of Madrid. It is a real barbarity that, if it were not for you to benefit from parliamentary immunity, this type of accusation is a crime, especially on a group that is very sensitive to life, that we defend palliative care and the right to dignified death, and that we defend life in the Community of Madrid and also in the Gaza Strip. Thank you very much.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u154">
+          <pb n="38930"/>
+          <seg>All right. The agenda has been finalized...</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u155">
+          <pb n="38930"/>
+          <seg>Please, I want to make a plea.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u156">
+          <pb n="38930"/>
+          <seg>You have spoken, Your Honor. You've had your moment of supplication.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u157">
+          <pb n="38930"/>
+          <seg>No, no, there's been an answer to my plea that it doesn't fit into any... Please, I demand that the regulation be applied. I am going to make an explicit complaint to the House, because you, as Vice-President, are of course being out of control of the debate and above all not complying with the Rules of Procedure. If there is no law or order, we have no capacity.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u158">
+          <pb n="38930"/>
+          <seg>Mrs. Marbán, won't you shut up?</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u159">
+          <pb n="38930"/>
+          <seg>Well, it depends, if you let me finish my plea...</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u160">
+          <pb n="38930"/>
+          <seg>You've had your time to beg.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u161">
+          <pb n="38930"/>
+          <seg>Then I'll ask you a question, please.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u162">
+          <pb n="38930"/>
+          <seg>Everyone has had their time to beg.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u163">
+          <pb n="38930"/>
+          <seg>I'm going to ask you a question, because we're in Question Time. I have made a plea and now I want to ask you a question.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u164">
+          <pb n="38930"/>
+          <seg>No questions allowed now.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u165">
+          <pb n="38930"/>
+          <seg>Why? Discretionarily? Please apply the Rules of Procedure. This is a question.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u166">
+          <pb n="38930"/>
+          <seg>The meeting was adjourned on the agenda and under Rule 109 of the Rules of Procedure.</seg>
+        </u>
+        <note type="transcriber">(The sitting was closed at 6 p.m. and 17 minutes).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
