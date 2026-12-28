@@ -231,6 +231,10 @@ del turno.
 - Anotación lingüística .ana hecha (ver «Anotación lingüística»):
   508 frases, 15.319 palabras, 2.012 signos, 600 entidades y 17.331
   dependencias UD, válida contra `ParlaMint-TEI.ana.rng`.
+- Traducción automática al inglés hecha (ver «Traducción automática
+  al inglés»): OPUS-MT a nivel de frase, 544 frases, válida contra
+  `ParlaMint-TEI.rng`; errores típicos de NMT y sin postproceso de
+  nombres propios, la versión española es la de referencia.
 
 ## Anotación lingüística (.ana)
 
@@ -244,8 +248,46 @@ Salida: `diario-737-2026-04-06-comision-sanidad.ana.xml`, **válida
 contra `ParlaMint-TEI.ana.rng`** (esquema oficial CC BY 4.0 en la
 carpeta). Sin capas propias nuevas.
 
+## Traducción automática al inglés
+
+Etapa ParlaMint por defecto (ParlaMint-en), generada con
+`traducir_diario_tei_en.py`: traducción automática a nivel de frase
+con OPUS-MT (`Helsinki-NLP/opus-mt-es-en`, University of Helsinki), en
+su conversión abierta a CTranslate2 int8
+(`sankity/opus-mt-es-en-ct2-int8`, unos 82 MB, verificada por SHA-256
+contra la ficha del modelo; sin PyTorch, solo `ctranslate2` +
+`sentencepiece`). Incluye discursos, encabezados de sección y notas
+del transcriptor (`desc` de incidentes), como en ParlaMint-en.
+
+```bash
+pip install ctranslate2 sentencepiece lxml
+python3 traducir_diario_tei_en.py \
+  diario-737-2026-04-06-comision-sanidad.xml \
+  diario-737-2026-04-06-comision-sanidad-en.xml --download
+python3 validar_tei.py diario-737-2026-04-06-comision-sanidad-en.xml
+```
+
+Salida: `diario-737-2026-04-06-comision-sanidad-en.xml` — 88 turnos,
+544 frases traducidas (454 únicas), 15.096 palabras en `seg`,
+**válida contra `ParlaMint-TEI.rng`**. Estructura y `xml:id` de turno
+y sección se conservan: la versión inglesa queda alineada con la
+española turno a turno. Cabecera en inglés (metadatos redactados,
+como en ParlaMint-en); la fuente (`sourceDesc`) queda en español.
+
+**Límites declarados:** la traducción automática contiene errores
+típicos de la NMT, incluidos errores factuales con alta fluidez
+(p. ej. «señorías» → «Your Honor»); no se aplica el postproceso de
+nombres propios de ParlaMint (alineación con las entidades de la capa
+.ana), así que los nombres pueden salir alterados. La segmentación en
+frases es por reglas (abreviaturas y decimales protegidos), no la de
+la capa .ana. La versión española es la de referencia. Atribución
+del modelo: OPUS-MT by the University of Helsinki (CC BY 4.0 where
+applicable; la ficha de Helsinki-NLP declara Apache-2.0, discrepancia
+registrada en el script).
+
 ## Licencias
 
 TEI: CC BY / BSD-2. Parla-CLARIN, corpus ParlaMint y esquemas `.rng` de
 esta carpeta: CC BY 4.0 con atribución (CLARIN ERIC / consorcio
 ParlaMint). El texto es el Diario oficial de la Asamblea de Madrid.
+Modelo de traducción OPUS-MT: ver «Traducción automática al inglés».

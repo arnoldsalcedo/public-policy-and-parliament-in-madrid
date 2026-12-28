@@ -45,7 +45,7 @@ turno según la secuencia PCOC (65 intervención, 13 réplica, 10 dúplica),
 `teiCorpus` (`ParlaMint-ES-MAD.xml`: `listOrg`/`listPerson` enlazando los
 `@who`, taxonomías de roles y de tipo de turno, **válida contra
 `ParlaMint-teiCorpus.rng`**) y la
-anotación lingüística .ana válida contra `ParlaMint-TEI.ana.rng` (508 frases, 15.319 palabras, 600 entidades, 17.331 dependencias UD, con spaCy) y la puerta de validación reproducible en la propia carpeta (`validar_tei.py`
+anotación lingüística .ana válida contra `ParlaMint-TEI.ana.rng` (508 frases, 15.319 palabras, 600 entidades, 17.331 dependencias UD, con spaCy), la traducción automática al inglés con OPUS-MT a nivel de frase (544 frases, válida contra `ParlaMint-TEI.rng`, alineada por `xml:id` de turno) y la puerta de validación reproducible en la propia carpeta (`validar_tei.py`
 + esquemas oficiales CC BY 4.0). Es la capa de datos propuesta bajo la metodología: la skill
 `analisis_intervencion_parlamentaria` no se altera por este proyecto
 paralelo.
