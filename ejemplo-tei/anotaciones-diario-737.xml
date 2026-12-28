@@ -1,40 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
-<!--
-  Capa propia de anotación enlazada del Diario 737 (Comisión de Sanidad,
-  2026-04-06): afirmación, veredicto, evidencia y recepción, enlazados por
-  xml:id al componente ParlaMint (diario-737-2026-04-06-comision-sanidad.xml)
-  sin tocarlo: el esquema estricto ParlaMint no admite standOff en el
-  componente, así que la capa vive en este archivo TEI separado.
-
-  Estado: estructura preparada, CERO anotaciones. No se inventa ningún
-  veredicto. Plantilla de una anotación cuando se fact-checkee:
-
-  <annotation xml:id="a1" target="diario-737-2026-04-06-comision-sanidad.xml#u10"
-              ana="#capa.afirmacion">
-    <note type="afirmacion" xml:lang="es">Cita literal o paráfrasis fiel,
-      con autoría (orador del turno enlazado).</note>
-    <note type="veredicto" ana="#veredicto.confirmada" cert="high"
-          xml:lang="es">Justificación y aclaraciones.</note>
-    <bibl type="evidencia">
-      <title xml:lang="es">Fuente primaria</title>
-      <idno type="URI">https://…</idno>
-      <date when="2026-01-01">2026-01-01</date>
-    </bibl>
-    <bibl type="recepcion">
-      <title xml:lang="es">Titular de la nota</title>
-      <publisher xml:lang="es"><orgName xml:lang="es">Medio</orgName></publisher>
-      <idno type="URI">https://…</idno>
-      <date when="2026-04-07">2026-04-07</date>
-      <note type="impacto" xml:lang="es">Lectura de impacto, si consta.</note>
-    </bibl>
-  </annotation>
-
-  Reglas: target siempre a un u existente del componente; veredicto solo de
-  la escala cerrada de la taxonomía; evidencia primaria con URI; recepción
-  con medio y fecha, y ausencia registrada como note type="recepcion-ausente"
-  cuando se haya buscado y no haya eco. Verificación reproducible:
-  python3 verificar_anotaciones.py
--->
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="anotaciones-diario-737" xml:lang="es">
   <teiHeader>
     <fileDesc>
@@ -67,7 +31,7 @@
     </fileDesc>
     <encodingDesc>
       <projectDesc>
-        <p xml:lang="es">Anotación stand-off por xml:id de turno (u1…u88): cada annotation enlaza con target al turno del componente ParlaMint y agrupa afirmación, veredicto de la escala cerrada, evidencia primaria y recepción en medios. Estructura preparada sin anotaciones: ningún veredicto inventado.</p>
+        <p xml:lang="es">Anotación stand-off por xml:id de turno (u1…u88): 150 afirmaciones verificables inventariadas de los turnos sustantivos (presidencia procedimental y opiniones excluidas), con autoría inequívoca, veredicto de escala cerrada, evidencia primaria preferente y deep research antes de No verificable. Recepción: búsqueda de eco directo de la sesión sin resultado verificable, por lo que no se anota recepción.</p>
       </projectDesc>
       <classDecl>
         <taxonomy xml:id="capas-propias" xml:lang="es">
@@ -94,11 +58,1342 @@
     </encodingDesc>
     <revisionDesc>
       <change when="2026-12-28">Estructura de anotación enlazada creada (taxonomía y plantilla), sin anotaciones todavía.</change>
+      <change when="2026-12-28">Anotadas 150 afirmaciones con veredicto y evidencia; recepción sin eco directo verificable localizado.</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
     <listAnnotation>
-      <!-- Sin anotaciones todavía: ver plantilla en el comentario inicial. -->
+      <annotation xml:id="a1" target="diario-737-2026-04-06-comision-sanidad.xml#u10" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Raquel Barrero Alba (Grupo Parlamentario Vox en Madrid), formulación/réplica propia: Anunciados incentivos, complementos y campañas para captar médicos que finalizan residencia.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Documentados incentivos AP y actuaciones a residentes.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad de Madrid, estrategia residentes AP</title>
+          <idno type="URI">http://www.comunidad.madrid/noticias/2025/02/10/comunidad-madrid-prosigue-su-estrategia-medicos-residentes-elijan-atencion-primaria-region</idno>
+          <date when="2025-02-10">2025-02-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a2" target="diario-737-2026-04-06-comision-sanidad.xml#u10" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Raquel Barrero Alba (Grupo Parlamentario Vox en Madrid), formulación/réplica propia: 3.812 plazas médicos familia y 963 pediatría sin cubrir.</note>
+        <note type="veredicto" ana="#veredicto.enganosa-en-contexto" cert="high" xml:lang="es">⚠ Engañosa en contexto. Eran totales ofertados; sin cubrir 424 (11,1%) y 139 (14,5%) en mar-2025.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Europa Press, estudio Atención Primaria</title>
+          <idno type="URI">https://tusnoticiasalminuto.com/articulos/un-estudio-sobre-atencion-primaria-73-de-centros-con-plantillas-incompletas-y-775000-personas-sin-medico-o-pediatra-14-04-2025/</idno>
+          <date when="2025-04-14">2025-04-14</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a3" target="diario-737-2026-04-06-comision-sanidad.xml#u10" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Raquel Barrero Alba (Grupo Parlamentario Vox en Madrid), formulación/réplica propia: En 72% centros salud falta plantilla médicos.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. 194/267=72,7% sin plantilla completa MF mar-2025; no sin médicos.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">SoMaMFyC Atención Primaria Madrid</title>
+          <idno type="URI">https://www.somamfyc.com/comunicaciones/atencion-primaria-en-madrid-somamfyc-insta-a-la-comunidad-de-madrid-a-realizar-un-plan-de-choque-de-recursos-humanos-mejora-de-las-condiciones-laborales-y-retorno-para-garantizar-la-sostenibilidad-d/</idno>
+          <date when="2025-04-16">2025-04-16</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a4" target="diario-737-2026-04-06-comision-sanidad.xml#u10" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Raquel Barrero Alba (Grupo Parlamentario Vox en Madrid), formulación/réplica propia: Récord 4.005 denuncias presuntas negligencias 2025 sin Colegio ni Atención Paciente.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. 4.005 casos comunicados a asociación, máximo autonómico; no negligencias acreditadas ni estadística oficial; exclusión no acreditada.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">El Defensor del Paciente Memoria 2025</title>
+          <idno type="URI">https://www.negligenciasmedicas.com/cache/files/documentos/memoria-2025.pdf</idno>
+          <date when="2026-01-01">2026-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a5" target="diario-737-2026-04-06-comision-sanidad.xml#u10" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Raquel Barrero Alba (Grupo Parlamentario Vox en Madrid), formulación/réplica propia: Contratación, plantillas, condiciones y cobertura dependen de Comunidad Madrid.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Sustancial en gestión SERMAS; marco estatal limita competencia.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ley 55/2003 Estatuto Marco</title>
+          <idno type="URI">https://opositasuite.es/leyes/estatuto-marco</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a6" target="diario-737-2026-04-06-comision-sanidad.xml#u10" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Raquel Barrero Alba (Grupo Parlamentario Vox en Madrid), formulación/réplica propia: 13,5 sanitarios/1.000 Madrid frente 20 norte, una ratios más bajas.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. 13,56 frente ~20,3 Navarra/País Vasco (1,5x no doble); no la más baja; fuente BEPSAP no Justicia.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BEPSAP julio 2025</title>
+          <idno type="URI">https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2025_07/revision-agosto2026/BEPSAP_Julio_2025.pdf</idno>
+          <date when="2025-07-01">2025-07-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a7" target="diario-737-2026-04-06-comision-sanidad.xml#u10" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Raquel Barrero Alba (Grupo Parlamentario Vox en Madrid), formulación/réplica propia: Ratio médicos España supera UE.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. 439/100.000 España 2023 frente 420 UE; depende definición.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">OMC Demografía Médica 2025</title>
+          <idno type="URI">https://www.colmedjaen.es/noticias/no-faltan-medicos-se-necesita-planificacion-a-medio-y-largo-plazo-e-incentivos-para-garantizar-la-equidad-territorial</idno>
+          <date when="2025-10-30">2025-10-30</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a8" target="diario-737-2026-04-06-comision-sanidad.xml#u10" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Raquel Barrero Alba (Grupo Parlamentario Vox en Madrid), formulación/réplica propia: Salarios Madrid más bajos y vivienda más alta.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="low" xml:lang="es">? No verificable. Sin categoría/comparador/indicador; guardia baja pero no generalizable.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Madrid centros críticos</title>
+          <idno type="URI">http://www.comunidad.madrid/noticias/2024/09/24/comunidad-madrid-reduce-22-5-centros-salud-atencion-primaria-clasificados-criticos-dificultades-cubrir-su-plantilla</idno>
+          <date when="2024-09-24">2024-09-24</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a9" target="diario-737-2026-04-06-comision-sanidad.xml#u12" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Profesionales SERMAS más de 90.000.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Oficial feb-2026 más de 81.000; 90.000 sin perímetro definido.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Europa Press modelo sanitario</title>
+          <idno type="URI">https://ant-co.in/news/la-comunidad-reivindica-su-modelo-sanitario-mas-de-81000-profesionales-y-el-foco-puesto-en-formacion-con-2000-plazas-20260219a8241f9ef86ec.html</idno>
+          <date when="2026-02-19">2026-02-19</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a10" target="diario-737-2026-04-06-comision-sanidad.xml#u12" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Escasez profesionales afecta todas CCAA y sistema.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="medium" xml:lang="es">✓ Confirmada. Dificultad generalizada captación/retención SNS; no homogénea.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Madrid anuncio retribuciones</title>
+          <idno type="URI">http://www.comunidad.madrid/noticias/2025/05/28/diaz-ayuso-anuncia-aumento-retribuciones-todo-personal-sermas-guardias-noches-fines-semana-festivos</idno>
+          <date when="2025-05-28">2025-05-28</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a11" target="diario-737-2026-04-06-comision-sanidad.xml#u12" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Mayor estabilización historia; fin 2026 más 34.000 desde 2023.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Magnitud oficial con calendarios no coincidentes; superlativo sin serie.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Gaceta Médica PSOE Estatuto Marco</title>
+          <idno type="URI">https://gacetamedica.com/politica/psoe-madrid-garcia-reflexionar-estatuto-marco-medicos-equivocados/</idno>
+          <date when="2026-02-19">2026-02-19</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a12" target="diario-737-2026-04-06-comision-sanidad.xml#u12" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Mejora retribuciones difícil cobertura e incremento guardias/noches/festivos.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Complementos existentes y aumento anunciado/acordado.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM acuerdo retributivo</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2026/07/30/BOCM-20260730-9.PDF</idno>
+          <date when="2026-07-30">2026-07-30</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a13" target="diario-737-2026-04-06-comision-sanidad.xml#u12" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Limitadas agendas AP, conciliación, menos burocracia/sobrecarga.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. 34 MF/24 pediatría documentado; reducción burocracia no medible localizada.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Madrid piloto agendas</title>
+          <idno type="URI">https://www.comunidad.madrid/noticias/2023/01/26/comunidad-arranca-proyecto-piloto-centros-salud-medicos-atiendan-maximo-34-pacientes-dia-pediatras-24</idno>
+          <date when="2023-01-26">2023-01-26</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a14" target="diario-737-2026-04-06-comision-sanidad.xml#u12" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Carrera fijo y temporal, otras CCAA no; Madrid paga nivel 4 otras no.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Madrid acreditado; comparación todas CCAA no acreditada.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Madrid incremento salarial</title>
+          <idno type="URI">https://www.comunidad.madrid/noticias/2022/10/26/comunidad-madrid-aprueba-incremento-salarial-22000-profesionales-su-sanidad-publica</idno>
+          <date when="2022-10-26">2022-10-26</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a15" target="diario-737-2026-04-06-comision-sanidad.xml#u12" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Oferta formativa e incentivos tutores residentes médicos/enfermería.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Tutores MIR AP 1.500-1.700€, EIR hasta 1.300€.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Madrid estrategia residentes</title>
+          <idno type="URI">http://www.comunidad.madrid/noticias/2025/02/10/comunidad-madrid-prosigue-su-estrategia-medicos-residentes-elijan-atencion-primaria-region</idno>
+          <date when="2025-02-10">2025-02-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a16" target="diario-737-2026-04-06-comision-sanidad.xml#u12" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Nuevas categorías/especialidades enfermería; última familia comunitaria.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Integración categoría SERMAS dic-2024; especialidad no nueva en España.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Madrid enfermería familiar</title>
+          <idno type="URI">https://sede.comunidad.madrid/oferta-empleo/enfermeria-familiar-comunitaria/tramitar</idno>
+          <date when="2024-12-26">2024-12-26</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a17" target="diario-737-2026-04-06-comision-sanidad.xml#u16" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Fin año más 34.000 estabilizados.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Proyección magnitud oficial, calendario no uniforme.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Gaceta Médica</title>
+          <idno type="URI">https://gacetamedica.com/politica/psoe-madrid-garcia-reflexionar-estatuto-marco-medicos-equivocados/</idno>
+          <date when="2026-02-19">2026-02-19</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a18" target="diario-737-2026-04-06-comision-sanidad.xml#u16" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Primera comunidad convocatoria ordinaria méritos sin examen facultativo/enfermera especialista.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. 2.341 plazas mar-2024; primacía no verificada independiente.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Madrid centros dificultad</title>
+          <idno type="URI">https://www.comunidad.madrid/hospital/atencionprimaria/noticia/diaz-ayuso-destaca-comunidad-madrid-ha-reducido-cuatro-meses-82-centros-salud-mayores-dificultades</idno>
+          <date when="2024-12-26">2024-12-26</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a19" target="diario-737-2026-04-06-comision-sanidad.xml#u16" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): 2026 incremento guardias/noches/festivos aparte enero.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. 1,5% enero y acuerdo +14% hora guardia 2026.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM incremento 2025-2026</title>
+          <idno type="URI">https://bocm.es/boletin/CM_Orden_BOCM/2025/12/30/BOCM-20251230-1.PDF</idno>
+          <date when="2025-12-30">2025-12-30</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a20" target="diario-737-2026-04-06-comision-sanidad.xml#u16" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Ampliado JAPE otras unidades y 6 enero doble.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Ampliación unidades y doble noche 5-6/día Reyes desde 2026.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Madrid mejora salarial</title>
+          <idno type="URI">http://www.comunidad.madrid/noticias/2025/07/02/comunidad-madrid-mejora-condiciones-salariales-15000-profesionales-su-sanidad-publica</idno>
+          <date when="2025-07-02">2025-07-02</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a21" target="diario-737-2026-04-06-comision-sanidad.xml#u16" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Complementos población deficitaria, tarde fijo/rotación, módulos demanda.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Constan plan AP; oficial absorción demanda.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM acuerdo RRHH</title>
+          <idno type="URI">https://originjofjn-boc.comunidad.madrid/node/870493</idno>
+          <date when="2023-05-18">2023-05-18</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a22" target="diario-737-2026-04-06-comision-sanidad.xml#u16" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Pago difícil cobertura médicos pediatras enfermeros.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. 500€ médicos, 280€ enfermería.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Madrid incentivo 500</title>
+          <idno type="URI">https://www.comunidad.madrid/noticias/2024/04/11/diaz-ayuso-anuncia-nuevo-incentivo-500-euros-mensuales-mayo-todos-medicos-centros-salud-dificil-cobertura</idno>
+          <date when="2024-04-11">2024-04-11</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a23" target="diario-737-2026-04-06-comision-sanidad.xml#u16" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Turnos 12h donde adecuado y grupo trabajo guardias.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="low" xml:lang="es">? No verificable. Sin norma/comunicación oficial alcance antes 06-04-2026 localizada.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Búsqueda oficial sin fuente</title>
+          <idno type="URI">https://www.comunidad.madrid/salud</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a24" target="diario-737-2026-04-06-comision-sanidad.xml#u18" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Carlos Moreno Vinués (Grupo Parlamentario Socialista), formulación/réplica propia: Ayuso anunció may-2025 aumento guardias/noches/fines/festivos todas categorías sin cuándo ni %.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. 28-05-2025, desde 2026 concretado; % no.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Madrid anuncio Ayuso</title>
+          <idno type="URI">http://www.comunidad.madrid/noticias/2025/05/28/diaz-ayuso-anuncia-aumento-retribuciones-todo-personal-sermas-guardias-noches-fines-semana-festivos</idno>
+          <date when="2025-05-28">2025-05-28</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a25" target="diario-737-2026-04-06-comision-sanidad.xml#u18" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Carlos Moreno Vinués (Grupo Parlamentario Socialista), formulación/réplica propia: Reanuncio Debate Región sep-2025, Telemadrid eco, nada sabido.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="low" xml:lang="es">◐ Parcial. Reanuncio/eco no localizados; en abr-2026 dotación 34,6M sin acuerdo.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM acuerdo retributivo</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2026/07/30/BOCM-20260730-9.PDF</idno>
+          <date when="2026-07-30">2026-07-30</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a26" target="diario-737-2026-04-06-comision-sanidad.xml#u18" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Carlos Moreno Vinués (Grupo Parlamentario Socialista), formulación/réplica propia: Guardias jornada complementaria no extraordinarias, inferior hora ordinaria.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Régimen Estatuto; comparación depende perfil/conceptos.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ley 55/2003 art48</title>
+          <idno type="URI">https://opositasuite.es/leyes/estatuto-marco</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a27" target="diario-737-2026-04-06-comision-sanidad.xml#u18" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Carlos Moreno Vinués (Grupo Parlamentario Socialista), formulación/réplica propia: Madrid 24€ guardia frente 32 Baleares/Murcia 35 Cataluña casi 50% más, peor península tras Canarias Ceuta Melilla.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. SIMEG dic-2024: 23,90; 31,67;31,85;35,89 (+50,2%); Canarias/Ceuta-Melilla debajo.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">SIMEG CESM comparativa</title>
+          <idno type="URI">https://www.hospitalplanner.com/blog/cuanto-cobra-un-medico-por-guardia</idno>
+          <date when="2024-12-01">2024-12-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a28" target="diario-737-2026-04-06-comision-sanidad.xml#u18" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Carlos Moreno Vinués (Grupo Parlamentario Socialista), formulación/réplica propia: Consejera pide estatuto médico propio; Feijóo exige mejoras ya legisladas/autonómicas.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="low" xml:lang="es">◐ Parcial. Singularidad médica documentada; petición formal y exigencias concretas no.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Infosalus Matute</title>
+          <idno type="URI">https://www.infosalus.com/actualidad/noticia-fatima-matute-descarta-opcion-ser-propuesta-ministra-sanidad-no-va-producir-20261211093323.html</idno>
+          <date when="2026-12-11">2026-12-11</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a29" target="diario-737-2026-04-06-comision-sanidad.xml#u18" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Carlos Moreno Vinués (Grupo Parlamentario Socialista), formulación/réplica propia: Madrid 37,5h paga menos que otras 35h; una tres sin 35h.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Jornada y grupo tres confirmado; salario general no.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Europa Press médicos concentración</title>
+          <idno type="URI">https://ant-co.in/news/medicos-madrilenos-se-concentran-frente-a-la-consejeria-para-denunciar-la-falta-de-dialogo-por-el-estatuto-marco-propio-20260522abb26c5fc2819.html</idno>
+          <date when="2026-05-22">2026-05-22</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a30" target="diario-737-2026-04-06-comision-sanidad.xml#u18" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Carlos Moreno Vinués (Grupo Parlamentario Socialista), formulación/réplica propia: Senior Madrid guardia menos que residentes CLM Cataluña Navarra.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="medium" xml:lang="es">✓ Confirmada. SIMEG especialista Madrid menos residente 4º/5º esas CCAA.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Gaceta Médica mapa guardias</title>
+          <idno type="URI">https://gacetamedica.com/profesion/el-mapa-del-precio-de-las-guardias-hasta-el-60-de-diferencia-por-hora-segun-la-comunidad-autonoma/</idno>
+          <date when="2026-07-01">2026-07-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a31" target="diario-737-2026-04-06-comision-sanidad.xml#u18" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Carlos Moreno Vinués (Grupo Parlamentario Socialista), formulación/réplica propia: Guardias obligatorias menores 55 años.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Propuesta, no regla universal; módulos &gt;55 con requisitos.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM acuerdo</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2026/07/30/BOCM-20260730-9.PDF</idno>
+          <date when="2026-07-30">2026-07-30</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a32" target="diario-737-2026-04-06-comision-sanidad.xml#u20" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno; errata Diario): Jornada complementaria procede Estatuto Marco.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Art48 Ley55/2003.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ley 55/2003</title>
+          <idno type="URI">https://opositasuite.es/leyes/estatuto-marco</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a33" target="diario-737-2026-04-06-comision-sanidad.xml#u20" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno; errata Diario): Madrid comunidad que más paga carrera.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="low" xml:lang="es">? No verificable. Sin comparativa homogénea primer puesto.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Madrid carrera</title>
+          <idno type="URI">https://www.comunidad.madrid/noticias/2022/10/26/comunidad-madrid-aprueba-incremento-salarial-22000-profesionales-su-sanidad-publica</idno>
+          <date when="2022-10-26">2022-10-26</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a34" target="diario-737-2026-04-06-comision-sanidad.xml#u20" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno; errata Diario): 2026 importante incremento guardias adicional enero.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. 1,5% enero, +14% acuerdo.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM incremento</title>
+          <idno type="URI">https://bocm.es/boletin/CM_Orden_BOCM/2025/12/30/BOCM-20251230-1.PDF</idno>
+          <date when="2025-12-30">2025-12-30</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a35" target="diario-737-2026-04-06-comision-sanidad.xml#u20" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno; errata Diario): Ley6/2025 presupuestos 2026 consignó 34,6M guardias/atención continuada.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Partida invocada acuerdo y negociación.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM acuerdo</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2026/07/30/BOCM-20260730-9.PDF</idno>
+          <date when="2026-07-30">2026-07-30</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a36" target="diario-737-2026-04-06-comision-sanidad.xml#u20" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno; errata Diario): Incremento tramitación negociación Mesa Sectorial.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Negociación mayo, acuerdo jun, aprobación jul-2026.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM acuerdo</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2026/07/30/BOCM-20260730-9.PDF</idno>
+          <date when="2026-07-30">2026-07-30</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a37" target="diario-737-2026-04-06-comision-sanidad.xml#u22" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Carlos Moreno Vinués (Grupo Parlamentario Socialista), formulación/réplica propia: Madrid cola España hora guardia, otras muy superior también otras categorías.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Facultativos confirmado corte 2024; todas categorías no.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">SIMEG comparativa</title>
+          <idno type="URI">https://www.hospitalplanner.com/blog/cuanto-cobra-un-medico-por-guardia</idno>
+          <date when="2024-12-01">2024-12-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a38" target="diario-737-2026-04-06-comision-sanidad.xml#u24" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): Hoja ruta progresiva situar guardias sobre media nacional.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Subidas 2026-2028; jul-2026 24,99 frente media 30,10 aún debajo.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Gaceta Médica mapa guardias</title>
+          <idno type="URI">https://gacetamedica.com/profesion/el-mapa-del-precio-de-las-guardias-hasta-el-60-de-diferencia-por-hora-segun-la-comunidad-autonoma/</idno>
+          <date when="2026-07-01">2026-07-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a39" target="diario-737-2026-04-06-comision-sanidad.xml#u24" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Miguel Rodríguez Roiloa, director general de Recursos Humanos y Relaciones Laborales (comparecencia Gobierno): 34,6M incorporados 2026 y propuesta anteproyecto 2027 segundo incremento.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. 2026 confirmado; acuerdo +6% 2027, anteproyecto interno no localizado.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">CSIT acuerdo Mesa</title>
+          <idno type="URI">https://doc.csit.es/api/document/stream/41472_2026.06.29sanidad_nota_mesa_firma.pdf</idno>
+          <date when="2026-06-29">2026-06-29</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a40" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: 2024 20.935 IVE siete clínicas acreditadas y 78 pública, 0,37%.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Total 21.013 notificadas Madrid; Ministerio residentes 86/18.149 otra base.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Boletín Epidemiológico CM IVE 2024</title>
+          <idno type="URI">https://gestiona3.madrid.org/bvirtual/BVCM051609.pdf</idno>
+          <date when="2025-06-01">2025-06-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a41" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: No permiten abortar hospitales públicos.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Sin prohibición formal y hay IVE públicas residuales 0,37%.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ministerio Situación aborto pública</title>
+          <idno type="URI">https://www.sanidad.gob.es/areas/promocionPrevencion/embarazo/docs/Informe_IVEs_Publico_Privado_2015_2024.pdf</idno>
+          <date when="2025-10-01">2025-10-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a42" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Ley estatal libertad intimidad diligencia debida ejercicio efectivo.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. LO2/2010 reforma 2023 literal.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOE LO2/2010</title>
+          <idno type="URI">https://www.boe.es/eli/es/lo/2010/03/03/2/con</idno>
+          <date when="2023-03-01">2023-03-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a43" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Delegado Gobierno años pidiendo reuniones, Comunidad niega/plantón.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="medium" xml:lang="es">? No verificable. Sin convocatorias/actas localizadas.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Búsqueda oficial/prensa sin fuente</title>
+          <idno type="URI">https://www.sanidad.gob.es/</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a44" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Comunidad financia entidades que acosan clínicas.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Financiación entidades antiabortistas/maternidad; no autonómica a HazteOír ni objeto acoso.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ayuntamiento Madrid subvenciones 2025</title>
+          <idno type="URI">https://sede.madrid.es/FrameWork/generacionPDF/boam10023_4597.pdf?numeroPublicacion=10023&amp;idSeccion=e8839b2077eda910VgnVCM200000f921e388RCRD&amp;nombreFichero=boam10023_4597&amp;cacheKey=80&amp;guid=a22969ce578ea910VgnVCM200000f921e388RCRD&amp;csv=true</idno>
+          <date when="2025-12-10">2025-12-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a45" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Entidades locales frente clínicas permitidos Almeida.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Refugio Provida frente Dator; licencia concreta no localizada.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Laicismo sede Dator</title>
+          <idno type="URI">https://laicismo.org/grupos-antiabortistas-que-hostigan-a-mujeres-abren-sede-frente-a-la-clinica-dator/</idno>
+          <date when="2022-03-08">2022-03-08</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a46" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Almeida el del síndrome posaborto.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Pleno PP-Vox informar; rectificó no categoría científica ni obligación.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Europa Press pleno aborto</title>
+          <idno type="URI">https://ant-co.in/news/mm-y-psoe-fuerzan-un-pleno-con-el-que-revocar-el-acuerdo-vox-pp-sobre-el-aborto-que-quotvulnera-derechos-de-mujeresquot-20261013a5e65133622be.html</idno>
+          <date when="2025-10-13">2025-10-13</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a47" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Consejería autorizó Ambulancia Vida.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="medium" xml:lang="es">✓ Confirmada. Autorización pertinente indicada; permisos Sanidad.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Informe Raxen Ambulancia Vida</title>
+          <idno type="URI">https://www.informeraxen.es/de-la-ambulancia-de-la-diputada-de-vox-a-pequenos-fetos-de-juguete-asi-es-el-acoso-ultracatolico-en-las-clinicas-de-abortos/</idno>
+          <date when="2019-01-01">2019-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a48" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Sin control ecografías/datos Ambulancia Vida, deriva otras clínicas.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="medium" xml:lang="es">? No verificable. Sin inspecciones/registros localizados.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad autorización centros</title>
+          <idno type="URI">https://www.comunidad.madrid/salud/autorizacion-centros-servicios-sanitarios</idno>
+          <date when="2026-09-30">2026-09-30</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a49" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Folletos abortar aumenta suicidio y cáncer, falsas.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Folletos consecuencias documentados, concreto no; síndrome no reconocido causal.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Verificat síndrome postaborto</title>
+          <idno type="URI">https://www.verificat.cat/es/el-sindrome-postaborto-no-es-una-condicion-medica-reconocida-por-la-ciencia/</idno>
+          <date when="2025-10-02">2025-10-02</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a50" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Discurso en centros mujeres embarazadas pagados impuestos como Pozuelo.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Asesoría municipal/colaboración entidades; folletos allí no acreditado.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Pozuelo colaboración asociaciones</title>
+          <idno type="URI">https://www.pozuelodealarcon.org/discapacidad-familia-y-servicios-sociales/servicios-sociales/actualidad-asociaciones-y-voluntariado</idno>
+          <date when="2025-05-07">2025-05-07</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a51" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Vulneran leyes estatales/ordenación sanitaria y registro objetores.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. TSJM obligó registro; ordenación/local sin resolución equivalente.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">El País registro objetores</title>
+          <idno type="URI">https://elpais.com/espana/madrid/2026-03-10/madrid-se-niega-a-hacer-el-registro-de-objetores-pese-a-la-decision-de-la-justicia-es-un-empeno-personal-de-la-presidenta.html</idno>
+          <date when="2026-03-10">2026-03-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a52" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Desde ene-2025 470 contratos menores clínicas IVE.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="medium" xml:lang="es">✓ Confirmada. Más 470 recuento denuncia socialista recogido SER.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Cadena SER clínicas IVE</title>
+          <idno type="URI">https://cadenaser.com/cmadrid/2026/04/10/las-clinicas-acreditas-para-practicar-abortos-no-tienen-convenio-con-la-comunidad-de-madrid-radio-madrid/</idno>
+          <date when="2026-04-10">2026-04-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a53" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Hospital 12 Octubre contratos IVE un día.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Portal contratación duración un día ejemplos.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Portal Contratación CM</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/contrato/D1769_1375</idno>
+          <date when="2025-11-04">2025-11-04</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a54" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Incertidumbre contractual clínicas desde 2016.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="medium" xml:lang="es">✓ Confirmada. 2.575 menores 2016-sep2026 sin acuerdo marco.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Revista NUVE aborto privada</title>
+          <idno type="URI">https://revistanuve.com/el-aborto-exclusivamente-en-la-sanidad-privada/</idno>
+          <date when="2026-11-08">2026-11-08</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a55" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Fraccionamiento contratos y fraude ley.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Recurrencia tensiona finalidad; sin declaración específica fraude.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Revista NUVE</title>
+          <idno type="URI">https://revistanuve.com/el-aborto-exclusivamente-en-la-sanidad-privada/</idno>
+          <date when="2026-11-08">2026-11-08</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a56" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: 22 años sin tarifas; Madrid 286 local 382 general frente 690 País Vasco 468 Andalucía, más baja.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Memoria 286,89/382,53; comparativa 468,24/690,68; ACAI 22 años.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Memoria económica IVE Escorial</title>
+          <idno type="URI">http://contratos-publicos.comunidad.madrid/medias/memoriaeconomicapdf-31/download</idno>
+          <date when="2026-01-01">2026-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a57" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Andalucía acuerdo marco clínicas IVE.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Desde 2021 prorrogado.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Revista NUVE</title>
+          <idno type="URI">https://revistanuve.com/el-aborto-exclusivamente-en-la-sanidad-privada/</idno>
+          <date when="2026-11-08">2026-11-08</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a58" target="diario-737-2026-04-06-comision-sanidad.xml#u26" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Ayuso váyanse otro lado abortar y aborto fracaso.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. 09-10-2025 citas, fracaso como sociedad precisión.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">El País Ayuso registro</title>
+          <idno type="URI">https://oplogin.netlify.app/host-https-elpais.com/espana/2025-10-09/ayuso-rechaza-el-registro-de-medicos-objetores-que-establece-la-ley-no-se-va-a-senalar-vayanse-a-otro-lado-a-abortar.html</idno>
+          <date when="2025-10-09">2025-10-09</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a59" target="diario-737-2026-04-06-comision-sanidad.xml#u28" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): IVE cartera común SNS regulada LO2/2010.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Prestación regulada; omite LO1/2023 y articulación cartera.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOE LO2/2010</title>
+          <idno type="URI">https://www.boe.es/eli/es/lo/2010/03/03/2/con</idno>
+          <date when="2023-03-01">2023-03-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a60" target="diario-737-2026-04-06-comision-sanidad.xml#u28" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Comunidad garantiza acceso efectivo equitativo seguro sistema público.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Financiada formal, 0,37% centros públicos 2024 dependencia privadas.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ministerio Situación aborto</title>
+          <idno type="URI">https://www.sanidad.gob.es/areas/promocionPrevencion/embarazo/docs/Informe_IVEs_Publico_Privado_2015_2024.pdf</idno>
+          <date when="2025-10-01">2025-10-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a61" target="diario-737-2026-04-06-comision-sanidad.xml#u28" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Acoso vía pública seguridad FCSE Delegación; Madrid sin competencias ni actuar entorno.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Núcleo estatal correcto; excesivo negar actuación autonómica/deberes sanitarios.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOE LO2/2010</title>
+          <idno type="URI">https://www.boe.es/eli/es/lo/2010/03/03/2/con</idno>
+          <date when="2023-03-01">2023-03-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a62" target="diario-737-2026-04-06-comision-sanidad.xml#u30" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Lorena Morales Porro (Grupo Parlamentario Socialista), formulación/réplica propia: Local frente clínica vulnera ordenación sanitaria e información falsa.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="medium" xml:lang="es">? No verificable. Existencia sí; expediente/sanción/contenido completo no.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Laicismo Dator</title>
+          <idno type="URI">https://laicismo.org/grupos-antiabortistas-que-hostigan-a-mujeres-abren-sede-frente-a-la-clinica-dator/</idno>
+          <date when="2022-03-08">2022-03-08</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a63" target="diario-737-2026-04-06-comision-sanidad.xml#u36" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Asistencia totalidad profesionales públicos Sermas; concesionaria solo no sanitario.</note>
+        <note type="veredicto" ana="#veredicto.enganosa-en-contexto" cert="high" xml:lang="es">⚠ Engañosa en contexto. Objeto concesión sí; práctica externaliza laboratorio/digestivas/dolor/resonancias.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Contrato digestivas Infanta Leonor</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/medias/anunciodelaformalizaciondelcontrato1pdf-31/download</idno>
+          <date when="2026-03-23">2026-03-23</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a64" target="diario-737-2026-04-06-comision-sanidad.xml#u36" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Comparten sistemas información contratos programa indicadores circuitos resto Sermas.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Integración sí; identidad completa siete no verificada.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Derecho y Salud colaboración</title>
+          <idno type="URI">https://www.ajs.es/sites/default/files/2025-09/vol35n1_02_02_Estudio.pdf</idno>
+          <date when="2025-09-01">2025-09-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a65" target="diario-737-2026-04-06-comision-sanidad.xml#u36" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Actividad calidad satisfacción comparables/superiores sin diferencial negativo.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Satisfacción comparable varios debajo; sin comparación ajustada calidad.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Satisfacción CM 2024</title>
+          <idno type="URI">https://gestiona3.madrid.org/bvirtual/BVCM051532.pdf</idno>
+          <date when="2025-05-01">2025-05-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a66" target="diario-737-2026-04-06-comision-sanidad.xml#u36" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Actividad 2023-2025 creció continuo más 9% Puerta Hierro cirugía/hospital día/consultas.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="medium" xml:lang="es">? No verificable. Sin serie homogénea siete ni indicador 9%.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Memoria Puerta Hierro 2024</title>
+          <idno type="URI">https://www.comunidad.madrid/hospital/puertadehierro/file/5347/download?token=M2ysvlZl</idno>
+          <date when="2025-09-01">2025-09-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a67" target="diario-737-2026-04-06-comision-sanidad.xml#u36" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Mayor ampliación hospitalaria pública historia madrileña siete hospitales más millón ciudadanos.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Siete y &gt;1M (~1,7M 2008); superlativo sin serie completa.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Informe SNS 2008 Madrid</title>
+          <idno type="URI">https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/informeAnual2008/MadridSNS2008.pdf</idno>
+          <date when="2008-01-01">2008-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a68" target="diario-737-2026-04-06-comision-sanidad.xml#u36" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Modelo controles asistenciales económicos contractuales muy rigurosos.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Mecanismos formales; Intervención modificados/pagos sin expediente nulos.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Revista NUVE mala praxis</title>
+          <idno type="URI">https://revistanuve.com/ayuso-hizo-pagos-prescindiendo-totalmente-del-procedimiento-legal/</idno>
+          <date when="2026-03-23">2026-03-23</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a69" target="diario-737-2026-04-06-comision-sanidad.xml#u38" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Sara Bonmati García (Grupo Parlamentario Socialista), formulación/réplica propia: Última externalización Infanta Leonor resonancias magnéticas.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Abiertas no disponibles; cerradas habituales UCR.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Informe resonancias abiertas</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/medias/memoriajustificativadelcontrato2pdf-32/download</idno>
+          <date when="2025-12-17">2025-12-17</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a70" target="diario-737-2026-04-06-comision-sanidad.xml#u38" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Sara Bonmati García (Grupo Parlamentario Socialista), formulación/réplica propia: Comunicó AP sur bloqueo ecografías sin informes radiológicos básicos.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Suspensión informes simple y demora eco/mamo; no bloqueo total.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Suspensión radiología Infanta Leonor</title>
+          <idno type="URI">https://carabanchel.net/mas-de-seis-meses-para-conseguir-una-ecografia-desde-un-centro-de-salud/</idno>
+          <date when="2026-01-01">2026-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a71" target="diario-737-2026-04-06-comision-sanidad.xml#u38" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Sara Bonmati García (Grupo Parlamentario Socialista), formulación/réplica propia: Colonoscopias panendoscopias externalizadas centro privado más hora.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Viamed Santa Elena; ~1h transporte público 0,5 coche depende.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Formalización digestivas</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/medias/anunciodelaformalizaciondelcontrato1pdf-31/download</idno>
+          <date when="2026-03-25">2026-03-25</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a72" target="diario-737-2026-04-06-comision-sanidad.xml#u38" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Sara Bonmati García (Grupo Parlamentario Socialista), formulación/réplica propia: Externaliza unidad dolor.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Contrato dolor crónico adjudicatario.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Pliego dolor crónico</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/medias/pliegodeprescriocionestecnicasparticularespdf-2/download</idno>
+          <date when="2025-01-01">2025-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a73" target="diario-737-2026-04-06-comision-sanidad.xml#u38" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Sara Bonmati García (Grupo Parlamentario Socialista), formulación/réplica propia: Administración argumenta falta medios propios externalizar.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Informes insuficiencia demanda/recursos.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Informe insuficiencia digestivas</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/medias/informedeinsuficienciademediospdf-29/download</idno>
+          <date when="2025-12-09">2025-12-09</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a74" target="diario-737-2026-04-06-comision-sanidad.xml#u38" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Sara Bonmati García (Grupo Parlamentario Socialista), formulación/réplica propia: Laboratorio Infanta Sofía sirve otros cinco hospitales.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Central seis total.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad laboratorio central</title>
+          <idno type="URI">https://www.comunidad.madrid/noticias/2026/04/08/comunidad-madrid-invierte-120-millones-euros-mejora-servicios-laboratorio-clinico-central-atiende-seis-hospitales-publicos</idno>
+          <date when="2026-04-08">2026-04-08</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a75" target="diario-737-2026-04-06-comision-sanidad.xml#u38" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Sara Bonmati García (Grupo Parlamentario Socialista), formulación/réplica propia: 249 profesionales no saben si perderán empleo nuevo contrato laboratorio.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Riesgo 249 denunciado, luego 247 diferencia menor.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Cadena SER laboratorio</title>
+          <idno type="URI">https://cadenaser.com/cmadrid/2026/03/26/el-nuevo-contrato-del-laboratorio-del-hospital-infanta-sofia-pondria-en-peligro-la-continuidad-de-249-trabajadores-ser-madrid-norte/</idno>
+          <date when="2026-03-26">2026-03-26</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a76" target="diario-737-2026-04-06-comision-sanidad.xml#u40" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Concesión transfiere riesgo construcción mantenimiento disponibilidad canon control penalización.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Estructura contractual concesión obra/no asistenciales.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Pliego siete hospitales</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/medias/prescripciones-tecnicas-93/download</idno>
+          <date when="2021-01-01">2021-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a77" target="diario-737-2026-04-06-comision-sanidad.xml#u40" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Llevan más 17 años funcionando.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Abrieron 2008, ~18 años abr-2026.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Informe SNS 2008</title>
+          <idno type="URI">https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/informeAnual2008/MadridSNS2008.pdf</idno>
+          <date when="2008-01-01">2008-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a78" target="diario-737-2026-04-06-comision-sanidad.xml#u42" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Sara Bonmati García (Grupo Parlamentario Socialista), formulación/réplica propia: Externalizar usuarios Sermas no necesariamente profesionales públicos.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Laboratorio/digestivas/dolor privados.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Contrato digestivas</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/medias/anunciodelaformalizaciondelcontrato1pdf-31/download</idno>
+          <date when="2026-03-23">2026-03-23</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a79" target="diario-737-2026-04-06-comision-sanidad.xml#u42" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Sara Bonmati García (Grupo Parlamentario Socialista), formulación/réplica propia: Intervención recomienda inventarios bienes presupuesto modificaciones reequilibrios IPC gastos margen sin procedimiento.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Central acreditado 10,98M 2021-ago2024; inventarios/IPC no localizados.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Revista NUVE mala praxis</title>
+          <idno type="URI">https://revistanuve.com/ayuso-hizo-pagos-prescindiendo-totalmente-del-procedimiento-legal/</idno>
+          <date when="2026-03-23">2026-03-23</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a80" target="diario-737-2026-04-06-comision-sanidad.xml#u42" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Sara Bonmati García (Grupo Parlamentario Socialista), formulación/réplica propia: 70 expedientes penalidades incumplimientos 1,7M.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="medium" xml:lang="es">? No verificable. Sin informe/registro primario periodo/hospitales/importe.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Búsqueda específica sin fuente</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a81" target="diario-737-2026-04-06-comision-sanidad.xml#u42" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Sara Bonmati García (Grupo Parlamentario Socialista), formulación/réplica propia: Personal laboratorio pasará Ribera a Quirón.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Propuesta Quirón antes, adjudicación 08-04-2026.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Cadena SER Quirón laboratorio</title>
+          <idno type="URI">https://cadenaser.com/cmadrid/2026/04/08/el-gobierno-de-ayuso-concede-a-quiron-un-nuevo-contrato-publico-120-millones-de-euros-por-gestionar-el-laboratorio-clinico-central-radio-madrid/</idno>
+          <date when="2026-04-08">2026-04-08</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a82" target="diario-737-2026-04-06-comision-sanidad.xml#u44" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Laboratorio central pendiente adjudicar.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Formal aprobación 08-04, pero propuesta Quirón/ofertas omitidas.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Cadena SER 249 trabajadores</title>
+          <idno type="URI">https://cadenaser.com/cmadrid/2026/03/26/el-nuevo-contrato-del-laboratorio-del-hospital-infanta-sofia-pondria-en-peligro-la-continuidad-de-249-trabajadores-ser-madrid-norte/</idno>
+          <date when="2026-03-26">2026-03-26</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a83" target="diario-737-2026-04-06-comision-sanidad.xml#u46" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Castelló cerró hace pocos meses, reubicados 20 min andando enteraron noche mañana.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Traslado 02-03-2026 ~mes; aviso vecinal 26-02 cierre27; distancia no oficial.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Centro Castelló</title>
+          <idno type="URI">https://www.comunidad.madrid/centros/centro-salud-castello</idno>
+          <date when="2026-03-02">2026-03-02</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a84" target="diario-737-2026-04-06-comision-sanidad.xml#u46" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Goya52 dispensario antituberculoso y oficinas coordinación sida 80-90.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Antituberculoso sí; sida sin evidencia primaria.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">PCAP Goya52</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-03/pcap_gp-as-0005-2026-s_censurado_0.pdf</idno>
+          <date when="2026-03-10">2026-03-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a85" target="diario-737-2026-04-06-comision-sanidad.xml#u46" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Antiguo Puerta Hierro 17 años cerrado.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Cierre traslado Majadahonda sep-2008, 17,5 años.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ayuntamiento acuerdos pleno</title>
+          <idno type="URI">https://sede.madrid.es/portal/site/tramites/menuitem.b4c91589e7f6a5d829da39e5a8a409a0/?vgnextoid=891d4f7dfa199510VgnVCM2000001f4a900aRCRD&amp;vgnextchannel=257865dd72ede410VgnVCM1000000b205a0aRCRD&amp;vgnextfmt=default&amp;numPagina=5&amp;target=texto</idno>
+          <date when="2017-01-16">2017-01-16</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a86" target="diario-737-2026-04-06-comision-sanidad.xml#u46" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: 2003 Consejería prometió Goya52 centro salud.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Gestiones implantar sí; promesa formal no.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">PCAP Goya52</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-03/pcap_gp-as-0005-2026-s_censurado_0.pdf</idno>
+          <date when="2026-03-10">2026-03-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a87" target="diario-737-2026-04-06-comision-sanidad.xml#u46" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Ayuntamiento denegó licencia urbanística.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Solicitada may-2016 denegada sep-2017 recurso desestimado 2019.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">PCAP Goya52</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-03/pcap_gp-as-0005-2026-s_censurado_0.pdf</idno>
+          <date when="2026-03-10">2026-03-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a88" target="diario-737-2026-04-06-comision-sanidad.xml#u46" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: 2019 ruina técnica demolición solar fachada.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Solicitud 2019 declaración 2022 demolición 2023 fin feb-2024 fachadas.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">PCAP Goya52</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-03/pcap_gp-as-0005-2026-s_censurado_0.pdf</idno>
+          <date when="2026-03-10">2026-03-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a89" target="diario-737-2026-04-06-comision-sanidad.xml#u46" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Licitación semanas antes plan especial edificabilidad sanitaria 16 meses sin especificar centro salud.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. 10-03-2026 plazo 6 ejecución 16 aprobaciones; objeto dotacional sanitario antecedentes centro.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Contrato Goya52</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/295303</idno>
+          <date when="2026-03-10">2026-03-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a90" target="diario-737-2026-04-06-comision-sanidad.xml#u48" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Goya O'Donnell55 60.346 asignadas 5.500 menores14 &gt;40.000 14-64 14.500 65+.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="medium" xml:lang="es">? No verificable. Dirección sí; población exacta/desagregación no localizada.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Centro Goya</title>
+          <idno type="URI">https://www.comunidad.madrid/centros/centro-salud-goya</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a91" target="diario-737-2026-04-06-comision-sanidad.xml#u48" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Goya 32 MF 5 pediatras 28 enfermeras ratios 1680 1314 2155.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Plantilla no pública; enfermería cuadra, MF/pediatría denominadores no derivan.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Observatorio población asignada</title>
+          <idno type="URI">https://observatorioresultados.sanidadmadrid.org/Descargas/Poblacion_Asignada.pdf</idno>
+          <date when="2025-01-01">2025-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a92" target="diario-737-2026-04-06-comision-sanidad.xml#u48" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Castelló trasladado provisional quinta planta Goya.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Ficha oficial 02-03-2026.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Castelló</title>
+          <idno type="URI">https://www.comunidad.madrid/centros/centro-salud-castello</idno>
+          <date when="2026-03-02">2026-03-02</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a93" target="diario-737-2026-04-06-comision-sanidad.xml#u48" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Lagasca Castelló sustituirán Goya52 priorizado plan inversiones 2025-2027 programa 4.321m2.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="medium" xml:lang="es">? No verificable. Licitación sanitario sí; fusión/priorización/superficie no público.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">PCAP Goya52</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-03/pcap_gp-as-0005-2026-s_censurado_0.pdf</idno>
+          <date when="2026-03-10">2026-03-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a94" target="diario-737-2026-04-06-comision-sanidad.xml#u48" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Planifica ofreció Goya52 informes idoneidad AP último 19-05-2025 coexistirán centros.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Propiedad sí; oferta/informe no públicos, coexistencia proyecto.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">PCAP Goya52</title>
+          <idno type="URI">https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-03/pcap_gp-as-0005-2026-s_censurado_0.pdf</idno>
+          <date when="2026-03-10">2026-03-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a95" target="diario-737-2026-04-06-comision-sanidad.xml#u52" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Almudena Quintana Morgado, directora general Asistencial (comparecencia Gobierno): Solar Planifica ejecutar plan/proyecto; antes fin legislatura cerca 34 centros construidos/inaugurados.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Propiedad/licitación sí; programa34 solo6 funcionando sesión resto previsión.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad centros Parla</title>
+          <idno type="URI">https://www.comunidad.madrid/noticias/2026/04/06/diaz-ayuso-subraya-fortalecimiento-atencion-primaria-madrilena-apertura-dos-nuevos-centros-sanitarios-publicos-parla</idno>
+          <date when="2026-04-06">2026-04-06</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a96" target="diario-737-2026-04-06-comision-sanidad.xml#u54" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Centro construido legislatura primer cartel presupuesto pesetas.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="low" xml:lang="es">? No verificable. Centro/foto/noticia no identificados.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad 34 centros</title>
+          <idno type="URI">https://www.comunidad.madrid/noticias/2026/04/06/diaz-ayuso-subraya-fortalecimiento-atencion-primaria-madrilena-apertura-dos-nuevos-centros-sanitarios-publicos-parla</idno>
+          <date when="2026-04-06">2026-04-06</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a97" target="diario-737-2026-04-06-comision-sanidad.xml#u54" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Alameda/Prado30 sin centro porque Ayuntamiento dice no rifirrafes.</note>
+        <note type="veredicto" ana="#veredicto.enganosa-en-contexto" cert="high" xml:lang="es">⚠ Engañosa en contexto. Sin funcionar abr-2026 sí; cesión 2022 rehabilitación conjunta no negativa vigente causa única.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad obras Prado30</title>
+          <idno type="URI">https://www.comunidad.madrid/noticias/2025/05/27/gerente-asistencial-atencion-primaria-comunidad-madrid-visita-obras-prado-30-edificio-albergara-nuevo-centro-salud-red-publica</idno>
+          <date when="2025-05-27">2025-05-27</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a98" target="diario-737-2026-04-06-comision-sanidad.xml#u62" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Elena Andradas Aragonés, directora general de Salud Pública (comparecencia Gobierno): LO1/2023 modifica 2010 elimina reflexión 3 días información ayudas solo si requiere.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Descripción literal guía SNS.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Guía Común IVE SNS</title>
+          <idno type="URI">https://observatoriosaludmujeres.sanidad.gob.es/saludSexualReproductiva/saludReproductiva/guiasProtocolos/guiaIVE2025/docs/Guia_Comun_IVE_SNS_2025.pdf</idno>
+          <date when="2025-01-01">2025-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a99" target="diario-737-2026-04-06-comision-sanidad.xml#u62" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Elena Andradas Aragonés, directora general de Salud Pública (comparecencia Gobierno): Seguimiento vigilancia epidemiológica Madrid Salud Pública protocolo orden 1986.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Orden 16-06-1986 y consolidación regional.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad vigilancia IVE</title>
+          <idno type="URI">https://www.comunidad.madrid/salud/vigilancia-interrupciones-voluntarias-embarazo-ive</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a100" target="diario-737-2026-04-06-comision-sanidad.xml#u62" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Elena Andradas Aragonés, directora general de Salud Pública (comparecencia Gobierno): Tasa Madrid 15-44 ascendente sostenida pico13,47 2023 único descenso2020.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Aumento desde pandemia; descensos 2018/2024; 13,47 residentes notificadas vs ministerial13,92.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ministerio datos IVE</title>
+          <idno type="URI">https://www.sanidad.gob.es/areas/promocionPrevencion/embarazo/datosEstadisticos.htm</idno>
+          <date when="2025-01-01">2025-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a101" target="diario-737-2026-04-06-comision-sanidad.xml#u62" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Elena Andradas Aragonés, directora general de Salud Pública (comparecencia Gobierno): 2024 tasa13,33 frente13,47 2023 estable origen y edades.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Estabilidad general; IESP13,39 nacidas fuera descenso discreto ministerio13,56/13,92.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">IESP salud reproductiva</title>
+          <idno type="URI">https://www.comunidad.madrid/salud/iesp-salud-reproductiva-perinatal</idno>
+          <date when="2026-09-15">2026-09-15</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a102" target="diario-737-2026-04-06-comision-sanidad.xml#u62" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Elena Andradas Aragonés, directora general de Salud Pública (comparecencia Gobierno): 2025 provisional ~12,46 pendiente más baja desde2022.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Advertida provisional; final regional13,29 ministerio13,47 sobre2022.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Boletín IVE Madrid2025</title>
+          <idno type="URI">https://dialnet.unirioja.es/servlet/articulo?codigo=10831534</idno>
+          <date when="2026-06-01">2026-06-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a103" target="diario-737-2026-04-06-comision-sanidad.xml#u62" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Elena Andradas Aragonés, directora general de Salud Pública (comparecencia Gobierno): Perfil2024 54% extranjero 82,3%20-39 72,9% financiación pública 94,3% petición.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Financiación/petición sí; 54 compatible53,1 2023; 82,3 coincide2022 cautela.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Memoria económica IVE</title>
+          <idno type="URI">http://contratos-publicos.comunidad.madrid/medias/memoriaeconomicapdf-31/download</idno>
+          <date when="2026-01-01">2026-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a104" target="diario-737-2026-04-06-comision-sanidad.xml#u62" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Elena Andradas Aragonés, directora general de Salud Pública (comparecencia Gobierno): 2020-2024 aumentaron ingresos/cuenta ajena disminuyó anticonceptivo creció petición.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Petición 92,3 a94,3; series resto no públicas completas.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Boletín IVE2023</title>
+          <idno type="URI">https://dialnet.unirioja.es/servlet/articulo?codigo=9680087</idno>
+          <date when="2024-01-01">2024-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a105" target="diario-737-2026-04-06-comision-sanidad.xml#u64" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">María Belén González Moreno (Grupo Parlamentario Vox en Madrid, sustituye a Cuartero Lorenzo), formulación/réplica propia: PP Ayuntamiento votó iniciativa Vox atención tras aborto Almeida desautorizó pocas horas.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. 30-09-2025 aprobado; rectificación ~día siguiente.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">EFEminista trauma posaborto</title>
+          <idno type="URI">https://efeminista.com/trauma-posaborto-polemica-madrid/</idno>
+          <date when="2025-09-30">2025-09-30</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a106" target="diario-737-2026-04-06-comision-sanidad.xml#u64" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">María Belén González Moreno (Grupo Parlamentario Vox en Madrid, sustituye a Cuartero Lorenzo), formulación/réplica propia: Elche PP Vox moción vida desautorizado pocas horas dirección nacional.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Pleno lunes, Génova miércoles dos días.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">El País Elche</title>
+          <idno type="URI">https://elpais.com/espana/2026-04-01/genova-desautoriza-al-alcalde-del-pp-de-elche-tras-votar-con-vox-una-mocion-contra-el-aborto.html</idno>
+          <date when="2026-04-01">2026-04-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a107" target="diario-737-2026-04-06-comision-sanidad.xml#u64" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">María Belén González Moreno (Grupo Parlamentario Vox en Madrid, sustituye a Cuartero Lorenzo), formulación/réplica propia: Ayuso no registro/señalar; Jueves Santo proyecto orden crearlo.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. No señalar sí; proyecto mié01-04 cautelar TSJM no voluntario.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">El País registro orden judicial</title>
+          <idno type="URI">https://elpais.com/espana/madrid/2026-04-02/la-comunidad-de-madrid-inicia-el-tramite-para-crear-el-registro-de-objetores-del-aborto-por-orden-judicial.html</idno>
+          <date when="2026-04-02">2026-04-02</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a108" target="diario-737-2026-04-06-comision-sanidad.xml#u64" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">María Belén González Moreno (Grupo Parlamentario Vox en Madrid, sustituye a Cuartero Lorenzo), formulación/réplica propia: Consejera presumió cifras aborto indicador éxito.</note>
+        <note type="veredicto" ana="#veredicto.enganosa-en-contexto" cert="medium" xml:lang="es">⚠ Engañosa en contexto. Destacó 1/5 España pero poco frecuente/no banalizar/natalidad; presumir interpretación.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Gaceta Médica Ayuso sanidad</title>
+          <idno type="URI">https://gacetamedica.com/politica/ayuso-gobierno-reventar-sanidad-regularizaciones-masivas/</idno>
+          <date when="2026-03-01">2026-03-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a109" target="diario-737-2026-04-06-comision-sanidad.xml#u64" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">María Belén González Moreno (Grupo Parlamentario Vox en Madrid, sustituye a Cuartero Lorenzo), formulación/réplica propia: Madrid volumen alto recibe otras CCAA tendencia ministerial creciente mayor número absoluto.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Tercera absoluto2024 ~14% no residentes; nacional sube tasa Madrid bajó2023-24.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ministerio IVE2024</title>
+          <idno type="URI">https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6757</idno>
+          <date when="2025-10-01">2025-10-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a110" target="diario-737-2026-04-06-comision-sanidad.xml#u64" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">María Belén González Moreno (Grupo Parlamentario Vox en Madrid, sustituye a Cuartero Lorenzo), formulación/réplica propia: Farmacológicos más frecuentes sangrados dolor complicaciones intervención fertilidad ansiedad culpa.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Riesgos sí; Madrid4,07%2024 fertilidad no altera habitualmente ansiedad algunos sin síndrome.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Guía IVE SEC-SEGO</title>
+          <idno type="URI">https://bibliotecavirtual.sego.es/uploads/app/1297/elements/file/file1680100189.pdf</idno>
+          <date when="2023-01-01">2023-01-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a111" target="diario-737-2026-04-06-comision-sanidad.xml#u68" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Elena Andradas Aragonés, directora general de Salud Pública (comparecencia Gobierno): Estrategias maternidad/natalidad salud reproductiva Sermas cartera AP plan ITS/VIH.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Maternidad2022-26 ITS2024-30 sí; denominación/integración reproductiva no localizada.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad estrategia natalidad</title>
+          <idno type="URI">https://www.comunidad.madrid/noticias/2025/05/26/comunidad-madrid-logra-revertir-invierno-demografico-ultima-decada-su-estrategia-natalidad</idno>
+          <date when="2025-05-26">2025-05-26</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a112" target="diario-737-2026-04-06-comision-sanidad.xml#u68" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Elena Andradas Aragonés, directora general de Salud Pública (comparecencia Gobierno): Madrid revertido baja nacimientos lidera natalidad España.</note>
+        <note type="veredicto" ana="#veredicto.enganosa-en-contexto" cert="high" xml:lang="es">⚠ Engañosa en contexto. Aumento2024-25 y crecimiento%2025; tercera absoluto no fecundidad, mínimos históricos2024.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">IESP salud reproductiva</title>
+          <idno type="URI">https://www.comunidad.madrid/salud/iesp-salud-reproductiva-perinatal</idno>
+          <date when="2026-09-15">2026-09-15</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a113" target="diario-737-2026-04-06-comision-sanidad.xml#u70" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Medicamentos extranjeros financiados SNS no comercializados o desabastecimiento misma vía.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. No comercializados/desabastecimiento sí; financiación no definitoria universal.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">AEMPS medicamentos extranjeros</title>
+          <idno type="URI">https://www.aemps.gob.es/medicamentos-de-uso-humano/acceso-a-medicamentos-en-situaciones-especiales/medicamentos-extranjeros/</idno>
+          <date when="2023-06-12">2023-06-12</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a114" target="diario-737-2026-04-06-comision-sanidad.xml#u70" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: UE autonomía estratégica suministro España empuja.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Reglamento esenciales2025 España autonomía/resiliencia.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comisión Europea COM2025 102</title>
+          <idno type="URI">https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=COM%3A2025%3A0102%3AFIN</idno>
+          <date when="2025-03-11">2025-03-11</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a115" target="diario-737-2026-04-06-comision-sanidad.xml#u70" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: AEMPS autoriza CCAA organiza llegada Madrid Sección Suministro.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Autorización MSE punto contacto CCAA Sagasta6.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">AEMPS medicamentos extranjeros</title>
+          <idno type="URI">https://www.aemps.gob.es/medicamentos-de-uso-humano/acceso-a-medicamentos-en-situaciones-especiales/medicamentos-extranjeros/</idno>
+          <date when="2023-06-12">2023-06-12</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a116" target="diario-737-2026-04-06-comision-sanidad.xml#u70" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Única sede toda Comunidad Sagasta.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Único ambulatorio/receta; hospitalaria farmacia hospitalaria.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Sección Suministro</title>
+          <idno type="URI">https://www.comunidad.madrid/centros/seccion-suministro-medicamentos-extranjeros</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a117" target="diario-737-2026-04-06-comision-sanidad.xml#u70" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Horario 9-14.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Ficha lunes-viernes 9-14 presencial.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Sección Suministro</title>
+          <idno type="URI">https://www.comunidad.madrid/centros/seccion-suministro-medicamentos-extranjeros</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a118" target="diario-737-2026-04-06-comision-sanidad.xml#u70" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Justificante recogida otra persona tarjeta/autorización correo.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="medium" xml:lang="es">? No verificable. Coinciden sesión; ficha exige TSI/receta no publica régimen.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad Sección Suministro</title>
+          <idno type="URI">https://www.comunidad.madrid/centros/seccion-suministro-medicamentos-extranjeros</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a119" target="diario-737-2026-04-06-comision-sanidad.xml#u70" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Antes PrEP solo Sandoval.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Primer2020 ampliación nov2022 20 hospitales+Sandoval.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Comunidad ampliación PrEP</title>
+          <idno type="URI">https://www.comunidad.madrid/press-releases/download/76807</idno>
+          <date when="2022-11-29">2022-11-29</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a120" target="diario-737-2026-04-06-comision-sanidad.xml#u72" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">José Nieves González, director general de Gestión Económico-Financiera (comparecencia Gobierno): Casi10.000 pacientes tratados solo3 reclamaciones.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="low" xml:lang="es">? No verificable. Interno sin periodo/publicación.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Búsqueda sin fuente pública</title>
+          <idno type="URI">https://www.comunidad.madrid/salud</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a121" target="diario-737-2026-04-06-comision-sanidad.xml#u72" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">José Nieves González, director general de Gestión Económico-Financiera (comparecencia Gobierno): Depende DG Gestión Económico-Financiera Subdirección Farmacia.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="medium" xml:lang="es">✓ Confirmada. Estructura Sermas nomenclatura varía decreto.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Sermas estructura organizativa</title>
+          <idno type="URI">https://www.madrid.org/cuenta-general/CUENTA%20GENERAL%202021/Cuenta%202021/pdfs/EO049_F.1.5.Estructura_organizativa.pdf</idno>
+          <date when="2022-05-10">2022-05-10</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a122" target="diario-737-2026-04-06-comision-sanidad.xml#u72" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">José Nieves González, director general de Gestión Económico-Financiera (comparecencia Gobierno): Dos vías hospitalaria y receta ambulatoria.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. AEMPS distingue.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">AEMPS medicamentos extranjeros</title>
+          <idno type="URI">https://www.aemps.gob.es/medicamentos-de-uso-humano/acceso-a-medicamentos-en-situaciones-especiales/medicamentos-extranjeros/</idno>
+          <date when="2023-06-12">2023-06-12</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a123" target="diario-737-2026-04-06-comision-sanidad.xml#u72" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">José Nieves González, director general de Gestión Económico-Financiera (comparecencia Gobierno): 2025 peticiones 3 pacientes dificultades desplazamiento.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="low" xml:lang="es">? No verificable. Interna no publicada posible solape reclamaciones.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Búsqueda sin fuente</title>
+          <idno type="URI">https://www.comunidad.madrid/salud</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a124" target="diario-737-2026-04-06-comision-sanidad.xml#u72" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">José Nieves González, director general de Gestión Económico-Financiera (comparecencia Gobierno): Desarrolla MUP/receta electrónica descentralización AP recogida central/cercana.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="low" xml:lang="es">? No verificable. Plan anuncio sin publicación/cronograma/centros 06-04-2026.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Búsqueda sin fuente</title>
+          <idno type="URI">https://www.comunidad.madrid/salud</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a125" target="diario-737-2026-04-06-comision-sanidad.xml#u72" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">José Nieves González, director general de Gestión Económico-Financiera (comparecencia Gobierno): Farmacéuticos tramitan AEMPS concentra autoriza diseña controla nacional.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Tramitación/autorización sí diseña impreciso.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">AEMPS medicamentos extranjeros</title>
+          <idno type="URI">https://www.aemps.gob.es/medicamentos-de-uso-humano/acceso-a-medicamentos-en-situaciones-especiales/medicamentos-extranjeros/</idno>
+          <date when="2023-06-12">2023-06-12</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a126" target="diario-737-2026-04-06-comision-sanidad.xml#u74" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Cataluña farmacia hospitalaria también receta.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="medium" xml:lang="es">✓ Confirmada. MHDA farmacia ambulatoria hospitalaria proximidad.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Consorci MHDA proximidad</title>
+          <idno type="URI">https://newsletter-noticias.com/documentos/848034.pdf</idno>
+          <date when="2024-02-01">2024-02-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a127" target="diario-737-2026-04-06-comision-sanidad.xml#u74" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Extremadura punto por área farmacéuticos AP.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="medium" xml:lang="es">✓ Confirmada. Farmacia Área directa/valija centro salud.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">SES Farmacia Área</title>
+          <idno type="URI">https://saludextremadura.ses.es/areasaluddonbenito/farmacia-2/farmacia/</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a128" target="diario-737-2026-04-06-comision-sanidad.xml#u74" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Murcia medicamento oficina farmacia comunitaria elegida paciente.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Protocolo2020; vigencia general2026 no confirmada ficha recogida Pinares6.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Correo Farmacéutico Murcia</title>
+          <idno type="URI">https://www.socalec.es/10.1001/Sigre?page=182</idno>
+          <date when="2020-11-09">2020-11-09</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a129" target="diario-737-2026-04-06-comision-sanidad.xml#u74" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Madrid dispensa extranjeros centros salud Paxlovid validación AP envío San Martín recogida centro.</note>
+        <note type="veredicto" ana="#veredicto.enganosa-en-contexto" cert="high" xml:lang="es">⚠ Engañosa en contexto. Circuito sí; Paxlovid autorizado UE/comercializado España2022 no extranjero.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ministerio Paxlovid</title>
+          <idno type="URI">https://www.sanidad.gob.es/ca/gabinete/notasPrensa.do?id=5694</idno>
+          <date when="2022-03-24">2022-03-24</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a130" target="diario-737-2026-04-06-comision-sanidad.xml#u76" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Ayuso Matute meses no registro aborto listas negras.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Ayuso lista negra sí; Matute no implantar/no señalar literal no.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">El País Ayuso lista negra</title>
+          <idno type="URI">https://elpais.com/sociedad/2026-03-09/la-justicia-ordena-a-la-comunidad-de-madrid-la-creacion-del-registro-de-objetores-del-aborto.html</idno>
+          <date when="2026-03-09">2026-03-09</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a131" target="diario-737-2026-04-06-comision-sanidad.xml#u76" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Existe registro objetores ayuda morir DG Inspección Ordenación.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Decreto225/2021 adscrito DG ordenación.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM Decreto225/2021</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2021/10/07/BOCM-20211007-1.PDF</idno>
+          <date when="2021-10-07">2021-10-07</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a132" target="diario-737-2026-04-06-comision-sanidad.xml#u76" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Preguntó escrito ataques informáticos registro contestaron no vulnerable ni ataques.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="low" xml:lang="es">? No verificable. Pregunta/respuesta no localizada.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Búsqueda parlamentaria sin fuente</title>
+          <idno type="URI">https://www.asambleamadrid.es/</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a133" target="diario-737-2026-04-06-comision-sanidad.xml#u76" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Ministerio Alta Inspección acciones TSJ validó riesgo inhabilitación registro aborto marcha.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Requerimiento recurso cautelar09-03-2026 consulta02-04; inhabilitación advertencia art410 no sanción.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Poder Judicial registro objetores</title>
+          <idno type="URI">https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Justicia-ordena-iniciar-los-tramites-para-crear-el-registro-de-profesionales-sanitarios-objetores-de-conciencia-en-la-Comunidad-de-Madrid</idno>
+          <date when="2026-03-09">2026-03-09</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a134" target="diario-737-2026-04-06-comision-sanidad.xml#u76" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Medios derechas financiados CM bulos eutanasia donación órganos.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Bulos caso Noelia desmentido; financiación/atribución no verificable.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">El País bulos eutanasia</title>
+          <idno type="URI">https://elpais.com/sociedad/2026-04-01/estados-unidos-investiga-la-eutanasia-de-noelia-castillo-segun-el-new-york-post.html</idno>
+          <date when="2026-04-01">2026-04-01</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a135" target="diario-737-2026-04-06-comision-sanidad.xml#u76" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Ayuso culpó Ministerio aumento sarampión.</note>
+        <note type="veredicto" ana="#veredicto.no-confirmada" cert="medium" xml:lang="es">✕ No confirmada. Localizado Matute censura política estatal; atribución Ayuso/culpa directa no.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Europa Press Matute sarampión</title>
+          <idno type="URI">https://ant-co.in/news/matute-llama-a-la-tranquilidad-ante-el-aumento-del-sarampion-en-madrid-y-censura-la-quotpolitica-estatalquot-de-salud-publica-20260226a52ad6018a20c.html</idno>
+          <date when="2026-02-26">2026-02-26</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a136" target="diario-737-2026-04-06-comision-sanidad.xml#u76" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Vacunación competencia CCAA.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Calendario ejecución evaluación autonómica coordinación CISNS.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ministerio calendarios CCAA</title>
+          <idno type="URI">https://vsf-iwsold-pro-portal.sanidad.gob.es/en/areas/promocionPrevencion/vacunaciones/calendario/calendario/Calendario_CCAA.htm</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a137" target="diario-737-2026-04-06-comision-sanidad.xml#u76" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Aumento sarampión España circulación otros países grueso importado/relacionado.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Hasta11-05-2025 156/229=68%; año completo desconocido creció corte.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ministerio sarampión</title>
+          <idno type="URI">https://dana.sanidad.gob.es/en/gabinete/notasPrensa.do?id=6669</idno>
+          <date when="2025-05-17">2025-05-17</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a138" target="diario-737-2026-04-06-comision-sanidad.xml#u76" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Consejera crisis mpox pruebas Barajas físicamente imposibles.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Controles/vigilancia/información ago2024; pruebas cribado universal no, PCR lesión.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">iSanidad controles Barajas</title>
+          <idno type="URI">http://isanidad.com/291277/madrid-insiste-en-reforzar-controles-en-barajas-tras-detectarse-el-primer-caso-europeo-de-la-nueva-variante-de-mpox/</idno>
+          <date when="2024-08-19">2024-08-19</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a139" target="diario-737-2026-04-06-comision-sanidad.xml#u76" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Ayuso audiciones chemsex contra izquierda propuestas PP antes mejor Más Madrid.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="low" xml:lang="es">? No verificable. Comparación cronología sin fuente suficiente.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Búsqueda sin fuente</title>
+          <idno type="URI">https://www.asambleamadrid.es/</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a140" target="diario-737-2026-04-06-comision-sanidad.xml#u78" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Pilar Jimeno Alcalde, directora general de Inspección y Ordenación Sanitaria (comparecencia Gobierno): Registro art13 Decreto225/2021 6oct crea registro Comisión Garantía.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Decreto ambos art13 confidencialidad.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM Decreto225/2021</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2021/10/07/BOCM-20211007-1.PDF</idno>
+          <date when="2021-10-07">2021-10-07</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a141" target="diario-737-2026-04-06-comision-sanidad.xml#u82" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Pilar Jimeno Alcalde, directora general de Inspección y Ordenación Sanitaria (comparecencia Gobierno): Acceso limitado supuestos finalidades legales sin otros fines.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Art7 Viceconsejería/DG asistencia art5 fines huella.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM Decreto225/2021</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2021/10/07/BOCM-20211007-1.PDF</idno>
+          <date when="2021-10-07">2021-10-07</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a142" target="diario-737-2026-04-06-comision-sanidad.xml#u82" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Pilar Jimeno Alcalde, directora general de Inspección y Ordenación Sanitaria (comparecencia Gobierno): Art2 finalidad derecho objeción y solicitar recibir ayuda morir.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Literal a b.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM Decreto225/2021</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2021/10/07/BOCM-20211007-1.PDF</idno>
+          <date when="2021-10-07">2021-10-07</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a143" target="diario-737-2026-04-06-comision-sanidad.xml#u82" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Pilar Jimeno Alcalde, directora general de Inspección y Ordenación Sanitaria (comparecencia Gobierno): Art13.2 RGPD2016/679 27-04-2016 LO3/2018 5-12.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Literal BOCM.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM Decreto225/2021</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2021/10/07/BOCM-20211007-1.PDF</idno>
+          <date when="2021-10-07">2021-10-07</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a144" target="diario-737-2026-04-06-comision-sanidad.xml#u82" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Pilar Jimeno Alcalde, directora general de Inspección y Ordenación Sanitaria (comparecencia Gobierno): Art13.3 acceso individualizado inscrito derechos sede electrónica formularios.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Literal BOCM.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM Decreto225/2021</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2021/10/07/BOCM-20211007-1.PDF</idno>
+          <date when="2021-10-07">2021-10-07</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a145" target="diario-737-2026-04-06-comision-sanidad.xml#u82" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Pilar Jimeno Alcalde, directora general de Inspección y Ordenación Sanitaria (comparecencia Gobierno): Información no pública restringida órganos competentes imprescindible.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="high" xml:lang="es">✓ Confirmada. Art4.3/7; imprescindible glosa.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM Decreto225/2021</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2021/10/07/BOCM-20211007-1.PDF</idno>
+          <date when="2021-10-07">2021-10-07</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a146" target="diario-737-2026-04-06-comision-sanidad.xml#u82" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Pilar Jimeno Alcalde, directora general de Inspección y Ordenación Sanitaria (comparecencia Gobierno): Medidas técnicas red corporativa cuentas credenciales vigencia bloqueo MFA privilegio segregación cifrado pruebas.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="low" xml:lang="es">? No verificable. Interno no publicado; decreto seguridad/auditoría no cada control.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM Decreto225/2021</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2021/10/07/BOCM-20211007-1.PDF</idno>
+          <date when="2021-10-07">2021-10-07</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a147" target="diario-737-2026-04-06-comision-sanidad.xml#u84" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Memoria Sermas 104 expedientes 2024 59 eutanasias.</note>
+        <note type="veredicto" ana="#veredicto.confirmada" cert="medium" xml:lang="es">✓ Confirmada. Resumen Memoria; Ministerio otra definición 129/62 no mezclar.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ministerio Informe Ayuda Morir2024</title>
+          <idno type="URI">https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6823</idno>
+          <date when="2025-12-23">2025-12-23</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a148" target="diario-737-2026-04-06-comision-sanidad.xml#u84" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: Solicitud trastorno mental línea formación continuada.</note>
+        <note type="veredicto" ana="#veredicto.no-verificable" cert="low" xml:lang="es">? No verificable. Desglose/programa no localizados.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Búsqueda oficial sin fuente</title>
+          <idno type="URI">https://www.comunidad.madrid/salud</idno>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a149" target="diario-737-2026-04-06-comision-sanidad.xml#u84" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Marta Carmona Osorio (Grupo Parlamentario Más Madrid), formulación/réplica propia: 18 solicitantes murieron antes tramitar expediente.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="medium" xml:lang="es">◐ Parcial. Ministerio32 procesos finalizados resumen14 sin expediente; 18 definición no.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">Ministerio Informe2024</title>
+          <idno type="URI">https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6823</idno>
+          <date when="2025-12-23">2025-12-23</date>
+        </bibl>
+      </annotation>
+      <annotation xml:id="a150" target="diario-737-2026-04-06-comision-sanidad.xml#u86" ana="#capa.afirmacion">
+        <note type="afirmacion" xml:lang="es">Pilar Jimeno Alcalde, directora general de Inspección y Ordenación Sanitaria (comparecencia Gobierno): Registro definido garantizado normativa respeto derechos datos Decreto225/2021.</note>
+        <note type="veredicto" ana="#veredicto.parcial" cert="high" xml:lang="es">◐ Parcial. Diseño sí; cumplimiento auditorías/accesos/incidentes no público.</note>
+        <bibl type="evidencia">
+          <title xml:lang="es">BOCM Decreto225/2021</title>
+          <idno type="URI">https://www.bocm.es/boletin/CM_Orden_BOCM/2021/10/07/BOCM-20211007-1.PDF</idno>
+          <date when="2021-10-07">2021-10-07</date>
+        </bibl>
+      </annotation>
     </listAnnotation>
   </standOff>
 </TEI>

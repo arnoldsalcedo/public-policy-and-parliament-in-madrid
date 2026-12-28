@@ -499,7 +499,7 @@ La siguiente capa mínima sería:
 7. Enlazar después, por `xml:id`, las capas propias de afirmación, veredicto,
    evidencia y recepción. *(Estructura preparada en
    `anotaciones-diario-737.xml`, verificable con
-   `verificar_anotaciones.py`; cero anotaciones, ningún veredicto
+   `verificar_anotaciones.py`; 150 afirmaciones anotadas: 56 ✓ Confirmada, 68 ◐ Parcial, 1 ✕ No confirmada, 19 ? No verificable, 6 ⚠ Engañosa en contexto; recepción sin eco directo verificable localizado
    inventado.)*
 
 Con eso, el corpus pasaría de ser una transcripción estructurada a una base

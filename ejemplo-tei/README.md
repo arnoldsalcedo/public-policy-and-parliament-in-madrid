@@ -164,8 +164,7 @@ el Diario, sin afiliación inventada.
   `standOff` en él. Taxonomía con la escala cerrada (✓ Confirmada,
   ◐ Parcial, ✕ No confirmada, ? No verificable, ⚠ Engañosa en
   contexto), plantilla de anotación y reglas en el propio archivo.
-  Estado: estructura preparada, **cero anotaciones**, ningún veredicto
-  inventado. Puerta: `python3 verificar_anotaciones.py` (target
+  Estado: **150 afirmaciones anotadas: 56 ✓ Confirmada, 68 ◐ Parcial, 1 ✕ No confirmada, 19 ? No verificable, 6 ⚠ Engañosa en contexto; recepción sin eco directo verificable localizado**. Puerta: `python3 verificar_anotaciones.py` (target
   existente, veredicto en escala, evidencia con URI, recepción con
   medio y fecha).
 
@@ -189,8 +188,7 @@ el Diario, sin afiliación inventada.
   legislatura, sin fechas de inicio/fin.
 - Sin tiempos por turno: solo anclas de sesión y el `start=4885` del
   enlace, sin asignar (ver «Alineación temporal y capas propias»).
-- Capa de afirmación/veredicto/evidencia/recepción preparada pero sin
-  anotaciones todavía.
+- Capa de afirmación/veredicto/evidencia anotada (150 afirmaciones anotadas: 56 ✓ Confirmada, 68 ◐ Parcial, 1 ✕ No confirmada, 19 ? No verificable, 6 ⚠ Engañosa en contexto; recepción sin eco directo verificable localizado).
 - Sin anotación lingüística (lemas, sintaxis, entidades): eso es la capa
   ParlaMint.ana, posterior.
 
