@@ -102,14 +102,11 @@ el Diario, sin afiliación inventada.
 
 ## Límites declarados
 
-- Registro de personas parcial: la fuente prevista es el índice de
-  personas de la mediateca
-  (<https://mediateca.asambleamadrid.es/people?gbody_id=default&leg_id=current&page=1&sort=1>,
-  todas las páginas), pero su lectura de texto devuelve HTTP 400; el
-  `listPerson` actual cubre los oradores de la sesión codificada,
-  verificados en el Diario 737 y en fuentes oficiales de la
-  Asamblea/Comunidad. Ampliarlo al registro completo de la mediateca
-  queda pendiente de acceso en navegador en vivo.
+- Registro de personas completo: las 136 personas del índice de la
+  mediateca (XIII Legislatura, 4 páginas, enumeradas en navegador en
+  vivo el 28-12-2026) con grupo parlamentario, más los comparecientes
+  de la sesión codificada; 141 registros en `listPerson`, raíz válida
+  contra `ParlaMint-teiCorpus.rng`.
 - Dos `xml:id` para Rodríguez Roiloa por una errata del Diario
   («Director Geneal…» en un encabezado): se conserva tal cual y se
   unificará en el registro de personas, sin tocar el texto.
