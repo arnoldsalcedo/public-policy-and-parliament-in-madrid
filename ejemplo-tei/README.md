@@ -27,21 +27,20 @@ Enlace de mediateca pedido el 2026-12-28:
   palabras, réplicas y dúplicas codificadas, incidentes y límites del
   corpus.
 - **Raíz del corpus:** `ParlaMint-ES-MAD.xml` (`teiCorpus`) con `listOrg`
-  (6 organizaciones: Asamblea, cuatro grupos parlamentarios y Gobierno),
-  `listPerson` (143 registros: las 136 personas de la mediateca más los
-  comparecientes de la sesión; Rodríguez Roiloa dos veces por la errata
-  «Director Geneal…»), taxonomías de roles (`chair`/`guest`/`regular`),
-  de reunión (`parla.sitting`/`parla.term`) y de tipo de turno
-  (`turno.intervencion`/`turno.replica`/`turno.duplica`), `respStmt`/
-  `funder` y XInclude del componente. **Válida contra
-  `ParlaMint-teiCorpus.rng`**; ningún `@who` ni `@ana` del componente
-  queda sin registro/categoría. Cargo (`occupation`), mandato XIII
-  Legislatura (`affiliation` a la Asamblea con `note type="period"`,
-  sin fechas inventadas) y sustituciones de la sesión
-  (`affiliation role="replacement"`: González Moreno por Cuartero
-  Lorenzo, De las Heras Tundidor por Pérez Bordejé y Pelegrina López
-  por Brabezo Carballo; sin sustituciones en Socialista y Más Madrid)
-  constan como metadatos.
+  (15 organizaciones: Asamblea, cuatro grupos parlamentarios, Gobierno y
+  nueve organizaciones de comparecientes) y `listPerson` (166 registros:
+  las 136 personas de la mediateca XIII Legislatura más comparecientes y
+  variantes de encabezado de las sesiones codificadas de Sanidad 2026,
+  cada variante identificada con su persona canónica en nota), taxonomías
+  de roles, de reunión y de tipo de turno, `respStmt`/`funder` y XInclude
+  de los componentes. **Válida contra `ParlaMint-teiCorpus.rng`**; ningún
+  `@who` de las 13 sesiones codificadas (1.322 turnos, 44 oradores) queda
+  sin registro. Nombre, sexo (84 F / 82 M, sin U), cargo (`occupation`),
+  grupo/organización, mandato XIII Legislatura y 7 sustituciones
+  comunicadas al abrir sesión constan como metadatos.
+  `identificar_personas.py` aplica la identificación de forma idempotente
+  y audita el registro (`--check`); al codificar sesiones de 2023-2025 se
+  amplía con sus comparecientes y sustituciones.
 
 ## Método
 
@@ -209,11 +208,16 @@ del turno.
 
 ## Límites declarados
 
-- Registro de personas completo: las 136 personas del índice de la
-  mediateca (XIII Legislatura, 4 páginas, enumeradas en navegador en
-  vivo el 28-12-2026) con grupo parlamentario, más los comparecientes
-  de la sesión codificada; 143 registros en `listPerson`, raíz válida
-  contra `ParlaMint-teiCorpus.rng`.
+- Registro de personas: las 136 personas del índice de la mediateca
+  (XIII Legislatura, 4 páginas, enumeradas en navegador en vivo el
+  28-12-2026) con grupo parlamentario, más los comparecientes de las
+  sesiones codificadas de Sanidad 2026; 166 registros en `listPerson`
+  (incluidas variantes por errata de encabezado, identificadas en nota),
+  raíz válida contra `ParlaMint-teiCorpus.rng`. El sexo de las 136
+  personas de la mediateca se asignó por nombre de pila y queda pendiente
+  de verificación contra fichas oficiales; el de comparecientes y
+  variantes consta del encabezado del Diario. Comparecientes de
+  2023-2025: pendientes de las sesiones aún por codificar.
 - Dos `xml:id` para Rodríguez Roiloa por una errata del Diario
   («Director Geneal…» en un encabezado): se conserva tal cual y se
   unificará en el registro de personas, sin tocar el texto.
