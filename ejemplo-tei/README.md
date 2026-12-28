@@ -16,19 +16,22 @@ Enlace de mediateca pedido el 2026-12-28:
   constaba descargado y verificado.
 - **Resultado:** `diario-737-2026-04-06-comision-sanidad.xml` — componente
   TEI de sesión con 83 turnos (`u`), 12 oradores, 9 `debateSection`
-  (apertura + 8 preguntas PCOC) y 15.437 palabras en los `seg`.
-  **Válido contra el esquema estricto `ParlaMint-TEI.rng`** (ver
-  «Validación»).
+  (apertura + 8 preguntas PCOC) y 15.437 palabras en los `seg`. Cada
+  turno lleva tipo según la secuencia PCOC: **62 intervención, 13
+  réplica y 8 dúplica** (ver «Método»). **Válido contra el esquema
+  estricto `ParlaMint-TEI.rng`** (ver «Validación»).
 - **Informe de sesión:** [`informe-sesion-diario-737.md`](informe-sesion-diario-737.md)
   extrae del XML estructura, orden del día, oradores, grupos, turnos,
-  palabras, réplicas observables, incidentes y límites del corpus.
-- **Raíz del corpus:** `ParlaMint-ES-MAD.xml` (`teiCorpus`, generado por
-  `construir_raiz_corpus.py`) con `listOrg` (6 organizaciones: Asamblea,
-  cuatro grupos parlamentarios y Gobierno), `listPerson` (12 registros,
-  los oradores del Diario 737 enlazados por sus `@who`; Rodríguez Roiloa
-  dos veces por la errata «Director Geneal…»), taxonomías de roles
-  (`chair`/`guest`/`regular`) y de reunión (`parla.sitting`/`parla.term`),
-  `respStmt`/`funder` y XInclude del componente. **Válida contra
+  palabras, réplicas y dúplicas codificadas, incidentes y límites del
+  corpus.
+- **Raíz del corpus:** `ParlaMint-ES-MAD.xml` (`teiCorpus`) con `listOrg`
+  (6 organizaciones: Asamblea, cuatro grupos parlamentarios y Gobierno),
+  `listPerson` (141 registros: las 136 personas de la mediateca más los
+  comparecientes de la sesión; Rodríguez Roiloa dos veces por la errata
+  «Director Geneal…»), taxonomías de roles (`chair`/`guest`/`regular`),
+  de reunión (`parla.sitting`/`parla.term`) y de tipo de turno
+  (`turno.intervencion`/`turno.replica`/`turno.duplica`), `respStmt`/
+  `funder` y XInclude del componente. **Válida contra
   `ParlaMint-teiCorpus.rng`**; ningún `@who` ni `@ana` del componente
   queda sin registro/categoría.
 
@@ -47,11 +50,26 @@ Enlace de mediateca pedido el 2026-12-28:
      `revisionDesc`.
    - `div type="debateSection"` por punto del orden del día, con su
      expediente (PCOC-… RGEP.…) en el `head`.
-   - `u who="#orador" ana="#chair|#guest|#regular"` por turno en orden
-     cronológico —réplicas incluidas en la secuencia—, con `seg` por
-     párrafo, `pb n` con la página impresa y `note type="transcriber"`
-     para acotaciones. Roles: `#chair` presidencia (44 turnos), `#guest`
-     comparecientes del Gobierno (14), `#regular` resto (25).
+   - `u who="#orador" ana="#chair|#guest|#regular #turno.…"` por turno
+     en orden cronológico, con `seg` por párrafo, `pb n` con la página
+     impresa y `note type="transcriber"` para acotaciones. Roles:
+     `#chair` presidencia (44 turnos), `#guest` comparecientes del
+     Gobierno (14), `#regular` resto (25).
+   - Tipo de turno (segundo token de `@ana`, taxonomía `parla-turnos` de
+     la raíz), según la secuencia de pregunta oral: en cada PCOC el
+     primer turno de cada bando es `#turno.intervencion` (formulación de
+     quien pregunta, respuesta de quien comparece), los posteriores de
+     quien pregunta son `#turno.replica` y los posteriores de quien
+     comparece, `#turno.duplica`, incluidas rondas extra por tiempo
+     restante y continuaciones tras aviso de la presidencia (`u56`,
+     `u66`). Presidencia y apertura: intervención. Se clasifica por
+     bando, no por nombre, porque el encabezado del compareciente
+     incluye el cargo y puede variar o traer erratas entre turnos
+     («Director Geneal…»/«Director General…», misma persona: `u20`/`u24`).
+     Conteos del Diario 737: **62 intervención** (44 presidencia + 12
+     diputadas/os: 4 de apertura y 8 formulaciones + 6 respuestas
+     codificadas), **13 réplica** y **8 dúplica**; en palabras, 10.064 /
+     3.214 / 2.159 de 15.437.
    - Las listas de personas y organizaciones no van en el componente: en
      ParlaMint viven en la cabecera de la raíz `teiCorpus`
      (`ParlaMint-ES-MAD.xml`, construida por `construir_raiz_corpus.py`).
@@ -113,8 +131,13 @@ el Diario, sin afiliación inventada.
 - `pb` recoge la última página impresa vista antes del turno; el número va
   al pie de cada página del Diario, así que puede ir una página por detrás
   del inicio real del turno. Precisión de página exacta: pendiente.
-- Réplica/dúplica no se marcan aún en este ejemplo: es la siguiente capa,
-  junto con afirmación/veredicto/evidencia enlazados por `xml:id` de turno.
+- Réplica/dúplica se marcan por tipo de turno, pero sin relación
+  explícita de respuesta a un turno anterior concreto; y dos respuestas
+  (`u71`, `u76`) y dos dúplicas (`u79`, `u82`) de Nieves González y
+  Jimeno Alcalde siguen incrustadas en turnos de la presidenta, así que
+  cuentan como intervención de presidencia en los conteos codificados:
+  las dúplicas reales de la sesión son 10, no 8. La siguiente capa es
+  afirmación/veredicto/evidencia enlazados por `xml:id` de turno.
 - Sin anotación lingüística (lemas, sintaxis, entidades): eso es la capa
   ParlaMint.ana, posterior.
 

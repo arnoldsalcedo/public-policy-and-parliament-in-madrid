@@ -3,8 +3,19 @@
 Asamblea de Madrid a un componente TEI de sesión válido contra el esquema
 estricto ParlaMint-TEI.rng (personalización Parla-CLARIN de CLARIN ERIC):
 cabecera ParlaMint completa, div type=debateSection por punto del orden
-del día, turno (u who=... ana=#chair|#regular|#guest), notas del
+del día, turno (u who=... ana="#chair|#regular|#guest
+#turno.intervencion|#turno.replica|#turno.duplica"), notas del
 transcriptor (note) y saltos de página impresa (pb n=...).
+
+Tipo de turno (segundo token de @ana, taxonomía parla-turnos de la raíz):
+en una pregunta oral (PCOC/PCOP) el primer turno de cada bando es
+intervención (formulación de quien pregunta, respuesta de quien
+comparece); los turnos posteriores de quien pregunta son réplica y los
+posteriores de quien comparece, dúplica, incluidas rondas extra por
+tiempo restante y continuaciones tras aviso de la presidencia. Se
+clasifica por bando, no por nombre: el encabezado del compareciente
+incluye el cargo y puede variar o traer erratas entre turnos.
+Presidencia y puntos que no son pregunta oral: intervención.
 
 Las listas de personas y organizaciones no van en el componente: en
 ParlaMint viven en la cabecera de la raíz teiCorpus. El conversor las
@@ -69,6 +80,27 @@ def role(name):
         return "#guest"
     return "#regular"
 
+ORAL_QUESTION = re.compile(r"^(?:PCOC|PCOP)-")
+
+def turn_type(name, title, seen):
+    """Tipo de turno según la secuencia de pregunta oral.
+
+    seen: bandos (#regular/#guest) que ya han intervenido en esta
+    sección. Primer turno de cada bando: intervención (formulación o
+    respuesta). Posteriores: réplica si pregunta, dúplica si comparece.
+    Por bando y no por nombre: el encabezado del compareciente incluye
+    el cargo y puede variar o traer erratas entre turnos (Diario 737:
+    «Director Geneal…» frente a «Director General…», misma persona).
+    Presidencia y secciones sin pregunta oral: intervención.
+    """
+    r = role(name)
+    if r == "#chair" or not ORAL_QUESTION.match(title):
+        return "intervencion"
+    if r not in seen:
+        seen.add(r)
+        return "intervencion"
+    return "replica" if r == "#regular" else "duplica"
+
 def fill_tags_decl(root, namespace_el):
     """Rellena tagsDecl con el recuento real de elementos del documento."""
     counts = Counter(e.tag.split("}")[1] for e in root.iter())
@@ -131,7 +163,11 @@ def build_tei(a, debates, persons):
                   "Un debateSection por punto del orden del día y un u por "
                   "turno literal, con @who enlazando a la persona y @ana con "
                   "su rol (#chair presidencia, #guest compareciente, "
-                  "#regular resto). Las listas de personas y organizaciones "
+                  "#regular resto) y su tipo de turno según la secuencia de "
+                  "pregunta oral (#turno.intervencion formulación/respuesta "
+                  "y presidencia, #turno.replica turnos posteriores de quien "
+                  "pregunta, #turno.duplica turnos posteriores de quien "
+                  "comparece). Las listas de personas y organizaciones "
                   "van en la cabecera de la raíz teiCorpus, no en el "
                   "componente, según ParlaMint.", lang="es")
     tags = el(enc, "tagsDecl")
@@ -145,30 +181,38 @@ def build_tei(a, debates, persons):
 
     rev = el(header, "revisionDesc")
     el(rev, "change", "Conversión del Diario a TEI con convertir_diario_tei.py; "
-                      "validado contra ParlaMint-TEI.rng.", when=today)
+                      "tipo de turno (intervención/réplica/dúplica) codificado "
+                      "en @ana según la secuencia de pregunta oral, sin tocar "
+                      "el texto literal; validado contra ParlaMint-TEI.rng.",
+       when=today)
 
     text_el = el(root, "text", ana="#parla.sitting", lang="es")
     body = el(text_el, "body")
     n = 0
+    types = Counter()
     for i, (title, items) in enumerate((d for d in debates if d[1]), 1):
         has_turns = any(kind == "u" for kind, _ in items)
         div = el(body, "div", type="debateSection" if has_turns else "commentSection",
                  id=f"debate-{i}")
         el(div, "head", title)
+        seen = set()
         for kind, data in items:
             if kind == "note":
                 el(div, "note", data, type="transcriber")
             else:
                 name, paras, pg = data
                 n += 1
-                u = el(div, "u", who="#" + slug(name), ana=role(name), id=f"u{n}")
+                tipo = turn_type(name, title, seen)
+                types[tipo] += 1
+                u = el(div, "u", who="#" + slug(name),
+                       ana=f"{role(name)} #turno.{tipo}", id=f"u{n}")
                 if pg:
                     el(u, "pb", n=pg)
                 for para in paras:
                     if para:
                         el(u, "seg", re.sub(r"\s+", " ", para))
     fill_tags_decl(root, namespace_el)
-    return root, n
+    return root, n, types
 
 def main():
     ap = argparse.ArgumentParser()
@@ -244,11 +288,13 @@ def main():
             current = debates[-1]
     flush()
 
-    root, n_turns = build_tei(a, debates, persons)
+    root, n_turns, types = build_tei(a, debates, persons)
     ET.indent(root)
     ET.ElementTree(root).write(a.xml, encoding="utf-8", xml_declaration=True)
     print(f"turnos={n_turns} oradores={len(persons)} "
-          f"debates={sum(1 for _, i in debates if i)}")
+          f"debates={sum(1 for _, i in debates if i)} "
+          f"intervencion={types['intervencion']} replica={types['replica']} "
+          f"duplica={types['duplica']}")
     for name, group in persons.items():
         print(f"  #{slug(name)} {name.title()}"
               + (f" — Grupo Parlamentario {group}" if group else ""))

@@ -31,10 +31,16 @@ expresamente, porque no está codificado como metadato estructurado.
   comparecientes del Gobierno (`#guest`). Tras separar las respuestas
   incrustadas, el reparto real de palabras cambia mucho: **51,7 %**
   diputadas y diputados, **41,6 %** comparecientes y **6,7 %** presidencia.
+- Cada turno lleva además tipo según la secuencia PCOC, en el segundo
+  token de `@ana`: **62 intervención, 13 réplica y 8 dúplica** sobre los
+  83 turnos codificados (10.064, 3.214 y 2.159 palabras). Dos respuestas
+  y dos dúplicas incrustadas en turnos de la presidenta no cuentan como
+  tales en esa cifra: las dúplicas reales son 10 (ver §5).
 - El corpus permite reconstruir con precisión el orden del día, quién habla,
-  en qué orden, sobre qué iniciativa, con qué extensión y con qué texto
-  literal. Todavía no permite responder de forma estructurada quién replica
-  a quién, a qué grupo pertenece cada orador, cuánto duró cada turno, qué
+  en qué orden, sobre qué iniciativa, con qué extensión, con qué texto
+  literal y en qué posición de la secuencia pregunta-respuesta-réplica-
+  dúplica. Todavía no permite responder de forma estructurada a qué turno
+  concreto responde cada réplica, cuánto duró cada turno, qué
   afirmaciones son verdaderas o qué recepción tuvieron.
 
 ## 1. Estructura recuperable del XML
@@ -289,43 +295,60 @@ lingüística tipo ParlaMint.ana.
 
 ## 5. Réplicas, dúplicas y secuencia de interacción
 
-Las réplicas **no están marcadas** en el XML. No hay un atributo de tipo de
-turno que distinga formulación, respuesta, réplica, dúplica, interrupción o
-cierre. Solo se puede reconstruir la secuencia a partir del orden de los
-`u`, la identidad de quien habla y el contenido.
+Las réplicas y dúplicas **están marcadas** en el XML: el segundo token de
+`@ana` de cada `u` lleva el tipo de turno (taxonomía `parla-turnos` de la
+raíz `teiCorpus`). Regla de codificación, por bando y no por nombre —el
+encabezado del compareciente incluye el cargo y puede variar o traer
+erratas entre turnos—: en cada PCOC el primer turno de cada bando es
+`#turno.intervencion` (formulación de quien pregunta, respuesta de quien
+comparece), los posteriores de quien pregunta son `#turno.replica` y los
+posteriores de quien comparece, `#turno.duplica`, incluidas rondas extra
+por tiempo restante y continuaciones tras aviso de la presidencia.
+Presidencia y apertura: intervención. No hay relación explícita de
+respuesta a un turno anterior concreto.
 
-La estructura observable en las ocho PCOC es:
+Conteos sobre los 83 turnos codificados:
+
+| Tipo | Turnos | Palabras | Composición |
+|---|---:|---:|---|
+| Intervención | 62 | 10.064 | 44 presidencia + 12 diputadas/os (4 apertura, 8 formulaciones) + 6 respuestas codificadas |
+| Réplica | 13 | 3.214 | Turnos posteriores de quien pregunta |
+| Dúplica | 8 | 2.159 | Turnos posteriores codificados de quien comparece |
+| **Total** | **83** | **15.437** | |
+
+La estructura en las ocho PCOC es:
 
 - **21 turnos codificados** de la persona que pregunta dentro de las
-  secciones PCOC.
-- De ellos, **8 son la primera intervención** en cada iniciativa.
-- Los otros **13 son intervenciones posteriores**. Dos son continuaciones
-  breves tras una llamada de atención de la presidencia (`u56` y `u66`), por
-  lo que quedan **11 intervenciones posteriores sustantivas**.
-- Hay **18 intervenciones de comparecientes** tras corregir las
-  incrustaciones: 8 primeras respuestas y 10 respuestas posteriores.
+  secciones PCOC: 8 formulaciones y **13 réplicas**. Dos réplicas son
+  continuaciones breves tras una llamada de atención de la presidencia
+  (`u56` y `u66`), por lo que quedan **11 réplicas sustantivas**.
+- Hay **14 turnos codificados** de comparecientes: 6 respuestas y
+  **8 dúplicas**. Tras corregir las incrustaciones son **18
+  intervenciones**: 8 primeras respuestas y 10 posteriores, porque dos
+  respuestas (`u71`, `u76`) y dos dúplicas (`u79`, `u82`) de Nieves
+  González y Jimeno Alcalde están dentro de turnos de la presidenta y en
+  los conteos codificados figuran como intervención de presidencia.
 - La presidencia ordena casi todos los cambios de turno. Solo aparece la
   palabra «dúplica» en `u57`, cuando concede expresamente ese turno a
-  Quintana Morgado.
+  Quintana Morgado (`u58`, codificado dúplica).
 
 Patrones por iniciativa:
 
-| Iniciativa | Turnos de quien pregunta | Respuestas del Gobierno | Observación |
-|---|---:|---:|---|
-| PCOC-707/2025 | 2 | 2 | Pregunta, respuesta, réplica breve y dúplica |
-| PCOC-425/2026 | 2 | 2 | Misma estructura |
-| PCOC-5351/2025 | 2 | 2 | Misma estructura |
-| PCOC-400/2026 | 3 | 3 | Formulación breve y dos rondas sustantivas |
-| PCOC-828/2026 | 4 codificados | 3 | Tercer turno y continuación de 9 palabras tras interrupción presidencial |
-| PCOC-1130/2025 | 3 codificados | 2 | Continuación de 23 palabras tras aviso de tiempo |
-| PCOC-5255/2025 | 2 | 1 | La presidencia no concede más tiempo al compareciente |
-| PCOC-5263/2025 | 3 | 3 | Tres rondas, con respuestas incrustadas en turnos de presidencia |
+| Iniciativa | Turnos de quien pregunta | Respuestas del Gobierno | Réplicas codificadas | Dúplicas codificadas | Observación |
+|---|---:|---:|---|---|---|
+| PCOC-707/2025 | 2 | 2 | `u14` | `u16` | Pregunta, respuesta, réplica breve y dúplica |
+| PCOC-425/2026 | 2 | 2 | `u22` | `u24` | Misma estructura; `u24` es dúplica aunque el encabezado de `u20` trae la errata «Director Geneal…» |
+| PCOC-5351/2025 | 2 | 2 | `u30` | `u32` | Misma estructura |
+| PCOC-400/2026 | 3 | 3 | `u38`, `u42` | `u40`, `u44` | Formulación breve y dos rondas sustantivas |
+| PCOC-828/2026 | 4 codificados | 3 | `u50`, `u54`, `u56` | `u52`, `u58` | Tercer turno y continuación de 9 palabras tras interrupción presidencial |
+| PCOC-1130/2025 | 3 codificados | 2 | `u64`, `u66` | `u68` | Continuación de 23 palabras tras aviso de tiempo |
+| PCOC-5255/2025 | 2 | 1 incrustada | `u73` | — | La presidencia no concede más tiempo al compareciente |
+| PCOC-5263/2025 | 3 | 3 incrustadas | `u78`, `u81` | — codificadas; 2 incrustadas | Tres rondas, con respuestas incrustadas en turnos de presidencia |
 
-Por tanto, el corpus ya permite estudiar **secuencias de interacción** y
-reconstruir manualmente cruces pregunta-respuesta. Para hacerlo de forma
-automática y comparable haría falta añadir una capa de tipo de turno y, si se
-quiere precisión analítica, relaciones explícitas de respuesta a un turno
-anterior.
+Por tanto, el corpus ya permite estudiar **secuencias de interacción** de
+forma automática y comparable por tipo de turno. Para precisión analítica
+quedan las relaciones explícitas de respuesta a un turno anterior y
+separar las respuestas incrustadas en turnos de la presidenta.
 
 ## 6. Incidentes, pausas y acotaciones
 
@@ -385,7 +408,8 @@ Con este único XML se puede responder de forma reproducible:
 4. ¿Cuántos turnos tuvo cada persona y en qué secciones intervino?
 5. ¿Cuántas palabras ocupó cada intervención, persona, rol, grupo o punto?
 6. ¿Quién concentró más tiempo oral medido en palabras?
-7. ¿Cómo se sucedieron pregunta, respuesta y rondas posteriores?
+7. ¿Cómo se sucedieron pregunta, respuesta, réplica y dúplica, y cuántas
+   hubo por iniciativa? (62 intervención, 13 réplica, 8 dúplica codificadas)
 8. ¿Qué texto literal se dijo en un turno concreto?
 9. ¿Dónde aparece una palabra, cifra, nombre o expresión?
 10. ¿Qué sustituciones y cambios de orden constan en la apertura?
@@ -405,9 +429,11 @@ El XML actual no basta para responder de forma estructurada:
 1. **Veracidad:** no hay afirmaciones atomizadas, evidencia ni veredictos.
 2. **Posición política fina:** no hay codificación de marcos, presupuestos,
    ethos, tono, emoción o estrategia discursiva.
-3. **Réplica exacta:** no se marca a qué turno responde cada intervención.
-4. **Grupo y biografía:** no hay `listPerson` ni `listOrg`; grupo, cargo,
-   mandato y trayectoria no son metadatos completos.
+3. **Réplica exacta:** el tipo de turno está marcado, pero no a qué turno
+   concreto responde cada réplica o dúplica.
+4. **Grupo y biografía:** la raíz `teiCorpus` ya trae `listPerson` (141
+   registros) y `listOrg` con grupo, pero cargo, mandato y trayectoria no
+   son metadatos completos.
 5. **Duración por turno:** no hay marcas temporales ni alineación con audio
    o vídeo. Las palabras no equivalen a segundos.
 6. **Interrupciones reales:** no se codifican solapamientos, aplausos,
@@ -419,9 +445,9 @@ El XML actual no basta para responder de forma estructurada:
 9. **Recepción:** no hay enlaces a prensa, radio, televisión o redes.
 10. **Entidades y temas:** no hay anotación lingüística de entidades, lemas,
     sintaxis o tópicos.
-11. **Comparación europea inmediata:** el componente valida contra
-    ParlaMint, pero falta la raíz `teiCorpus` con personas, organizaciones y
-    taxonomías para integrarlo como corpus completo.
+11. **Comparación europea inmediata:** componente y raíz `teiCorpus`
+    validan contra ParlaMint, pero un solo componente no es todavía un
+    corpus comparable en serie.
 12. **Atribución perfecta:** la errata de Rodríguez Roiloa y las respuestas
     incrustadas de Nieves González y Jimeno Alcalde exigen corrección del
     conversor y del registro de personas.
@@ -442,16 +468,13 @@ de atribución e identidad.
 La siguiente capa mínima sería:
 
 1. Corregir el conversor para reconocer encabezados de comparecientes con
-   cargo largo.
-2. Unificar personas y crear la raíz `teiCorpus` con `listPerson` y
-   `listOrg`.
-3. Codificar grupo, cargo, mandato y sustituciones como metadatos.
-4. Marcar tipo de turno: formulación, respuesta, réplica, dúplica,
-   presidencia, interrupción y cierre.
-5. Convertir pausas, rumores y demás acotaciones en `incident`.
-6. Separar ruegos y preguntas y el pie editorial del último turno.
-7. Añadir alineación temporal con la mediateca cuando sea posible.
-8. Enlazar después, por `xml:id`, las capas propias de afirmación, veredicto,
+   cargo largo y separar las respuestas incrustadas.
+2. Codificar cargo, mandato y sustituciones como metadatos.
+3. Añadir relaciones explícitas de respuesta entre turnos.
+4. Convertir pausas, rumores y demás acotaciones en `incident`.
+5. Separar ruegos y preguntas y el pie editorial del último turno.
+6. Añadir alineación temporal con la mediateca cuando sea posible.
+7. Enlazar después, por `xml:id`, las capas propias de afirmación, veredicto,
    evidencia y recepción.
 
 Con eso, el corpus pasaría de ser una transcripción estructurada a una base

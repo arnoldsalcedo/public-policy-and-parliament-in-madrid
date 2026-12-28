@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Construye la raíz teiCorpus (ParlaMint-ES-MAD.xml) del ejemplo TEI:
 listOrg/listPerson con los oradores del Diario 737 enlazados por los @who
-del componente de sesión, taxonomías de roles y de reunión, respStmt y
-funder según ParlaMint-teiCorpus.rng, y XInclude del componente.
+del componente de sesión, taxonomías de roles, de reunión y de tipo de
+turno (intervención/réplica/dúplica), respStmt y funder según
+ParlaMint-teiCorpus.rng, y XInclude del componente.
 
 Registro de personas: la fuente prevista es el índice de personas de la
 mediateca de la Asamblea (https://mediateca.asambleamadrid.es/people?
@@ -140,9 +141,10 @@ def build(tag_counts=None):
     lang(el(pd, "p", "Raíz teiCorpus del ejemplo TEI Parla-CLARIN: registro "
                      "de organizaciones y personas (listOrg/listPerson) al "
                      "que enlazan los @who del componente de sesión, "
-                     "taxonomías de roles y de reunión, y XInclude de los "
-                     "componentes. De momento un componente: Comisión de "
-                     "Sanidad, 2026-04-06, Diario 737."))
+                     "taxonomías de roles, de reunión y de tipo de turno, "
+                     "y XInclude de los componentes. De momento un "
+                     "componente: Comisión de Sanidad, 2026-04-06, "
+                     "Diario 737."))
     ed = el(enc, "editorialDecl")
     for tag, text in [
         ("correction", "Sin corrección del texto literal del Diario; las "
@@ -167,6 +169,18 @@ def build(tag_counts=None):
         ("parla-meetings", "Tipos de reunión parlamentaria",
          [("parla.sitting", "sesión", "Sesión de un órgano de la cámara."),
           ("parla.term", "legislatura", "Periodo legislativo completo.")]),
+        ("parla-turnos", "Tipos de turno según la secuencia de pregunta oral",
+         [("turno.intervencion", "intervención",
+           "Primer turno de cada bando en una pregunta oral (formulación "
+           "de quien pregunta, respuesta de quien comparece); también "
+           "presidencia y puntos que no son pregunta oral."),
+          ("turno.replica", "réplica",
+           "Turnos posteriores de quien pregunta en una pregunta oral, "
+           "incluidas rondas extra y continuaciones tras aviso de la "
+           "presidencia."),
+          ("turno.duplica", "dúplica",
+           "Turnos posteriores de quien comparece en una pregunta oral, "
+           "incluidas rondas extra por tiempo restante.")]),
     ]:
         tax = el(cd, "taxonomy")
         tax.set(f"{{{XML}}}id", tax_id)
