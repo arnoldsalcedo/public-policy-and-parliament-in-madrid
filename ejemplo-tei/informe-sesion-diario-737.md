@@ -1,5 +1,15 @@
 # Informe de sesión desde el XML TEI ParlaMint
 
+> **Actualización (28-12-2026):** el conversor ya reconoce los
+> encabezados de compareciente con cargo largo partidos entre líneas:
+> las respuestas antes incrustadas de Nieves González y Jimeno Alcalde
+> son turnos propios, ruegos y preguntas tiene sección propia y el pie
+> editorial quedó fuera. El componente actual tiene **88 turnos en 10
+> secciones (65 intervención, 13 réplica, 10 dúplica; 15.349
+> palabras)** y sigue válido contra ParlaMint. Los conteos de abajo
+> describen la versión anterior (83 turnos codificados, 87
+> intervenciones reconstruidas) y quedan como registro de aquel límite.
+
 ## Comisión de Sanidad, 6 de abril de 2026 — Diario de Sesiones núm. 737
 
 Este informe se ha generado exclusivamente a partir del componente TEI

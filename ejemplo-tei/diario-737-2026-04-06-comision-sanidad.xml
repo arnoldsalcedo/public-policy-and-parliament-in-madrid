@@ -12,8 +12,8 @@
         <edition>1.0</edition>
       </editionStmt>
       <extent>
-        <measure unit="speeches" quantity="83" xml:lang="es">83 intervenciones</measure>
-        <measure unit="words" quantity="15437" xml:lang="es">15437 palabras</measure>
+        <measure unit="speeches" quantity="88" xml:lang="es">88 intervenciones</measure>
+        <measure unit="words" quantity="15349" xml:lang="es">15349 palabras</measure>
       </extent>
       <publicationStmt>
         <publisher xml:lang="es">
@@ -49,29 +49,29 @@
           <tagUsage gi="body" occurs="1">body</tagUsage>
           <tagUsage gi="change" occurs="1">change</tagUsage>
           <tagUsage gi="date" occurs="3">date</tagUsage>
-          <tagUsage gi="div" occurs="9">div</tagUsage>
+          <tagUsage gi="div" occurs="10">div</tagUsage>
           <tagUsage gi="edition" occurs="1">edition</tagUsage>
           <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
           <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
           <tagUsage gi="extent" occurs="1">extent</tagUsage>
           <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
-          <tagUsage gi="head" occurs="9">head</tagUsage>
+          <tagUsage gi="head" occurs="10">head</tagUsage>
           <tagUsage gi="idno" occurs="2">idno</tagUsage>
           <tagUsage gi="licence" occurs="1">licence</tagUsage>
           <tagUsage gi="measure" occurs="2">measure</tagUsage>
           <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
           <tagUsage gi="name" occurs="2">name</tagUsage>
           <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
-          <tagUsage gi="note" occurs="1">note</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
           <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
           <tagUsage gi="p" occurs="2">p</tagUsage>
-          <tagUsage gi="pb" occurs="74">pb</tagUsage>
+          <tagUsage gi="pb" occurs="79">pb</tagUsage>
           <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
           <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
           <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
           <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
           <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
-          <tagUsage gi="seg" occurs="161">seg</tagUsage>
+          <tagUsage gi="seg" occurs="157">seg</tagUsage>
           <tagUsage gi="setting" occurs="1">setting</tagUsage>
           <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
           <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
@@ -81,7 +81,7 @@
           <tagUsage gi="text" occurs="1">text</tagUsage>
           <tagUsage gi="title" occurs="3">title</tagUsage>
           <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
-          <tagUsage gi="u" occurs="83">u</tagUsage>
+          <tagUsage gi="u" occurs="88">u</tagUsage>
         </namespace>
       </tagsDecl>
     </encodingDesc>
@@ -95,7 +95,7 @@
       </settingDesc>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-28">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral, sin tocar el texto literal; validado contra ParlaMint-TEI.rng.</change>
+      <change when="2026-12-28">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; validado contra ParlaMint-TEI.rng.</change>
     </revisionDesc>
   </teiHeader>
   <text ana="#parla.sitting" xml:lang="es">
@@ -453,81 +453,96 @@
         <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u71">
           <pb n="33657" />
           <seg>Gracias. Señor director general, tiene la palabra.</seg>
-          <seg>El Sr. DIRECTOR GENERAL DE GESTIÓN ECONÓMICO-FINANCIERA (Nieves González): Muchas gracias, señora presidenta. Señora diputada, sí, estamos trabajando, y creo que con ahínco, para mejorar esta situación. Coincido plenamente, como no puede ser de otra manera, en el diagnóstico que usted ha realizado, sobre todo en el buen funcionamiento que tiene el servicio de medicamentos extranjeros, y es verdad que tiene muy buen funcionamiento; fíjese que, sobre casi 10.000 pacientes tratados, solo disponemos de tres reclamaciones, que fueron en el sentido además de indicar si se podía mejorar, dado que, efectivamente, hoy por hoy solo se expide esta atención, esta prestación farmacéutica en la calle que usted ha mencionado, donde está la Dirección General de Recursos Humanos y otra serie de instalaciones, que hace que se tengan que desplazar hasta allí. Tengo que decirle, como también ha indicado, que, no obstante, el grupo de profesionales de allí admiten, favorecen y facilitan de todo punto, como bien decía, mediante correo, la admisión de autorizaciones, etcétera, etcétera, para que las personas puedan ser sustituidas por inmovilidad, por dificultad extrema o por enfermedad que en ese momento se lo impida; se facilita una tercera acción y se le entrega.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.intervencion" xml:id="u72">
+          <pb n="33657" />
+          <seg>Muchas gracias, señora presidenta. Señora diputada, sí, estamos trabajando, y creo que con ahínco, para mejorar esta situación. Coincido plenamente, como no puede ser de otra manera, en el diagnóstico que usted ha realizado, sobre todo en el buen funcionamiento que tiene el servicio de medicamentos extranjeros, y es verdad que tiene muy buen funcionamiento; fíjese que, sobre casi 10.000 pacientes tratados, solo disponemos de tres reclamaciones, que fueron en el sentido además de indicar si se podía mejorar, dado que, efectivamente, hoy por hoy solo se expide esta atención, esta prestación farmacéutica en la calle que usted ha mencionado, donde está la Dirección General de Recursos Humanos y otra serie de instalaciones, que hace que se tengan que desplazar hasta allí. Tengo que decirle, como también ha indicado, que, no obstante, el grupo de profesionales de allí admiten, favorecen y facilitan de todo punto, como bien decía, mediante correo, la admisión de autorizaciones, etcétera, etcétera, para que las personas puedan ser sustituidas por inmovilidad, por dificultad extrema o por enfermedad que en ese momento se lo impida; se facilita una tercera acción y se le entrega.</seg>
           <seg>No obstante, nosotros, desde la parte de la Dirección General de Régimen Económico y Financiero, que, como sabe, es de la que depende la Subdirección General de Farmacia, en el servicio de dispensación de medicamentos extranjeros a pacientes ambulantes..., porque sabe que hay dos tipos de vías: la vía hospitalaria y la vía de receta, y solo nos vamos a referir en este aspecto a la vía de la receta de este servicio de medicamentos. Se han recibido algunas solicitudes en este sentido de acercar estos tratamientos al lugar de residencia de los pacientes. En el año 2025, que es de cuando tenemos las estadísticas cerradas, como le comentaba, recibieron peticiones de tres pacientes con dificultades de desplazamiento, y cierto es que hay otros pacientes que, sin llegar a formalizar su ubicación porque se les resuelve el problema, también han manifestado que deberíamos intentar mejorar y que no hubiera solo un punto de dispensación. Ante esta situación, ¿qué es lo que estamos realizando? Se están realizando ya actuaciones para descentralizar la dispensación de medicamentos extranjeros a pacientes ambulatorios que tengan asistencia sanitaria pública en la Comunidad de Madrid. ¿El objetivo? Evidente: intentar evitar los desplazamientos innecesarios a la sección de suministros de medicamentos extranjeros. ¿Mediante?, ¿cómo? Pues estamos estudiando y trabajando en la habilitación de centros de Atención Primaria como nuevos puntos de entrega. Sabe que la red capilar de los centros de Atención Primaria facilitaría enormemente el acceso a este tipo de medicamentos. ¿Qué es lo que estamos haciendo para conseguir esto? Primero, se está desarrollando en la consejería correspondiente una herramienta informática que permita prescripción de medicamentos extranjeros en el MUP -módulo</seg>
           <seg>único de dispensación-. El Servicio Madrileño de Salud se encuentra desarrollando actualmente una herramienta informática que permitirá la prescripción de estos fármacos en la tarjeta sanitaria, en el MUP, y su dispensación -no poco importante- por vía electrónica tanto en el servicio de medicamentos extranjeros como en los centros de Atención Primaria que se incorporen a este programa. Este desarrollo permitirá incorporar estos medicamentos a la historia -y no poco importante esto- farmacoterapéutica del paciente de forma directa y evitará -como sabe usted, muchas de estas recetas se hacen ahora en papel- el uso de la receta en papel. Además se desarrollará un programa de dispensación descentralizada para este servicio de medicamentos extranjeros. Los farmacéuticos de esta sección continuarán, serán los encargados de realizar los trámites necesarios ante la AEMPS -Agencia Española de Medicamentos y Productos Sanitarios-, que sabe que es la que concentra, autoriza, diseña y controla a nivel nacional todos estos procedimientos, y una vez que la medicación esté disponible se contactará con el paciente ofreciéndole la posibilidad de recogerla en los propios servicios centrales, si le viene bien o fuera su voluntad, o en un centro autorizado cercano a su domicilio. El servicio podrá ofertarse a todos los pacientes que lo soliciten y dispongan de tarjetas sanitarias de la Comunidad de Madrid, así como de prescripción activa del mismo en la receta electrónica, porque va a ser a través de este sistema. Todos los procedimientos necesarios hasta la entrega del medicamento en el centro elegido por el paciente se gestionarán desde este servicio de medicamentos extranjeros, incluyendo el alta, seguimiento y baja de pacientes en el programa, preparación y embalaje de medicamentos para su traslado, elaboración de hojas informativas, indicación del paciente, etcétera. Creemos que esto verá la luz pronto, espero, en cuanto, sobre todo, estamos pendientes de la terminación del programa informático. Mediante todas estas actuaciones creemos que mejoraremos muy notablemente este servicio.</seg>
         </u>
-        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u72">
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u73">
           <pb n="33658" />
           <seg>Muchas gracias. Señora Carmona, su turno.</seg>
         </u>
-        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u73">
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u74">
           <pb n="33658" />
           <seg>Me alegro de escuchar que plantean mejoras. A mí se me ocurre una más sencilla, que es perfectamente compatible con estas que dice, que es que el servicio de Sagasta abra una tarde a la semana, que creo que no es descabellado, creo que con el personal que hay se puede organizar que alguien haga una tarde y, a cambio, libre una mañana, y eso mejoraría bastante la accesibilidad para quien trabaje en horario de mañana.</seg>
           <seg>Pero es que además se puede ver qué se hace en otras comunidades autónomas. Hay comunidades como Cataluña que tiran todo de farmacia hospitalaria, incluyendo para los medicamentos de receta, que, bueno, es lo que se ha hecho con la PrEP al final, que esa medicación se dispense ahí; hay comunidades como Extremadura donde tienen un punto de dispensación por dirección asistencial a través de los farmacéuticos de Atención Primaria, y esto sería muy fácil de implementar en la Comunidad de Madrid; Murcia, que yo creo que es la que más ha evolucionado, lo tiene -el Partido Popular quiero decir-, que no es una cuestión aquí de signo, que lo que hacen es llevarlo a oficinas de farmacia comunitaria de elección del paciente, porque simplemente se encarga la sección de medicamentos extranjeros de allí de contactar con las farmacias -esto sería en realidad lo más próximo- . Pero es que la Comunidad de Madrid ya tiene en marcha una dispensación de medicamentos extranjeros a los centros de salud, que es con el Paxlovid, que se lleva al centro de salud, lo valida el</seg>
           <seg>farmacéutico de Atención Primaria de cada Dirección General Asistencial y desde el almacén central de San Martín de Porres se manda al centro de salud y el paciente lo está recogiendo en el mostrador; muchísimo más sencillo que ninguna otra cosa. Si ya lo tienen en marcha, ¿por qué necesitan estudiar habilitar vías si ya tienen una?, ¿por qué no extienden esa vía del Paxlovid al resto de medicamentos extranjeros, que creo que de verdad sería lo más útil para todos los pacientes?</seg>
         </u>
-        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u74">
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u75">
           <pb n="33659" />
           <seg>Pues lo siento mucho, señor Nieves, pero es que no tiene tiempo, no puedo dárselo; lo siento de verdad, porque a todos nos interesaría escuchar la respuesta, pero no tiene tiempo, lo siento, y es que no puedo hacer excepciones porque entonces tendría que hacerlas siempre. Muchas gracias, señor director general; se lo cuenta, si quiere, en privado. Muchas gracias. Ya hemos terminado también la tramitación de esta iniciativa, por lo que pasamos al punto octavo del orden del día.</seg>
         </u>
       </div>
       <div type="debateSection" xml:id="debate-9">
         <head>PCOC-5263/2025 RGEP.22862. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿A través de qué mecanismos se protege la confidencialidad en torno a la identidad de los facultativos que se han dado de alta en el "Registro de profesionales sanitarios objetores de conciencia a realizar la ayuda para morir"? Comparece para contestar en representación del Gobierno la señora directora general de Inspección y Ordenación Sanitaria, doña Pilar Jimeno Alcalde, a quien doy la bienvenida, porque además creo que es la primera vez que viene; le damos la bienvenida a esta comisión, señora Jimeno. Si está preparada, le doy la palabra a la señora Carmona; adelante, señora Carmona.</head>
-        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u75">
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u76">
           <pb n="33659" />
           <seg>Gracias, presidenta. Literalmente, muy bienvenida, señora directora general, por ser la primera vez. Planteo esta pregunta porque llevamos meses escuchando a la señora Ayuso y a la señora Matute, la consejera de Sanidad, decir que no iban a crear un registro de objetores al aborto en Madrid porque no estaban a favor de las listas negras, y, claro, cualquiera que conozca un mínimo el funcionamiento de la sanidad pública madrileña sabe que ya hay un registro de objetores en marcha, que es el registro de objetores de la prestación de ayuda a morir, que depende de su dirección general; yo esto lo he dicho varias veces en esta comisión. Si esa idea de que los registros de objetores son listas negras, ¿no suponía una desconfianza hacia su dirección general y hacia usted misma?, porque yo entiendo y doy por hecho que usted no maneja el registro de objetores a la prestación de ayuda a morir, a la eutanasia, como una lista negra, o sea, no se me pasa por la cabeza, pero, cuando la señora Ayuso y la señora Matute lo repiten una y otra vez, entiendo que por algo será o algo querrán decir. Yo, de hecho, intentando pensar que a lo mejor no es solo batalla cultural y afán de dar un titular lo que alienta esas declaraciones, sino que realmente sea un registro que sea delicado por más motivos, pregunté, hice una pregunta parlamentaria, una pregunta escrita, si era un registro que estaba sufriendo particulares ataques informáticos, por ejemplo, para intentar desvelar</seg>
           <seg>esos nombres, y ustedes me han contestado que no, que no es un registro particularmente vulnerable y que no se han detectado esos ataques, así que yo, de verdad, esta narrativa de la presidenta y de la consejera de Sanidad sobre las listas negras no la entiendo, no sé si usted me puede explicar algo más.</seg>
           <seg>Lo cierto es que como el Ministerio de Sanidad ha hecho unas políticas sólidas a favor de los derechos sexuales y reproductivos de las mujeres, ha decidido llegar con este asunto hasta las últimas consecuencias, iniciar a través de la alta Inspección acciones legales contra la Comunidad de Madrid, que el Tribunal Superior de Justicia ha validado, pues, cuando la señora Ayuso y la señora Matute han visto que se estaban jugando una inhabilitación por no cumplir la ley y las órdenes, se ha puesto en marcha la creación del registro de objetores al aborto por fin, y el aborto en la sanidad pública será una realidad en Madrid.</seg>
           <seg>Pero yo quiero hablarle del de eutanasia, que es el que ya está en marcha y sobre el que creo que usted nos puede ilustrar. Estas semanas pasadas hemos asistido a un espectáculo absolutamente bochornoso, con todo el “reaccionariado” saliendo en tromba a cargar contra el derecho a morir dignamente; es más, en algunos -me cuesta llamarlos medios de comunicación, porque es cuestionable- medios de comunicación muy de derechas, convenientemente regados con dinero público de la Comunidad de Madrid, no solamente han difundido bulos sobre la eutanasia, sino también bulos vinculados con la eutanasia y la donación de órganos, que esto me parece una cosa extremadamente grave. Yo quiero pensar que en la Consejería de Sanidad no están de acuerdo con esos bulos, que no van a cuestionar ni nuestro valiosísimo sistema de trasplantes ni a la Organización Nacional de Trasplantes, pero, claro, en esta misma Cámara yo he escuchado a la señora Ayuso echar la culpa al Ministerio de Sanidad del aumento de casos de sarampión, cuando la vacunación es competencia de las comunidades autónomas, así, para empezar, y, segundo, el aumento de casos de sarampión en España tiene que ver con que está circulando más en otros países y el grueso de casos son importados o en relación con la importación; entonces, cuando se tiene tan poco afecto a la verdad y al rigor, pues preocupa. Yo he escuchado con mis oídos a la consejera de Sanidad, cuando la crisis de mpox, pedir pruebas en Barajas, unas pruebas que eran físicamente imposible de aplicar, cosa que ella sabía perfectamente; he visto a la presidenta Ayuso utilizar las audiciones en contexto de chemsex como arma arrojadiza contra la izquierda, con muy mala fortuna por su parte, porque todas las propuestas revolucionarias del PP de Ayuso sobre el chemsex las habíamos hecho antes y mejor en Más Madrid... Entonces, si ya es tan desleal este Gobierno con temas tan delicados como estos, con la eutanasia y con los trasplantes ¿van a ser así de delicados? Cuando el Gobierno de la Comunidad de Madrid se ha dedicado a hablar del registro de objetores como lista negra, ¿estaban siendo más o menos desleales que quienes han alimentado estos bulos contra los trasplantes financiados por la Comunidad de Madrid?</seg>
         </u>
-        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u76">
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u77">
           <pb n="33660" />
           <seg>Muchas gracias. Señora directora general, tiene la palabra.</seg>
-          <seg>La Sra. DIRECTORA GENERAL DE INSPECCIÓN Y ORDENACIÓN SANITARIA (Jimeno Alcalde): Buenas tardes. Gracias, presidenta. Buenas tardes, señorías. Señora Carmona, el registro de profesionales sanitarios objetores de conciencia para realizar ayuda a morir se dispone en base al marco normativo vigente, en particular por lo dispuesto en el artículo 13 del Decreto 225/2021, de 6 de octubre,</seg>
+        </u>
+        <u who="#directora-general-de-inspeccion-y-ordenacion-sanitaria-jimeno-alcalde" ana="#guest #turno.intervencion" xml:id="u78">
+          <pb n="33660" />
+          <seg>Buenas tardes. Gracias, presidenta. Buenas tardes, señorías. Señora Carmona, el registro de profesionales sanitarios objetores de conciencia para realizar ayuda a morir se dispone en base al marco normativo vigente, en particular por lo dispuesto en el artículo 13 del Decreto 225/2021, de 6 de octubre,</seg>
           <seg>del Consejo de Gobierno, por el que se crea y regula dicho registro y la Comisión de Garantía y Evaluación. Este precepto establece de forma clara el carácter del registro y fija las condiciones en las que puede tratarse la información que contiene, siempre con pleno respeto a los derechos de los profesionales sanitarios.</seg>
-        </u>
-        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u77">
-          <pb n="33661" />
-          <seg>Muchas gracias. Señora Carmona, tiene la palabra; le queda un minuto diez.</seg>
-        </u>
-        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u78">
-          <pb n="33661" />
-          <seg>¿Está de acuerdo con las declaraciones de la señora Ayuso de que un registro de objetores en la sanidad pública madrileña es la creación de una lista negra?</seg>
         </u>
         <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u79">
           <pb n="33661" />
+          <seg>Muchas gracias. Señora Carmona, tiene la palabra; le queda un minuto diez.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u80">
+          <pb n="33661" />
+          <seg>¿Está de acuerdo con las declaraciones de la señora Ayuso de que un registro de objetores en la sanidad pública madrileña es la creación de una lista negra?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="33661" />
           <seg>Le recuerdo, señora directora general, como a los anteriores comparecientes, que la pregunta que usted tiene que contestar es la pregunta que está registrada; tiene la palabra.</seg>
-          <seg>La Sra. DIRECTORA GENERAL DE INSPECCIÓN Y ORDENACIÓN SANITARIA (Jimeno Alcalde): Gracias, presidenta. El acceso a los datos contenidos en el registro queda limitado exclusivamente a los supuestos previstos en la norma y a las finalidades legalmente establecidas sin que pueda utilizarse para fines distintos de los expresamente contemplados. El artículo 2 del decreto establece que la finalidad de la norma es hacer efectivo el derecho a la objeción de conciencia de los profesionales sanitarios directamente implicados en la prestación de ayuda para morir y hacer efectivo el derecho de toda persona a solicitar y recibir la ayuda para morir.</seg>
+        </u>
+        <u who="#directora-general-de-inspeccion-y-ordenacion-sanitaria-jimeno-alcalde" ana="#guest #turno.duplica" xml:id="u82">
+          <pb n="33661" />
+          <seg>Gracias, presidenta. El acceso a los datos contenidos en el registro queda limitado exclusivamente a los supuestos previstos en la norma y a las finalidades legalmente establecidas sin que pueda utilizarse para fines distintos de los expresamente contemplados. El artículo 2 del decreto establece que la finalidad de la norma es hacer efectivo el derecho a la objeción de conciencia de los profesionales sanitarios directamente implicados en la prestación de ayuda para morir y hacer efectivo el derecho de toda persona a solicitar y recibir la ayuda para morir.</seg>
           <seg>Asimismo, el tratamiento de estos datos personales se realiza en todo momento conforme a la normativa vigente en materia de protección de datos, aplicándose las medidas técnicas y organizativas necesarias para garantizar su seguridad, integridad, confidencialidad y trazabilidad, de manera que se evite cualquier acceso no autorizado o uso indebido de la información. De forma expresa, el artículo 13.2 del decreto establece que la protección de los datos recabados se adecuará a lo dispuesto en el Reglamento 2016/679, del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales, y la Ley Orgánica 3/ 2018, de 5 de diciembre, de Protección de Datos Personales y Garantía de los Derechos Digitales. Y en el punto tercero de este mismo artículo se establece que los profesionales inscritos en el registro tendrán acceso individualizado a los datos de su inscripción y podrán ejercer sus derechos en materia de protección de datos a través de la sede electrónica de la Administración de la Comunidad de Madrid, con los formularios normalizados disponibles. El propio decreto establece que la información contenida en el registro no tiene carácter público y que su conocimiento queda restringido a los órganos y unidades competentes, únicamente en la medida en que resulte imprescindible para el cumplimiento de las funciones que la norma les atribuye. De este modo, la Comunidad de Madrid asegura que el ejercicio del derecho a la objeción de conciencia se produzca en un marco de plena protección jurídica y respeto a la intimidad personal y profesional de los facultativos.</seg>
           <seg>Conviene subrayar además que el diseño y funcionamiento del registro responde a un equilibrio cuidadosamente establecido por la norma entre, por un lado, la protección de los derechos</seg>
           <seg>individuales de los profesionales sanitarios, siempre dentro de los límites legales y con las máximas garantías... A su vez, los mecanismos de seguridad implementados en el registro de profesionales sanitarios objetores de conciencia para realizar la ayuda a morir se establecen en base a que la aplicación es accesible únicamente desde la red corporativa. Existen mecanismos de control de acceso en los que los usuarios disponen de cuentas nominales, protegidas mediante credenciales únicas, con vigencia limitada, bloqueo ante intentos fallidos y con protección multifactor en los accesos desde internet. Las cuentas son creadas siguiendo los procedimientos establecidos bajo el principio de mínimo privilegio y segregación de funciones. La función se transmite cifrada y se realizan pruebas de revisión de vulnerabilidad.</seg>
         </u>
-        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u80">
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u83">
           <pb n="33662" />
           <seg>Muchas gracias. Señora Carmona, le queda un minuto.</seg>
         </u>
-        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u81">
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u84">
           <pb n="33662" />
           <seg>Tal y como lo ha descrito, a mí no me parece en absoluto una lista negra, creo que está garantizada la confidencialidad y creo que el registro está funcionando bien; no entiendo por qué la presidenta Ayuso dice que los registros lo son, y me parece que es despreciar su trabajo, y tampoco entiendo por qué le hacen esto a usted ni por qué tratan así cosas que hace la propia consejería.</seg>
           <seg>Lo cierto es que en Madrid no solo hay un registro de objetores, ¡es que en Madrid se están haciendo eutanasias! Atendiendo a la propia memoria anual del Sermas, se tramitaron 104 expedientes en 2024, se aplicaron 59 eutanasias, sin escándalos, sin ruido. Alguna de las solicitudes estaba en relación con trastorno mental; la prestación de ayuda a morir en personas con trastorno mental fue una de las líneas específicas de formación continuada sobre la prestación de ayuda a morir.</seg>
           <seg>Yo diría que no todo el mundo en la consejería se está comportando de forma fanática, creo que las cosas se están haciendo razonablemente bien, aunque es agilizable, pues dieciocho de los solicitantes murieron antes de que se tramitara su expediente; creo que hay un margen de mejora, pero en general creo que la eutanasia en Madrid se está aplicando razonablemente bien. La cuestión es que, si están aplicándola bien y no se están comportando como fanáticos, ¿por qué la consejera de Sanidad y la presidenta Ayuso hablan como fanáticas de esto? ¿Por qué no hay una congruencia entre lo que la Consejería de Sanidad hace y lo que la Consejería de Sanidad dice?</seg>
         </u>
-        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u82">
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u85">
           <pb n="33662" />
           <seg>Gracias. Señora directora general, tiene la palabra y un minuto trece todavía.</seg>
-          <seg>La Sra. DIRECTORA GENERAL DE INSPECCIÓN Y ORDENACIÓN SANITARIA (Jimeno Alcalde): Gracias, presidenta. En conclusión, el registro de profesionales sanitarios objetores de conciencia a realizar ayuda a morir está claramente definido y garantizado en la normativa autonómica vigente, asegurando el pleno respeto a los derechos de los profesionales sanitarios y el cumplimiento estricto de la legislación en materia de protección de datos. La Comunidad de Madrid actúa, por tanto, con absoluto rigor jurídico y con total respeto a la intimidad y a la libertad de conciencia de los profesionales sanitarios en el marco de sus competencias y de acuerdo con lo previsto en el Decreto 225/2021. Gracias.</seg>
         </u>
-        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u83">
+        <u who="#directora-general-de-inspeccion-y-ordenacion-sanitaria-jimeno-alcalde" ana="#guest #turno.duplica" xml:id="u86">
+          <pb n="33662" />
+          <seg>Gracias, presidenta. En conclusión, el registro de profesionales sanitarios objetores de conciencia a realizar ayuda a morir está claramente definido y garantizado en la normativa autonómica vigente, asegurando el pleno respeto a los derechos de los profesionales sanitarios y el cumplimiento estricto de la legislación en materia de protección de datos. La Comunidad de Madrid actúa, por tanto, con absoluto rigor jurídico y con total respeto a la intimidad y a la libertad de conciencia de los profesionales sanitarios en el marco de sus competencias y de acuerdo con lo previsto en el Decreto 225/2021. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u87">
           <pb n="33663" />
           <seg>Muchas gracias, señora directora general; le aseguro que no es fácil que la señora Carmona le diga a un director general que está haciendo las cosas razonablemente bien, así que la felicito, porque es la primera vez que viene... (Rumores.) No, se agradece mucho, pero le digo que no es frecuente. Es la primera vez que viene la señora Jimeno, así que supongo que se irá contenta.</seg>
           <seg>Finalizada la tramitación de esta iniciativa, pasamos al noveno y último punto del orden del día.</seg>
-          <seg>──── RUEGOS Y PREGUNTAS. ────</seg>
-          <seg>¿Algún ruego o alguna pregunta? (Pausa.) Pues, no habiendo más asuntos, se levanta la sesión. Muchas gracias a todos.</seg>
-          <seg>(Se levanta la sesión a las 17 horas y 28 minutos).</seg>
-          <seg>DIRECCIÓN DE GESTIÓN PARLAMENTARIA SERVICIO DE PUBLICACIONES Plaza de la Asamblea de Madrid, 1 - 28018-Madrid Web: www.asambleamadrid.es e-mail: publicaciones@asambleamadrid.es</seg>
-          <seg>Depósito legal: M. 19.464-1983 - ISSN 2660-8219 Asamblea de Madrid</seg>
         </u>
+      </div>
+      <div type="debateSection" xml:id="debate-10">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u88">
+          <pb n="33663" />
+          <seg>¿Algún ruego o alguna pregunta? (Pausa.) Pues, no habiendo más asuntos, se levanta la sesión. Muchas gracias a todos.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 17 horas y 28 minutos).</note>
       </div>
     </body>
   </text>

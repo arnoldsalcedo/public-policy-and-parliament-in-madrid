@@ -39,8 +39,8 @@ Hueco que deja la matriz frente a esta metodología: ningún estudio de los 20 c
 
 Primer ejemplo de codificación TEI según Parla-CLARIN/ParlaMint en
 [`ejemplo-tei/`](ejemplo-tei/README.md): Comisión de Sanidad del
-06-04-2026 (Diario 737), 83 turnos en 9 `debateSection` con tipo de
-turno según la secuencia PCOC (62 intervención, 13 réplica, 8 dúplica),
+06-04-2026 (Diario 737), 88 turnos en 10 `debateSection` con tipo de
+turno según la secuencia PCOC (65 intervención, 13 réplica, 10 dúplica),
 **válido contra el esquema estricto `ParlaMint-TEI.rng`**, con raíz
 `teiCorpus` (`ParlaMint-ES-MAD.xml`: `listOrg`/`listPerson` enlazando los
 `@who`, taxonomías de roles y de tipo de turno, **válida contra

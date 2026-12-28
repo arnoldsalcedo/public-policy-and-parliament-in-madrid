@@ -72,6 +72,14 @@ PERSONS = [
     ("directora-general-de-salud-publica-andradas-aragones",
      "Elena", ["Andradas", "Aragonés"], "F",
      ("gobierno-comunidad-madrid", "member", "Directora General de Salud Pública"), None),
+    ("director-general-de-gestion-economico-financiera-nieves-gonzalez",
+     "José", ["Nieves", "González"], "M",
+     ("gobierno-comunidad-madrid", "member",
+      "Director General de Gestión Económico-Financiera"), None),
+    ("directora-general-de-inspeccion-y-ordenacion-sanitaria-jimeno-alcalde",
+     "Pilar", ["Jimeno", "Alcalde"], "F",
+     ("gobierno-comunidad-madrid", "member",
+      "Directora General de Inspección y Ordenación Sanitaria"), None),
 ]
 
 def el(parent, tag, text=None, **attrs):
@@ -108,8 +116,8 @@ def build(tag_counts=None):
     es = el(fd, "editionStmt")
     el(es, "edition", "1.0")
     ext = el(fd, "extent")
-    lang(el(ext, "measure", "83 intervenciones", unit="speeches", quantity="83"))
-    lang(el(ext, "measure", "15437 palabras", unit="words", quantity="15437"))
+    lang(el(ext, "measure", "88 intervenciones", unit="speeches", quantity="88"))
+    lang(el(ext, "measure", "15349 palabras", unit="words", quantity="15349"))
     ps = el(fd, "publicationStmt")
     pub = lang(el(ps, "publisher"))
     lang(el(pub, "orgName", "Public Policy and Parliament in Madrid"))

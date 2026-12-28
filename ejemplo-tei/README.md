@@ -15,10 +15,11 @@ Enlace de mediateca pedido el 2026-12-28:
   nuevo con la lectura de texto disponible, y no hizo falta: el documento
   constaba descargado y verificado.
 - **Resultado:** `diario-737-2026-04-06-comision-sanidad.xml` — componente
-  TEI de sesión con 83 turnos (`u`), 12 oradores, 9 `debateSection`
-  (apertura + 8 preguntas PCOC) y 15.437 palabras en los `seg`. Cada
-  turno lleva tipo según la secuencia PCOC: **62 intervención, 13
-  réplica y 8 dúplica** (ver «Método»). **Válido contra el esquema
+  TEI de sesión con 88 turnos (`u`), 14 oradores, 10 `debateSection`
+  (apertura + 8 preguntas PCOC + ruegos y preguntas) y 15.349 palabras
+  en los `seg` (sin encabezados de orador ni pie editorial). Cada
+  turno lleva tipo según la secuencia PCOC: **65 intervención, 13
+  réplica y 10 dúplica** (ver «Método»). **Válido contra el esquema
   estricto `ParlaMint-TEI.rng`** (ver «Validación»).
 - **Informe de sesión:** [`informe-sesion-diario-737.md`](informe-sesion-diario-737.md)
   extrae del XML estructura, orden del día, oradores, grupos, turnos,
@@ -26,7 +27,7 @@ Enlace de mediateca pedido el 2026-12-28:
   corpus.
 - **Raíz del corpus:** `ParlaMint-ES-MAD.xml` (`teiCorpus`) con `listOrg`
   (6 organizaciones: Asamblea, cuatro grupos parlamentarios y Gobierno),
-  `listPerson` (141 registros: las 136 personas de la mediateca más los
+  `listPerson` (143 registros: las 136 personas de la mediateca más los
   comparecientes de la sesión; Rodríguez Roiloa dos veces por la errata
   «Director Geneal…»), taxonomías de roles (`chair`/`guest`/`regular`),
   de reunión (`parla.sitting`/`parla.term`) y de tipo de turno
@@ -53,8 +54,12 @@ Enlace de mediateca pedido el 2026-12-28:
    - `u who="#orador" ana="#chair|#guest|#regular #turno.…"` por turno
      en orden cronológico, con `seg` por párrafo, `pb n` con la página
      impresa y `note type="transcriber"` para acotaciones. Roles:
-     `#chair` presidencia (44 turnos), `#guest` comparecientes del
-     Gobierno (14), `#regular` resto (25).
+     `#chair` presidencia (45 turnos), `#guest` comparecientes del
+     Gobierno (18), `#regular` resto (25). Los encabezados de
+     compareciente con cargo largo se reconocen aunque el nombre entre
+     paréntesis se parta entre líneas («(Nieves / González):»), ruegos
+     y preguntas va en sección propia y el pie editorial del Diario
+     queda fuera del texto.
    - Tipo de turno (segundo token de `@ana`, taxonomía `parla-turnos` de
      la raíz), según la secuencia de pregunta oral: en cada PCOC el
      primer turno de cada bando es `#turno.intervencion` (formulación de
@@ -66,16 +71,16 @@ Enlace de mediateca pedido el 2026-12-28:
      bando, no por nombre, porque el encabezado del compareciente
      incluye el cargo y puede variar o traer erratas entre turnos
      («Director Geneal…»/«Director General…», misma persona: `u20`/`u24`).
-     Conteos del Diario 737: **62 intervención** (44 presidencia + 12
-     diputadas/os: 4 de apertura y 8 formulaciones + 6 respuestas
-     codificadas), **13 réplica** y **8 dúplica**; en palabras, 10.064 /
-     3.214 / 2.159 de 15.437.
+     Conteos del Diario 737: **65 intervención** (45 presidencia + 12
+     diputadas/os: 4 de apertura y 8 formulaciones + 8 respuestas),
+     **13 réplica** y **10 dúplica**; en palabras, 9.374 / 3.214 /
+     2.761 de 15.349.
    - Las listas de personas y organizaciones no van en el componente: en
      ParlaMint viven en la cabecera de la raíz `teiCorpus`
      (`ParlaMint-ES-MAD.xml`, construida por `construir_raiz_corpus.py`).
-3. El ajuste a la cabecera ParlaMint no tocó el texto: los 83 turnos con
-   sus `seg` son idénticos a la primera versión, que era XML bien formado
-   pero no válida (7 errores de cabecera/estructura).
+3. El texto literal de los turnos no se toca: las correcciones del
+   conversor solo separan turnos antes incrustados, mueven ruegos y
+   preguntas a su sección y retiran el pie editorial.
 
 ## Validación
 
@@ -117,13 +122,15 @@ el Diario, sin afiliación inventada.
 | `bonmati-garcia` | Bonmati García | — |
 | `gonzalez-moreno` | González Moreno | — |
 | `directora-general-de-salud-publica-andradas-aragones` | Directora General de Salud Pública (Andradas Aragonés) | — |
+| `director-general-de-gestion-economico-financiera-nieves-gonzalez` | Director General de Gestión Económico-Financiera (Nieves González) | — |
+| `directora-general-de-inspeccion-y-ordenacion-sanitaria-jimeno-alcalde` | Directora General de Inspección y Ordenación Sanitaria (Jimeno Alcalde) | — |
 
 ## Límites declarados
 
 - Registro de personas completo: las 136 personas del índice de la
   mediateca (XIII Legislatura, 4 páginas, enumeradas en navegador en
   vivo el 28-12-2026) con grupo parlamentario, más los comparecientes
-  de la sesión codificada; 141 registros en `listPerson`, raíz válida
+  de la sesión codificada; 143 registros en `listPerson`, raíz válida
   contra `ParlaMint-teiCorpus.rng`.
 - Dos `xml:id` para Rodríguez Roiloa por una errata del Diario
   («Director Geneal…» en un encabezado): se conserva tal cual y se
@@ -132,12 +139,9 @@ el Diario, sin afiliación inventada.
   al pie de cada página del Diario, así que puede ir una página por detrás
   del inicio real del turno. Precisión de página exacta: pendiente.
 - Réplica/dúplica se marcan por tipo de turno, pero sin relación
-  explícita de respuesta a un turno anterior concreto; y dos respuestas
-  (`u71`, `u76`) y dos dúplicas (`u79`, `u82`) de Nieves González y
-  Jimeno Alcalde siguen incrustadas en turnos de la presidenta, así que
-  cuentan como intervención de presidencia en los conteos codificados:
-  las dúplicas reales de la sesión son 10, no 8. La siguiente capa es
-  afirmación/veredicto/evidencia enlazados por `xml:id` de turno.
+  explícita de respuesta a un turno anterior concreto. La siguiente
+  capa es afirmación/veredicto/evidencia enlazados por `xml:id` de
+  turno.
 - Sin anotación lingüística (lemas, sintaxis, entidades): eso es la capa
   ParlaMint.ana, posterior.
 

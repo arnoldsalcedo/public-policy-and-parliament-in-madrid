@@ -36,7 +36,17 @@ XML = "http://www.w3.org/XML/1998/namespace"
 ET.register_namespace("", TEI)
 ET.register_namespace("xml", XML)
 
-SPEAKER = re.compile(r"^\s*(La Sra\.|El Sr\.)\s+([A-ZÁÉÍÓÚÜÑ][^:]{2,90}):\s*(.*)$")
+SPEAKER = re.compile(r"^\s*(La Sra\.|El Sr\.)\s+([A-ZÁÉÍÓÚÜÑ][^:]{2,140}):\s*(.*)$")
+# Encabezado de orador partido entre líneas por cargo largo, p. ej.
+# «El Sr. DIRECTOR GENERAL DE GESTIÓN ECONÓMICO-FINANCIERA (Nieves» /
+# «González): …»: sin unirlo, la respuesta queda incrustada en el turno
+# anterior (Diario 737, antiguos u71/u76/u79/u82).
+SPEAKER_START = re.compile(r"^\s*(La Sra\.|El Sr\.)\s+[A-ZÁÉÍÓÚÜÑ]")
+# Punto del orden del día sin expediente, con guiones: ruegos y preguntas.
+SECTION = re.compile(r"^\s*─+\s*(.+?)\.?\s*─+\s*$")
+# Pie editorial del Diario: no es texto de la sesión.
+EDITORIAL = re.compile(r"^\s*DIRECCIÓN DE GESTIÓN PARLAMENTARIA")
+SESSION_NOTE = re.compile(r"^\(Se (?:abre|levanta) la sesión.*\)\.$")
 AGENDA = re.compile(r"^\s*((?:PCOC|PCOP|PNL|C|PL|PROP\.?L)-[\d/]+(?:\s+RGEP\.[\d.]+)?\..*)$")
 PAGE = re.compile(r"^\s*(\d{5})\s*$")
 HEADER = re.compile(r"DIARIO DE SESIONES DE LA ASAMBLEA DE MADRID")
@@ -182,8 +192,12 @@ def build_tei(a, debates, persons):
     rev = el(header, "revisionDesc")
     el(rev, "change", "Conversión del Diario a TEI con convertir_diario_tei.py; "
                       "tipo de turno (intervención/réplica/dúplica) codificado "
-                      "en @ana según la secuencia de pregunta oral, sin tocar "
-                      "el texto literal; validado contra ParlaMint-TEI.rng.",
+                      "en @ana según la secuencia de pregunta oral; "
+                      "encabezados de compareciente con cargo largo "
+                      "reconocidos aunque se partan entre líneas, ruegos "
+                      "y preguntas en sección propia y pie editorial "
+                      "fuera del texto, sin tocar el texto literal; "
+                      "validado contra ParlaMint-TEI.rng.",
        when=today)
 
     text_el = el(root, "text", ana="#parla.sitting", lang="es")
@@ -226,14 +240,21 @@ def main():
     a = ap.parse_args()
 
     lines = open(a.txt, encoding="utf-8").read().splitlines()
-    # Encabezados de orador partidos en dos líneas: unir con la siguiente.
+    # Encabezados de orador partidos entre líneas (cargo largo, nombre
+    # entre paréntesis partido): unir hasta que el encabezado cierre con
+    # «):» o «:», como mucho tres líneas.
     joined, i = [], 0
     while i < len(lines):
-        if (re.match(r"^\s*(La Sra\.|El Sr\.)\s+[A-ZÁÉÍÓÚÜÑ ]+$", lines[i])
-                and i + 1 < len(lines) and re.match(r"^\s*\([^)]*\):", lines[i + 1])):
-            joined.append(lines[i].rstrip() + " " + lines[i + 1].strip()); i += 2
-        else:
-            joined.append(lines[i]); i += 1
+        line = lines[i]
+        if SPEAKER_START.match(line) and not SPEAKER.match(line):
+            for _ in range(3):
+                if i + 1 >= len(lines):
+                    break
+                i += 1
+                line = line.rstrip() + " " + lines[i].strip()
+                if SPEAKER.match(line):
+                    break
+        joined.append(line); i += 1
     lines = joined
     # El cuerpo empieza tras el sumario: "(Se abre la sesión"
     start = next(i for i, l in enumerate(lines) if "(Se abre la sesión" in l)
@@ -250,7 +271,10 @@ def main():
             current[1].append(("u", turn)); turn = None
 
     page = None
+    resume = None  # orador que continúa tras un encabezado de sección
     for raw in lines[start:]:
+        if EDITORIAL.match(raw):
+            break  # pie editorial: fuera del texto de la sesión
         line = raw.rstrip()
         if HEADER.search(line) or line.strip() == "\f":
             continue
@@ -270,13 +294,27 @@ def main():
             current = (g.group(1).strip(), [])
             debates.append(current)
             continue
+        sec = SECTION.match(line)
+        if sec:
+            # Ruegos y preguntas: sección propia; quien seguía hablando
+            # (la presidencia) continúa en un turno nuevo de la sección.
+            resume = turn[0] if turn else None
+            flush()
+            current = (sec.group(1).strip().capitalize(), [])
+            debates.append(current)
+            continue
         text = line.strip()
         if not text:
             if turn and turn[1][-1]:
                 turn[1].append("")
             continue
+        if SESSION_NOTE.match(text):
+            flush()
+            current[1].append(("note", text)); continue
         if text.startswith("(") and text.endswith(").") and not turn:
             current[1].append(("note", text)); continue
+        if not turn and resume:
+            turn = [resume, [text], page]; resume = None; continue
         if turn:
             if turn[1][-1]:
                 turn[1][-1] += " " + text
