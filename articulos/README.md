@@ -1,6 +1,6 @@
 # Artículos: discurso parlamentario y políticas públicas sanitarias
 
-Selección de 18 artículos verificados el 28-12-2026. PDF solo cuando existe versión abierta legítima descargable (7); el resto queda como ficha con DOI y enlace en `../fichas/` (11).
+Selección de 20 artículos verificados el 28-12-2026 (18 por deep research en PubMed, OpenAlex, Crossref, Dialnet y SciELO; 2 más localizados después en Google Scholar en vivo: n.º 19 y 20). PDF solo cuando existe versión abierta legítima descargable (9); el resto queda como ficha con DOI y enlace en `../fichas/` (11).
 
 | # | Estudio | Tema | Acceso |
 |---|---|---|---|
@@ -22,5 +22,7 @@ Selección de 18 artículos verificados el 28-12-2026. PDF solo cuando existe ve
 | 16 | Weiss y Zoorob 2021 | Opioides, Congreso EE. UU. | Ficha (sin OA localizado) |
 | 17 | Devani et al. 2023 | Diabetes, India | Ficha (OA, descarga bloqueada) |
 | 18 | Baker 2008 | Discapacidad/autismo, Canadá | Ficha (sin OA localizado) |
+| 19 | Alexander et al. 2025 | Migrantes y recargo sanitario, Reino Unido | PDF descargado (OA, repositorio Stirling) |
+| 20 | van Baar et al. 2023 | Estilo de vida vs determinantes sociales, Países Bajos | PDF descargado (OA, repositorio Utrecht) |
 
 Matriz de variables (entradas, metodología, salidas): `../matriz-variables-estudios-discurso-parlamentario-salud.xlsx`.
