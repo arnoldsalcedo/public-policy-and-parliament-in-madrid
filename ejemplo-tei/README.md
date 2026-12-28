@@ -19,6 +19,9 @@ Enlace de mediateca pedido el 2026-12-28:
   (apertura + 8 preguntas PCOC) y 15.437 palabras en los `seg`.
   **Válido contra el esquema estricto `ParlaMint-TEI.rng`** (ver
   «Validación»).
+- **Informe de sesión:** [`informe-sesion-diario-737.md`](informe-sesion-diario-737.md)
+  extrae del XML estructura, orden del día, oradores, grupos, turnos,
+  palabras, réplicas observables, incidentes y límites del corpus.
 
 ## Método
 
