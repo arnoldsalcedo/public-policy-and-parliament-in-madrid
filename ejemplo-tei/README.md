@@ -16,8 +16,9 @@ Enlace de mediateca pedido el 2026-12-28:
   constaba descargado y verificado.
 - **Resultado:** `diario-737-2026-04-06-comision-sanidad.xml` — componente
   TEI de sesión con 88 turnos (`u`), 14 oradores, 10 `debateSection`
-  (apertura + 8 preguntas PCOC + ruegos y preguntas) y 15.349 palabras
-  en los `seg` (sin encabezados de orador ni pie editorial). Cada
+  (apertura + 8 preguntas PCOC + ruegos y preguntas) y 15.334 palabras habladas
+  en los `seg` (sin encabezados de orador, pie editorial ni
+  acotaciones, que van como eventos; ver «Método»). Cada
   turno lleva tipo según la secuencia PCOC: **65 intervención, 13
   réplica y 10 dúplica** (ver «Método»). **Válido contra el esquema
   estricto `ParlaMint-TEI.rng`** (ver «Validación»).
@@ -34,7 +35,13 @@ Enlace de mediateca pedido el 2026-12-28:
   (`turno.intervencion`/`turno.replica`/`turno.duplica`), `respStmt`/
   `funder` y XInclude del componente. **Válida contra
   `ParlaMint-teiCorpus.rng`**; ningún `@who` ni `@ana` del componente
-  queda sin registro/categoría.
+  queda sin registro/categoría. Cargo (`occupation`), mandato XIII
+  Legislatura (`affiliation` a la Asamblea con `note type="period"`,
+  sin fechas inventadas) y sustituciones de la sesión
+  (`affiliation role="replacement"`: González Moreno por Cuartero
+  Lorenzo, De las Heras Tundidor por Pérez Bordejé y Pelegrina López
+  por Brabezo Carballo; sin sustituciones en Socialista y Más Madrid)
+  constan como metadatos.
 
 ## Método
 
@@ -53,7 +60,7 @@ Enlace de mediateca pedido el 2026-12-28:
      expediente (PCOC-… RGEP.…) en el `head`.
    - `u who="#orador" ana="#chair|#guest|#regular #turno.…"` por turno
      en orden cronológico, con `seg` por párrafo, `pb n` con la página
-     impresa y `note type="transcriber"` para acotaciones. Roles:
+     impresa. Roles:
      `#chair` presidencia (45 turnos), `#guest` comparecientes del
      Gobierno (18), `#regular` resto (25). Los encabezados de
      compareciente con cargo largo se reconocen aunque el nombre entre
@@ -74,7 +81,18 @@ Enlace de mediateca pedido el 2026-12-28:
      Conteos del Diario 737: **65 intervención** (45 presidencia + 12
      diputadas/os: 4 de apertura y 8 formulaciones + 8 respuestas),
      **13 réplica** y **10 dúplica**; en palabras, 9.374 / 3.214 /
-     2.761 de 15.349.
+     2.761 de 15.334 palabras habladas.
+   - Relaciones e incidentes (`aplicar_capa_minima.py`, idempotente,
+     tras el conversor): cada turno sustantivo de pregunta oral lleva
+     `@corresp` al turno al que responde (31 relaciones; respuesta ->
+     formulación, réplica -> último turno compareciente, dúplica ->
+     último turno de quien pregunta; continuaciones `u56`/`u66`
+     también a su réplica anterior; presidencia sin `@corresp`).
+     Acotaciones como eventos dentro del `seg`: `(Pausa.)` ->
+     `incident type="pause"` (3), `(Rumores.)` ->
+     `vocal type="murmuring"`, palabras no percibidas ->
+     `gap reason="inaudible"`, apertura/cierre ->
+     `incident type="entering"/"leaving"`, con `desc` literal.
    - Las listas de personas y organizaciones no van en el componente: en
      ParlaMint viven en la cabecera de la raíz `teiCorpus`
      (`ParlaMint-ES-MAD.xml`, construida por `construir_raiz_corpus.py`).
@@ -164,8 +182,11 @@ el Diario, sin afiliación inventada.
 - `pb` recoge la última página impresa vista antes del turno; el número va
   al pie de cada página del Diario, así que puede ir una página por detrás
   del inicio real del turno. Precisión de página exacta: pendiente.
-- Réplica/dúplica se marcan por tipo de turno, pero sin relación
-  explícita de respuesta a un turno anterior concreto.
+- Quedan 4 `(Pausa.)` dentro del `head` de sección, absorbidos con
+  la presentación de presidencia: pendientes de segmentación, no
+  duplicados como `incident`. El cargo de consejeras/os del registro
+  general consta solo como diputada/o y el mandato se declara por
+  legislatura, sin fechas de inicio/fin.
 - Sin tiempos por turno: solo anclas de sesión y el `start=4885` del
   enlace, sin asignar (ver «Alineación temporal y capas propias»).
 - Capa de afirmación/veredicto/evidencia/recepción preparada pero sin

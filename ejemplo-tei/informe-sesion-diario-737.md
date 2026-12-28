@@ -9,6 +9,14 @@
 > palabras)** y sigue válido contra ParlaMint. Los conteos de abajo
 > describen la versión anterior (83 turnos codificados, 87
 > intervenciones reconstruidas) y quedan como registro de aquel límite.
+>
+> **Capa mínima, parte 2 (28-12-2026):** cargo, mandato XIII
+> Legislatura y sustituciones constan como metadatos en la raíz
+> `teiCorpus`; 31 turnos llevan `@corresp` explícito al turno al que
+> responden; pausas, rumores, palabras no percibidas y
+> apertura/cierre son eventos `incident`/`vocal`/`gap` (quedan 4
+> `(Pausa.)` en `head` de sección). Palabras habladas en `seg`:
+> 15.334. Componente y raíz siguen válidos contra ParlaMint.
 
 ## Comisión de Sanidad, 6 de abril de 2026 — Diario de Sesiones núm. 737
 
