@@ -25,6 +25,16 @@ Componentes y tradiciones:
 - Skill que implementa la metodología: [`analisis_intervencion_parlamentaria`](https://github.com/arnoldsalcedo/Skills/tree/main/skills/analisis_intervencion_parlamentaria) (en el repositorio privado `arnoldsalcedo/Skills`).
 - Proyecto de aplicación: [`analisis-intervenciones-parlamentarias`](https://github.com/arnoldsalcedo/analisis-intervenciones-parlamentarias) — análisis de María Pastor, Emilio Delgado y Marta Carmona (Asamblea de Madrid).
 
+## Corpus de literatura y matriz de variables
+
+20 estudios verificados sobre discurso parlamentario y políticas públicas sanitarias (18 por deep research en PubMed, OpenAlex, Crossref, Dialnet y SciELO; 2 más localizados en Google Scholar en vivo), reunidos el 2026-12-28:
+
+- [`articulos/`](articulos/README.md): índice de los 20 estudios, con 9 PDF de versión abierta legítima descargados.
+- [`fichas/`](fichas/): ficha con DOI y enlace de los 11 estudios sin PDF descargable.
+- [`matriz-variables-estudios-discurso-parlamentario-salud.xlsx`](matriz-variables-estudios-discurso-parlamentario-salud.xlsx): matriz de variables de análisis —columnas = estudios, filas = 23 variables en tres bloques: entradas (E1-E9), metodología de análisis (M1-M8) y salidas (S1-S6)—, con resumen visual, hoja de estudios y acceso, y leyenda y método.
+
+Hueco que deja la matriz frente a esta metodología: ningún estudio de los 20 combina censo completo de sesiones y turnos literales, fact checking afirmación a afirmación, triangulación presupuestaria y recepción en medios.
+
 ## Procedencia
 
 Glosario extraído de una búsqueda profunda en papers y journals relacionados con políticas públicas, con fuentes leídas el 2026-12-28 (confianza `index`: búsqueda y lectura de resúmenes/textos indexados; sin verificación en vivo de mediatecas ni de paywalls). Las referencias son verificables por autor, revista/editorial, año y URL/DOI cuando la fuente indexada lo daba.
