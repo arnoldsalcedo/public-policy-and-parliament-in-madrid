@@ -1,0 +1,920 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-10-05-comision-de-sanidad-842" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 842, Comisión de Sanidad, 2026-10-05 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Sanidad</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Sanidad, 2026-10-05</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="166" xml:lang="es">166 intervenciones</measure>
+        <measure unit="words" quantity="22205" xml:lang="es">22205 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-28">2026-12-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 842</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/watch?id=MzI5Y2RiNGItN2VkNS00NDc5LTljYjMtYzlkNzc4ZTAyYmRi</idno>
+          <date when="2026-10-05">2026-10-05</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="9">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="9">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="157">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="297">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="166">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Sanidad</name>
+          <date when="2026-10-05">2026-10-05</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-28">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 15 horas y 59 minutos).</note>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenas tardes, señorías. Se abre la sesión. Como primera cuestión previa, se solicita a los portavoces de los grupos parlamentarios que comuniquen a esta Mesa las sustituciones, de conformidad con lo dispuesto en el artículo 64.2, párrafo tercero, del Reglamento. ¿Por el Grupo Parlamentario Vox en Madrid?</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Buenas tardes, presidenta. Ninguna. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>¿Por el Grupo Parlamentario Socialista?</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Buenas tardes. Pues la pregunta sobre financiación de hospitales la va a defender la diputada Bonmati aunque está registrada a mi nombre; el resto, sin cambios. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>¿Por el Grupo Parlamentario Más Madrid?</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>No hay sustituciones. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>¿Por el Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Buenas tardes, presidenta. No hay sustituciones.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Finalizada esta cuestión preliminar, esta presidencia abre el primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-1869/2025 RGEP.6599. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué medidas se están contemplando para el refuerzo de las plantillas del Hospital Universitario Ramón y Cajal para optimizar la atención a los pacientes y las condiciones laborales del personal sanitario? Es la pregunta de contestación oral, a iniciativa de la señora Marta Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, sobre las medidas que se están contemplando para el refuerzo de las plantillas del Hospital Universitario Ramón y Cajal para optimizar la atención a los pacientes y las condiciones laborales del personal sanitario. Comparece para contestar en representación del Gobierno el señor director general de Recursos Humanos y Relaciones Laborales, don Miguel Ángel Rodríguez Roiloa, a quien ruego que se incorpore a la mesa. Ya saben que, conforme al artículo 196 del Reglamento, el tiempo máximo para tramitar la pregunta es de diez minutos, que serán repartidos en partes iguales entre el diputado y el Gobierno. (Pausa.) Buenas tardes, señor director general, bienvenido. Si está usted preparado, le doy la palabra ya a la señora Carmona; adelante.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u10">
+          <pb n="38886" />
+          <seg>Gracias, presidenta. Bienvenido, señor director general. Le pregunto qué medidas se están contemplando para reforzar las plantillas del Ramón y Cajal para optimizar tanto la atención a los pacientes como las condiciones laborales del personal sanitario. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="38886" />
+          <seg>Gracias. Señor director general, tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.intervencion" xml:id="u12">
+          <pb n="38886" />
+          <seg>Buenas tardes. Muchas gracias, señora presidenta. Señoría, la mejora de las condiciones laborales de los profesionales sanitarios y el conjunto de trabajadores del Sermas constituye una prioridad para la Consejería de Sanidad y una decisión estratégica para fortalecer nuestro sistema sanitario público, atraer y fidelizar profesionales en nuestra región. Esta política se desarrolla desde una perspectiva integral, actuando sobre la estabilidad laboral, sobre las retribuciones, sobre la organización del trabajo y también sobre la conciliación y el desarrollo profesional, y se desarrolla además desde el diálogo y la búsqueda de consenso con los representantes de los trabajadores en la Mesa Sectorial de Sanidad, que es el ámbito de negociación, como sabe, colectiva del personal del Sermas.</seg>
+          <seg>En los últimos años se ha realizado un esfuerzo estructural en las plantillas del Sermas: desde 2023 se han creado más de 3.600 nuevas plazas estatutarias para desarrollar nuevas acciones y consolidar programas asistenciales, al tiempo que, al finalizar este ejercicio, más de 32.600 profesionales habrán consolidado su empleo en el Sermas. Esta evolución se refleja también en el Hospital Universitario Ramón y Cajal, por el que usted pregunta, donde las plazas de personal sanitario estatutario en plantilla orgánica se han aumentado significativamente, y desde el año 2021 han tomado posesión como personal estatutario fijo 1.688 profesionales sanitarios procedentes de los distintos procesos selectivos; de ellos, 478 son médicos.</seg>
+          <seg>Además no se trata únicamente de incrementar el número de plazas, se trata también de adecuar los recursos humanos a las necesidades asistenciales, consolidar como estructurales actividades que antes eran temporales, mejorar la estabilidad de los profesionales, mejorar sus retribuciones y garantizar que el hospital continúe prestando una atención sanitaria de alta calidad. Por tanto, señorías, seguiremos trabajando en el refuerzo y la adecuada planificación de los recursos humanos del Hospital Universitario Ramón y Cajal, atendiendo a las necesidades asistenciales y organizativas que vayamos identificando. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="38886" />
+          <seg>Muchas gracias. Señora Carmona Osorio, tiene el turno de palabra; no le puedo decir el tiempo porque no funcionan los relojes, pero, vamos, ha utilizado muy poquito.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="38886" />
+          <seg>A ver, señor Roiloa, por favor, no me haga trampas, porque me dice: se han incorporado un montón de facultativos, y eran facultativos que ya estaban trabajando en el Ramón y Cajal y simplemente lo estaban en situación de temporalidad, firmando contratos una vez al año, en el mejor de los casos, o cada seis meses. Es que, tal y como lo plantea usted, parece que han incorporado más plantilla, que hay más médicos de los que había el año pasado por estas fechas, o hace dos años por estas fechas, y lo cierto es que no, que las plantillas no han crecido. Entonces, creo que está bien que se hayan estabilizado las plantillas, está bien reconocer que ha sido</seg>
+          <seg>porque Europa nos ha obligado y porque hay una ley estatal que nos ha obligado. Aun así, está bien hecho -yo, como soy una de esas estabilizadas, además, lo agradezco-, pero, por favor, no lo cuenten como que han aumentado las plantillas cuando no es así, simplemente ha cambiado la naturaleza jurídica de la vinculación de esos médicos con el Sermas.</seg>
+          <seg>Yo registré esta pregunta -verá la fecha- el año pasado, hace ya bastante tiempo, para hablar de algo que cuentan los profesionales y que cuentan los sindicatos en el hospital y es que hay una cierta disparidad de criterios de a qué servicios se da más músculo y a cuáles se da menos. Entonces, un ejemplo que me ponen es: en la planta de neurocirugía, que hay veintiún pacientes de alta demanda, que son prácticamente semicríticos, o en coma vigil, traqueostomizados, parapléjicos, pues hay dos enfermeras y dos TCAE por turno, cuando, por ejemplo, en cirugía vascular, donde los pacientes suelen tener una menor carga de complejidad, tienen más dotación, tienen tres y tres, que sería lo suyo para neurocirugía. Aquí la pregunta sería cuál es el criterio que se está tomando para ver a qué servicios se da más personal y a cuáles se da menos. Pero hete aquí que, de repente, hace unas semanas salta a la luz el caso de traumatología en el Ramón y Cajal donde un médico ha tenido que denunciar por fuera, a denunciar vía prensa, que se estaban modificando artificialmente las listas de espera bajándoles la prioridad a los pacientes porque no había recursos suficientes dentro de su servicio para operar a todos los pacientes preferentes que se quería operar. Entonces, claro, en la Comunidad de Madrid, la Consejería de Sanidad y la presidenta enseguida salen al choque a difamar a este médico -es una maniobra muy del Sermas amedrentar a quienes denuncian-, pese a que este hombre había intentado recurrir a todos los canales internos y se le habían taponado. Pero fíjese que yo no me limito a lo que dice él, sino a las explicaciones que ha dado el jefe de servicio de traumatología del Ramón y Cajal, que dice textualmente en una entrevista de El País que, claro, él tiene ocho quirófanos y necesitaría quince, y que como los quince no se los van a dar, pues qué va a hacer, pues que tiene que cambiar la prioridad de los pacientes, reconociendo que lo que denuncia el médico denunciante es rigurosamente cierto.</seg>
+          <seg>Y yo le pregunto a usted en calidad de director general de Recursos Humanos, que es, al final, quien tiene la última palabra en qué tamaño tienen las plantillas, cuáles no, y el que en realidad delimita qué pueden hacer y qué no pueden hacer los servicios, porque pone el tope y es el que abre o cierra el grifo del músculo que pueden tener los servicios, si le parece razonable que se haya llegado a este extremo y, si de verdad hay una bolsa tan grande de pacientes en traumatología, la manera de compensar que no hay recursos suficientes sea bajar artificialmente la prioridad clínica de los pacientes.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="38887" />
+          <seg>Gracias. Señor director general, le quedan tres minutos y medio aproximadamente.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.duplica" xml:id="u16">
+          <pb n="38887" />
+          <seg>Muy bien, pues muchas gracias, señora presidenta. Gracias, señoría, por sus aportaciones. Como señalaba en mi primera intervención, el refuerzo en los recursos humanos del Hospital Ramón y Cajal no constituye una actuación aislada, sino que forma parte de una política continuada de planificación y adecuación de plantillas. Los datos son números y demuestran claramente una evolución positiva y sostenida, donde no solo es efectivo, sino también la plantilla orgánica de</seg>
+          <seg>distintas categorías ha pasado -y le voy a dar el dato- de 3.747 plazas estatutarias en diciembre de 2022 a 3.940 plazas en agosto de 2026. Le estoy hablando de plazas sanitarias, y eso aparte del no sanitario, porque, en total, en 2026 tenemos 5.311 plazas en el hospital. Esto supone un incremento de 193 plazas estructurales en personal sanitario vinculadas a nuevas acciones, vinculadas a planes asistenciales y vinculadas a procesos de consolidación.</seg>
+          <seg>¿Qué actuaciones concretas, por ejemplo, hemos tenido? Pues, mire, hemos incorporado efectivos en el Plan de Salud Mental y Adicciones; hemos incorporado en el Plan de Natalidad; inversión en equipos de alta tecnología, que lleva, lógicamente, su personal; en el Plan de Urgencias Hospitalarias y los programas de cribado y prevención, además del Plan de Alta Complejidad Diagnóstica y Genética. Además se han consolidado profesionales, efectivamente, que antes no estaban consolidados, y se ha mejorado también la lista de espera. Quiero destacar además esta última actuación. La gestión de la lista de espera quirúrgica diagnóstica había requerido los últimos años contratación de personal temporal, pero en 2025 se dio un paso especialmente relevante al transformar estas necesidades asistenciales consolidadas en plazas estructurales. En el conjunto del Sermas se crearon 407 plazas para la adecuación de la lista de espera y se consolidaron 839 plazas de profesionales vinculados a programas temporales. En concreto, en el Hospital Ramón y Cajal estos procesos permitieron incorporar a su plantilla orgánica un total de 104 plazas de personal sanitario. ¡Ojo!, todo esto sin contar el no sanitario. Por tanto, señoría, reforzar las plantillas no significa solamente hacer contrataciones puntuales, que también, sino que significa convertir necesidades asistenciales estables en plazas estructurales, ofrecer una mayor estabilidad a los profesionales y facilitar una planificación duradera y efectiva de la actividad. Estas medidas, por supuesto, han supuesto una mejora eventual del Sermas, pero también en el Hospital Ramón y Cajal, donde se demuestra que la Comunidad de Madrid está actuando tanto sobre el número de profesionales como sobre la calidad y sobre la estabilidad de su entorno laboral.</seg>
+          <seg>Ahora bien, señoría, cuando analizamos esta actividad y la evaluación de las listas de espera debemos hacerlo también con rigor, porque hay otros factores que han influido sobre ella. En ese sentido, la actividad asistencial programada se ha visto afectada en 2026, usted lo sabe tan bien como yo, por las jornadas de huelga de facultativos convocadas en el sistema nacional de salud respecto del estatuto marco planteado por el ministerio; se trata de un conflicto de ámbito nacional.</seg>
+          <seg>En cualquier caso, sin perder de vista los datos objetivos, el Hospital Universitario Ramón y Cajal dispone hoy de más plazas tutoriales, de más efectivos, de más estabilidad y, sobre todo, también de mejores condiciones laborales para sus trabajadores que hace unos años. En todo caso, seguiremos trabajando para reforzar las plantillas y mejorar las condiciones laborales y organizativas de los trabajadores de este centro y de los demás. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="38888" />
+          <seg>Gracias. Señora Carmona, tiene la palabra.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="38888" />
+          <seg>Vamos a ver, señor Roiloa, de los 193 estatutarios sanitarios que dice que ha aumentado el Ramón y Cajal, ¿puede decirme cuántos son médicos?, porque, por ejemplo, este es uno de los temas. En la manipulación de listas de espera para adecuar a los indicadores,</seg>
+          <seg>olvidándose de los pacientes, el propio jefe de servicio que manipuló esas listas reconoce que el problema es una falta de recursos. Usted dice: no, no, hemos aumentado un montón en la plantilla. ¿Puede decirnos exactamente, de estos 193, cuántos eran médicos y cuántos, en concreto, eran traumatólogos?, porque entiendo que probablemente tengan los datos desglosados; le agradecería que me los especificara.</seg>
+          <seg>También acaba de hacer como un despliegue de las actuaciones que quieren realizar y dicen que, claro, el aumento de plantillas es para nuevas actuaciones. ¡Pero si tiene jefes de servicio reconociendo abiertamente que manipulan las listas de espera porque no tienen recursos suficientes para sacar la actividad basal!, y usted me dice que los refuerzos los tienen por nuevas actuaciones. Entonces, para la actividad ordinaria del servicio, ¿no se plantean aumentar la plantilla? Y estoy totalmente de acuerdo en que no hay que sacar la actividad ordinaria de un servicio a base de peonadas o a base de contratos temporales, hay que hacerlo aumentando la plantilla orgánica. Pero el problema es que usted me acaba de contar que solo quiere financiar nuevas actuaciones, o que ese es el plan, ¿no?, que las contrataciones son para planes nuevos. Y es como: si no hay traumatólogos suficientes para poder operar lo que hay que operar sin tener que trampear y decir que los pacientes que son preferentes en realidad no lo son..., esto ya olvidándonos de la parte de intentar destrozarle la vida al denunciante por no haberle querido escuchar y por no haber puesto atención donde la deberían poner. Si me está diciendo que solamente financian nuevas actuaciones, ¿cómo demonios van a aumentar las plantillas orgánicas de los servicios? Y aquí, ahora, me volverá a decir el truco de: no, pero hemos estabilizado un montón. Que lo cierto es que las plantillas no crecen, la actividad ordinaria de los servicios está absolutamente atascada, entre otras cosas, porque los hospitales no paran de aumentar población atendida, y no hay un refuerzo y no hay un aumento proporcional de plantillas. Y lo que tiene es jefes de servicio trampeando listas de espera. ¿Y a usted, de verdad, no le parece preocupante esto?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="38889" />
+          <seg>Le quedan cinco segundos escasos; adelante.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="38889" />
+          <seg>Gracias. Bueno, señoría, simplemente lo que le he expuesto es que los datos acreditan una evolución favorable y sostenida tanto de efectivos como de plantilla orgánica o de mejoras de condiciones laborales y de confianza en los trabajadores. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="38889" />
+          <seg>Muchas gracias, señor Rodríguez Roiloa. Pasamos al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-3501/2026 RGEP.16378. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Carlos Moreno Vinués, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: durante esta legislatura en curso, ¿se han adecuado las infraestructuras sanitarias a una población creciente en la Comunidad de Madrid? Es la pregunta de contestación oral a iniciativa del señor Moreno Vinués, diputado del Grupo Parlamentario Socialista, y es sobre si se han adecuado las infraestructuras sanitarias a una población creciente en la Comunidad de Madrid durante esta legislatura. Comparece para contestar en representación del Gobierno la señora directora general de Infraestructuras Sanitarias, señora Cabrero López. (Pausa.) Buenas tardes, señora directora general, bienvenida. Tiene la palabra el señor Moreno.</head>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u22">
+          <pb n="38890" />
+          <seg>Gracias, presidenta. Buenas tardes, directora. La Comunidad de Madrid tenía en el año 2019, cuando Ayuso fue nombrada presidenta, 6,7 millones de habitantes y, ahora, en 2026, somos ya 7,2. La población de Madrid ha crecido casi un 7 por ciento, casi medio millón más de habitantes en un periodo de siete años. Si sabemos que cada centro de salud en la Comunidad de Madrid presta atención a un promedio de 25.000 habitantes, pues, si Madrid ha crecido en medio millón durante estos años de Gobierno de Ayuso, se deberían haber implementado al menos veinte nuevos centros de salud. Pues bien, ¿saben cuántos centros de salud ha inaugurado Ayuso desde que es presidenta? Pues ocho, y menos mal que podemos incluir en el recuento los tres últimos que han abierto sus puertas este último mes; unas cifras, señorías, muy lejanas de los treinta y cuatro prometidos y de los veinte que hemos calculado como imprescindibles. No sé, esto tiene difícil explicación, o quizá sea yo que quiero hacer oposición.</seg>
+          <seg>Y, si hablamos de adecuar, no solo basta con construir, hay que dotar de nuevos servicios, de nuevos profesionales, de nueva contratación, porque de nada sirve disponer de infraestructuras modernas pero privadas de profesionales que se prometían asignados a los mismos, o lo que es peor, rellenadas de profesionales desdoblados de centros vecinos, lo que provoca disfunción en el centro donante y en el centro receptor, y rompe de forma permanente y estructural una longitudinalidad de los cuidados médicos, es decir, de esa suerte cada vez más infrecuente en la Comunidad de Madrid que tienen los pacientes de poseer un médico asignado que te conoce y siempre te atiende. Así ha ocurrido en Las Tablas con profesionales que han llevado ustedes de Sanchinarro; o en Parque Oeste, Alcorcón, con profesionales que han robado del Miguel Servet; o en Navalcarnero 2, con profesionales que han movido de Navalcarnero 1. En fin, una tomadura de pelo para los vecinos, que siguen muchos de ellos sin médicos, sin pediatra asignado y con largas esperas para conseguir una cita en Primaria en la que contar el primer síntoma de la enfermedad. Esperas, por cierto, que ustedes no cuantifican en el proceso hasta de una cirugía, y por eso es tan importante una ley de listas de espera que tenga también en cuenta las demoras siquiera para una cita en Primaria.</seg>
+          <seg>Y, respecto a los dos últimos centros inaugurados, pues es que andan vacíos, que son centros de salud fantasma, en muchos casos, muchos días; el de Parla, un único médico, la semana pasada, de los ocho asignados, atendiendo a pacientes. Se deriva a estos pacientes a centros vecinos donde el médico le atiende, descarta urgencia y les devuelve de nuevo a su centro de raíz porque no les puede atender. O el PAU 4 de Móstoles, que lo han abierto ustedes sin servicio de pediatría, a pesar de ser un barrio residencial joven, con alta densidad de familias. ¡Abren sus puertas sin pediatras! ¡Es que hablan de incorporar nuevas unidades de apoyo que son virtuales!, porque tener un odontólogo para 50.000 madrileños es como no tenerlo. Pero es que no incorporan unidades de apoyo, es que están restando</seg>
+          <seg>unas tan importantes y básicas como la de pediatría. En fin, la verdad es que es muy doloroso y difícil de explicar esto, o, no sé, quizás sea yo que quiero hacer oposición.</seg>
+          <seg>Por no hablar de los hospitales. O sea, ustedes, el último hospital que construyeron fue en 2014, el de Collado Villalba, de gestión privada, por cierto, y desde entonces, de 2014 hasta ahora, es que somos un millón más de madrileños y no hay ningún hospital público más, ni en el este, ni en Carabanchel, en ningún sitio. Bueno, sí, está el Zendal, pero es que es el ejemplo de la nefasta gestión, es decir, una infraestructura que no se puede etiquetar como hospital: sin pacientes ingresados, sin UVI, ni siquiera con centros de aislamiento para venderlo como hospital de pandemias, y además, con un fenómeno de coste/oportunidad tremendo: 300 millones de euros que nos hemos derrochado todos los madrileños, con los que podríamos haber construido y tener ya disponible los treinta centros de salud que ustedes prometieron. En fin, es que su gestión es un cúmulo de errores encadenados, y errores de prioridad. Ustedes han priorizado liquidar la deuda con Quirón por delante de todo y han llevado a las universidades a endeudarse; han llevado a los hospitales públicos a tenerlos parados por las tardes; han llevado a los centros de salud prometidos a que no aterricen en el tiempo y de forma acorde al crecimiento de la población.</seg>
+          <seg>Y lo peor de todo, señora directora, es que el contexto en el que ustedes están haciendo esto es un contexto de bonanza económica, con unas entregas a cuenta récord del Gobierno de España a la Comunidad de Madrid, que derivan de un crecimiento sostenido, de unos datos récord de empleo. Entonces, quiero decir que, si esto lo hubieran hecho en un contexto de crisis, bueno, pues tendría un pase, pero ¿a qué destinan ustedes este dinero que les llega del Gobierno de España? Porque tampoco liquidan deuda. La deuda ha crecido, de 33.000 millones, a 43.000 millones desde que gobierna la señora Ayuso. Pues la única explicación es que ustedes amortizan las entregas a cuenta del Gobierno de España con bajadas de impuestos que solo favorecen a los bolsillos de los más privilegiados. Y, claro, tras varias décadas de políticas de bajadas de impuestos, en los que los recursos no han sido destinados a los servicios públicos, sino a los bolsillos de los madrileños más privilegiados, pues ahora faltan espacios para que los hospitales mantengan la actividad de tarde; ahora nos faltan centros de salud; ahora falta vivienda pública en Madrid; ahora no podemos climatizar las aulas; es que ahora toca llorar a papá Estado y denunciar una falta de financiación estatal para justificar la situación de los servicios públicos que son competencia de la Comunidad de Madrid. Es que nos toman ustedes el pelo de forma sostenida.</seg>
+          <seg>Y la guinda del pastel ya la ponen ustedes cuando se dedican a buscar culpables externos para que los madrileños no se den cuenta de lo caro que están pagando esta irresponsabilidad fiscal de la Comunidad de Madrid. O sea, hay que tener... vamos a decir valor para culpabilizar a la inmigración, como hace Vox, o a la huelga de médicos, como hace el Partido Popular, de esta falta de corresponsabilidad fiscal que les ha llevado a ustedes a abandonar nuestros servicios públicos. Miren, no es la inmigración ni la huelga de médicos, es la falta de infraestructuras sanitarias suficientes, es la desadecuación de las infraestructuras actuales a una población creciente en la Comunidad de Madrid. En fin, todo esto de lo que vamos a hablar e intentar explicar a los madrileños durante las próximas</seg>
+          <seg>semanas, para intentar que vayan a la próxima contienda electoral, por lo menos, sin que les tomen el pleno. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="38892" />
+          <seg>Gracias. Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.intervencion" xml:id="u24">
+          <pb n="38892" />
+          <seg>Señoría, si quiere, hablamos de infraestructuras sanitarias, que es a lo que he venido. Le cuento. A su pregunta de si estamos adecuando las infraestructuras sanitarias en la Comunidad de Madrid a las necesidades de la población, a esta pregunta, la respuesta es: sí, la Comunidad de Madrid está adecuando sus infraestructuras sanitarias al crecimiento de la población, y sobre todo la transformación de sus necesidades asistenciales.</seg>
+          <seg>Cuando hablamos de infraestructuras sanitarias debemos preguntarnos primero para qué población estamos construyendo o dotando y qué necesidades tiene esa población. Madrid es una de las regiones con mayor dinamismo demográfico de España, usted lo ha dicho. Las proyecciones oficiales de la Comunidad de Madrid muestran una evolución creciente de la población durante los próximos años, junto con una progresiva transformación de la estructura demográfica. En 2026, las personas mayores de 65 años representan el 19,2 por ciento de la población madrileña, y las proyecciones apuntan a que este porcentaje seguirá aumentando en las próximas décadas, consecuencia directa del incremento de la esperanza de vida y del proceso de envejecimiento poblacional. En resumen, en Madrid, somos más habitantes, vivimos más años y tenemos una población cada vez más envejecida. Esta realidad exige una respuesta sanitaria diferente; no solo hacen falta más recursos, sino recursos distintos, más atención de proximidad, más capacidad para atender enfermedades crónicas, más salud mental, más hospitalización ambulatoria y más atención domiciliaria. La sanidad del siglo XXI persigue precisamente evitar ingresos innecesarios, reducir estancias hospitalarias cuando es clínicamente posible y acercar la asistencia al entorno habitual del paciente. Por ello, las actuaciones desarrolladas durante esta legislatura se han orientado a reforzar de manera integral la capacidad del sistema sanitario madrileño, combinando las nuevas infraestructuras, la modernización de las existentes y con una profunda renovación tecnológica.</seg>
+          <seg>Señoría, estamos construyendo treinta y cuatro centros de salud durante la legislatura, acercando la asistencia a los nuevos desarrollos urbanos y a los municipios que más crecen. Ya se han puesto en servicio los centros de Sevilla la Nueva, Navalcarnero, Parque Oeste, Las Tablas, Collado Villalba, Parla, Enfermera Carmen Vázquez en Móstoles, además del consultorio local de Tielmes. Asimismo se encuentran próximos a su apertura los centros de salud de Montecarmelo, Butarque, Cáceres y Prosperidad. Paralelamente, continúan en ejecución las nuevas infraestructuras sanitarias en numerosos municipios de la región, hasta completar las treinta y cuatro -alguna más hay-, con una inversión estimada de alrededor de 200 millones de euros. Y esto puede ir a verlo, porque está. Estamos modernizando y ampliando los grandes hospitales públicos de la región con actuaciones tan relevantes como el nuevo Hospital 12 de Octubre, la reforma integral de La Paz, las inversiones en el Gregorio Marañón, el Clínico San Carlos, el Hospital de Móstoles, el Infanta Sofía, el Infanta Leonor, el Hospital del Sureste. Estamos desarrollando nuevos recursos de salud mental, nuevos centros de media estancia</seg>
+          <seg>y recuperación funcional y mejorando la capacidad tecnológica de toda la red sanitaria, incorporando espacios más humanizados, más tecnología y mejores condiciones para pacientes y profesionales.</seg>
+          <seg>Se están impulsando nuevas infraestructuras adaptadas a las necesidades derivadas del envejecimiento de la población, entre ellas, recursos de media estancia, recuperación funcional y rehabilitación. Mención especial merece el impulso dado a las infraestructuras de salud mental. Durante esta legislatura se han promovido nuevas infraestructuras específicas como los futuros centros de salud mental de Majadahonda y Alcobendas, la unidad de patología dual del Hospital Rodríguez Lafora, o el hospital de día infanto-juvenil del José Germain, reforzando así una red asistencial especialmente relevante para los ciudadanos.</seg>
+          <seg>La Comunidad de Madrid está potenciando de forma decidida la hospitalización a domicilio, los hospitales de día, los recursos ambulatorios de alta resolución y la incorporación de nuevas tecnologías que permiten realizar seguimiento, monitorización y tratamiento fuera del hospital convencional. El objetivo es que el paciente reciba la atención adecuada en el lugar más adecuado, manteniendo su autonomía y calidad de vida, siempre que las condiciones clínicas lo permitan. Esta estrategia resulta especialmente pertinente en una población más envejecida y con una mayor prevalencia de enfermedades crónicas, que es como es la población de Madrid.</seg>
+          <seg>En definitiva, la Comunidad de Madrid no solo está incrementado y modernizando sus infraestructuras sanitarias para atender a una población creciente, sino que está transformando el modelo asistencial para adaptarlo a los retos demográficos actuales: más habitantes, mayor longevidad, más cronicidad y una demanda creciente de atención personalizada cercana al domicilio y apoyada en la innovación tecnológica. Este es el verdadero reto de la sanidad del siglo XXI y la dirección en la que se está orientando las inversiones de esta legislatura...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="38893" />
+          <seg>Tiene que terminar, señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.duplica" xml:id="u26">
+          <pb n="38893" />
+          <seg>Estamos desarrollando nuevos recursos de salud mental, nuevos centros de media estancia y recuperación funcional y mejorando la capacidad tecnológica de toda la red sanitaria, incorporando espacios más humanizados, más tecnología en mejores condiciones para pacientes y profesionales. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="38893" />
+          <seg>Muchas gracias, señora directora general. Pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-3520/2026 RGEP.16416. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Carlos Moreno Vinués, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Considera el Gobierno que los Hospitales Públicos de nuestra región disponen de una financiación suficiente? Es la pregunta de contestación oral, a iniciativa del señor Moreno Vinués, que va a sustanciar la diputada Bonmati, del Grupo Parlamentario Socialista, y es sobre si considera el Gobierno que los hospitales públicos de nuestra región disponen de una financiación suficiente. Comparece para contestar en representación del Gobierno el señor director general de Gestión Económico-Financiera, señor Nieves González, a quien ruego que se incorpore a la mesa. (Pausa.) Buenas tardes, señor director general, bienvenido. Señora Bonmati, tiene la palabra.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u28">
+          <pb n="38894" />
+          <seg>Gracias, presidenta. Buenas tardes, señor Nieves. Hay cifras que explican un presupuesto y hay cifras que desenmascaran una política. En junio de este año ocurrió algo que nos debería preocupar: el Servicio Madrileño de Salud necesitó pedir una habilitación adicional de 588 millones de euros para poder atender compromisos ordinarios del gasto sanitario, y el propio Gobierno de la Comunidad de Madrid reconoce en el expediente que los créditos presupuestados para 2026 eran insuficientes para tramitar las facturas de los centros sanitarios y garantizar unos plazos adecuados al pago de los proveedores. No estamos hablando de una inversión extraordinaria ni de dar respuesta a una necesidad de una emergencia imprevisible, estamos hablando de pagar las facturas de la sanidad pública, de su actividad ordinaria. ¿Puede haber una señal más clara de insuficiencia presupuestaria?, porque cuando un hospital público necesita que Hacienda busque dinero debajo de las piedras a mitad del año para poder afrontar un gasto ordinario el problema no está en la última factura, sino en la planificación originaria. Y aquí está la parte especialmente grave. Para hacer frente a esta situación el Consejo de Gobierno aprobó el 24 de junio una operación excepcional de 262 millones de euros procedentes de las disponibilidades líquidas de distintos organismos públicos. El expediente lo dice con toda claridad; el dinero sale: 32 millones, de atención social; 17 millones, de Emergencias Madrid 112; 124 millones, del Consorcio Regional de Transportes; 22 millones, de la Agencia de Reinserción del Menor, y 59 millones de la Agencia de Contratación Sanitaria. ¿No les da vergüenza a ustedes sacar dinero de las residencias, de las maltratadas residencias, de los servicios de emergencias, entre los que se encuentran los bomberos? Todo ello para tapar una necesidad financiera de la sanidad que el propio Gobierno reconoce que no podía cubrir con..., bueno, pues con los instrumentos presupuestarios ordinarios. Y, aun así, la suma de todas esas cuantías alcanza los 262 millones de euros. Pero le reitero: quedan 326 millones que no se sabe de dónde los van ustedes a sacar. Dice el propio expediente -y leo textualmente- que el importe restante se financiará en su momento -en su momento- con cargo a los créditos centralizados. El problema es que ya no les queda dinero en la partida de los créditos centralizados. ¿Sabe usted por qué? Yo sé que usted sí que lo sabe. Porque básicamente los han gastado todos pagando las facturas de sanidad del año pasado. La verdad es que, en términos de gestión, bueno, pues es bastante original su manera de afrontar esto. Entonces, ¿nos puede aclarar si los presupuestos del próximo año ya van con 326 millones pendientes para pagar las facturas de este año?</seg>
+          <seg>En fin, quiero preguntarle: ¿desde cuándo una buena planificación presupuestaria consiste en esperar hasta junio y descubrir que no alcanza el dinero y empezar a buscar saldos disponibles por el resto de las consejerías? En consecuencia, ¿considera usted que el Gobierno gestiona y financia adecuadamente los hospitales públicos de la región?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="38895" />
+          <seg>Señor director general, tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.intervencion" xml:id="u30">
+          <pb n="38895" />
+          <seg>Señora presidenta, señora diputada, buenas tardes. Para valorar adecuadamente si los hospitales públicos cuentan con una financiación suficiente conviene analizar tres aspectos muy elementales: la evolución de los recursos, la evolución de la deuda, el periodo medio de pago, y los resultados que se obtienen con esa financiación. La financiación conlleva y comporta mucho más que la presupuestación, como estoy seguro que la diputada conoce. Contestando a la pregunta concreta que se me hace, si considera que es una financiación suficiente la de los hospitales públicos, entiendo que es suficiente dentro de que cualquier presupuesto y cualquier gasto en políticas públicas tienen unas limitaciones materiales.</seg>
+          <seg>¿Por qué creo que es suficiente? Voy a intentar explicarlo con precisión. En primer lugar, y siguiendo las tres cuestiones elementales de un análisis de financiación, los recursos. El gasto desde el Servicio Madrileño de Salud ha pasado aproximadamente de 10.213 millones de euros en 2021 a 12.778 millones en 2025. Lo importante, en porcentaje, es que supone que ha habido un incremento acumulativo superior al 25 por ciento. Pero esta evolución no se aprecia solo en las cifras globales, también se observa claramente en los hospitales públicos de la región, que han tenido un incremento - por ejemplo, el 12 de Octubre, que lo recuerdo con precisión-, aproximadamente, del 18 por ciento, y en los últimos dos/tres años ha tenido un incremento del 12, del 9, del 8 por ciento, del 12, es decir que tienen un incremento paulatino y acumulativo del gasto.</seg>
+          <seg>En segundo lugar, deberíamos analizar la evolución de la deuda. Si yo realizo una actividad, tengo un presupuesto; la deuda me marcará de forma definitiva si la gestión financiera es adecuada y suficiente. Y resulta que, ni más ni menos, la deuda ha bajado respecto del año 2023 en adelante, aproximadamente, el 48 por ciento. Y, como diríamos, la esponja que limpia o que acredita el periodo medio de pago -claro, el período de pago da un reflejo exactamente en relación con la deuda y la financiación- ha pasado de 26 días en 2024 y 2025 a 18 días en 2026, y mejorando muy por encima de -por cierto- los máximos que establecen esta...</seg>
+          <seg>Ahora bien, yo creo que lo fundamental de toda política pública, de toda financiación pública de una sanidad, es el resultado que se obtiene con estos recursos.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="38895" />
+          <seg>Muchas gracias. Señora Bonmati, tiene la palabra de nuevo.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u32">
+          <pb n="38895" />
+          <seg>Gracias. Señor Nieves, podría creerme esa respuesta si ustedes no hicieran una cosa muy básica, que es que presupuestan de origen menos de lo ejecutado el año anterior. Entonces, a partir de ahí, todo lo que usted me está contando, pues es un cuento maravilloso, pero, para eso, ¡Calleja!</seg>
+          <seg>Esto no es solo un ejemplo de pésima gestión presupuestaria, sino que hace que todo el Sermas vaya con el agua al cuello durante todo el año y convierte de facto el presupuesto de toda la Comunidad de Madrid en una especie de yincana en la que es imposible hacer una trazabilidad de las</seg>
+          <seg>partidas presupuestarias, porque ustedes hacen una cantidad de modificaciones presupuestarias que es impresionante. La realidad es que el presupuesto aprobado no está siendo suficiente para afrontar las obligaciones ordinarias del Sermas y Madrid continúa siendo la comunidad autónoma con menor gasto sanitario por habitante, así que nuevamente le pregunto: ¿cómo se justifica este acuerdo del Consejo de Gobierno solicitando estos 588 millones de euros? ¿Cómo valora que el Ramón y Cajal necesite 48 millones y La Princesa 25 millones, en junio, para pagar medicamentos oncológicos? Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="38896" />
+          <seg>Señor director general, tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.duplica" xml:id="u34">
+          <pb n="38896" />
+          <seg>La pregunta que formula era: ¿considera el Gobierno que los hospitales públicos de nuestra región disponen de una financiación suficiente? Voy a repetir: financiación suficiente. Y vuelvo a responder: considero que tiene una finalidad suficiente en relación con los tres factores que le he dicho. Si yo le he dicho -lo afirmo- con convicción y con conocimiento que la deuda ha bajado un 48 por ciento, que la deuda es menor, por ejemplo, en el ejercicio 25 que medio mes de gasto; si le digo que el periodo medio de pago en el año 2026 está en dieciocho días y acabamos muy por debajo de los treinta días que están autorizando, significa que hemos pagado a todos los proveedores, que se han dado todos los servicios que se tenían que dar y que, por lo tanto, la suficiencia financiera ha sido adecuada.</seg>
+          <seg>Si usted lo que me traslada como un problema es que a lo largo del ejercicio presupuestario se producen modificaciones presupuestarias, yo le digo que hay tres razones: la primera, lo importante para que esto suceda es que exista un presupuesto, de gran peso y de valor, que es la política fundamental. La segunda, en la política sanitaria, las modificaciones presupuestarias no es que sean ordinarias, es que son adecuadas y buenas. ¿Por qué? Por tres razones: una, se ha producido, como se ha dicho a lo largo de esta tarde, un incremento notabilísimo de la población, pero es que hay un incremento notabilísimo de la innovación farmacéutica. Por cierto, la Comunidad de Madrid es la que más invierte en innovación farmacéutica. Hay una innovación -y esta sí que viene con impactos importantes- tecnológica y hay innovación de procedimiento y asistenciales que obligan con frecuencia, no en esta comunidad, en todas las comunidades autónomas, a adecuar los presupuestos a través de las modificaciones presupuestarias, que son legales, adecuadas, necesarias y suficientes.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="38896" />
+          <seg>Señora Bonmati, le queda un minuto; tiene la palabra.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="38896" />
+          <seg>Muchas gracias, presidenta. Mire, sinceramente, señor Nieves, admiro su flexibilidad argumentativa, pero, si piden dinero a otras consejerías, entiendo que la financiación no es suficiente. Esto creo que lo entiende cualquiera, no hace falta saber mucho de presupuesto. Claro, y más si estamos hablando de en mitad de junio, que es que no estamos hablando de que lleguen ustedes con el agua al cuello en noviembre, es que estamos hablando de en junio. Y vuelvo a lo mismo, estamos hablando de implantes, estamos hablando de medicamentos oncológicos, o sea, de verdad... ¿Ha aumentado exponencialmente la demanda de medicamentos oncológicos de un año para otro, o más o menos se mantiene de una forma estable? Y no me vaya a hablar de los</seg>
+          <seg>medicamentos de innovación, que también los incluyo, pero también tienen que incluirlos ustedes, porque ese es su papel como Gobierno.</seg>
+          <seg>Cuando faltan cientos de millones para sostener el funcionamiento ordinario de los hospitales públicos, ¿de verdad la prioridad debe ser seguir, desde su política, bajando impuestos? Bueno, desde luego, nosotros creemos que esto no debe ser así. Y le vuelvo a hacer la última pregunta que sigue sin contestarme: ¿qué valoración hace de que el Ramón y Cajal necesite 48 millones de euros para pagar medicamentos oncológicos? Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="38897" />
+          <seg>Señor Nieves, le recuerdo, como bien ha dicho antes, cuál es la pregunta que está registrada. Los diputados tienen derecho a hacer cuantas preguntas quieran, pero hay un procedimiento, como todos conocen, que es registrarlas, pasan por la Mesa y luego se incluyen en el orden del día o no, y, entonces, la pregunta que usted tiene es la que ha leído antes y es la que debe contestar, salvo que quiera usted hacer otra cosa, así que tiene la palabra; le quedan veinte segundos.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.duplica" xml:id="u38">
+          <pb n="38897" />
+          <seg>Entiendo que sí, que me parece suficiente y que ha habido un incremento -que lo he dicho- porcentual en todos los aspectos: en resultados, creo que son magníficos los resultados sanitarios; ha habido un incremento en inversión; ha habido un incremento en gasto; ha habido una disminución de la deuda; una disminución del periodo medio de pago. Y desde el punto de vista financiero, que abarca mucho más que la ejecución presupuestaria que conlleva implícita, ¡implícita!, las modificaciones de la misma, creo y reitero que es adecuada, suficiente, y a las pruebas de los resultados del sistema sanitario me remito.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="38897" />
+          <seg>Muchas gracias, señor director general. Finalizada esta iniciativa, vamos a pasar al punto cuarto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-3633/2026 RGEP.16817. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Lorena Morales Porro, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: medidas para mejorar la prevención de los cánceres vinculados a las mujeres. Es la pregunta de contestación oral, a iniciativa de doña Lorena Morales Porro, diputada del Grupo Parlamentario Socialista, sobre las medidas para mejorar la prevención de los cánceres vinculados a las mujeres. Comparece para contestar en representación del Gobierno la señora directora general Asistencial -a quien ya echábamos de menos-, señora Quintana, que le ruego se incorpore a la mesa. (Pausa.) Buenas tardes, señora Quintana, bienvenida. Señora Morales, tiene la palabra para formular la pregunta.</head>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u40">
+          <pb n="38898" />
+          <seg>Gracias. Buenas tardes, señora Quintana. Voy a ir directamente a los datos -y son los pocos datos que hemos conseguido, son datos oficiales-, porque son inaceptables. Voy a comenzar con el Cervicam, que fue su gran promesa el año pasado. Ustedes llevan ocho años anunciando que iban a poner en marcha un programa de cribado de cáncer de cuello de útero para toda la comunidad, ocho años. Pues bien, cuando Cervicam era un programa piloto, entre enero y octubre de 2025, invitaban a 3.173 mujeres al mes. ¿Sabe a cuántas mujeres invitan cuando lo han extendido a toda la comunidad? A 3.615, o sea, de 3.173 a 3.615; sus datos, señora Quintana. Las mujeres citadas han pasado de 11.294 a 1.459 al mes. Y en cribados no vamos mejor, porque han pasado de 4.935 mujeres cribadas a 1.432 al mes. Me gustaría que me explicara cómo es posible que un programa funcione peor cuando se extiende a toda la comunidad que cuando era piloto en un solo hospital. Es que me resulta llamativo, porque esto no es solo un pequeño desajuste, es que están cribando a menos de un tercio de las mujeres que cribaban cuando era un programa piloto. Y no puede decir, señora Quintana, que les ha faltado tiempo, porque Cervicam se anunció en 2018, el programa piloto empezó en 2023. Así que han tenido, yo creo, más que años de sobra para prepararlo. Y a esto se añade que el test que eligieron para la ampliación del programa fue el que obtuvo la peor valoración técnica de las cinco ofertas. Pero, claro, es que era el más barato, porque ustedes priorizaron la bajada económica en un 70 por ciento.</seg>
+          <seg>Así que tengo unas preguntas muy concretas: ¿por qué cae en picado la capacidad de Cervicam cuando la han extendido a toda la región? ¿Es que les parece poco ocho años para tenerlo planificado? Y, además, hay otro problema que me parece muy importante: los profesionales. ¿Cómo van a abordar el Cervicam para toda la comunidad si las matronas, que son una parte esencial, llevan años denunciando que no son suficientes? En septiembre de este año han vuelto a ponerlo encima de la mesa de forma pública. Tenemos un montón de centros de salud con más de 20.000 mujeres -sus datos- asignadas a una sola matrona, incluso algunos llegan a las 25.000. Así que usted me contará cómo les van a añadir, además, la gestión del Cervicam. Y todavía, para rizar más el rizo, llegamos a las listas de ginecología. Los ginecólogos también tienen que ver, o las ginecólogas, en el Cervicam y resulta que ustedes en 2023 tenían a 44.000 mujeres esperando una consulta de ginecología y en 2025 tenemos a 67.000, y, además, muchas de ellas sin ni siquiera fecha para poder llegar a la consulta de ginecología. Lista de espera estructural, pero que impacta en la del Cervicam. Entonces, ¿cómo van a acometer el Cervicam?, porque una cosa es anunciar un programa en una nota de prensa, o aquí, en el pleno, a bombo y platillo, y otra muy distinta es tener matronas, ginecólogas y capacidad real para poder llevarlo a la práctica.</seg>
+          <seg>Y lo mismo ocurre con el Deprecam, que ustedes anunciaron que iban a ampliar la población diana no un poco, cientos de miles de mujeres, pero tenemos 19.500 en la lista de espera estructural para una mamografía. ¿Es que va por delante el cribado que la mamografía?, porque, claro, es que, para la mamografía, en lista de espera estructural, les ha pasado, de 671 mujeres las que no tenían cita, a 9.073; 9.073 mujeres sin cita para hacerse una mamografía. Y mismamente ustedes nos han reconocido que tienen una demora de cuarenta días en el cribado del cáncer de mama. Entonces, la pregunta también es sencilla pero de difícil respuesta por su parte: ¿cómo pretenden ampliar el Deprecam a más mujeres si no son capaces de atender a tiempo a las que ya tienen dentro y, sobre</seg>
+          <seg>todo, a las que tienen en la lista de espera estructural? Lo primero tendría que ser atender dignamente a las que ya están, desde luego.</seg>
+          <seg>Así que me gustaría que me contestara unas preguntas muy sencillas: ¿cuántos profesionales van a incorporar? ¿De qué capacidad económica van a disponer, qué capacidad presupuestaria, qué capacidad adicional van a poner a disposición de Cervicam y de Deprecam? ¿Por qué nos han negado los datos que les hemos pedido? Les hemos tenido que llevar al Contencioso- Administrativo porque nos los han negado, y ya nos han admitido a trámite la denuncia y nos hemos ratificado en ella hace solo unos días. Si fueran tan maravillosos los datos, ustedes nos los darían encantadísimos. Esto es muy grave. No va de anunciar cribados, que eso es muy fácil, va de que funcionen. Hoy no funcionan y las madrileñas estamos pagando un precio muy alto, porque nos va la vida en ello, que con el cáncer no se puede llegar tarde porque te puedes llevar muchas vidas por delante. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="38899" />
+          <seg>Muchas gracias. Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u42">
+          <pb n="38899" />
+          <seg>Gracias, presidenta. Señoría, la prevención del cáncer es una prioridad para este Gobierno y debe abordarse con rigor, continuidad y evaluación permanente. Mejorar la prevención en las mujeres exige actuar en dos ámbitos: reducir los factores de riesgo evitables y reforzar la detección precoz. En 2025, entre las mujeres con un tumor maligno registradas en los hospitales públicos, el cáncer de mama representó el 30,3 por ciento de los casos, seguido del colorrectal, con un 10,6 por ciento, y del cáncer de pulmón, con un 8,4 por ciento. Por tanto, la prevención del cáncer en la mujer debe abordarse desde una perspectiva integral y es fundamental la detección precoz de todos los tumores que afectan a su salud.</seg>
+          <seg>En prevención primaria, las actuaciones se dirigen a la vacunación frente al virus del papiloma humano, la prevención del tabaquismo, la reducción del consumo de alcohol, la promoción de hábitos de vida saludables y la prevención de la obesidad. Y en detección precoz estamos reforzando los programas poblacionales. En cáncer de mama, Deprecam cuenta desde 2026 con una población diana de 542.000 mujeres, casi 543; hasta septiembre, han participado 156.293, se han realizado estudios a 178.723 y en la ronda 25-26 se han detectado hasta el momento 1.591 cánceres.</seg>
+          <seg>En el cáncer de cuello uterino estamos desarrollando Cervicam, como bien ha dicho usted, como programa poblacional organizado. Su población diana alcanza aproximadamente dos millones de mujeres entre 25 y 65 años. Hasta el 30 de septiembre se ha invitado a 364.210 y se han identificado 2.429 de alto riesgo, derivadas para valoración mediante colposcopia. Además, integra todo el proceso asistencial.</seg>
+          <seg>En el cáncer colorrectal, las mujeres representan el 54 por ciento de la participación en Prevecolon. Entre enero y septiembre de 2026 han participado 334.102 ciudadanos y la tasa de participación se sitúa en el 51,67 por ciento, mejorando además la accesibilidad mediante Primaria y la incorporación de las oficinas de farmacia.</seg>
+          <seg>Señoría, nuestra línea de trabajo es clara: hay que actuar sobre los factores de riesgo, detectar antes y conseguir que los programas de prevención lleguen cada vez mejor a las mujeres para que puedan beneficiarse de ellos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="38900" />
+          <seg>Muchas gracias. Señora Morales, le quedan quince segundos.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u44">
+          <pb n="38900" />
+          <seg>¿Cómo va a mejorar la prevención con el Cervicam en caída libre y con las listas de espera de mamografía y ginecología disparadas? ¿Cuántos profesionales y cuántos recursos va a poner a disposición del Deprecam y del Cervicam? Es muy sencillo, porque todo lo demás es humo, que es lo que usted nos vende, señora Quintana.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="38900" />
+          <seg>Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u46">
+          <pb n="38900" />
+          <seg>Gracias, presidenta. Señoría, cuando hablamos de prevención no basta con disponer de un programa de cribado, tenemos que conseguir además que llegue a la población, que las mujeres participen y que cuando detectamos riesgo exista continuidad asistencial. Y precisamente ahí es donde hemos concentrado buena parte de nuestro trabajo. En cáncer de mama, en Deprecam, mantiene una adhesión del 81 por ciento entre las mujeres que han participado previamente, dato relevante porque demuestra la capacidad de mantener vinculadas al cribado a las mujeres que entran en él. Pero además tenemos que seguir trabajando sobre la participación y sobre aquellas mujeres a las que les resulta más difícil llegar.</seg>
+          <seg>En cáncer de cuello uterino estamos realizando un cambio todavía más profundo. Cervicam permite pasar progresivamente de una prevención fundamentalmente oportunista a un programa poblacional organizado. Hasta septiembre hemos identificado 2.429 mujeres de alto riesgo, que han sido derivadas para esta valoración mediante colposcopia. Esto es prevención con capacidad de resolución, no solamente hacer una prueba, sino identificar el riesgo y garantizar siempre el siguiente paso asistencial.</seg>
+          <seg>Y estamos actuando también sobre la accesibilidad. En Prevecolon hemos incorporado en las oficinas de farmacia la distribución de los test de sangre oculta en heces y facilitado la entrega de muestras en Primaria. Entre enero y septiembre, la participación ha alcanzado casi el 52 por ciento, frente al 45 registrado previamente, en 2025.</seg>
+          <seg>En cuanto a las informaciones referidas sobre las mamografías, debemos diferenciar correctamente los dos circuitos asistenciales. Una cosa es Deprecam y otra distinta las mamografías solicitadas por un profesional por una indicación clínica concreta. Las cifras de lista de espera a las que se han referido algunos medios corresponden a este segundo ámbito y no pueden trasladarse al funcionamiento del programa. Eso no significa que no tengamos que trabajar sobre esas demoras, que, para eso, ya lo estamos haciendo. Y cuando existe una sospecha de malignidad el sistema dispone de circuitos específicos que permiten acelerar el proceso diagnóstico y el terapéutico. En los casos urgentes se ha establecido una atención en 72 horas y ante una sospecha de malignidad el objetivo es iniciar el proceso de tratamiento en menos de quince días, porque nuestra responsabilidad es seguir mejorando</seg>
+          <seg>la accesibilidad, reducir las demoras y preservar circuitos rápidos para las mujeres que presentan mayor riesgo.</seg>
+          <seg>Señoría, una valoración rigurosa de la gestión exige hacer dos cosas: reconocer dónde tenemos que seguir mejorando y valorar aquello que está funcionando y los resultados que estamos obteniendo. Nosotros no negamos que tengamos que seguir trabajando para reducir las listas de espera, lo hacemos todos los días, pero no sería justo convertir esas dificultades en una valoración global de la prevención oncológica de la Comunidad de Madrid, porque los datos demuestran otra realidad que no es la suya. En cáncer de mama, hasta septiembre, 156.000 mujeres han participado en Deprecam y se han realizado 179.000 estudios, detectando 1.591 cánceres en la ronda 25-26. En cáncer de cuello uterino hemos invitado a más de 364.000 y hemos identificado 2.429 mujeres con una lesión de alto riesgo, que han continuado su estudio mediante la colposcopia. Y en cáncer colorrectal, entre enero y septiembre han participado 334.000 ciudadanos, con una tasa del 52 por ciento superior a la registrada anteriormente.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="38901" />
+          <seg>Tiene que terminar.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u48">
+          <pb n="38901" />
+          <seg>Tenemos programas consolidados. Tenemos intención de seguir mejorando, pero nuestro objetivo no es únicamente realizar más pruebas, es prevenir mejor, aumentar la participación, identificar antes el riesgo y garantizar que una sospecha tenga continuidad diagnóstica y asistencial. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="38901" />
+          <seg>Muchas gracias. Finalizada la tramitación de esta iniciativa, pasamos al punto quinto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-3840/2026 RGEP.17697. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: planes de renovación de la flota de vehículos del SUMMA 112. Pregunta de contestación oral, a iniciativa de la señora Marta Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, sobre planes de renovación de la flota de vehículos del Summa 112. Comparece para contestar en representación del Gobierno la directora general Asistencial, señora Quintana Morgado. Y, señora Carmona, tiene la palabra para realizar su pregunta.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u50">
+          <pb n="38901" />
+          <seg>Gracias, presidenta. Bienvenida, señora directora general. Los profesionales del Summa 112 no paran de reportar incidencias de los vehículos, fundamentalmente de las UVI, aunque también de los VIR: fugas en el circuito de refrigeración, fallos de carga, averías eléctricas de la batería auxiliar, y así por cientos. Los fallos van en un espectro de lo más cotidiano: de UVI que no han tenido aire acondicionado en verano, que, yendo uno crítico o trabajando en una UVI, no apetece mucho estar a 40 grados dentro de una ambulancia, la verdad; UVI con los extintores</seg>
+          <seg>caducados, o UVI con las ruedas pinchadas, a fallos mucho más graves como son fallos del motor que dejan inmovilizado el vehículo durante un servicio, fallos en la camilla que hacen que un paciente se quede suspendido en el aire porque la camilla no sube ni baja, pacientes que luego acaban ingresados en críticos y que se ha perdido un tiempo valioso teniéndoles colgando de una camilla porque no funciona. Además, averías que están sucediendo en mitad de traslados, como, por ejemplo, código infarto, y que devienen en un retraso con un impacto enorme en patologías cronodependientes, en las cuales uno, dos o tres minutos de retraso marcan un desenlace notablemente peor. Da fallos sistemáticamente la UVI 4, la 24, la 19, la 20 y la 30. El helicóptero de Lozoyuela, directamente, es más raro que esté que el que no esté. La UVI 1, una de las averías que reporta reiteradamente es que entra monóxido en la cabina, que, no sé, ni a los trabajadores que están ahí ni a un paciente que entre con compromiso respiratorio le tiene que apetecer mucho estar inhalando monóxido de carbono. O UVI con el suelo agujereado en el que las botas de los profesionales se quedan enganchadas, con el riesgo de fractura que eso tiene tanto para la integridad física de los profesionales como mientras están movilizando pacientes.</seg>
+          <seg>Ustedes ¿qué hacen cuando reciben estas notificaciones?, porque me consta que los profesionales las están reportando y las están reportando por los canales reglamentarios, tanto vía Cisem como reportándoselo a sus jefes de guardia. Y lo cierto es que no parece que el Summa 112 haga nada. El 23 y el 24 de septiembre se quedaron tiradas, paradas en la carretera, que tuvo que venir en una grúa, dos UVI con paciente dentro. Claro, cuando se queda tirada una UVI viene un soporte vital básico y se cambia el equipo y, entonces, se convierte en una UVI, o viene un VIR y se van, y se puede hacer un apaño, pero, claro, eso es a costa de retrasar muchísimo los tiempos de respuesta, de dejar áreas descubiertas y de que los pacientes, que, insisto, son pacientes que necesitan soporte vital avanzado, estén experimentando unos retrasos en su atención que no tienen sentido ninguno. ¿Qué es lo que pretenden hacer?, porque, no sé, da la sensación de que ni la consejería ni la gerencia del Summa 112 dan ningún tipo de respuesta. ¿Qué piensan hacer?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="38902" />
+          <seg>Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u52">
+          <pb n="38902" />
+          <seg>Gracias, presidenta. Bueno, pues espero que estemos por una vez de acuerdo las dos, señoría. La Comunidad de Madrid ha iniciado la renovación de las principales flotas asistenciales del Summa 112 dentro de una planificación ordenada que acompasa la sustitución de los vehículos a sus ciclos contractuales y garantiza al mismo tiempo la continuidad operativa del servicio; una renovación de las tres grandes tipologías de recursos móviles asistenciales, como son el soporte vital avanzado, las unidades de atención domiciliaria y los vehículos de intervención rápida.</seg>
+          <seg>En primer lugar, la flota de soporte vital avanzado, que entró en servicio en marzo de 2021 y que tras cinco años hemos iniciado ya su proceso de renovación. Así, el pasado 27 de mayo, el Summa 112 como órgano promotor elevó la propuesta del nuevo expediente a efectos de obtener la autorización previa del Consejo de Gobierno, y en este momento está pendiente de esa autorización para continuar posteriormente con su licitación pública, espero, en este trimestre. En segundo lugar, las unidades de</seg>
+          <seg>atención domiciliaria, una flota de vehículos incorporados en julio de 2021, también con el proceso de renovación iniciado y cuya propuesta de nuevo expediente se elevó el 24 de julio y se encuentra también pendiente de autorización previa para continuar con su tramitación. Y, en tercer lugar, la renovación de los vehículos de intervención rápida incorporados en marzo de 2022, el siguiente expediente previsto, que se está preparando para iniciar su correspondiente tramitación.</seg>
+          <seg>En cuanto a los recursos destinados a capacidades especiales, en 2024 se renovaron cuatro vehículos destinados a catástrofes, coordinación y trasplantes; en 2025 otros cuatro, y el pasado 23 de septiembre se adjudicaron dos nuevas ambulancias asistenciales de clase C para los traslados de alta complejidad. Tenemos, por tanto, la renovación ya ejecutada en determinados recursos, iniciada en las dos principales flotas y el siguiente bloque preparado para comenzar su procedimiento.</seg>
+          <seg>Señoría, renovar una flota no consiste simplemente en sustituir vehículos, se trata de recursos asistenciales móviles en los que el vehículo, el carrozado y el equipamiento embarcado forman parte de una misma capacidad para prestar una asistencia sanitaria que es única, y por eso los contratos actuales incorporan también su mantenimiento durante todo el periodo de utilización. Por eso, nuestra responsabilidad tiene una doble dimensión: planificar la renovación de la flota y garantizar mientras tanto la plena operatividad y el adecuado mantenimiento de los vehículos actualmente en servicio. Ese es el planteamiento que estamos siguiendo: renovación progresiva, planificación y continuidad operativa. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="38903" />
+          <seg>Muchas gracias. Señora Carmona, tiene la palabra.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u54">
+          <pb n="38903" />
+          <seg>Bien, señora Quintana, a mí me alegra saber que van a renovar una flota que se cae a trozos, literalmente, a veces sobre los pacientes, a veces sobre los profesionales. Me tranquiliza también que esta vez sí hayan pensado en que tienen que incluir el mantenimiento de los vehículos. A mí lo que me llama muchísimo la atención es que estén poniendo por encima el ciclo contractual y que, como estos contratos se hicieron en 2021, pues hay que esperar a que terminen aunque las ambulancias estén como están, poniendo en peligro a los pacientes y a los profesionales, porque es que resulta que una de esas UVI, concretamente el Summa 02, que es el helicóptero de Lozoyuela, que sabemos que se avería cada dos por tres, en ese contrato específico, que al ser un helicóptero está contratado con Allianz y es un contrato aparte, hay una cláusula en la que la empresa está obligada a poner helicóptero sí o sí y lo cierto es que la empresa no lo cumple, y a ustedes les da exactamente igual, no han hecho absolutamente nada. Y cuando la empresa les ha reconocido que les sale más a cuenta pagar la multa por no tener el helicóptero operativo que prestarlo, porque le sacan más dinero dándole otros usos, ustedes han decidido que no pasaba nada. Entonces, en estos nuevos contratos y en esta renovación de la flota y en esta cobertura del mantenimiento de los vehículos, ¿qué es lo que pretenden hacer con las averías? Porque, desde luego, en el ciclo 21-26, con las averías no han hecho absolutamente nada, porque muchos de estos vehículos no los reponen, o cuando vienen a reponerlos vienen con un vehículo que está peor todavía. Hay múltiples incidencias del personal del Summa 112 que registran que después del tercer cambio de vehículo en el día ya no reportan más y que se arriesgan a salir como estén. Pero en esto, que ustedes reconocen abiertamente que la flota</seg>
+          <seg>está en malas condiciones y que necesitan unas cláusulas de mantenimiento mucho mejor, ¿en qué va a consistir ese mantenimiento? Es decir, en 2028, en 2029, si están gobernando ustedes, que espero que no, desde luego, pero, si de ustedes dependiera, si se avería una UVI, ¿qué es lo que pretenden hacer? O sea, en ese contrato que van a sacar ahora, ¿qué respuesta va a haber?, porque, desde luego, la actual es absolutamente insuficiente.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="38904" />
+          <seg>Gracias. Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u56">
+          <pb n="38904" />
+          <seg>Gracias, presidenta. Como usted bien sabe, señora Carmona, los pliegos que están en proceso de licitación no se pueden comentar públicamente hasta que no se publiquen, así que sobre ese tema del mantenimiento no le puedo decir.</seg>
+          <seg>Planificar la renovación de una flota no significa que la flota actualmente en servicio haya dejado de ser operativa, sino anticiparse a la finalización de su ciclo contractual y preparar con tiempo su sustitución. Las principales flotas del Summa 112 se incorporaron entre 2021 y 2022 y sus contratos incluyen el mantenimiento de los vehículos, de su carrozado y del equipamiento embarcado. Y ahora estamos dando el siguiente paso. En mayo iniciamos la tramitación para renovar el soporte vital avanzado; en julio, la correspondiente a los vehículos de atención domiciliaria, y en este momento estamos preparando la renovación de los vehículos de intervención rápida. Todos ellos son recursos móviles asistenciales cuya renovación está ya planificada y se está abordando de manera escalonada. Además no partimos de cero, porque durante los últimos tres ejercicios hemos renovado ocho vehículos destinados a catástrofes, coordinación y trasplantes, y acabamos de adjudicar dos nuevas ambulancias para los traslados de alta complejidad. Y es que nuestra responsabilidad es hacer ambas cosas simultáneamente, hay que garantizar la operatividad de la flota actual y hay que trabajar en su en su renovación.</seg>
+          <seg>Señoría, renovar la flota de Summa 112 significa seguir reforzando una capacidad que es esencial dentro del sistema regional de urgencias y de emergencias y seguir poniendo a disposición de sus profesionales los recursos móviles necesarios para que puedan prestar la asistencia con seguridad y con garantías dentro de todo el territorio de la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="38904" />
+          <seg>Muchas gracias. Señora Carmona, le queda un poquito más de medio minuto.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="38904" />
+          <seg>Gracias, presidenta. Vamos a ver, señora Quintana, durante el proceso de elaboración de un contrato público no se podrán dar detalles, pero, hombre, el compromiso por su parte de que en el pliego de cláusulas técnicas va a estar que, evidentemente, las ambulancias no pueden caerse a trozos con pacientes dentro yo creo que eso no rompe ningún tipo de confidencialidad y usted podría comprometerse aquí. Parece que no lo hace, porque lo cierto es que, entre 2021 y 2026 no lo han hecho, porque, literalmente, las ambulancias se caen a trozos; o sea, estamos hartos de ver a profesionales del Summa horrorizados de cómo están teniendo que trabajar,</seg>
+          <seg>compartiendo imágenes de sus vehículos, subiéndose a grúas y de tener que tratar a los pacientes en muy malas condiciones. ¿No cree que puede haber un poquito más de compromiso por su parte?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="38905" />
+          <seg>Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u60">
+          <pb n="38905" />
+          <seg>Gracias, presidenta. Señoría, la renovación de la flota del Summa 112 no es una actuación puntual, sino una responsabilidad permanente de planificación y de continuidad asistencial. Tenemos renovación en recursos especiales, vehículos soportes vital avanzados, atención domiciliaria, con sus procedimientos de renovación iniciados y vehículos de intervención rápida como siguiente bloque previsto. Y mientras avanzan estos procedimientos, garantizamos el mantenimiento y la operatividad de la flota actual, porque nuestro compromiso es muy concreto, que los profesionales del Summa 112 dispongan de los recursos móviles necesarios para seguir prestando una atención urgente y emergente segura y con garantías en toda la comunidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="38905" />
+          <seg>Muchas gracias. Finalizada la tramitación de la iniciativa, pasamos al sexto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>PCOC-3844/2026 RGEP.17703. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: razones de la modificación de sistema de transporte para los Equipos de Soporte de Atención Paliativa Domiciliaria (ESAPD) en la Dirección Asistencial Centro. Es la pregunta de contestación oral a iniciativa también de la señora Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, sobre las razones de la modificación de sistema de transporte para los equipos de soporte de atención paliativa domiciliaria en la Dirección Asistencial Centro. Comparece para contestar la directora general Asistencial, señora Quintana Morgado. Señora Carmona, tiene la palabra.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u62">
+          <pb n="38905" />
+          <seg>Mire, en esto sí que vamos a estar usted y yo de acuerdo, señora Quintana, y es en el trabajo extraordinario que hacen los ESAPD, es decir, los equipos de paliativos domiciliarios de Atención Primaria dan una atención valiosísima a las personas en los últimos momentos de su vida, y a sus familias y a sus entornos, y dan una calidad asistencial enorme y una tranquilidad y un acompañamiento de poder morir en casa y poder morir en buenas condiciones que de verdad es, probablemente... La sanidad pública tiene cosas muy buenas, el Sermas tiene cosas muy buenas, y los ESAPD son, probablemente, de lo mejor que hay. Yo creo que en eso usted y yo vamos a estar absolutamente de acuerdo.</seg>
+          <seg>Ahora bien, ¿me puede explicar por qué en la Dirección Asistencial Centro, en junio de este año, a alguien en un despacho se le ocurre la feliz idea de que hay que ahorrarse cuatro perras y</seg>
+          <seg>deciden cambiar el sistema de transporte y quitarle el taxi con espera a estos equipos? De esta manera, los equipos que van de domicilio en domicilio atendiendo a estos pacientes en situación de cuidados paliativos ya no tienen un taxi que les espera con el equipo que necesitan en esa casa dentro y esperándoles para minimizar el tiempo entre domicilios y maximizar el tiempo de intervención con los pacientes y con las familias, taxi que utilizaban además las profesionales para poder ir escribiendo en el ordenador e ir haciendo cosas, es decir, que era un uso del tiempo muy eficiente. Pues, en junio, alguien en un despacho decide que eso es muy caro y que es mucho mejor que los equipos de paliativos domiciliarios vayan cargando los 30 kilos que pesa el equipo, los suban a pie -si van a un quinto sin ascensor, pues buena suerte- o que tengan que estar en la calle esperando entre diez, quince, cuarenta o cincuenta minutos a que aparezca un taxi. Y con esto no solamente tener a las profesionales, pues, perdiendo un tiempo de intervención muy valioso por esperar un taxi, sino también sometiéndolas a situaciones bastante tensas por esperar en la calle a altas temperaturas en verano o incluso por tener incidentes con gente que, sabiendo que son médicas y sabiendo que llevan mórficos, de repente, les generan situaciones incómodas y las pone en riesgo precisamente intentando quitarles ese material.</seg>
+          <seg>¿En qué momento a alguien en esa dirección asistencial se le ha ocurrido que era una muy buena idea ahorrarse unos euros de taxi y despilfarrar tiempo de personal hipercualificado como es el personal de paliativos? ¿Me puede explicar por qué se ha tomado esa decisión?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="38906" />
+          <seg>Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u64">
+          <pb n="38906" />
+          <seg>Gracias, presidenta. Señoría, el 1 de junio entró en vigor el nuevo contrato de movilidad con conductor para los profesionales de Atención Primaria, es un contrato que modifica el servicio general utilizado por distintos dispositivos de este nivel asistencial; no se trata de una modificación específica dirigida a los equipos de soporte de atención paliativa domiciliaria de la Dirección Asistencial Centro, el nuevo contrato mantiene la cobertura de los desplazamientos de los ESAPD, si bien se modifica fundamentalmente la operativa y la forma de programación mediante un sistema organizado por trayectos desde el centro al domicilio, entre domicilios y de regreso al centro de origen.</seg>
+          <seg>Como ocurre en la puesta en funcionamiento de cualquier servicio, un cambio requiere un periodo inicial de ajuste entre la planificación prevista y las necesidades reales, y esto adquiere especial importancia en los cuidados paliativos domiciliarios. La actividad de estos equipos tiene una programación asistencial, pero también necesita flexibilidad para responder a cambios en la situación clínica de pacientes con enfermedad avanzada, reorganizar visitas ocasionalmente o atender necesidades que pueden surgir durante la jornada. Durante el periodo de implantación se han identificado incidencias en determinados desplazamientos dentro de la Dirección Asistencial Centro, fundamentalmente demoras en recogidas, dificultades de disponibilidad en determinadas zonas o reasignación de servicios. Conocemos estas incidencias y también su repercusión sobre la planificación de algunas visitas domiciliarias y precisamente por eso hemos estado trabajando en adaptar la operativa a las necesidades de los profesionales. Se han establecido mecanismos para comunicar inmediatamente las incidencias y facilitar una solución en el momento en que se producen, se realiza seguimiento del</seg>
+          <seg>cumplimiento de las condiciones del contrato, y se han reforzado posibilidades de contacto directo con las empresas prestadoras.</seg>
+          <seg>El contrato establece además mecanismos correspondientes ante eventuales incumplimientos. El servicio con conductor no es la única alternativa disponible, porque los profesionales pueden utilizar distintas modalidades de desplazamiento, y se ha ofrecido a los equipos la posibilidad de disponer de vehículos corporativos que permitan mayor autonomía y flexibilidad al no requerir programación previa; por tanto, señoría, el cambio no ha supuesto una reducción de las modalidades de movilidad disponibles para los ESAPD, sino una nueva forma de prestación en cuya implantación estamos identificando aquellos aspectos que necesitan ser ajustados. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="38907" />
+          <seg>Señora Carmona, tiene la palabra.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u66">
+          <pb n="38907" />
+          <seg>Señora Quintana, el cambio ha supuesto una situación que los profesionales de los ESAPD han dicho que es insostenible, que les torpedea y les dificulta muchísimo el trabajo. Se han puesto en contacto con ustedes y les han hecho escritos de queja perfectamente razonables diciendo que se está deteriorando la calidad del trabajo que hacen por una mala decisión de gestión. Por cierto, no se les ha dado absolutamente ninguna respuesta, y a mí me gustaría saber cuándo ha llegado esto a su conocimiento, porque tengo la sensación de que esto se había quedado bloqueado en la dirección asistencial, fíjese, y que ni en la Gerencia de Atención Primaria tenían conocimiento, ni que tenía conocimiento usted. Fíjese que la semana pasada, al pleno del ayuntamiento, nuestros compañeros de Más Madrid lo llevaron y el argumentario que tienen los concejales -que es verdad que el ayuntamiento no tiene competencias en esto, pero los vecinos afectados por esta limitación y por este recorte de servicio son vecinos de Madrid y, evidentemente, en el ayuntamiento era interesante tratarlo también por la afectación que hacían los usuarios-, lo que decía el Partido Popular del Ayuntamiento de Madrid era, aparte de un discurso sobre que si Cercanías y si no sé qué que no tenía nada que ver, acabaron diciendo que, bueno, que no pasaba nada porque afectaba a pocos profesionales y que en realidad esto les había pasado a todos los equipos de paliativos de la Comunidad de Madrid a la vez, que es como que se creen ustedes que los ESAPD no hablan entre ellos y no saben perfectamente que quien está sufriendo este formato concreto es la Dirección Asistencial Centro, donde además hay varias zonas en las que es particularmente difícil conseguir un taxi, porque, mire, los del ESAPD de Espronceda, cuando están yendo a un domicilio en Chamberí, pues en Chamberí pasan taxis con cierta facilidad y salvo el problema de tener que cargar 30 kilos de equipo, que eso no lo resuelve que venga el taxi muy rápido, por lo menos sí que hay un desplazamiento relativamente célere, pero en el de San Cristóbal, en Carabanchel o en Usera tardan muchísimo más.</seg>
+          <seg>Entonces, esto usted lo describe como incidencias de que algún día han tardado un poquito más, pero es que no tiene ni pies ni cabeza esta decisión, es que lo que había antes de junio funcionaba infinitamente mejor. A alguien se le ocurrió que esto iba a ser mejor, se ha visto que no. Los profesionales, por el canal oficial, han reiterado en múltiples ocasiones que esto no está funcionando bien; no han recibido ninguna respuesta. Y usted me cuenta que lo que han hecho es agilizar la recogida de incidencias. Pues creo que deberían plantearse muy seriamente volver al formato anterior. Y, lo</seg>
+          <seg>siento, pero el coche propio no es mejor que el..., o sea, desde luego es mejor que lo que tienen, tener que esperar cuarenta y cinco minutos a un taxi, pero, en cualquier caso, se pierde tiempo aparcando, se pierde tiempo haciendo mantenimiento del vehículo. Y yo, sinceramente, no entiendo por qué un profesional hipercualificado en cuidados paliativos domiciliarios tiene que estar haciéndose cargo de un coche cuando eso lo puede hacer un conductor o lo puede hacer un taxista contratado a tal efecto. Lo siento, pero es que me parece como de ejercicio práctico de máster de gestión en plan..., bueno, descríbeme las diez características malas de esta decisión de gestión. ¡Y es que creo que absolutamente nadie puede defender esto! Entonces, ¿por qué no han respondido los profesionales y por qué se empañan en mantener un sistema que no funciona?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="38908" />
+          <seg>Gracias, señora Carmona. Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u68">
+          <pb n="38908" />
+          <seg>Gracias, presidenta. Comprobaré que no se ha respondido a los profesionales, que no es la información que me han trasladado a mí, y me encargaré de que se pongan en contacto con ellos y lo hagan.</seg>
+          <seg>Señoría, si una incidencia afecta a la capacidad de nuestros profesionales para atender a un paciente en su domicilio, tenemos que identificarla, analizarla y actuar sobre ella, y eso es lo que estamos haciendo. No vamos a negar las incidencias, pero tampoco que se está actuando para solventarlas, y en este sentido se ha establecido un canal de comunicación inmediata con las empresas adjudicatarias para resolver todas las incidencias que se produzcan. Cuando esa primera respuesta no resulta suficiente, existe un segundo nivel de comunicación para su seguimiento. Y los incumplimientos de las condiciones establecidas en el contrato pueden ser comprobados y dar lugar a las actuaciones correspondientes.</seg>
+          <seg>Además estamos trabajando sobre las alternativas de movilidad, porque los ESAPD ya les he dicho antes que no dependen exclusivamente del servicio de conductor, pueden disponer de vehículos corporativos, utilizar el vehículo particular con la correspondiente indemnización y, en situaciones excepcionales en las que la atención no sea demorable, recurrir al taxi con posterior reembolso. Además, a los tres equipos de la Dirección Asistencial Centro se les ha ofrecido la posibilidad de disponer de vehículo corporativo, porque proporciona mayor autonomía para reorganizar los desplazamientos cuando cambia la programación durante la jornada.</seg>
+          <seg>Sabemos además que determinados desplazamientos han condicionado la programación de algunas jornadas y que los profesionales han optado prudentemente por ajustar algunas visitas previstas para no generar expectativas a pacientes y familias que después pudieran verse alteradas; precisamente por eso estamos actuando, y quiero reconocer expresamente la responsabilidad de todos estos profesionales, que se han reorganizado sus agendas intentando minimizar el impacto sobre pacientes especialmente vulnerables y nos han trasladado sus dificultades. Sin duda, no minimizamos esta repercusión, la utilizamos precisamente para identificar dónde debe ajustarse la operativa.</seg>
+          <seg>Y, en cuanto a su propuesta de volver al sistema anterior, creo que debemos ser rigurosos en eso, y es que no sería responsable anticipar una solución organizada concreta antes de completar toda</seg>
+          <seg>la evaluación. Tenemos diferentes modalidades disponibles y lo que debemos determinar es qué combinación permite garantizar mejor agilidad, flexibilidad y continuidad asistencial. No tenemos ningún interés en defender una modalidad por sí misma, ningún interés nuestro; el único interés nuestro es que esto funcione y, por tanto, evaluaremos el funcionamiento, escucharemos a los profesionales y adoptaremos las medidas que resulten adecuadas.</seg>
+          <seg>Se ha referido también a la falta de escucha de los profesionales por parte de esta dirección general, pero son precisamente las incidencias comunicadas por ellos las que nos permiten conocer cómo está funcionando el servicio en la actividad de asistencia real y ponernos a trabajar en ello. Escuchar a los profesionales no significa necesariamente adoptar, además, automáticamente, una única solución organizativa, significa incorporar su experiencia para decidir qué respuesta funciona mejor, y ese es nuestro criterio, escuchar, medir el funcionamiento real y adaptar la organización cuando sea necesario para que puedan prestar la asistencia en las mejores condiciones posibles.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="38909" />
+          <seg>Tiene que terminar, señora Quintana.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u70">
+          <pb n="38909" />
+          <seg>Acabo ahora mismo. Lo dicho, en cuidados paliativos domiciliarios la movilidad forma parte de la capacidad asistencial de los equipos. Estamos de acuerdo en que son unos profesionales excepcionales que prestan un servicio que es absolutamente necesario y nuestro compromiso será que lo puedan hacer con todos los medios a su alcance. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="38909" />
+          <seg>Muchas gracias, señora directora general. Finalizada la tramitación de esta iniciativa, pasamos al punto séptimo del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>C-882/2026 RGEP.15082. Comparecencia del Sr. D. Javier Borrego Borrego, Abogado del Estado y Juez del Tribunal Europeo de Derechos Humanos por España (2003- 2008), a petición del Grupo Parlamentario Vox en Madrid, con el siguiente objeto: informar sobre la realidad jurídica de la objeción de conciencia en casos de eutanasia en la sanidad pública madrileña (por vía del artículo 211 del Reglamento de la Asamblea). Es la Comparecencia 882/26, del señor don Javier Borrego Borrego, a quien doy la bienvenida a esta Asamblea y a esta comisión. Ha sido abogado del Estado y juez del Tribunal Europeo de Derechos Humanos por España de 2003 a 2008, y es a petición del Grupo Parlamentario Vox en Madrid, al objeto de informar sobre la realidad jurídica de la objeción de conciencia en casos de eutanasia en la sanidad pública madrileña; le ruego, por favor, que se incorpore a la mesa. (Pausa.) Señor Borrego, no sé si lo sabe, su primera intervención es de quince minutos, luego intervendrán los grupos con un turno de diez minutos cada uno, y cerrará usted con un turno también de diez minutos; les ruego, por favor, a todos que se atengan a los tiempos que están establecidos. Cuando esté preparado, puede empezar.</head>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u72">
+          <pb n="38910" />
+          <seg>Muchas gracias. “Tengo miedo. ¡Cómo!, ¿tienes miedo? ¡No lo habías dicho hasta ahora! Sí, esta mañana tengo miedo. ¡No te preocupes!, vamos a estar muy cerca de ti. Ahora te explico”.</seg>
+          <seg>Buenas tardes. Lo primero de todo, quiero agradecer a Raquel Barrero su invitación, a la señora presidenta de esta comisión que la haya aceptado, y a todos ustedes que estén aquí para escuchar a alguien que..., bueno, pues lleva muchos años defendiendo los derechos humanos y trabajando en el mundo del Derecho. Querría tratar aquí sobre tres puntos. En primer lugar, no es normal que tengamos un caso de eutanasia hoy ante el Tribunal Europeo de Derechos Humanos -mi antiguo tribunal- en situación de demanda comunicada; luego, querría informarles sobre tres puntos concretos acerca de la objeción de conciencia en la Ley Orgánica 3/2021, tanto según se deduce de la propia ley como del Derecho comparado en relación con el nacional y la jurisprudencia, y, en tercer lugar y último, quisiera comentarles algo sobre la que, en mi opinión, es incorrectamente llamada objeción de conciencia institucional, a la vista del Derecho nacional comparado, doctrina y jurisprudencia nacional, extranjera, internacional.</seg>
+          <seg>Tengo un problema inicial, señora presidenta de la comisión, el orden del día dice: “Al objeto de informar sobre la realidad jurídica de la objeción de conciencia en casos de eutanasia en la sanidad pública madrileña”...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="38910" />
+          <seg>Sí, ese el objeto de la comparecencia.</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u74">
+          <pb n="38910" />
+          <seg>Claro, yo es que soy honesto; yo, de casos concretos fácticos de eutanasia en la sanidad pública madrileña, no puedo hablar.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="38910" />
+          <seg>Pero es que la comparecencia que ha pedido el Grupo Parlamentario Vox y que está aprobada por esta Asamblea es exactamente eso.</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u76">
+          <pb n="38910" />
+          <seg>Bueno, pues, entonces, hablo de los casos posiblemente teóricos, que está bien, si usted me permite, señora presidenta.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="38910" />
+          <seg>Por supuesto que sí.</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u78">
+          <pb n="38910" />
+          <seg>Lo que pasa es que no puedo entrar en casos concretos porque los desconozco.</seg>
+          <seg>En primer lugar, he iniciado la intervención hablando del miedo que tenía Noelia Castillo, con 25 años, la mañana en la que le iba a ser aplicada la inyección letal. Nunca había manifestado miedo, pero, claro, la proximidad de aquello sí le produjo una cierta sensación de pánico, que se la comentó a su hermana, y su hermana le contestó que no se preocupara, que ellas estarían al lado, en la habitación</seg>
+          <seg>de al lado, en la puerta, y cualquier cosa, que ella gritase y entrarían y facilitarían la cuestión. El caso Noelia todos conocen que ha sido muy polémico, y yo únicamente querría decirles que hoy mismo, ahora mismo, está en Estrasburgo con una demanda notificada y comunicada en agosto, con una serie de preguntas que hacen a las dos partes, al Gobierno y al Reino de España, que nace de una práctica curiosa, porque la petición de eutanasia, en este caso concreto, la hace una médico intensivista y la firma la interesada, que tenía 23 años cuando la petición; dice que quiere donar los órganos. Curiosamente, la médico intensivista era coordinadora de trasplantes dentro del Hospital San Camilo, de los Padres Camilos, o Religiosos Camilos, en San Pedro del Río, o Sant Pere de Riu, en Barcelona. Y, bueno, se tramita la dupla que existe para la eutanasia, duda de si Noelia está en sus plenas capacidades. Pero la Comisión de Evaluación y Garantía dice que sí, que está perfectamente y la autoriza. Luego, hay una serie de incidencias que todos conocen: que se suspende, que no se suspende... El tema es que a Noelia únicamente la vio de entrada la intensivista que la pidió, los demás no están. Entonces, todo eso es lo que hoy le interesa a la Comisión Europea, el 20 de agosto, cuando admite y comunica la demanda con preguntas concretas a Javier Castillo. Les he querido decir que hay este asunto pendiente porque es importante, porque no hay nada más que cinco o seis asuntos sobre el derecho a..., prefiero decirlo como se dice, de ayuda a morir, no como dice el Estatuto de Andalucía -y perdón-, el derecho a vivir con plena dignidad el proceso de la muerte, que me parece un poco cursi, pero bueno, es un texto que está ahí. Y desde “Pretty contra el Reino Unido” ha habido cinco casos, y luego cuatro, de decisiones de inadmisibilidad; entre ellos, un caso español que todos ustedes conocerán, “Sanles Sanles contra España”. Y si no les suena el nombre de Sanles, sí les va a sonar Ramón Sampedro; era la cuñada de Ramón Sampedro, que fue inadmitida su demanda. Y si ustedes quieren preguntar, podemos entrar en eso.</seg>
+          <seg>El segundo punto que yo quería decir son algunos aspectos que me plantea la ley orgánica, alguno de los puntos que tiene. En primer lugar -resumo muy brevemente-, ¿puede invocar la objeción de conciencia el farmacéutico? La ley únicamente dice “el profesional sanitario”, no habla del farmacéutico, en el artículo 16. Pero todos ustedes conocen la sentencia del pleno de nuestro Tribunal Constitucional, el artículo 145, que dice que los farmacéuticos tienen la objeción de conciencia en cuanto a la dispensación de la píldora llamada del día después. Y aparte de la sentencia de nuestro Tribunal Constitucional, quería comentarles la recientísima ley de ayuda a morir, como la llaman los franceses, ley de eutanasia de Francia, que tampoco menciona a los farmacéuticos, pero que, sin embargo, el Consejo Constitucional francés se ha pronunciado rotundamente diciendo que, por supuesto, en la ley, cuando habla del profesional sanitario, como en España, hay que incluir al farmacéutico, porque es el que elabora la fórmula, etcétera, etcétera, que constituye la consecuencia letal para la persona que pide la eutanasia; es el párrafo 16 de una decisión muy reciente del Conseil Constitucionnel, del 14 de agosto.</seg>
+          <seg>El segundo punto que quería tratar es si cabe la llamada objeción de conciencia sobrevenida. Bueno, pues sobre esto, en principio, cualquiera, en mi modesta opinión, que vea la ley, el artículo 16, la exposición de motivos y el preámbulo inicial, etcétera, piensa que, por supuesto, cabe la objeción de conciencia sobrevenida. Pero es que, además, la objeción de conciencia sobrevenida está admitida en el manual de buenas prácticas sobre la eutanasia, sobre la aplicación de la LORE, que dice que la objeción de conciencia es un proceso dinámico que se puede practicar en cualquier momento y que hay</seg>
+          <seg>que decirlo con tiempo suficiente a la intervención. Por lo tanto, yo creo que, en cuanto al punto anterior, el farmacéutico sí puede tener la objeción de conciencia y declararla como tal. En segundo lugar, la llamada objeción sobrevenida está claramente establecida, porque, en base a la disposición adicional sexta de la Ley Orgánica 3/2021, el Ministerio de Sanidad, en el manual de buenas prácticas, la regula.</seg>
+          <seg>Y, en tercer lugar, quisiera hablar de un tema que es muy polémico siempre, que es el registro de objetores de conciencia. Bueno, esto es un tema que se puede discutir. Hay una sentencia de nuestro Tribunal Constitucional, en el artículo 151/2014, que trata un problema de la Ley Foral de Navarra, que crea el registro de objetores de conciencia. Me llama la atención, porque la sentencia del Constitucional del año 2014 anula el artículo quinto de esta Ley Foral navarra, porque dice que el jefe de sanidad podrá autorizar el conocimiento del registro a quien estime conveniente, dentro de la necesidad del servicio. Se lo voy a leer literalmente, porque no me gusta... Yo quisiera, como abogado..., no somos de Exactas, pero me gustaría ser más exacto que los catedráticos de Ciencias Exactas. Entonces, la Ley Foral dice literalmente: “Puede acceder a los datos del registro aquella persona que autorice expresamente la persona titular de la gerencia del Servicio Navarro de Salud -Osasunbidea- en ejercicio legítimo de sus funciones”. Lo declara inconstitucional el Tribunal Constitucional por falta absoluta de precisión. Y, por eso, ya que estoy en la Asamblea de Madrid, quisiera, si ustedes me permiten, decir que chapeau a la Comunidad de Madrid, que ha publicado el Decreto 225/2021, de la ayuda para morir y el registro de objetores, porque su artículo séptimo es muy preciso: “Solamente podrán acceder al registro las personas titulares de la viceconsejería y de las direcciones generales competentes en materia de asistencia sanitaria del Servicio Madrileño de Salud. Todo acceso al registro generará una huella que dejará constancia”. Por lo tanto, no sé quién redactó esto, pero me parece que es una precisión muy muy acertada en relación con este tema.</seg>
+          <seg>De todas formas, aparte de la sentencia del Constitucional, tenemos que no existe registro ni en el Reino Unido, ni en Francia, ni en Alemania, ni en Estados Unidos. ¿Es un mecanismo de control ideológico? Bueno, pues es opinable. ¿Qué artículo puede entrar en juego? Podríamos hablar sobre este tema, pero esta es la realidad.</seg>
+          <seg>Y quería terminar, para ajustarme al tiempo que me señala la señora presidenta, con la incorrectamente llamada objeción de conciencia institucional. Vamos, la conciencia es individual, no es de ningún colectivo. Pero es que tenemos una ley, la Ley Orgánica 3/21, que dice que la prestación de la ayuda se realizará en centros sanitarios públicos o privados, en el domicilio, etcétera, se deberá prestar la ayuda a morir. Y dice en la disposición adicional segunda que todo ello, cualquier infracción, sin perjuicio de las responsabilidades civiles, penales, etcétera, etcétera. Bueno, ¿qué es lo quiero decir? Que un centro religioso, por ejemplo, San Juan de Dios, Hospital San Juan de Dios, o una residencia de ancianitos de las Hermanitas de los Pobres, ¿estarían obligadas a prestar las instalaciones para que se hiciera la prestación de ayuda a morir o eutanasia? La ley francesa, tampoco la Ley de Eutanasia de agosto de este año, tampoco regulaba la excepción a los centros sanitarios que sean de organizaciones religiosas o con unos ciertos valores y principios que se oponen a la eutanasia, y unos cuantos exjueces del Tribunal Europeo, profesores y demás, escribimos una declaración externa al Consejo Constitucional francés en la que alegábamos el Derecho comparado, tanto tema de Convenio Europeo como en la</seg>
+          <seg>Unión Europea, como el Dictamen del Observación General número 22 del Comité de Derechos Humanos, etcétera, etcétera, para que se exceptuara este tipo de organizaciones y que no fueran ni muchísimo menos sancionadas y se les permitiera en la ley la excepción de no prestar el servicio. ¿En base a qué principios? Los de libertad religiosa y de libertad de asociación, y citándole toda la jurisprudencia. ¿Les cuento qué resultado hemos tenido? Pues el Consejo Constitucional francés ha dicho que sí, que cabe la excepción en los centros que tengan unos valores, unos principios. Y les comento, a título que me ha interesado mucho, que el Consejo Constitucional francés, país laico, dice que, en base a los principios de asociación, libertad de asociación; evita el principio de libertad religiosa y habla del principio de libertad de empresa. Muy laico, muy francés y muy fino. Por lo tanto, yo creo que en España se podría intentar y sostener no la objeción de conciencia...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="38913" />
+          <seg>Debe terminar.</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u80">
+          <pb n="38913" />
+          <seg>..., sino que la excepción la tienen también las instituciones. ¡Pum! Clavado, presidenta.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="38913" />
+          <seg>No, ya nos hemos pasado. Es que se para...</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u82">
+          <pb n="38913" />
+          <seg>Pero me he pasado unos segundos, ¿no?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="38913" />
+          <seg>No se preocupe. Ahora, a continuación, le doy la palabra a los grupos. Cuando ellos terminen, usted, si quiere, puede utilizar diez minutos, o no, que es el tiempo que le correspondería en todo caso cuando terminen de hablar los grupos. Tiene la palabra la señora Barrero por el Grupo Parlamentario Vox.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u84">
+          <pb n="38913" />
+          <seg>Muchas gracias, presidenta. Muchísimas gracias, señor Javier Borrego, por acudir a esta Asamblea, donde es bienvenido, por supuesto. Yo tengo preparada una batería de preguntas, pero quería primero comenzar con una reflexión basada en mi experiencia. Hace años yo trabajé en el primer juzgado especializado en internamiento y en capacidades y entre los asuntos que llevaba este juzgado estaban las solicitudes de esterilización de enfermos psíquicos y neurológicos que no podían prestar el consentimiento. La función del médico forense solo era hacer un informe para que después el juez tomase la decisión de si se esterilizaba o no. A mí me parece interesante lo que ha dicho, porque en ese momento se pidió si podía objetar el médico forense y se dijo que no, que no se podía porque se entendía que el médico forense no era una persona que intervenía directamente en la esterilización, que su participación era exclusivamente hacer un informe.</seg>
+          <seg>Y todo esto lo quiero enlazar porque existen una serie de prácticas que nos parecen muy razonables, muy socialmente convenientes, muy jurídicamente correctas, pero con el paso del tiempo, a lo mejor, nos parecen poco admisibles y colocamos primero la palabra derecho, o progreso, y con eso ya lo hemos solucionado todo. Y en este ámbito entra la conciencia de los profesionales. En la Ley Orgánica de Regulación de la Eutanasia se reconoce solamente la objeción, como usted bien ha dicho,</seg>
+          <seg>a los profesionales directamente implicados en la prestación. Por eso, quiero conectar mi experiencia en aquel momento con este tema. Entonces, en el caso que nos ocupa, ya digo que son personas que van a, o bien administrar el fármaco letal, o bien van a proporcionarle el fármaco para que después el paciente lo consuma directamente y se suicide. Entonces, la Comunidad de Madrid, como bien ha dicho, regula la ley orgánica con el decreto ese -creo que el doscientos..., no recuerdo el número- de 2021 donde afirma actualmente que la objeción no se extiende a actuaciones asistenciales, administrativas, de información, de traslado, etcétera. Por eso le pregunto lo siguiente. Desde su punto de vista jurídico, ¿usted cree que debe interpretarse la expresión “directamente implicado” exclusivamente atendiendo al último acto material?, ¿o se pueden incluir todos los actos orientados a preparar, a posibilitar o a ejecutar la eutanasia?</seg>
+          <seg>Otra de las cuestiones respecto a las obligaciones del objetor, que está en parte enlazada con la anterior cuestión, es que la información publicada por la Comunidad de Madrid señala que el objetor que reciba la solicitud debe informar al paciente que es objetor, algo lógico, y derivar al paciente a otro profesional, porque él es objetor, lógicamente. Sin embargo, esta derivación no es un acto neutral, es una cooperación dirigida a hacer posible aquello sobre lo que se objeta. Por eso mi pregunta es: ¿Puede imponerse al médico objetor una obligación de derivación personal y activa?, ¿o bien se podría limitar el profesional simplemente a comunicar la solicitud a un órgano administrativo?</seg>
+          <seg>Hay una tercera cuestión -voy a hacerle varias, y usted contesta después a las que..., porque somos cuatro grupos, claro- y es que se exige que la objeción se formule anticipadamente y por escrito. Pero, como usted bien ha dicho, un médico puede plantearse una situación cuando recibe una situación concreta. Puede uno no ser objetor y, ante una duda, por ejemplo, sobre la capacidad de un paciente, se le puede generar un conflicto moral y no estar de acuerdo y ser insoportable. Entonces, ¿se le puede exigir a un profesional que intervenga en una eutanasia simplemente porque no se apuntó a ese registro anticipadamente? No sé, ¿debería reconocerse expresamente en la ley, o en ese decreto de la Comunidad de Madrid, la objeción sobrevenida que aparece en todos los códigos deontológicos médicos, siempre que se comunique, lógicamente, de inmediato?</seg>
+          <seg>Cuarta cuestión. La ley obliga a las Administraciones sanitarias a crear este registro al que se ha referido y que reguló la Comunidad de Madrid. Siempre se ha defendido la utilidad de este registro. Lo cierto es que este registro, en general, su utilidad, no le veo otra -y alguna vez se ha oído- que, en un centro sanitario, si todos los médicos fueran objetores, como está pasando, por ejemplo, con el tema del aborto, habría que contratar personal no objetor para que preste ese servicio. Con lo cual, este registro, entonces, no es una herramienta neutral. Significa que, si la inscripción como objetor determina que otro candidato tenga preferencia para un trabajo, se convierte en una desventaja laboral, y eso tiene un nombre, se llama discriminación por razón de convicciones. Entonces, ¿estaríamos, por tanto, con ese registro, ante una utilización desviada de un registro bajo el pretexto de una finalidad organizativa? O sea, ¿qué garantías jurídicas concretas deberían existir para impedir que una inscripción, después, pudiera influir en una contratación, en una renovación, en un tratamiento, en unas guardias, en una jefatura de servicio, por ejemplo?</seg>
+          <seg>Se ha referido usted..., y estoy muy de acuerdo si eso han establecido los tribunales europeos sobre la objeción de conciencia institucional. Lógicamente, un edificio no puede objetar, pero es que una institución religiosa no es un edificio sin identidad, es una institución que está fundada bajo unos principios, unos principios de cuidado, de acompañamiento y de alivio al sufrimiento de un enfermo y, por tanto, es totalmente incompatible con provocar deliberadamente la muerte. Por tanto, le pregunto cómo puede respetar la Comunidad de Madrid el ideario de estas instituciones sanitarias sin vulnerar la ley estatal, si habría que recurrir a una instancia superior, quizás al Tribunal Europeo de Derechos Humanos, porque, como usted bien ha dicho, si las Hermanitas de los Pobres, que se dedican a cuidar ancianos que son especialmente vulnerables, van a aplicar en sus instalaciones eutanasia, pues realmente va contra su ideario.</seg>
+          <seg>Y tengo otra cuestión. Dice el Tribunal Constitucional que justificó el registro diciendo que la Administración necesita saber, como hemos dicho antes, con cuántos profesionales cuenta. Pero la propia jurisprudencia habla y reconoce, aparte de la objeción sobrevenida reversible, incluso depender de un caso concreto... Yo le pregunto si esto sería factible jurídicamente, si la finalidad de un registro de objetores de conciencia es exclusivamente organizativa y para garantizar que la Administración pueda prestar un determinado servicio, ¿sería jurídicamente posible llegar a esta misma finalidad mediante un registro voluntario -¡ojo!, estoy diciendo voluntario- de profesionales que manifiesten su disponibilidad para participar en esta prestación? O sea, en lugar de identificar administrativamente a quienes ejercen lo objeción de conciencia, se apuntarían voluntariamente aquellos profesionales que no tuvieran ningún inconveniente en realizar esta prestación; léase, por ejemplo, eutanasia. Es decir, ¿usted considera que hay un principio de proporcionalidad en el que el legislador debería haber acreditado que no existía una alternativa menos restrictiva de la libertad de conciencia, como, por ejemplo, una relación voluntaria de profesionales disponibles, antes de optar por un registro nominal de objetores?</seg>
+          <seg>Y ya termino. Solamente me gustaría pensar que, si quieres solo identificar a los objetores, a lo mejor la finalidad no es organizativa, a lo mejor es doblegar las conciencias de los jóvenes médicos. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="38915" />
+          <seg>Gracias. Tiene la palabra, por el Grupo Parlamentario Socialista, entiendo que el señor Moreno. (Pausa.) La señora Bonmati; adelante.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u86">
+          <pb n="38915" />
+          <seg>Gracias, presidenta. Buenas tardes, señor Borrego, bienvenido a esta comisión. En primer lugar, me gustaría hacer algunas consideraciones sobre este asunto. Me gustaría empezar indicando que, evidentemente, la Ley Orgánica de Regulación de la Eutanasia establece un procedimiento garantista. Una persona debe cumplir unos requisitos legales, debe formular su solicitud libre, voluntaria y conscientemente. Existe un proceso, por lo tanto, deliberativo. Se informa de la enfermedad, del pronóstico, de las alternativas terapéuticas y de los cuidados paliativos. Interviene un médico consultor y, además, existe una Comisión de Garantías y Evaluación que verifica el cumplimiento de estos requisitos. Quiero hacer esta alusión -es verdad que en esta comisión hemos venido a tratar este tema en varias ocasiones- para las personas que puedan estar conectadas viendo</seg>
+          <seg>esta sesión. Y esto es importante reseñarlo porque una parte del debate público ha pretendido en determinadas ocasiones presentar la eutanasia como si consistiera simplemente en que alguien, bueno, pues, muestra su deseo de morir, el sistema sanitario responde afirmativamente y ya está. Y esto no es así. De hecho, este proceso es tan garantista que lo que sí que señalan diferentes informes es precisamente la situación contraria, es decir, aquellos casos en los que la persona ya había iniciado su solicitud de eutanasia pero fallece antes de que se apruebe, precisamente por lo dilatado de dicho proceso. Y esta parte sí que nos parece también relevante a la hora de debatir sobre este asunto. Porque, si una de cada tres personas cuyos procesos terminaron en 2024 falleció durante la tramitación, tenemos también una obligación política y es estudiar los tiempos, identificar los obstáculos y corregir aquello que pueda corregirse. No para acelerar irresponsablemente este proceso, sino precisamente para garantizar el ejercicio de este derecho.</seg>
+          <seg>Hay quien plantea este debate como un duelo o una dualidad enfrentada, también dentro del Derecho, como si cada paciente atendido fuera una conciencia derrotada o como si cada objetor fuera un obstáculo. Mi grupo parlamentario considera que no es así y es lo que hemos defendido en todas las instancias. Y lo que es más importante, tampoco lo ven así, entre otros, el Tribunal Constitucional. Nosotros creemos en la defensa de dos derechos, el derecho de una persona a decidir sobre el final de su vida cuando la enfermedad es incurable y el sufrimiento es insoportable, y hacerlo en base a su conciencia, y el derecho de un profesional a no participar en un acto médico, también por conciencia, por razones íntimas y morales que se lo impiden; las dos a la misma vez y sin rebajas. En el Partido Socialista consideramos que recortar el ejercicio de cualquiera de ellos dos sería un retroceso personal y social. Y desde esa perspectiva entendemos que la única manera de que ambos derechos convivan es que la Administración haga su trabajo. El Tribunal Constitucional, en su sentencia 19/2023, al resolver el recurso presentado por diputados de Vox contra la ley orgánica, más allá de sus votos particulares, rechazó las impugnaciones contra esta ley. Y volvió a hacerlo respecto al recurso promovido por los diputados del Partido Popular en sentencia 94 de 2023. Y quiero remarcar esto porque significa sencillamente que la ley orgánica que regula la eutanasia forma parte de nuestro ordenamiento constitucional vigente y ha superado el control constitucional. Y, sin embargo, grupos como Vox, en muchas ocasiones, pareciera que quisieran llevar a este debate la disputa abstracta sobre la eutanasia, o quisiera sembrar la duda sobre la sujeción a Derecho de esta normativa. Y nada más lejos de la realidad.</seg>
+          <seg>La cuestión política, porque estamos en una Cámara, es cómo garantizamos que la ley se cumpla protegiendo simultáneamente la libertad de conciencia de los profesionales y la libertad de las personas individualmente a acabar con su vida, cuando se llega a un momento determinado, a morir de forma digna. ¿Cómo podemos mejorar el marco para que esto se produzca sin conflictividad entre los derechos? Para nuestro grupo parlamentario este es el debate, más aún en una Comisión de Sanidad como es esta.</seg>
+          <seg>Y si hablamos de objeción de conciencia y la Comunidad de Madrid, resulta inevitable referirnos al doble tratamiento que el Gobierno autonómico dispensa según estemos hablando de un caso, por ejemplo, de interrupción voluntaria del embarazo y de eutanasia. Aunque en este asunto los</seg>
+          <seg>diferentes grupos parlamentarios está claro que no nos vamos a poner de acuerdo, lo que sí que convendremos entre todos es que nos encontramos ante una contradicción documentada. El mismo Gobierno que en 2021 creó un registro de objetores para la eutanasia, que usted mismo ha hecho alusión a ello, confidencial, sin acceso público, garantizando la confidencialidad, efectivamente, de los profesionales sanitarios y avalado por el Constitucional, llama lista negra a un instrumento análogo para el aborto. O el registro de eutanasia es una lista negra o este Gobierno está gestionando una lista negra. O es una cosa, o es la otra, pero al mismo tiempo las dos a la vez parece un poco contradictorio.</seg>
+          <seg>La ley orgánica sobre la eutanasia reconoce expresamente la objeción de conciencia de los profesionales sanitarios directamente implicados en la prestación de ayuda a morir. La objeción debe manifestarse anticipadamente por escrito y el registro tiene un carácter confidencial. La Comunidad de Madrid tiene ese registro y la propia Administración madrileña explica que se trata de un derecho individual, personal, intransferible y concreto. No puede ser ejercido por una institución, un hospital, un servicio o una unidad entera. Tampoco puede convertirse en una objeción técnica, laboral o administrativa. Esto también hay que defenderlo como garantía de los profesionales sanitarios y como instrumento de la institución sanitaria para organizar el servicio y garantizar precisamente este derecho. ¿No considera que, más allá de la incoherencia, la creación de este registro no supone un mecanismo de garantía más fuerte para el ejercicio de este derecho, también por parte de los profesionales? Y, por otro lado, ¿qué diferencia jurídica considera usted que justifique tratar de un modo diferente a un registro u otro dependiendo del objeto al que estamos refriéndonos, en este caso, la interrupción voluntaria del embarazo o el derecho a morir dignamente?</seg>
+          <seg>En relación con lo que usted plantea sobre la objeción de conciencia sobrevenida, la verdad es que me cuesta imaginarme ese escenario, porque, hasta donde sé, los profesionales sanitarios saben que van a participar precisamente en un acto médico que implica la prestación de ayuda a morir, precisamente por lo reglado de esta normativa, de todo este proceso. Por lo tanto, me cuesta imaginarme ese supuesto. Pero incluso así, aceptándolo, ¿qué plantea usted?, ¿cómo se podría resolver esta cuestión?</seg>
+          <seg>En cuanto a lo que ha planteado sobre los centros religiosos y demás, no sé si los derechos, desde un punto de vista jurídico... Yo creo que los derechos fundamentales aplican o no en el mundo del Derecho privado o en el mundo del Derecho público; aplican, porque son derechos, y creo que desde esa perspectiva es desde donde podríamos -desde luego mi grupo parlamentario- construir el debate. Pero bueno, en cualquiera de los casos, ahí queda.</seg>
+          <seg>En atención a los casos que han trascendido públicamente los últimos meses entre quienes defendemos el derecho a morir dignamente, que nos han preocupado profundamente, y estoy hablando concretamente de la sentencia del Tribunal Supremo que reconoce la legitimación a familiares con una vinculación especialmente estrecha para recurrir judicialmente procedimientos de eutanasia ya autorizados, la verdad es que debo aprovechar esta vía, este micrófono, esta comisión para nuevamente decir que nos plantean serios interrogantes. Los familiares merecen ser escuchados y acompañados en este proceso que evidentemente es hiperdoloroso, con el que nos solidarizamos, pero nosotros</seg>
+          <seg>entendemos que el centro de la gravedad de la ley debe seguir siendo la voluntad libre, consciente e informada de las personas que solicitan la prestación y que tienen libre derecho de obrar. Como ya hemos dicho en otros momentos, nosotros entendemos que, si reconocemos la libertad para vivir conforme a nuestras convicciones, también debemos reconocer la libertad para afrontar el final de nuestras vidas conforme a esas mismas convicciones.</seg>
+          <seg>En fin, estas son algunas de las cuestiones que queremos plantearle nuestro grupo parlamentario, y nos mantenemos a la espera de su segundo turno. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u87">
+          <pb n="38918" />
+          <seg>Muchas gracias. Por el Grupo Parlamentario Más Madrid tiene la palabra la señora Carmona; adelante.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u88">
+          <pb n="38918" />
+          <seg>Gracias, señora presidenta. Bienvenido, señor Borrego. Nada más empezar quiero agradecerle el trabajo que ha hecho defendiendo a doña Cristina Fernández de Kirchner del lawfare de la derecha Argentina, donde creo que ha hecho un muy buen trabajo. Dicho esto, y centrándonos en materia, hay como muchas cosas para hablar dentro del concepto de la eutanasia; Se tienden a mezclar muchas, además. Entonces, voy a intentar ir por partes.</seg>
+          <seg>Empezando por el registro de objetores, que es lo más concreto, es la herramienta de gestión y donde mejor se ve la instrumentalización discursiva que hacen unos y otros, a veces desde posiciones ideológicas más extremas, a veces desde, aparentemente, requisitos técnicos que en realidad lo que ocultan es una posición ideológica extrema también. Los registros de objetores existen, están normalizados, son herramientas de gestión. Creo que no es lo mismo plantear que se han declarado inconstitucionales porque puede acceder a ellos cualquiera que decir que en la redacción específica del Osasunbidea se le pidió al Servicio Navarro de Salud que fuera más explícito en su frase y que la redacción del registro de la prestación de ayuda a morir en Madrid, que está muy bien hecho, tiene una redacción mejor porque está más cerrada; no es lo mismo decir que esta redacción está mejor que esta otra que decir que los registros son listas a las que igual puede acceder absolutamente cualquiera y que no son garantes. Yo creo que hay que ser riguroso en ese sentido, y está bien, porque, además, Madrid, en ese sentido, es un ejemplo de buena práctica de registros, en el registro de objetores a la prestación de ayuda a morir y, en general, en la práctica también de la prestación de ayuda a morir. La única pega que le ponemos Más Madrid a cómo se están gestionando y cómo se están practicando las eutanasias en Madrid es que falta un carril en urgente para aquellos procesos en los que a la persona le quedan pocos días de vida y quiere recurrir a una eutanasia y la Comunidad de Madrid no dispone de un método en el que se mantengan absolutamente todos los requisitos y que se hagan de una forma más acelerada. Esa es la única pega que nosotros le ponemos, porque por lo demás se está haciendo.</seg>
+          <seg>Ahora bien, lo que no se entiende es por qué la Comunidad de Madrid, que tiene un registro de objetores que funciona bien, se niega a hacer el registro de objetores al aborto, hasta el punto de que ha sido necesario que el Ministerio de Sanidad articulara todos los resortes legales para obligar a la Comunidad de Madrid a hacerlo. Porque el argumento que da la Comunidad de Madrid es que el registro de objetores se utilizaría como lista negra. Y eso es absurdo por dos motivos: primero, porque</seg>
+          <seg>la Comunidad de Madrid ya tiene un registro de objetores y no lo utiliza como lista negra y, segundo, porque la Comunidad de Madrid hace listas negras de profesionales sin necesidad de registro de objetores, véase el señor Luis Alberto Martos, el doctor de Traumatología del Ramón y Cajal, al cual no han tenido ningún problema en difamar en público y desacreditar utilizando toda la maquinaria institucional de la Comunidad de Madrid, y no hay más que ver cómo usan discrecionalmente los expedientes en los trabajadores.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u89">
+          <pb n="38919" />
+          <seg>Por favor, señora Carmona, vaya al tema y deje...</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u90">
+          <pb n="38919" />
+          <seg>No, estoy hablando de las listas negras de los objetores.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u91">
+          <pb n="38919" />
+          <seg>No, está usted hablando de lo que está hablando.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u92">
+          <pb n="38919" />
+          <seg>Estoy hablando de cómo la Comunidad de Madrid...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u93">
+          <pb n="38919" />
+          <seg>Hable usted de lo que ha hablado el señor compareciente y hágale...</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u94">
+          <pb n="38919" />
+          <seg>Las listas negras es algo que se ha mencionado.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u95">
+          <pb n="38919" />
+          <seg>Déjeme terminar, por favor, que ustedes interrumpen siempre todo el tiempo, todo el tiempo. Vale, léase el Reglamento. El Reglamento dice que este turno...</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u96">
+          <pb n="38919" />
+          <seg>Lo conozco.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u97">
+          <pb n="38919" />
+          <seg>Pues, si lo conoce, parece que no lo ha leído bien; a lo mejor, tiene un poco, ahí, de dificultad de comprensión lectora.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u98">
+          <pb n="38919" />
+          <seg>No tengo ninguna dificultad de comprensión, no se preocupe. No tiene por qué insultar a los diputados, señora presidenta.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u99">
+          <pb n="38919" />
+          <seg>¿Me deja hablar, por favor, señora Carmona?</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u100">
+          <pb n="38919" />
+          <seg>Sí, y no tiene por qué insultarme.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u101">
+          <pb n="38919" />
+          <seg>Yo no la he insultado.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u102">
+          <pb n="38919" />
+          <seg>Hombre, me acaba de decir que tengo dificultad de comprensión lectora.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u103">
+          <pb n="38919" />
+          <seg>Le pido por favor que guarde silencio y deje hablar a los demás.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u104">
+          <pb n="38919" />
+          <seg>Le recuerdo que está como presidenta de toda la comisión.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u105">
+          <pb n="38919" />
+          <seg>Es que siempre está usted interrumpiendo, aquí, en el pleno, permanentemente.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u106">
+          <pb n="38920" />
+          <seg>Es que es mi turno.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u107">
+          <pb n="38920" />
+          <seg>Bueno, es su turno. Ahora le daré su tiempo. Y le vuelvo a decir lo mismo, deje de interrumpir y vaya a la cuestión, por favor. (Rumores).</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u108">
+          <pb n="38920" />
+          <seg>En el registro de objetores...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u109">
+          <pb n="38920" />
+          <seg>Vaya a la cuestión y haga preguntas, que es lo que dice el Reglamento.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u110">
+          <pb n="38920" />
+          <seg>¿El registro de objetores no tiene que ver con la objeción de conciencia?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u111">
+          <pb n="38920" />
+          <seg>Mírese el Reglamento, señora Carmona.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u112">
+          <pb n="38920" />
+          <seg>Objeción de conciencia, registro de objetores. Hasta donde yo sé, hay una conexión. (Pausa.) (Rumores.) Claro, porque me están quitando mi tiempo, evidentemente.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u113">
+          <pb n="38920" />
+          <seg>Nadie le está quitando nada, señora Carmona, usted tendrá ahora su tiempo.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u114">
+          <pb n="38920" />
+          <seg>Hombre, no sé, el reloj corre.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u115">
+          <pb n="38920" />
+          <seg>No se preocupe, si el tiempo lo va a tener. (Pausa.) Bien, artículo 211, punto tercero, apartado b): intervención de los representantes de los grupos parlamentarios por tiempo máximo de diez minutos cada uno al exclusivo objeto de pedir aclaraciones.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u116">
+          <pb n="38920" />
+          <seg>Claro, es que solicito aclaraciones sobre esta materia que estoy diciendo.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u117">
+          <pb n="38920" />
+          <seg>Usted siempre le da la vuelta.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u118">
+          <pb n="38920" />
+          <seg>No le estoy dando la vuelta, estoy ciñéndome al Reglamento.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u119">
+          <pb n="38920" />
+          <seg>Sobre lo que ha hablado el señor compareciente.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u120">
+          <pb n="38920" />
+          <seg>Estoy ciñéndome al Reglamento, como le he dicho.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u121">
+          <pb n="38920" />
+          <seg>Señora Carmona, continúe con su tiempo y cumpliendo el Reglamento; adelante.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u122">
+          <pb n="38920" />
+          <seg>Como le he dicho, presidenta, conozco el Reglamento y me estoy ciñendo a él y estoy solicitando aclaraciones acerca de por qué se hace una asimilación entre registro de objetores y lista negra cuando tenemos ejemplos de registro de objetores que no se utiliza como lista negra y lista negra que no necesita de registro de objetores. Es una aclaración que le solicito al compareciente.</seg>
+          <seg>De la misma manera que le solicito al compareciente aclaración respecto a esto que comentaba la portavoz de Vox de que, claro, estos registros podrían suponer una discriminación entre profesionales. Me pregunto si también las plazas por perfil técnico suponen una discriminación entre profesionales, es decir, si un servicio de traumatología necesita a alguien que sepa operar la rodilla no está discriminando a los traumatólogos que no saben operar rodilla, porque son plazas perfiladas que se hacen para cubrir una necesidad concreta. Evidentemente, si un servicio de ginecología necesita cubrir el puesto de alguien que realiza IVE, pues tendrán que hacer una plaza perfilada, que es algo que se puede hacer perfectamente, y justamente el registro de objetores sirve para organizar esa asistencia.</seg>
+          <seg>Claro, decía usted, señor Borrego, también que a lo mejor un hospital de San Juan de Dios no tiene por qué practicar eutanasias. Claro, aquí el problema que tenemos con lo que se entiende como objeción de conciencia institucional, que está mal llamado, porque la objeción de conciencia es por definición individual y nunca de la institución, es por qué el hospital clínico San Carlos, que aunque tenga “San Carlos” en el nombre es un hospital público y laico, hace objeción de conciencia en pleno a prestar interrupciones voluntarias de embarazo, incluso cuando hay profesionales del servicio de ginecología que lo quieren hacer, pero hay órdenes de la jefatura de servicio de no hacerlo porque vienen de más arriba, de la Consejería de Sanidad. Y respecto a los hospitales de San Juan de Dios u otras órdenes religiosas, a lo mejor, lo que se tienen que plantear es si pueden acceder a concursos públicos si no están dispuestos a prestar todas las prestaciones de toda la cartera de servicios del Sistema Nacional de Salud. No todos los profesionales tienen que hacerlo, por supuesto que no, pero, si tienen un contrato público y si están realizando prestaciones del Sistema Nacional de Salud, no deberían cercenarlas o no deberían mutilarlas.</seg>
+          <seg>Hay una idea muy extendida y muy errónea, a mi parecer, y es que la izquierda estamos en contra de la objeción de conciencia. Y no es así. En la izquierda defendemos el derecho a la objeción de conciencia individual, entre otras cosas, porque históricamente la objeción de conciencia ha estado muchas más veces al servicio de la izquierda que al servicio de la derecha. Hubo objeción de conciencia en las esterilizaciones forzosas de Fujimori en Perú; hubo objeción de conciencia en la alimentación forzosa a los presos del IRA en huelga de hambre contra el Gobierno de Margaret Thatcher; hubo objeción de conciencia por parte de médicos a las políticas del apartheid en Sudáfrica, y ha habido objeción de conciencia desde una base progresista desde hace muchísimo tiempo.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u123">
+          <pb n="38921" />
+          <seg>Señora Carmona, pida aclaraciones. Cumpla el Reglamento. Es que nos está contando usted una historia. Entonces, cumpla el Reglamento, por favor.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u124">
+          <pb n="38921" />
+          <seg>¿Lo va a hacer con los demás portavoces, señora presidenta?, ¿lo va a hacer con el resto de los portavoces, les va a pedir que hagan aclaraciones? Porque solamente lo hace conmigo. Sí, sí, le estoy haciendo una pregunta, es una aclaración que le solicito. (Rumores.) Claro, porque usted no me sabe contestar, porque no puede, evidentemente. Solo lo quiere hacer conmigo porque le molesta que la portavoz de un grupo parlamentario de la oposición se exprese, porque lo de la calidad democrática...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u125">
+          <pb n="38922" />
+          <seg>Cumpla el artículo 211 del Reglamento, por favor.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u126">
+          <pb n="38922" />
+          <seg>Lo de la calidad democrática aquí se lleva regular.</seg>
+          <seg>Mencionaba usted el caso... (Rumores.) Señor Brabezo, no sé, a lo mejor se puede callar. (Rumores).</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u127">
+          <pb n="38922" />
+          <seg>Usted no tiene la palabra.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u128">
+          <pb n="38922" />
+          <seg>No, y el señor Brabezo tampoco, y usted no está ejerciendo sus funciones, señora presidenta. (Rumores.) ¡Pero que no tienes el turno de palabra!</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u129">
+          <pb n="38922" />
+          <seg>¡Señor Brabezo!, ¡señor Brabezo!, ¡le llamo al orden!</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u130">
+          <pb n="38922" />
+          <seg>Gracias. Bien, le preguntaba al señor compareciente porque hablaba del caso de Noelia Castillo, que es un caso instrumentalizado hasta la náusea por un montón de gente distinta, que a mí me llama la atención porque, además, se suele hablar de ese caso como si fuera una eutanasia por motivos psiquiátricos, cuando no lo era. La eutanasia de Noelia Castillo está motivada por un dolor incoercible secundario a una lesión medular. Vox instrumentaliza continuamente ese caso, omitiendo que para ellos el caso de Noelia Castillo sería el caso de una denuncia falsa por violación; porque en el caso de esta mujer que sufrió una agresión sexual múltiple nunca hubo condena y a eso Vox, por definición, lo llama denuncia falsa. Es llamativo que aquí, como no les cuadra para el relato, lo omitan, porque quieren hacer un relato dulcificado y, de repente, aquí, se les olvida su lógica. Y lo que tenemos en el caso de Noelia Castillo es un ejemplo paradigmático de cómo la familia, amparada por organizaciones de extrema derecha, intentan torpedear el proceso de eutanasia e intentan obstruirlo e intentan obstaculizarlo. Yo soy psiquiatra y, entonces, sé distinguir bastante bien esta trampa de decir que porque alguien tenga un trastorno mental, o incluso porque el motivo de su eutanasia sea sufrimiento psíquico, sea un trastorno mental, ya no tiene derecho a recibir una eutanasia, cuando eso no es así. Lo cierto es que hay que hacer una valoración de capacidad, pero, si la persona conoce, comprende, razona y opta libremente, independientemente de la clínica que haya podido tener en el pasado, tiene derecho y puede recibir esa prestación. Y de hecho esto está estudiado específicamente no en el caso de Noelia, que es una eutanasia por un dolor incoercible, sino cuando las eutanasias son solicitadas por un trastorno mental y por el sufrimiento psíquico derivado de un diagnóstico psiquiátrico; que lo que resulta absolutamente deleterio y lo que resulta absolutamente dañino es obstruirlas, es impedirles a estas personas desarrollar ese proceso, y que incluso las personas que reciben un dictamen favorable y un dictamen negativo experimentan un beneficio psíquico y un bienestar y una mejora respecto a sus síntomas, lleguen a hacer uso de la eutanasia o no, pero que siempre, sistemáticamente, experimentan un empeoramiento aquellas personas a las que se les bloquea ese derecho a pedir la eutanasia por el hecho de haber tenido un trastorno mental. Entonces, le quería preguntar cuál cree que es el papel de estas organizaciones que se dedican a hacer algo que la ciencia ha demostrado que es dañino y perjudicial para estas personas, que es obstruir la realización o la petición de una persona de una eutanasia, en el momento que sabemos que esa obstaculización, esa obstrucción, es hecha, además, en el nombre de un familiar cercano, lo cual viene a ser legitimar un</seg>
+          <seg>proceso de maltrato emocional, con aparataje legal y con aparataje judicial; viene a ser utilizar relaciones familiares para dañar, para algo que sabemos que es dañino para las personas que solicitan la eutanasia.</seg>
+          <seg>Y le quería preguntar, en calidad de experto, cuál es su opinión al respecto de utilizar la artillería legal y los resquicios del debate teórico que puede existir en la sociedad sobre la eutanasia o sobre cualquier otra cosa que de alguna manera u otra toquen la libertad de conciencia. Y digo libertad, no objeción, por hacerlo en unos criterios más amplios, porque el debate sobre la libertad de conciencia tiene que estar en cualquier sociedad, yo ahí estoy totalmente de acuerdo, pero la objeción de conciencia está regulada legalmente. Entonces, le quiero preguntar cuál cree que es el papel que tienen estas instituciones que están realizando prácticas que sabemos que son dañinas y que sabemos que les hacen daño a estas personas. Porque, de alguna manera, quien vende que lo que está haciendo es defender derechos, pero hace una cosa que se sabe fehacientemente que resulta dañina y destructiva, no sé, tiene un relato bastante particular. Entonces, esas son las cosas que me gustaría que me aclarara. Gracias.</seg>
+          <seg>Y le rogaría a la presidenta que no hiciera comentarios del tipo: no tiene capacidad de comprender, o no tiene capacidad de comprensión, porque están absolutamente fuera de lugar.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u131">
+          <pb n="38923" />
+          <seg>Muchas gracias, señoría. (Rumores.) ¿Qué es lo que quiere ahora, señora Barrero?</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u132">
+          <pb n="38923" />
+          <seg>Quiero que me aclare la señora diputada de Más Madrid en qué momento esta diputada o cualquier otro diputado de Vox ha dicho que una denuncia que no ha sido condenada por los tribunales significa que es falsa. (La Sra. CARMONA OSORIO: En la Comisión de Mujer sistemáticamente.) (Pausa.) Tiene treinta segundos para contestar.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u133">
+          <pb n="38923" />
+          <seg>Gracias, presidenta. Sistemáticamente en la Comisión de Mujer es el discurso que sostiene Vox respecto a las denuncias por violencia de género, aquellas que no tienen una condena porque se ha archivado, o porque no se ha podido probar, o porque no se ha llegado a denunciar, ustedes, sistemáticamente, lo catalogan como denuncia falsa, y con la violencia sexual exactamente igual. Así que lo siento, sean un poquito consistentes y coherentes en su discurso.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u134">
+          <pb n="38923" />
+          <seg>A continuación tiene la palabra, por el Grupo Parlamentario Popular, la señora Pérez Bordejé.</seg>
+        </u>
+        <u who="#perez-bordeje" ana="#regular #turno.intervencion" xml:id="u135">
+          <pb n="38923" />
+          <seg>Gracias, presidenta. Señorías, buenas tardes. Quiero comenzar mi intervención dando la bienvenida a esta comisión a don Javier Borrego Borrego. Muchas gracias, don Javier, por comparecer hoy en la Asamblea de Madrid y, sobre todo, gracias por su impecable e incansable trayectoria al servicio del Estado de Derecho, de las libertades públicas y de los derechos humanos, tanto dentro como fuera de nuestras fronteras. Escuchar a un jurista de su talla -es juez del Tribunal Europeo de Derechos Humanos y es magistrado del Tribunal Supremo- no es solo un privilegio en los tiempos políticos que corren, es un ejercicio de cordura democrática y rigor jurídico.</seg>
+          <seg>Hoy nos reúne aquí un asunto de una trascendencia humana, ética y jurídica absoluta: evaluar la realidad de la objeción de conciencia frente a la prestación de la eutanasia en nuestra sanidad pública. Y lo hacemos desde un posicionamiento que este Grupo Parlamentario Popular defiende con orgullo sin complejos. Y es que nosotros creemos en la dignidad de la vida humana desde su inicio hasta su último suspiro. Frente a quienes entienden la compasión como una rendición del Estado, frente a quienes pretenden resolver los momentos de vulnerabilidad extrema facilitando el camino hacia el final, este grupo parlamentario y el Gobierno de la Comunidad de Madrid defienden una política radicalmente distinta. Creemos que la respuesta de una sociedad avanzada y madura ante la enfermedad, la vejez y el sufrimiento no puede ser la desconexión. La verdadera respuesta, la respuesta más humana y la que verdaderamente nos dignifica como sociedad es el cuidado, el acompañamiento y el amparo. Por eso, nuestro enfoque ideológico y de gestión está muy claro: ahí donde otros ofrecen un final anticipado, la Comunidad de Madrid ofrece protección, alivio del dolor y la calidez de unos servicios públicos que sostienen la vida.</seg>
+          <seg>En su exposición, señor Borrego, nos ha recordado algo que en este Parlamento autonómico nunca debemos olvidar y es que la objeción de conciencia no es un capricho corporativo de los médicos, ni un obstáculo administrativo que las leyes deban limitar o sortear. La objeción de conciencia es la expresión más íntima y sagrada de la libertad ideológica y religiosa que consagra nuestra Constitución en su artículo 16. Es el escudo ético que protege al profesional sanitario frente a la imposición de actos que vulneran sus principios morales o al propio juramento hipocrático que un día pronunciaron para salvar vidas, no para acabar con ellas.</seg>
+          <seg>Aprovechando su presencia y su dilatada experiencia jurídica, sí que me gustaría formularle alguna pregunta. En primer lugar, a la luz de su experiencia en Estrasburgo, ¿cómo valora la presión que se está ejerciendo desde ciertos sectores del Gobierno central para estrechar o limitar los márgenes de la objeción de conciencia individual en la sanidad pública? ¿Considera que las directrices estatales y los manuales de buenas prácticas están rozando la vulneración de los derechos fundamentales de nuestros sanitarios?</seg>
+          <seg>En segundo lugar, nos preocupa especialmente el uso de los registros de objetores. En Madrid defendemos su estricta confidencialidad para la organización del servicio, pero ¿qué riesgos jurídicos reales existen si estos registros se acaban utilizando a nivel nacional como listas de control político o discriminación laboral indirecta para los médicos provida?</seg>
+          <seg>Le propongo estas reflexiones porque el Gobierno de Isabel Díaz Ayuso tiene las ideas muy claras. Desde Madrid se ha cumplido la ley a nivel administrativo, como no podía ser de otra manera en un Estado de Derecho, pero se ha hecho con un principio irrenunciable: protegiendo la confidencialidad, blindando a los profesionales sanitarios y asegurando que la objeción de conciencia sea un derecho constitucional inalienable y no una excepción incómoda. Desde Madrid lo decimos alto y claro: los médicos y enfermeros de la sanidad madrileña no van a ser perseguidos por defender la vida y la deontología de su profesión.</seg>
+          <seg>Y en este punto, señorías de la izquierda, de Más Madrid, del Partido Socialista, conviene aclarar los conceptos. Ustedes confunden sistemáticamente la libertad con la imposición ideológica; llenan sus discursos hablando de supuestos avances en derechos, pero la triste realidad es que la única alternativa que ofrecen a un enfermo terminal es acelerar el final. Les molesta que la Comunidad de Madrid defienda la objeción de conciencia de los médicos, porque les molesta que existan profesionales con criterio ético, que se resistan a su rodillo ideológico. Su compasión es puramente utilitarista. Les sale más barato financiar un proceso rápido que invertir en cuidar y sostener las vidas más vulnerables.</seg>
+          <seg>Y, frente a su modelo de abandono y prisa ideológica, nosotros apostamos por un modelo de inversión y humanidad real. Por eso, el Gobierno regional no se queda en la retórica, sino en los hechos y en los presupuestos públicos. Este mismo año, el Gobierno de la región ha probado una inversión récord de 53 millones de euros destinada íntegramente a redoblar la atención en cuidados paliativos en unidades de media estancia, una apuesta decidida con 190 camas concertadas dedicadas exclusivamente el alivio del sufrimiento. Sabemos que el mayor miedo de una persona al final de su vida no es solo el dolor físico, es la soledad, el desarraigo, el frío de una habitación de hospital desconectada de su historia personal. Por eso, este trimestre se han alcanzado los 56 equipos de cuidados paliativos a domicilio en la región gracias a la incorporación de nuevos dispositivos y profesionales, elevando la red del Sermas hasta los 171 trabajadores dedicados en cuerpo y alma.</seg>
+          <seg>Y, si hablamos de dignidad y de cuidar la vida, no puedo dejar de mencionar el orgullo que supone en esta región el impulso sin precedentes a los cuidados paliativos pediátricos, porque el dolor de un niño enfermo y el sufrimiento de sus padres requiere de la máxima excelencia científica, pero también de la mayor ternura institucional. Madrid está demostrando ser pionera en el desarrollo de redes asistenciales específicas y centros de referencia integrales de cuidados paliativos para menores, garantizando que los más pequeños y sus familias cuenten con psicólogos, médicos y enfermeros para el proceso más duro de sus vidas, y que transcurra sin dolor en sus hogares, con su familia, o en entornos humanizados.</seg>
+          <seg>Los cuidados paliativos, señorías, no son la antesala de la muerte, son la máxima expresión del respeto a la vida en su momento más frágil. No queremos que nadie en nuestra región se vea empujado a solicitar el final de su vida por el simple hecho de que el sistema falle en aliviar su sufrimiento o en aliviar la carga de sus familias. Don Javier, le agradecemos profundamente que haya venido hoy a la Asamblea a recordarnos que el Derecho debe estar siempre al servicio de la persona y de sus libertades más profundas. Sus reflexiones nos reafirman en el camino emprendido por nuestro Gobierno regional, un camino que no da la espalda al dolor, sino que lo abraza con la ciencia médica, con la compasión y con el máximo respeto a la objeción de los profesionales que eligen cuidar hasta el último aliento.</seg>
+          <seg>Concluyo, señorías, diciendo que este Grupo Parlamentario Popular no va a dar un paso atrás en la defensa de una medicina humanizada y en el respeto sagrado a la conciencia de nuestros sanitarios. Seguiremos trabajando sin descanso por un Madrid que cuide, que proteja y que acompañe, siempre garantizando que el final de la vida no sea un acto de soledad y desesperanza administrativa,</seg>
+          <seg>sino un tránsito en paz, sin dolor, con total libertad y, siempre que sea posible, bajo el calor insustituible del hogar y el amor de la familia. Es esta nuestra convicción y este nuestro compromiso ético con los madrileños. Muchas gracias.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u136">
+          <pb n="38926" />
+          <seg>Muchas gracias... ¿Sí?</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u137">
+          <pb n="38926" />
+          <seg>Señora vicepresidenta, quiero pedir la palabra por el artículo 113.5, para rebatir una información errónea; por ser generosa, voy a decir errónea. La diputada del Partido Popular ha dicho que se demuestra su compromiso con los cuidados paliativos en la financiación presupuestaria, y me gustaría recordarle que en el año 2023 ustedes... (Rumores.) Es un dato concreto que ha dado sobre la financiación presupuestaria, y lo que digo es que los casi 6 millones que estaban destinados a cuidados paliativos ustedes se los dedicaron a la Fundación Jiménez Díaz para libre elección. (Protestas).</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u138">
+          <pb n="38926" />
+          <seg>Pero el Reglamento dice que le puedo dar tiempo para hablar y se lo he dado. (Pausa.) Pues yo le doy tiempo para hablar.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u139">
+          <pb n="38926" />
+          <seg>Muchas gracias, vicepresidenta. Simplemente, me gustaría corregir el comentario que ha hecho la diputada del Partido Popular, que ha dicho que su compromiso con los cuidados paliativos se demuestra en la financiación presupuestaria, y simplemente me gustaría indicar que en el anterior año, hasta donde lo tenemos, los casi 6 millones de euros que estaban destinados a los cuidados paliativos fueron destinados íntegramente a la Fundación Jiménez Díaz, así como que el plan estratégico de cuidados paliativos lleva desactualizado desde hace varios años. Entonces, me gustaría que por lo menos utilizasen argumentos que fueran veraces. Muchas gracias.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u140">
+          <pb n="38926" />
+          <seg>Vicepresidenta, yo también quería tomar la palabra, por el mismo artículo, como portavoz del Grupo Socialista.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u141">
+          <pb n="38926" />
+          <seg>De acuerdo.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u142">
+          <pb n="38926" />
+          <seg>Lo que yo quería rebatir son acusaciones graves... (Rumores).</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u143">
+          <pb n="38926" />
+          <seg>Silencio, por favor. Silencio, por favor.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u144">
+          <pb n="38926" />
+          <seg>Yo quería rebatir acusaciones sobre este Grupo Socialista por parte de la portavoz del Partido Popular, que ha dicho que estamos en contra de los cuidados paliativos, que queremos abaratar el final de la vida. Es una acusación de primer orden contra este grupo; contra un médico que se dedica a salvar vidas, como es mi caso, y contra un grupo que defiende la compatibilidad de los cuidados paliativos con el derecho a morir dignamente en base a la voluntad de los pacientes. Entonces... (Rumores.) Es muy fácil, no pediríamos la palabra si no dijeran ustedes auténticas barbaridades. Gracias.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u145">
+          <pb n="38926" />
+          <seg>(Rumores.) Señora Marbán, no tiene la palabra. (La Sra. MARBÁN DE FRUTOS: O sea, que la pido por el 113, a la tercera... Pone en el Reglamento que no</seg>
+          <seg>puede utilizar....) No le doy la palabra, señora Marbán. (La Sra. MARBÁN DE FRUTOS: Perfecto. ¡Qué vergüenza!, ¿no?) (Rumores).</seg>
+          <seg>Señor Borrego, tiene diez minutos para finalizar la iniciativa.</seg>
+        </u>
+        <u who="#abogado-del-estado-y-juez-del-tribunal-europeo-de-derechos-humanos-por-espana-2003-2008-borrego-borrego" ana="#regular #turno.intervencion" xml:id="u146">
+          <pb n="38927" />
+          <seg>Muchas gracias por esto. La verdad es que lo estoy pasando bien. (Risas.) Me encanta. Les cuento. Doctora Barrero -perdón, le llamo doctora porque así la he conocido-, en cuanto a la objeción de conciencia sobrevenida, únicamente tengo que decir que la disposición adicional sexta dice: “Con el fin de asegurar la igualdad y calidad asistencial a la prestación de ayuda para morir el Consejo Interterritorial del Sistema Nacional de Salud deberá elaborar en el plazo de tres meses, a contar desde la entrada en vigor, un manual de buenas prácticas que sirva para orientar”. Bueno, pues el Ministerio de Sanidad ha publicado un manual de buenas prácticas en eutanasia -MBPE, horrible- y ha introducido la figura de la objeción de conciencia sobrevenida diciendo: Se aceptará la objeción sobrevenida y la revisibilidad en la decisión, puesto que la vida es un proceso dinámico en el que las opiniones de los sujetos pueden cambiar, independientemente de que se haya podido declarar una objeción de conciencia generada previa por escrito. Se puede declarar, se puede borrar, se puede hacer, porque es que todavía somos libres y en la conciencia nadie me obliga a mí a pertenecer a una determinada religión y a pensar en una determinada forma hoy y mañana no. O sea, que si yo digo que soy objetor hoy y mañana no quiero ser objetor, pues no lo soy, pero si no digo nada y mañana sí quiero ser objetor porque, por mi conciencia o por lo que sea, me he vuelto objetor, declaro libertad, ante todo, individual. Por lo tanto, está claramente la libertad.</seg>
+          <seg>En cuanto a la excepción para los centros en la libertad de empresa que dicen los franceses, que me hace muchísima ilusión cómo aplican lo laico, y también la libertad religiosa, como decimos mucho, y también en la libertad de asociación, es algo que está unánimemente considerada esa posibilidad de exclusión tanto en el Tribunal Europeo de Derechos Humanos, la libertad y la autonomía de las religiosas de los centros, como en la sentencia, por cierto, española, Fernández Martínez contra España; en la Unión Europea en base a la Directiva 2000 del año 78, que deroga específicamente en favor de todo esto el principio de no discriminación; también en el ámbito jurisprudencial, la sentencia -perdón por mi pronunciación del alemán- Rommelfanger contra Alemania, del Tribunal de Justicia europeo; en el Comité de Derechos Humanos, la Observación General 22 reconoce estas excepciones a los principios de no discriminación; en el Consejo de Seguridad y Cooperación Europea, después de la Declaración de Viena, lo hacen expresamente constar; también se ha pronunciado en el mismo sentido la Corte Constitucional alemana, Karlsruhe, la Corte de Casación francesa y el Tribunal Supremo de Estados Unidos en el caso del príncipe Kedroff contra Saint Nicholas Cathedral. Entonces, es una cosa que está ahí; podemos estar de acuerdo o no, etcétera. Por lo tanto, yo creo que no hay objeción que se pudiera reclamar, plantear e incluso llevar a los tribunales.</seg>
+          <seg>En cuanto a la posibilidad de cambiar registro de objetores de conciencia por registro de profesionales a favor, pues todo se puede pensar, y los políticos decidirán, porque no entro en ese grupo social.</seg>
+          <seg>En cuanto a la pregunta que me hace el Partido Socialista, lo siento, yo soy lo que soy, pero no soy político, yo no sé por qué hay en un lado registro de aborto y por qué no hay registro sobre la eutanasia. Cada uno puede opinar lo que quiera. Lo siento muchísimo, pero yo creo que, en mi opinión... Yo no soy, lo confieso, a título personalísimo, partidario de los registros, pero bueno, es una opinión mía muy personal. Pero acepto que haya registros, porque para eso soy un jurista que lleva más de cincuenta y cinco años practicando. Tengo 77 años; 7+7=14. Si quieren ustedes, yo digo 60 y 17, que queda más...</seg>
+          <seg>En cuanto a la intervención y las preguntas de Más Madrid, le agradezco muchísimo su iniciación, pero, como usted sabe, Jean- François Revel, genial filósofo francés, decía que en una democracia no puede haber causa justa, porque todo el mundo dice que su causa es la justa. Lo que sí tiene que haber necesariamente es procedimientos justos, porque, si no hay procedimiento justo, no hay democracia. Por eso, colaboro -no defiendo, colaboro- en la defensa de Cristina Fernández Kirchner, que, por cierto, disfruto cada vez que voy a Buenos Aires y conozco más aquella maravillosa ciudad. También le puedo decir, por si le interesa, que colaboro en la defensa de una candidata presidencial de un país próximo -no es necesario decir su nombre-; que también colaboro en la defensa de un ex primer ministro socialista de otro país próximo. Pero no voy a hacer aquí una lista de lo que hago, porque es que para esto no estoy.</seg>
+          <seg>Entonces, en cuanto al caso Noelia y lo que usted ha planteado, en Derecho le llamamos a eso la legitimación, es decir, la posibilidad de acudir a los tribunales representando o defendiendo los intereses de una persona. En el caso de Noelia, le puedo decir que, por la sentencia del Tribunal Superior de Justicia de Cataluña desde el 19 de septiembre del año pasado, reconoció la plena legitimación a su padre, a Jerónimo Castillo, para intervenir en nombre..., legitimación que también ha reconocido, por supuesto, el Tribunal Europeo.</seg>
+          <seg>En cuanto al Grupo Popular, le agradezco sus palabras, porque, por raras, se las agradezco doblemente. Yo no sé si hay presión o no en Estrasburgo, pero me cuesta mucho trabajo pensarlo, porque yo he estado unos años en Estrasburgo y no me he sentido presionado absolutamente por nadie; es que ni se les ocurre presionar a nadie. No sé si hay algún tipo de presión. Bueno, sí, en algún tema político, pero que no es este. No es comisión de Sanidad, ¿eh?, sería otra comisión, y sí podría contar una anécdota.</seg>
+          <seg>Nada más. Señora vicepresidenta, muchísimas gracias. ¡Me han sobrado tres minutos!</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u147">
+          <pb n="38928" />
+          <seg>Muchas gracias a usted, señor Borrego. Finalizada la tramitación de la iniciativa, pasamos al octavo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-9">
+        <head>Ruegos y preguntas</head>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u148">
+          <pb n="38929" />
+          <seg>¿Alguien desea pedir la palabra? (Pausa.) Tiene la palabra la señora Marbán.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u149">
+          <pb n="38929" />
+          <seg>Señorías, yo creo que es verdad que no es fácil a veces ordenar el debate, pero es necesario aplicar el Reglamento correctamente. El artículo 113.5 del Reglamento de la Asamblea de Madrid dice: “Una sola vez por sesión de pleno o comisión cada grupo parlamentario tendrá derecho a hacer uso de la palabra”. En el Partido Socialista, usted como vicepresidenta le ha dado la palabra por el mismo artículo a dos diputados diferentes y en dos ocasiones diferentes. Y, encima, a mí me la ha negado. Yo pediré a la Asamblea que se haga seguimiento de estas arbitrariedades, porque no tiene sentido ninguno. Y, sobre todo, usted debe de ordenar el debate y cumplir expresamente el Reglamento. Que conste en el acta, por favor.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u150">
+          <pb n="38929" />
+          <seg>Tomamos nota. (Pausa.) Señora Marta.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u151">
+          <pb n="38929" />
+          <seg>Dos cosas. En ningún caso el artículo 113.5 dice que solamente puede intervenir una persona por grupo, no se especifica, no pone... (Rumores.) Dice: una vez por grupo parlamentario. No habla de cuántos intervinientes, no habla de cuántos intervinientes. En el mismo turno y en la misma adjudicación de artículo han hablado dos intervinientes, de la misma manera que en la comparecencia se pueden repartir la intervención entre dos comparecientes. Y por el 113.5 han hablado los dos intervinientes.</seg>
+          <seg>Dicho esto, mi ruego es pedirle a quienes vayan a intervenir en esta comisión que por favor se lean el orden del día y se enteren de qué iniciativas se van a activar, porque se ha dicho en esta comisión que a los distintos grupos no nos importan los paliativos, en la misma comisión en la que se había activado una pregunta de control al Gobierno acerca de la calidad de los cuidados paliativos domiciliarios en la Comunidad de Madrid. Entonces, creo que está bien saber de qué se habla en la comisión, aunque uno esté un poco a sus cosas. Creo que es algo interesante para todos.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u152">
+          <pb n="38929" />
+          <seg>(Pausa.) ¿Sí?</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u153">
+          <pb n="38929" />
+          <seg>Yo quería, primero, lamentar la ausencia de la presidenta durante el debate, que ha obligado a la vicepresidenta a tomar las riendas del debate. Y rogar a los portavoces de esta comisión que se abstengan de hacer acusaciones tan graves como es la que ha hecho hoy el Partido Popular, que estamos a favor de la eutanasia por abaratar el fallecimiento de madrileños. Es una auténtica barbaridad que, si no fuera porque usted se beneficia de la inmunidad parlamentaria, es constitutivo de delito este tipo de acusaciones, sobre todo sobre un grupo que tenemos mucha sensibilidad con la vida, que defendemos simultáneamente los cuidados paliativos y el derecho a la muerte digna y que defendemos la vida en la Comunidad de Madrid y también en la franja de Gaza. Muchas gracias.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u154">
+          <pb n="38930" />
+          <seg>Muy bien. Ha finalizado el orden del día...</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u155">
+          <pb n="38930" />
+          <seg>Por favor, quiero hacer un ruego.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u156">
+          <pb n="38930" />
+          <seg>Ya ha hablado, señoría. Ha tenido su momento de ruego.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u157">
+          <pb n="38930" />
+          <seg>No, no, es que ha habido una respuesta a mi ruego que no entra dentro de ningún... Por favor, exijo que se aplique el Reglamento. Y voy a formular una queja expresamente a la Asamblea, porque a usted como vicepresidenta, desde luego, se le está descontrolando el debate y sobre todo no está cumpliendo con el Reglamento. Si no hay ley ni orden, no tenemos ninguna capacidad.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u158">
+          <pb n="38930" />
+          <seg>Señora Marbán, ¿no se va a callar?</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u159">
+          <pb n="38930" />
+          <seg>Bueno, depende, si usted me deja terminar con mi ruego...</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u160">
+          <pb n="38930" />
+          <seg>Ha tenido su tiempo de ruego.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u161">
+          <pb n="38930" />
+          <seg>Entonces, voy a hacerle una pregunta, por favor.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u162">
+          <pb n="38930" />
+          <seg>Cada uno ha tenido su tiempo de ruego.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u163">
+          <pb n="38930" />
+          <seg>Voy a hacerle una pregunta, porque estamos en el turno de preguntas. He hecho un ruego y ahora quiero hacerle una pregunta.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u164">
+          <pb n="38930" />
+          <seg>No se admiten preguntas ahora.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u165">
+          <pb n="38930" />
+          <seg>¿Por qué? ¿De manera discrecional? Por favor, aplique el Reglamento. Esto es una pregunta.</seg>
+        </u>
+        <u who="#vicepresidenta" ana="#regular #turno.intervencion" xml:id="u166">
+          <pb n="38930" />
+          <seg>Tramitado el orden del día y en virtud del artículo 109 del Reglamento de la Asamblea, se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 18 horas y 17 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

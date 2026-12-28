@@ -1,0 +1,671 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-04-20-comision-de-sanidad-757" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 757, Comisión de Sanidad, 2026-04-20 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Sanidad</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Sanidad, 2026-04-20</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="108" xml:lang="es">108 intervenciones</measure>
+        <measure unit="words" quantity="14658" xml:lang="es">14658 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-28">2026-12-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 757</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/watch?id=YWZkZTBiNzktZTFlYS00MmVlLTk4ODQtNjY2ZWMzOTg1YmM4</idno>
+          <date when="2026-04-20">2026-04-20</date>
+        </bibl>
+        <recordingStmt>
+          <recording type="video">
+            <media mimeType="text/html" url="https://mediateca.asambleamadrid.es/watch?id=YWZkZTBiNzktZTFlYS00MmVlLTk4ODQtNjY2ZWMzOTg1YmM4" />
+          </recording>
+        </recordingStmt>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="10">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="10">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="media" occurs="1">media</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="98">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="recording" occurs="1">recording</tagUsage>
+          <tagUsage gi="recordingStmt" occurs="1">recordingStmt</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="212">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="42">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="108">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Sanidad</name>
+          <date when="2026-04-20">2026-04-20</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-28">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 16 horas).</note>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenas tardes, señorías. Se abre la sesión. Como primera cuestión previa, se solicita a los portavoces de los grupos parlamentarios que comuniquen las sustituciones, de conformidad con lo dispuesto en el artículo 64.2, párrafo tercero, del Reglamento. ¿Grupo Parlamentario Vox en Madrid?</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Ninguna, presidenta. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>¿Grupo Parlamentario Socialista?</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Buenas tardes. La pregunta sobre listas de espera, registrada por la diputada Bonmati, la defenderé yo personalmente. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>¿Grupo Parlamentario Más Madrid?</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>No hay sustituciones. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>¿Por el Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>No hay sustituciones. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Como segunda cuestión previa, se propone la modificación del orden del día, la PCOP 1449/26, que aparece como punto sexto, pasa a ser el punto segundo, y la Pregunta de Contestación Oral 3836/25, que aparece como punto segundo, pasa a ser el punto sexto. ¿Se acepta por asentimiento? (Pausa.) Bien, finalizada la cuestión preliminar, esta presidencia abre el primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-4065/2024 RGEP.16392. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Planea el gobierno de la Comunidad de Madrid revertir la externalización de los servicios de laboratorio del SERMAS en esta legislatura? Comparece para contestar en representación del Gobierno el director general de Gestión Económico-Financiera, don José Nieves González. Ruego que se incorpore a la mesa. Como ya saben sus señorías, y conforme a lo previsto en el artículo 196 del Reglamento, el tiempo máximo para la tramitación de la pregunta es de diez minutos, repartidos por partes iguales entre el diputado y el Gobierno para sus tres turnos respectivos. Tiene la palabra la señora Carmona Osorio para formular la pregunta; adelante.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u10">
+          <seg>Buenas tardes. Muchas gracias, presidenta. Bienvenido, señor director general. Le pregunto si planea el Gobierno revertir la externalización del servicio del laboratorio</seg>
+          <seg>clínico central. La pregunta, evidentemente, es retorica, ustedes no solamente no están revirtiendo ninguna externalización sino que están externalizando todo lo que pueden, en concreto este laboratorio se lo acaban de regalar a Quirón con un lazo. La historia del laboratorio clínico central es la crónica de una asfixia anunciada. Desde 2008, que abrió, hasta ahora, ha habido una sucesión de licitaciones diseñadas de tal forma que se llevaba el contrato quien bajara 1 euro. Ese concurso lo ganaba quien más precarizara y quien tirara el precio más a la baja, lo que ha provocado que haya seguido durante dieciocho años con el mismo presupuesto que en 2008, pese a que la población atendida ha aumentado en 400.000 personas. Esto, de facto, ha condenado a este laboratorio a no tener investigación, porque los seis hospitales que se apoyan en este laboratorio clínico central han estado condenados durante este tiempo a no tener una investigación potente, a no tener unos laboratorios potentes y no han podido desarrollar múltiples técnicas diagnósticas ni se ha podido diagnosticar adecuadamente ciertas enfermedades raras o cánceres.</seg>
+          <seg>En relación con las enfermedades raras, todos, yo creo que todos en esta sala, estamos de acuerdo con que hay que apostar por abordarlas mejor, por comprenderlas mejor y por tratarlas mejor, está muy bien que firmemos todos y que todos apoyemos declaraciones institucionales, pero que luego el sistema de laboratorios de seis hospitales públicos de la Comunidad de Madrid funcione con este nivel de precariedad a quien perjudica es precisamente a quien sufre este tipo de patologías. Tampoco ha habido un control de calidad en los laboratorios, donde había que externalizar las pruebas que no se desarrollaban así. La consecuencia de esto es que en estos años han abandonado el 76 por ciento de los facultativos y se han perdido muchísimos años de experiencia, solo en 2023, se perdieron cuarenta y nueve años de experiencia, algo que va en detrimento de la calidad asistencial, lo recojan o no sus indicadores, de hecho, este es un buen indicador, que no me canso de repetir y que creo que la Comunidad de Madrid debería incorporar.</seg>
+          <seg>Este laboratorio, pese a funcionar para la sanidad pública y ser parte del Sermas, utiliza el convenio de la sanidad privada, que implica necesariamente precariedad para los profesionales y por extensión para los pacientes. En el primer pliego esta licitación, del laboratorio clínico central cabía la reversión a titularidad pública, eso después desapareció, ¿por qué esta posibilidad en un primer momento y no después? Ustedes no han sido capaces de justifica la necesidad de externalizar este servicio con ningún estudio económico. Si ustedes han abandonado el modelo PFI, porque saben que es ruinoso y porque saben que no aporta nada bueno a los pacientes, ¿por qué se empeñan en mantener este vestigio que es fruto de aquellas decisiones de mala gestión?, que el propio Gobierno de la Comunidad de Madrid, el propio Partido Popular ha abandonado, ya no se construyen hospitales con ese modelo. ¿Por qué se empeñan en mantener este sistema?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="34518" />
+          <seg>Muchas gracias. Señor director general, tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.intervencion" xml:id="u12">
+          <pb n="34518" />
+          <seg>Señora presidenta, señora diputada, buenas tardes. En primer lugar, he de decir que la licitación se ha hecho a través de un proceso abierto, completamente transparente, por lo que me parece que es impropio utilizar verbos como “regalar”, francamente impropio.</seg>
+          <seg>En cuanto a lo que dice sobre que solo se han tenido en cuenta los criterios económicos, he de decirle que es evidente que no es así, solo falta leer los criterios de adjudicación, que comportan criterios de juicio de valor; objetivos, mediante fórmulas económicas y que comportan, como todo concurso, criterios económicos. Por cierto, solamente en una proporción muy muy relativa respecto de otras veces, muy superior a los 70-30 que se suelen realizar.</seg>
+          <seg>Respecto al funcionamiento ordinario del servicio, baste decir que lleva dieciocho años si no recuerdo mal, durante este tiempo ha pasado todos los requerimientos, auditorias y todas las cuestiones que son necesarias, se puede decir, sin lugar a duda, que ha prestado de forma adecuada, suficiente, evaluable y progresiva un buen servicio de analítica.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="34519" />
+          <seg>Señora Carmona, tiene la palabra; le quedan dos minutos once segundos.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="34519" />
+          <seg>Gracias, presidenta. Estoy de acuerdo con usted, señor director general. Yo he dicho que se lo han regalado a Quirón con un lazo, no es la expresión más adecuada, porque más que un lazo es una soga al cuello para los trabajadores, porque en anteriores licitaciones ustedes daban 15 puntos por la subrogación de personal, pero es que en esta última licitación directamente daban cero puntos, porque los profesionales que han estado durante dos décadas sacando ese laboratorio adelante en unas condiciones extremadamente precarias y con un presupuesto tan ínfimo por lo que no se podía renovar maquinaria ni implementar novedades ni nuevas técnicas -en los últimos dieciocho años las técnicas de laboratorio han avanzado bastante y han cambiado bastante-, ustedes han condenado al laboratorio central a seguir funcionando como si estuviéramos en el 2000. Ustedes han decidido que ese personal, que con sobre esfuerzo ha conseguido mantener a flote ese servicio, valga cero, que quedarse con ese personal no servía absolutamente para nada y que no tenía ningún valor.</seg>
+          <seg>Entonces, ahora esos profesionales están vendidos después de prácticamente veinte años sacando adelante un servicio de la sanidad pública con salario y condiciones de la privada, que, para quien no lo sabe, son bastante peores que las de la sanidad pública, por lo menos en este tipo de servicios, porque ustedes directamente les han enseñado la puerta y les han dicho hasta luego. Es verdad, un lazo no es la mejor expresión, es más bien una soga al cuello para estos trabajadores.</seg>
+          <seg>La pregunta es, señor director general: ¿por qué lo han hecho y por qué ahora? Parece que lo que querían era castigar a Ribera Salud, ¿esto tiene que ver los audios que hemos escuchado de la pelea de CEO y ex CEO de Ribera Salud, en Torrejón, dando instrucciones sobre reutilizar material desechable y cosas así? ¿Tiene que ver con lo que desvelamos en esta comisión en cuanto a que Ribera Salud en el laboratorio clínico central estaba incumpliendo el contrato, externalizando pruebas que estaba puesto en la licitación, que no se podían subrogar y mandando pruebas de pacientes a Oporto, a Elche y a otros laboratorios privados, pese a que estaba contraindicado explícitamente? ¿Por qué lo han hecho exactamente? ¿Por qué no han tenido en cuenta el cuidado a los profesionales de este servicio?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="34520" />
+          <seg>Señor director general, tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.duplica" xml:id="u16">
+          <pb n="34520" />
+          <seg>La elaboración tanto del pliego general como del pliego de prescripciones técnicas es un proceso dentro de la Administración pública en el que participan alrededor de 30 profesionales, todos ellos enormemente cualificados. Amén y aparte de esto, intervienen en la elaboración de un pliego de esta cuantía, además, y de esta complejidad, no solo diversos profesionales, sino el conjunto total de todos los órganos de control de la Administración pública madrileña, empezando por la Dirección General de Presupuestos, la Dirección General Asistencial, que es la que establece todas las cuestiones del pliego de prescripciones técnicas, siguiendo por la Intervención General Delegada, la Intervención General, la Asesoría Jurídica y luego, a través de una última y completa lectura, que se hace a través del Consejo de Gobierno. Además, la elaboración de este pliego lleva por su complejidad meses de elaboración y profesionales que firman los pliegos y que establecen correlaciones de valoración y ejecución de los pliegos a lo largo de todo el iter de contratación. Por tanto, no hay nada más riguroso, serio, equitativo, justo y transparente que la licitación pública, y siempre que se hace, como en este caso, como bien conoce, que va dentro de un procedimiento abierto.</seg>
+          <seg>Respecto a las afirmaciones que realiza de las inversiones, he de decir que en este pliego se recoge de una manera muy importante y se valora de forma también muy importante la inversión y actualización de todos los elementos tecnológicos de laboratorio, baste decir respecto de esa cuestión que usted decía, que se hacen inversiones, según estos pliegos, por valor de 12.311.001 por uno de los licitadores y por el otro de 8.922.000 euros; solo inversiones para el laboratorio, con lo cual este pliego recoge y establece la necesidad y así la valoraba, de la actualización de toda la tecnología.</seg>
+          <seg>Por otra parte, se recoge un incremento, que eso lo ha podido ver también y comprobar usted, económico en correlación con los incrementos lógicos que ha habido de los IPC correspondientes, etcétera. Además, como le decía, viene funcionando durante dieciocho años, ha transcurrido un periodo suficiente desde su implantación y puede concluirse que se han alcanzado objetivos estratégicos, todos los inicialmente previstos. Se han obtenido resultados asistenciales y organizativos altamente satisfactorios, con indicadores objetivos valorados y baremados, lo que aconseja y aconsejaba mantener el actual modelo de actuación. En consecuencia, obviamente, como usted decía que era retórica, no se contempla la reversión de este servicio que, como saben, no es todos los servicios, solo era el que estaba relacionado con los PFI, que yo sepa siguen funcionando, el PFI como tal sigue funcionando, creo que los siete centros siguen con esa estructura, otra cosa es que ha habido modificaciones respecto del tipo de personal.</seg>
+          <seg>Las estructuras de los pliegos no han sido impugnadas por ninguna parte, directamente interesada ni indirectamente interesada. Que yo sepa, no ha sido impugnado, y menos aún en relación con la subrogación, que, como usted muy bien sabe, parte en este pliego y en todo, si es o no obligatoria a través de lo que se reflejan en los correspondientes convenios colectivos.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="34521" />
+          <seg>Gracias. Señora Carmona, le quedan catorce segundos si los quiere utilizar.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="34521" />
+          <seg>Sí, el PFI sigue existiendo, pero ya no lo utilizan por lo que sea. De verdad, en todo ese proceso tan serio, en el que ha participado tanta gente, a nadie le han importado los profesionales, porque la subrogación puede no ser obligatoria, pero ustedes podrían haberla puntuado y han decidido no hacerlo porque los profesionales que han levantado durante dieciocho años ese laboratorio no les importa nada, señor director general, y eso es tremendamente injusto.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="34521" />
+          <seg>Finalizada la tramitación de esta iniciativa, pasamos al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-1449/2026 RGEP.5114. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Mariana Paula Arce García, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Considera el Gobierno adecuada la utilización continuada de contratos menores para trabajos de mantenimiento en el Hospital Ramón y Cajal? Comparece para contestar también en representación del Gobierno el señor Nieves, que, como ya le tenemos en la mesa, pues no tiene que incorporarse. Así que, señora Arce, tiene la palabra.</head>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u20">
+          <pb n="34521" />
+          <seg>Muy buenas tardes, señor Nieves. Gracias, presidenta. Voy a comenzar denunciando una realidad que ya es marca de la casa en este Gobierno: la huida permanente de los controles administrativos, lo que debería ser una herramienta excepcional para urgencias, el contrato menor, se ha transformado en la Comunidad de Madrid en la vía ordinaria prácticamente de contratación. En 2024, batieron todos los récords, con más de 367.000 contratos menores. Hay una cosa que quiero dejarle clara, señor Nieves, cuando denunciamos este descontrol no estamos hablando de los funcionarios ni administrativos, ellos son los primeros que sufren su gestión, hacen lo que puede con los escasos recursos que ustedes les dejan para que un hospital no se detenga. El problema es puramente político. Cuando ustedes mantienen hospitales públicos mal financiados y asfixiados, provocan el sálvese quien pueda. El personal se ve obligado a parchear y a fraccionar contratos, porque no tienen dinero ni suficiente plantilla necesaria para realizar la gestión acorde a la ley. Ustedes crean el caos y luego culpan a la burocracia.</seg>
+          <seg>Lo más sangrante es la doble vara de medir, mientras los hospitales de gestión pública tienen que hacer malabarismos para los centros gestionados por empresas como Quirón siempre hay barra libre y opacidad absoluta. Ustedes han creado un sistema donde la transparencia y el control solo exigen para fiscalizar la miseria pública. Por eso le pregunto: ¿cómo puede ser que exijan este rigor a los gerentes de la pública, cuando se les asfixia presupuestariamente, mientras firman cheques en blanco a la sanidad privada? Y, sobre todo, ¿cómo me puede explicar la gestión, en lo que nos centramos hoy, del alto número de contratos que hay en el Ramón y Cajal? Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="34522" />
+          <seg>Señor director general, tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.intervencion" xml:id="u22">
+          <pb n="34522" />
+          <seg>Señora presidenta. Señora diputada. En primer lugar, tenemos que plantear que desde el Gobierno de la Comunidad de Madrid, desde la Consejería de Sanidad, desde el Sermas en concreto y desde la Dirección General de Régimen Económico se han establecido y se estableció ya en el año 2024, incluso en años anteriores, un plan que iba dirigido a mejorar de forma muy significativa la gestión contractual en el ámbito hospitalario; en el ámbito hospitalario la gestión contractual es una gestión difícil. Tiene que atender cuestiones múltiples, muy variadas, como he contado aquí en alguna ocasión, ya, alrededor de más de casi 300.000 referencias, y más complejas, son las que se manejan diariamente. Se atienden muchísimas y muchas variadas cuestiones, cuestiones imprevistas, de difícil previsión, y frente a todo este conjunto se ha establecido un plan que va a mejorar y que está mejorando toda la gestión conceptual, que no es que fuera mala, pero como todo en la vida, manifiestamente mejorable.</seg>
+          <seg>Para ello se crearon cuatro líneas muy importantes. La Agencia de Contratación Sanitaria, como una herramienta de centralización. En segundo lugar, se ha uniformado la gestión informática contractual, contable y de gestión logística, que tenía también que realizarse a lo largo del tiempo; en el año 26 hemos concluido toda esa cuestión. En tercer lugar, se ha hecho una actuación de formación, como conocerán usted, tras la Ley del año 17, también ha habido un cambio por movilidad de personal, rotaciones, etcétera, que las hay, por los propios concursos, la propia movilidad del personal, y también se ha establecido un plan de formación en la Ley de Contratos del Sector Público, que es una cuestión efectivamente compleja y difícil. Y, por último, se ha establecido un plan de seguimiento de todos los hospitales, en concreto también del Ramón y Cajal, para hacer posible, razonable y viable, una mejora y disminución de los contratos menores en la gestión contractual.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="34522" />
+          <seg>Señora Arce, tiene la palabra; le quedan tres minutos veintitrés segundos.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="34522" />
+          <seg>Muchas gracias. Bueno, esperemos que este plan de mejora funcione, porque realmente lo que estamos viendo en los datos, en cuanto te metes en el portal de contratación pública, la verdad es que son vergonzosos, porque en el Ramón y Cajal, en este hospital, ya sabemos que llueve sobre mojado, recordemos que el escándalo de los 10 millones de euros adjudicados en 1.300 contratos a empresas de la familia del que fuera jefe de obras el señor Julián Peinado, aquello demostró que su dirección general no fiscalizaba absolutamente nada. Para quienes no conocen la historia, que creo que es importante, en el Ramón y Cajal el nombre de Julián Peinado no es el de un administrativo cualquiera, fue el jefe de mantenimiento y obras del hospital durante años. Bajo su mando ocurrió algo estadísticamente imposible en una gestión limpia, dos empresas propiedad de su mujer y de sus hijos se convirtieron en las contratistas en la sombra del hospital. ¿Cómo lo hicieron sin saltar las alarmas de inmediato? Utilizaron la trampa del contrato menor en lugar de sacar a concurso las grandes obras de reforma o mantenimiento del hospital, lo que habría permitido que otras empresas ofrecieran mejores precios, el hospital troceó los trabajos en facturas pequeñas, siempre por debajo del límite legal, por supuesto. El resultado fue una cifra mareante, 10 millones de euros repartidos en más</seg>
+          <seg>de 1.300 contratos a dedo, mientras el resto de las empresas madrileñas ni siquiera sabían que existían esas necesidades en el hospital; la familia del jefe de obra recibía facturas de forma casi diaria. Era un sistema de autoservicio donde quien detectaba la necesidad de la obra y quien la ejecutaba cenaban en la misma mesa.</seg>
+          <seg>Y este caso es el ejemplo perfecto de por qué el fraccionamiento de contratos es tan peligroso, porque permite que el dinero que debería ir a mejorar la sanidad de todo acabe alimentando una red de clientelismo familiar sin que nadie pueda competir ni vigilar. Y aunque los nombres cambien, el modus operandi sigue intacto y miren los datos de su propio portal. Pinturas Rosell recibió ocho contratos menores en un solo día. ¿Y cuál es el título de estos ocho contratos? Pintado de hall, de ascensores..., exactamente el mismo nombre troceando el pintado de ascensores por plantas, ¿vale? Para adjudicarlo a dedo. Luego, también tenemos Reparación de Instrumental Quirúrgico SL, que recibió veintiséis contratos en un solo día, todos titulados simplemente como reparación de instrumental. Señor Nieves, ¡veintiséis veces el mismo nombre!, ¡veintiséis veces el mismo día! ¿Me va a decir que eso es un registro administrativo serio o que es una plantilla diseñada para ocultar que están troceando facturas? ¿Cómo me puede explicar, tras los antecedentes del caso Peinado, que el hospital siga permitiendo que un mismo proveedor facture decenas de veces el mismo día por el mismo concepto? ¿Es desidia de su dirección general o es que prefieren que esté el sistema roto para evitar la competencia? Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="34523" />
+          <seg>Señor director general, tiene la palabra; dispone de dos minutos cuarenta y cuatro segundos.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.duplica" xml:id="u26">
+          <pb n="34523" />
+          <seg>Tal como le comentaba, dentro del plan de acción se han establecido esas cuatro líneas de actuación. Los contratos realizados y todas las actuaciones realizadas, como usted sabe perfectamente, se someten a los correspondientes controles y se publican y se auditaron y se auditan, etcétera. Lo cierto es que desde el año 2024 que se empiezan las primeras medidas en este hospital concreto, al que usted hace referencia, no voy a entrar en cuestiones de nombre ni apellidos. Lo que sí puedo decirle es que respecto de alguno de esos contratos, que usted está diciendo, se han hecho los siguientes contratos abiertos y transparentes: mantenimiento de equipos de electromédicos, mantenimiento de tubo neumático, de tubo neumático de ropa sucia, mantenimiento de sistemas de detección en alarma de incendio, mantenimiento de las instalaciones de pocería y red de saneamiento, mantenimiento y conservación de medidas de visibilidad ambiental, mantenimiento de los edificios del Hospital Universitario Ramón y Cajal, el mantenimiento y conservación de las pinturas, barnizados, revestimientos murales del hospital; el mantenimiento del equipamiento del hospital de cocina, mantenimiento de las instalaciones de alarma de incendios que integran el hospital, etcétera, etcétera, etcétera. Y, además, en esos se están trabajando, se están publicando y se están adjudicando.</seg>
+          <seg>Se está trabajando también en el servicio de mantenimiento del equipo electromédico marca Canon y Toshiba, mantenimiento del equipo de Matachana, porque dentro de los equipos de mantenimiento y reparaciones, como ustedes sabrán, hay determinadas marcas que son exclusivas, es</seg>
+          <seg>decir, por la complejidad, solo atiende y repara la misma marca. Por lo tanto, hay un conjunto de actuaciones, podría dedicarme los dos minutos a leer, que mejoran, publicitan y hacen más eficiente el conjunto de la gestión contractual, y, como les decía, se ha establecido para eso un plan de gestión y mejora integral.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="34524" />
+          <seg>Muchas gracias. Señora Arce, le quedan aún cuarenta y cuatro segundos.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u28">
+          <pb n="34524" />
+          <seg>Gracias, señora presidenta. Bueno, me alegro de que por fin estén haciendo contratos de mantenimiento y que cada vez que abre un contrato menor tenga siete proveedores y cada uno intentando mantener algo. Estoy contenta. Pero, además, creo que hay que mirar también el informe definitivo de control financiero del Sermas de 2024. Su propio interventor, cuando ustedes intentaron justificar esta avalancha de contratos a dedo alegando la necesidad de dar continuidad a los tratamientos, les decía textualmente: “no se acepta la alegación, ya que no existe soporte jurídico”. Ustedes han funcionado sin soporte jurídico. ¿Lo entiende, señor Nieves? El auditor de la Comunidad de Madrid les está diciendo a su cara que lo que hacen en Ramón y Cajal no tiene base legal, no es una necesidad asistencial, es una gestión fuera de la ley. Y lo hacen porque tienen al hospital tan asfixiado que el 59 por ciento de sus facturas se pagan tarde. Ustedes contratan mal y tarde.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="34524" />
+          <seg>Termine.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="34524" />
+          <seg>Cierro ya, señoría. Al final, cuando me dice agilidad, no me diga que esto está legal porque está en el portal, yo lo estoy leyendo, pero le recuerdo que la transparencia no es enseñar la factura, como están haciendo ustedes, es explicar por qué se saltan el concurso público continuamente. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="34524" />
+          <seg>Señor director general, le quedan todavía cuarenta y ocho segundos.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="34524" />
+          <seg>Muchas gracias. Como le decía, en los propios informes de auditoría se establece un plan, y se dice dígame usted cuál es el plan de mejora. Creo que le he descrito el plan de mejora. Los informes de la auditoría hablan del plan de mejora, se comunicó el plan de mejora, se lo he contado, y créame que no le he descrito el conjunto de todas las actuaciones que se están realizando para mejorar la eficiencia y agilizar. Y no se olviden, por ejemplo, de que la Agencia de Contratación Sanitaria lo que está haciendo es centralizar. Para darles un dato, un dato solo, en el año 2025 se han hecho licitaciones por valor estimado de 2.500 millones de euros, de las cuales una cuestión importantísima son todos los acuerdos marco que abarcan tanto el mantenimiento como la compra de suministro y servicios. Esas son actuaciones, esas son mejoras y esa es la actividad a la que nos dedicamos.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="34524" />
+          <seg>Muchas gracias. Finalizada la tramitación de esta iniciativa, vamos a pasar al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-403/2026 RGEP.2092. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué mecanismos de control establece el Gobierno regional para evitar el abuso de los contratos menores en materia sanitaria? Contestará también el director general de Gestión Económico-Financiera, señor Nieves González. Tiene la palabra, señora Bonmati.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u34">
+          <pb n="34525" />
+          <seg>Muchas gracias, presidenta. Buenas tardes, señor Nieves. Parece que es usted la causa de la comisión, hoy tiene usted un gran protagonismo. Mire, una vez más traemos a esta comisión una pregunta sobre contratación y más específicamente sobre la figura de los contratos menores. El contrato menor nació con una finalidad clara que era agilizar la Administración pública en situaciones donde la rapidez es necesaria y el importe reducido. Es una herramienta legítima, prevista en la ley, que permite que las Administraciones respondan con eficacia sin quedar atrapadas en procedimientos administrativos o burocráticos un poco más dilatados. Nadie discute su utilidad. El problema surge cuando esta excepción se convierte en norma. Nadie cuestiona la legalidad, pero permítame que se lo diga si cuestionamos la legalidad en la que ustedes utilizan esta fórmula contractual, no por su existencia, sino precisamente por su uso reiterado, fraccionando contratos y de una forma poco transparente.</seg>
+          <seg>El Portal de Contratación de la Comunidad de Madrid está plagado de situaciones de dudosa legalidad, como cuando se encadenan contratos menores a un mismo proveedor, cuando se fraccionan importes para evitar controles más estrictos o cuando se adjudican de forma sistemática sin concurrencia ni publicidad, ni, por supuesto, sin la planificación que debería operar en determinadas compras que deberían de estar centralizadas. Usted sabe como yo que los contratos menores son figuras contractuales que por su naturaleza cuentan con mecanismos de competencia y fiscalización más reducidos que si tuvieran que salir a un concurso público. Y esta característica es precisamente la que ustedes más valoran de todas. Por ello, me gustaría preguntarle si considera que desde la Consejería de Sanidad y todos los entes adscritos a esta consejería se está realizando un adecuado control de los contratos menores y qué mecanismos están desarrollando para su uso adecuado. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="34525" />
+          <seg>Muchas gracias. Señor director general, tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.intervencion" xml:id="u36">
+          <pb n="34525" />
+          <seg>Señora presidenta. Señora diputada, muchas gracias. Lamento que vaya a repetirme un poco, porque la contestación que hacía respecto de uno de los hospitales evidentemente se enmarca dentro de esta pregunta, pero me permitiré, aprovechando el tiempo, extenderme en lo que hemos llamado todo el plan de acción que se ha ido desarrollando, yo creo que con éxito, como demuestra, creo la cifra que he dado antes de 2.500 millones de euros licitados en un solo año.</seg>
+          <seg>En primer lugar, efectivamente, tenemos y teníamos que hacer una adecuada armonización y organización de toda la gestión de gestión contractual que se desarrollaba en el Sermas. Una cuestión era evidente: tenemos más de 34 hospitales, Primaria, el SUMMA 112, imagínense que para cada una</seg>
+          <seg>de las cosas se hacían 37 Mesas de Contratación, con 37 pliegos. Esto es lo que nos encontramos. Efectivamente, el Gobierno de la Comunidad de Madrid entendió que esto era una cuestión que era mejorable en tres vectores, diría yo: primero, se conseguiría ahorrar y agilizar los procedimientos contractuales; segundo, se homogenizaría la compra; y tercera, y no la menos importante, sino la más, se establecerían unos criterios de calidad, de modo que también homogeneizaríamos al alta la calidad y, por supuesto, y en último lugar, y lo pongo en último lugar, aunque es muy importante, las economías de escala a través de la competencia y de la concentración de compra tienen un impacto realmente notable en toda esta adquisición.</seg>
+          <seg>¿Qué es lo que hicimos para hacer esto posible? En primer lugar, teníamos que concentrar y organizar toda la planificación contractual y ordenarla. Para eso hacía falta una herramienta. La herramienta que se adoptó fue la creación de la Agencia de Contratación Sanitaria y el establecimiento de un plan de actuación dentro del Sermas a través de la dirección general correspondiente. Para hacer eso posible hacían falta elementos, por un lado, estructurales como son los elementos informáticos, la unificación de la contabilidad, la unificación de la gestión contractual y la unificación de la codificación. Una cuestión fundamental que había que hacer, que no estaba hecho, ciertamente, aunque llevaba tiempo, que ya la tenemos a partir del año 25, era crear el catálogo de los objetos que se adquieren; es decir, que se adquiera donde se adquiera tú identifiques el mismo catálogo. Con eso puedes hacer concertaciones, puedes hacer economías de escala, puedes hacer organización y puedes hacer una distribución suficiente y adecuada.</seg>
+          <seg>Así, pues, y, por último, y lo más relevante, hacer una adecuada planificación contractual, que ya en el año 25 se hizo la primera y este año 26 vendrá y se verá a la luz una planificación central de la gestión contractual. Estos elementos tienen un impacto en eficiencia económica, en adecuación normativa, en facilitar el trabajo a todos los centros al disminuir la carga burocrática y, además, homogeneizar y adquirir lo mejor al mejor precio.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="34526" />
+          <seg>Muchas gracias. Señora Bonmati, tiene tres minutos dieciocho segundos.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u38">
+          <pb n="34526" />
+          <seg>Gracias, presidenta. No, si ustedes otra cosa no, pero homogeneizar, saben hacerlo, mismo concepto, misma cuantía, mismos días, mismo proveedor. Perfecto.</seg>
+          <seg>Mire, nos ha citado en la anterior intervención diferentes procesos en los que aparentemente se cumple, y existe una adecuación de la ley. Usted ha hecho aquí un cierto listado, pero a mí me gustaría que nos contestara a los que no, que es lo que le estamos planteando la oposición. Tenemos un sinfín de ejemplos, citemos algunos. En apenas tres años, el hospital de Alcorcón adjudicó a dedo casi 30.000 contratos menores durante tres años, con un más que probable fraccionamiento de contratos en un ejercicio claro de fraude de ley. También en el mismo hospital tenemos el caso del despacho de Sagardoy Abogados. Según ha revelado la prensa, este bufete especializado en derecho laboral ha estado cobrando del hospital de Alcorcón mediante contratos menores desde al menos 2016,</seg>
+          <seg>es decir, casi una década de adjudicaciones directas sin concurso público para cubrir una necesidad de asesoría jurídica que, como añadió la propia Intervención General de la Comunidad de Madrid, es una necesidad recurrente, habitual y perfectamente sometida a planificación, tal y como señala la prensa. No sé si, por ejemplo, en esta cuestión, en este extremo, nos puede confirmar o nos puede desmentir esta información.</seg>
+          <seg>El caso de Sagardoy no es como la punta de iceberg. Señorías, entre julio y diciembre del 2024, el hospital de Alcorcón adjudicó cientos de contratos menores con importes que rozaban el límite legal, una práctica que utilizan de forma habitual. El Hospital Gregorio Marañón ha adjudicado más de 100.000 contratos a una misma empresa, a Mectronik. Quiero citar aquí a Óscar Hernández, y ya sea el propio contrato sobre objetos sanitarios o no. Otro ejemplo lo encontramos con Pinturas Rosell, que ya ha salido en esta comisión, que acumula desde el 2016 más de 1.600 adjudicaciones directas de la sanidad madrileña a través de contratos menores. Y le reitero: ¿puede explicarnos usted por qué existen contratos por un importe de 14.999,99 euros, 1 céntimo casualmente por debajo del límite legal? ¿Porque alguien puede creer que esto es casualidad? ¿Usted lo cree? No creo que sea usted tan ingenuo como para eso, ¿no? ¿Alguien puede defender que ajustar el precio al céntimo para evitar el concurso público es una práctica honesta, transparente, legítima, lícita?</seg>
+          <seg>Bueno, le reitero que nos gustaría que nos diera usted la justificación de cuál es la explicación de cómo podemos encontrar contratos por mismos conceptos, mismas cuantías y mismos días. Y otra cuestión, a ver si nos puede usted también asegurar en esta comisión: ¿nos puede confirmar que en todos los procedimientos de contratos menores se reciben las tres ofertas obligatorias por la Ley de Contratación Pública y que sean ofertas reales, no trampantojos? Ya usted me entiende. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="34527" />
+          <seg>Muchas gracias. Señor director general, le queda un minuto cincuenta y cinco segundos.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.duplica" xml:id="u40">
+          <pb n="34527" />
+          <seg>Tal como establecía la pregunta y el tenor de las preguntas que me formula sobre los sistemas de control que tenemos tengo que decirle que los sistemas de control que tenemos, como bien conoce, son los que tiene toda la actividad administrativa. Voy a reiterarme en las actuaciones que hemos realizado y en los resultados de esta. Hemos hablado de planificación; hemos hablado del desarrollo de la integración de los sistemas, de la homogenización de un catálogo, porque sin el catálogo, sin establecer las mismas referencias para los mismos productos, no se puede hacer ninguna centralización, ni se puede hacer ninguna colaboración, ni se puede hacer ninguna centralización de compras que lleve aparejada la posibilidad de hacer acuerdos marco que establezcan la facilidad de ejecutar toda la gestión contractual.</seg>
+          <seg>La gestión contractual del hospital tenemos que conseguirla en dos vertientes muy importantes desde el punto de vista operativo. Una tiene que ser capaz, a través de los sistemas, por eso se crea la Agencia y por eso se establecen los acuerdos marco de desarrollo de las decenas y cientos de tipos contractuales de adquisición y de los miles y miles de elementos que se adquieren en el diario</seg>
+          <seg>que hacer de un hospital, para que se haga respetando y se haga de una manera administrativa eficiente, de modo que la carga administrativa, que eso exige y lleva, sea posible y asumible y sea razonable por parte del hospital. Para eso se diseñó la Agencia de Contratación Sanitaria, para eso se crean los acuerdos marco, para eso se crea la unificación de los catálogos de puestos de trabajo, para eso, y para muchas más cuestiones de transparencia, trazabilidad, etcétera, se hace y se unifica todo el conjunto de actuaciones desde el punto de vista informático y contable.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="34528" />
+          <seg>Tiene que terminar, señor director general, pero puede continuar unos segundos si quiere.</seg>
+        </u>
+        <u who="#director-general-de-gestion-economico-financiera-nieves-gonzalez" ana="#guest #turno.duplica" xml:id="u42">
+          <pb n="34528" />
+          <seg>Creo que lo mejor para ello es ver qué resultados se han obtenido, primero, aproximadamente, en el conjunto del área farmacéutica, que es la primera que se ha tratado, se puede decir ya que prácticamente casi el 90 por ciento de todo el conjunto es la parte más importante económica de la adquisición del Capítulo Segundo, se hace a través de procedimientos abiertos, concurrentes y de forma ágil y fácil para los centros.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="34528" />
+          <seg>Gracias. Señora Bonmati, le quedan veintidós segundos todavía.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u44">
+          <pb n="34528" />
+          <seg>Muchas gracias, presidenta. Señor director, la centralización está muy bien, pero sigue sin darnos explicaciones de por qué existen cientos de contratos con 1 céntimo por debajo del límite legal, que es que sigue sin explicárnoslo. Y mire, además, no estamos hablando de una cuestión de legalidad formal, es que estamos hablando de dinero público y entendemos que ustedes deben dar explicaciones. El uso excesivo del contrato menor tiene consecuencias muy graves: en primer lugar, limita el acceso de las empresas a operar de forma competitiva...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="34528" />
+          <seg>Tiene que terminar.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u46">
+          <pb n="34528" />
+          <seg>Muy rápido. En segundo lugar, encarece el gasto público y, en tercer lugar, genera desconfianza. Así que le pedimos que, por favor, en otras iniciativas nos dé respuesta a lo que le preguntamos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="34528" />
+          <seg>Finalizada la tramitación de esta iniciativa, vamos a pasar al cuarto punto del orden del día. Muchas gracias, señor Nieves, por sus intervenciones.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-459/2026 RGEP.2211. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Carlos Moreno Vinués, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Considera el Gobierno que la construcción de nuevos centros de Salud en nuestra región es una urgencia social? Comparece para contestar en representación del Gobierno la señora directora general Asistencial, doña Almudena Quintana Morgado, a quien ruego que se incorpore a la mesa. (Pausa.) Señor Moreno, tiene la palabra para formular la pregunta.</head>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u48">
+          <pb n="34529" />
+          <seg>Gracias, presidenta. Para empezar, me va a permitir muy rápidamente celebrar hoy desde esta comisión el 40 aniversario de la Ley General de Sanidad, una ley que impulsó el ministro Ernest Lluch y que dio paso al Sistema Nacional de Salud tal cual lo conocemos, y que impulsó una sanidad pública de calidad y universal, unos valores que desafortunadamente hoy se están poniendo en solfa desde algunas opciones políticas y que para este grupo, el Grupo Socialista, constituyen un retroceso de cuarenta años precisamente.</seg>
+          <seg>Y dicho esto, señora directora, en el año 26 licitaron ustedes de forma urgente el proyecto y la obra de tres centros de salud en la Comunidad de Madrid, en Alcorcón, en Rivas y en San Isidro, 15 de mayo para el distrito de Carabanchel. Y desde la Gerencia Asistencial de Atención Primaria se emitió un informe justificativo de esta licitación urgente en el que se calificaba como urgencia social, ¡como urgencia social!, la construcción de estos tres centros de salud. Y no podemos estar más de acuerdo, señoría. Lo que pasa es que leyendo ese informe pareciera como si ustedes acabaran de llegar al Gobierno y nada más lejos de la realidad. Son ustedes, señorías del Partido Popular, los que llevan tres décadas gobernando la Comunidad de Madrid, son ustedes los que llevan prometiendo la misma treintena de centros de salud, que hoy en día consideran urgencia social, durante veinte años. Y son ustedes los que levantan una infraestructura en unos pocos meses tan inútil como el Zendal, pero, sin embargo, tardan dos décadas para implementar un nuevo centro de salud desde que se le escucha prometerlo por primera vez.</seg>
+          <seg>Son ustedes los que han permitido que se dispare la presión asistencial en Primaria al mantener durante años las mismas infraestructuras obsoletas y claramente insuficientes. Si construir un centro de salud en Madrid constituye hoy, como ustedes dicen, una urgencia social para adecuar las infraestructuras sanitarias disponibles a una población creciente y desatendida en nuestra comunidad, pues es responsabilidad exclusivamente suya, como la de que haya cientos de miles de madrileños sin médico y sin pediatra asignado.</seg>
+          <seg>En fin, con estos antecedentes entendemos que el uso del término urgencia social por parte de la Consejería de Sanidad no responde a una convicción ideológica de prioridad para la Primaria, sino que simplemente se trata de la herramienta para poder acogerse al artículo 119 de la Ley de Contratos del Sector Público que reduce los plazos de licitación a la mitad en aquellos contratos cuya celebración responda a una necesidad inaplazable. Y lo cierto es que, gracias a tramitarlo de forma urgente, el tiempo de construcción que ustedes estiman para un centro de salud se reduce entre diez y quince meses, por lo que parece que llegarían a tiempo para las próximas elecciones; la inauguración del ladrillo, digo, lo de rellenarlo de profesionales sanitarios es otro cantar. Por lo tanto, señorías del PP, ¿la construcción de estos nuevos centros de salud supone para ustedes de verdad una urgencia social o es una urgencia electoral?</seg>
+          <seg>Ustedes van a emplear la técnica de módulos prefabricados de alta calidad para cumplir con esta repentina urgencia social alegada, lo que permitiría levantar la estructura en tiempo récord. La construcción prefabricada consiste en colocar módulos ya construidos e ir encajándolos como si de un Lego se tratase. La pregunta es obligada, señora directora: ¿esta técnica de módulos prefabricados para los nuevos centros de salud garantiza su calidad arquitectónica a futuro? Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="34530" />
+          <seg>Gracias. Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u50">
+          <pb n="34530" />
+          <seg>Gracias, presidenta. Señoría, creo que, como puede usted observar, yo no soy la directora general de Infraestructuras y yo, sobre si esto es seguro o no, pues no le puedo contestar. Evidentemente, si hacemos una construcción de esta manera, segura será, porque los primeros que no queremos tener un problema en este aspecto somos nosotros.</seg>
+          <seg>Las infraestructuras sanitarias se desarrollan desde la planificación, la priorización y la evaluación continua de las necesidades asistenciales de la población. La red de Atención Primaria constituye uno de los pilares fundamentales del sistema sanitario, 265 centros de salud, 163 consultorios locales y 80 dispositivos de atención continuada, que atienden a la población con más de 50 millones de consultas al año y 15.800 profesionales. Es una red amplia, accesible, con una enorme capacidad resolutiva y sometida a una presión creciente. En los últimos años, la actividad ha aumentado un 4,2 por ciento en paralelo a un crecimiento de la población del 3,7 por ciento, lo que obliga a adaptar tanto la organización asistencial como las infraestructuras que la soportan.</seg>
+          <seg>Para ello, la consejería está impulsando una estrategia de inversión que da continuidad a planes anteriores, incorpora nuevas necesidades detectadas y prioriza las actuaciones en función de criterios objetivos: centros con problemas estructurales, zonas de crecimiento poblacional consolidado, nuevos desarrollos urbanísticos y limitaciones funcionales que afectan a la calidad asistencial. Pero, más allá de esa planificación técnica, los profesionales necesitan desarrollar su trabajo en condiciones adecuadas y los ciudadanos merecen ser atendidos con garantías de calidad, accesibilidad y seguridad. No estamos hablando solo de edificios, sino de condiciones de trabajo, de capacidad asistencial y de la calidad del sistema sanitario, y contamos actualmente con nuevas aperturas como el centro de salud de Parla Este, una previsión de 28 nuevos centros de salud entre el 26 y el 27, 16 de nueva creación y 12 sustituciones o reformas integrales y 23 centros en este momento en fase de ejecución. Es decir, la red se está transformando y ampliando de forma real y tangible en base a una planificación estructurada que combina renovación de infraestructuras, ampliación de capacidad y adaptación, evolución demográfica y asistencial.</seg>
+          <seg>Señoría, no se trata de responder a una supuesta urgencia en abstracto, se trata de anticipar necesidades, priorizar actuaciones y ejecutar inversiones con criterios técnicos y de responsabilidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="34530" />
+          <seg>Muchas gracias. Señor Moreno, tiene la palabra.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.replica" xml:id="u52">
+          <pb n="34531" />
+          <seg>Señora directora, hablar de urgencia social no es anticipar necesidades, es ir corriendo muy tarde a los problemas que padece nuestra sanidad pública. En fin, 4 centros inauguraron la señora Ayuso en su primera legislatura frente a los 34 del señor Paje en Castilla La Mancha y todos con personal desdoblado en centros vecinos, provocando en muchas ocasiones la disfunción del centro donante y del centro receptor. Les insisto, señora directora, con ladrillo no basta, necesitamos profesionales sanitarios.</seg>
+          <seg>Y, para esta legislatura, la consejera prometió a bombo y platillo 34 nuevos centros. Nos dijo que a finales del 25 inauguraría 5, el 14 por ciento de esos 34, pero la realidad es que no lo han hecho. Ni el centro de salud de Butarque en Villaverde, ni el de Móstoles PAU4, ni el de Monte Carmelo, ni la reforma del centro de salud de Cáceres en Arganzuela han abierto sus puertas. Solo uno de los prometidos para 2025 acaban de inaugurar ustedes, situado en Parla residencial Este, a cuya inauguración, que se produjo hace no más de quince días, no fueron ustedes capaces ni de invitar al alcalde simplemente porque era socialista. Su sectarismo ideológico, como siempre, por delante de la elegancia y de la lealtad institucional, incluso en temas tan sensibles como la salud de los madrileños.</seg>
+          <seg>En fin, 5 de los 35 se propuso inaugurar en 2025 y nada de los otros 29, en supuesta construcción ya ni hablamos. ¿En qué situación está, señora directora, los 16 centros licitados en el verano del año 2024? Algunos son reivindicaciones históricas de sus programas electorales el año 2007, 2011, 2013. ¡Es que me da la risa! Abrantes, en Carabanchel; Ensanche de Vallecas; Leganés en Campo de tiro; Fuenlabrada, Barrio Hospital; Pinto, La Tenería, no existen, llevan veinte años prometidos. ¡Dejen de engañarnos! Para hacer una urgencia social, van ustedes algo retrasados con su compromiso. Luego, los madrileños se preguntarán que por qué esperamos tres semanas para una cita en Primaria, por qué hay niños sin pediatra asignado o por qué no ofrecemos un despacho a cada profesional para que pueda flexibilizar sus agendas y conciliar mejor para así convencer a trabajar en nuestra Primaria.</seg>
+          <seg>De nuestra falta de infraestructuras para Primaria o de su estado obsoleto, ¿también vamos a echar la culpa a la inmigración, señorías del Partido Popular, o nos vamos a poner las pilas de una vez? ¿Van a seguir ustedes con regalos fiscales a las grandes fortunas o van a conseguir que Madrid deje de ser la comunidad que menos invierte en Primaria? ¿Es la izquierda la que revienta la sanidad o es su inacción durante tres décadas de gobierno en Madrid? En fin, los madrileños deben tomar buena nota cada vez que su aplicación les diga que no tiene citas disponibles en Primaria, porque las palabras de la señora Ayuso en cada pleno son una auténtica tomadura de pelo. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="34531" />
+          <seg>Gracias. Señora directora general, le quedan dos minutos cuarenta segundos.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u54">
+          <pb n="34531" />
+          <seg>Gracias, presidenta. ¡A mí me encanta!, porque, si prometemos, porque no hemos construido, y, si construimos lo prometido, pues tampoco les parece bien.</seg>
+          <seg>La Comunidad de Madrid planifica, invierte y ejecuta infraestructuras sanitarias para adaptar el sistema a la realidad asistencial y garantizar que tanto los profesionales como los ciudadanos</seg>
+          <seg>dispongan de espacios adecuados, modernos y dimensionados a las necesidades actuales. Pero nuestra política no se limita a infraestructuras, es una estrategia más amplia de Atención Primaria, que incluye también mejora en las condiciones de los profesionales, incrementos retributivos, medidas de fidelización y estabilidad, mejoras en la organización del trabajo y en la conciliación y actuaciones dirigidas a hacer más atractiva la Atención Primaria para los profesionales.</seg>
+          <seg>Somos conscientes de que el sistema se sostiene sobre sus profesionales. Ahora bien, hay un elemento que no conviene olvidar: la formación y la disponibilidad de médicos es responsabilidad íntegra del Ministerio de Sanidad. Por tanto, cuando se plantea el debate en esos términos, lo razonable sería exigir también responsabilidades en ese ámbito. Sería deseable que el ministerio hiciera en materia de planificación de profesionales el mismo esfuerzo que está haciendo la Comunidad de Madrid en infraestructuras y mejora de condiciones laborales.</seg>
+          <seg>En cualquier caso, no podemos aceptar el planteamiento de partida. La Comunidad de Madrid construye centros para mejorar la capacidad del sistema, dignificar las condiciones de trabajo y garantizar una atención de calidad a los ciudadanos, no para dejarlos vacíos. ¿De verdad el planteamiento es que los profesionales y los ciudadanos no pueden disponer de mejores infraestructuras sanitarias? Señorías, reforzar la Atención Primaria no es elegir entre infraestructuras o profesionales, es actuar en ambos ámbitos. Señor Moreno, usted cuestiona al Gobierno incluso más allá de sus competencias, pero al mismo tiempo evita hablar de lo que ocurre allí, el Gobierno de España tiene responsabilidad directa. En los territorios que dependen del ministerio, como Ceuta y Melilla, la situación de los profesionales y de la cobertura asistencial es mucho más preocupante. Hace ya tres años que se declaró oficialmente la condición de difícil cobertura y, sin embargo, no se han aplicado medidas efectivas. Por tanto, resulta difícil entender que se pretenda cuestionar la política de la Comunidad de Madrid que planifica, invierte y ejecuta mientras se guarda silencio sobre incumplimientos evidentes donde el Gobierno de España tiene plena capacidad de ejecución.</seg>
+          <seg>Señoría, la planificación de infraestructuras sanitarias no responde a decisiones improvisadas ni alejadas de las necesidades reales, se decide en base a un análisis técnico y continuado. Otra cosa es que esas necesidades evolucionen y eso obligue a revisar y adaptar las actuaciones. Y eso también se está haciendo. La Comunidad de Madrid planifica, invierte y ejecuta infraestructuras sanitarias para adaptar el sistema a la realidad asistencial y garantizar que tanto los profesionales como los ciudadanos dispongan de espacios adecuados, modernos y dimensionados a las necesidades actuales. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="34532" />
+          <seg>Muchas gracias. Finalizada la tramitación de esta iniciativa, vamos a pasar al quinto punto del orden del día, que formulará el señor Moreno Vinués.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-686/2026 RGEP.2958. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Considera el Gobierno regional que las listas de espera sanitarias han mejorado desde que Isabel Díaz Ayuso es presidenta de la Comunidad de Madrid? Comparece también para contestar la señora directora general asistencial, doña Almudena Quintana. Señor Moreno, tiene la palabra.</head>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u56">
+          <pb n="34533" />
+          <seg>Gracias, presidenta. Bueno, comienza el viaje de vuelta de Ceuta y Melilla a donde estamos, que es la Comunidad de Madrid. Durante esta intervención vamos a analizar tres aspectos: los datos que ustedes publican de listas de espera, las causas del empeoramiento exponencial del número de pacientes a la espera y de los tiempos que esperan desde que Ayuso es presidenta y, en tercer lugar, las políticas que serían necesarias para empezar a revertirlas.</seg>
+          <seg>Empecemos por sus propios datos, para quien se los crea, 619.000 ciudadanos en lista de espera había cuando Ayuso fue nombrada presidenta, 1.023.000 madrileños tenemos hoy a la espera de una cita médica. Las listas de espera han aumentado con Ayuso un 65 por ciento, y ustedes, pues, celebrándolo. Tiempos medios de espera para una consulta con el especialista, con Ayuso hemos pasado de 34 a 62 días, un 83 por ciento más, y ustedes con un par celebrándolo.</seg>
+          <seg>La población en Madrid ha crecido desde 2019, sí, pero un 7 por ciento, no un 65 o un 83, como los tiempos de espera, parece que lo de culpar a las personas migrantes que han aterrizado en la capital de España del colapso de la sanidad de la señora Ayuso es que no cuela. Es más, si corregimos los datos de espera por población, dicho de otra forma, si calculamos los pacientes en una lista de espera por cada 1.000 madrileños, esta tasa se ha duplicado también desde que Ayuso es presidenta, y Madrid tiene el peor dato de toda España en tasa de pacientes a la espera de una cita por cada 1.000 madrileños. Es que su gestión, la de la señora Ayuso y solo su gestión la que está reventando -voy a utilizar el mismo lenguaje que la presidenta, a ver si me hacen más caso- las listas de espera.</seg>
+          <seg>Miren, tienen ustedes la mala suerte de que simultaneo mi labor de portavoz de Sanidad con la de cardiólogo en activo. Como portavoz de Sanidad me llegan reclamaciones de madrileños por demoras en las citas, que son inaceptables, señoría del Partido Popular, pero es que como cardiólogo activo compruebo a diario que estas reclamaciones son ciertas, que las esperas de mis pacientes en nada coinciden con los datos que ustedes publican.</seg>
+          <seg>Miren, por ejemplo, un ciudadano me escribe y me cuenta que el pasado 18 de diciembre consultan urgencias por una arritmia en el Hospital del Tajo, de Aranjuez, le derivaron a consultas de cardiología y se la citaron el 7 de abril, cuatro meses más tarde, ustedes acaban de publicar una demora de 60 días, pues, este paciente, ¡qué casualidad!, cuatro meses. Ese 7 de abril el cardiólogo le indica un ecocardiograma. ¿Sabe cuándo se lo han citado? El 8 de abril de 2027, ¡un año y un día después!, y ustedes acaban de publicar una demora media de 54 días. Tengo aquí toda la información anonimizada a disposición suya, señora directora general, si la precisa, ¡un año y un día después!</seg>
+          <seg>Les voy a hablar con el corazón en la mano, señorías del PP, esto es sencillamente impresentable, o sea, impresentable es su discurso triunfalista con lo de las mejores esperas, e</seg>
+          <seg>impresentables que nos mientan de una forma tan descarada. ¿Se imagina que piensa de ustedes ese madrileño con su arritmia pendiente de estudio durante un año cuando los escucha? ¿O los padres de un niño de 5 años con sospecha de hipoacusia cuando le darían otorrino en la Puerta de Hierro y le citan para diciembre del año 26? Es que ustedes solo hablan del tiempo de espera para una cirugía en un intento de invisibilizar el sumatorio de esperas para que te atiendan en Primaria, para que te vea el especialista, para que realicen las pruebas. Una carrera de obstáculos que tanto sufrimiento y preocupación acarrea a tantas familias madrileñas.</seg>
+          <seg>Les podría aquí relatar casos y casos de madrileños que me escriben a diario. Les insisto, mientras yo sea portavoz del Grupo Socialista, no voy a consentir que se rían así de ellos y mucho menos de los que solo tienen acceso a una sanidad que es la sanidad pública. Les sorprenderá este tono duro, pero es que no me dejan ustedes otra opción con sus discursos triunfalistas en redes sobre las listas de espera tan ofensivos para nuestros enfermos. Pero ¡cómo va a tener las mejores listas de espera una comunidad con tres millones de madrileños pagándose una póliza privada porque desconfían de las esperas que le ofrece la señora Ayuso! Si tuviéramos las mejores esperas, como es Madrid, la comunidad con el mayor gasto privado en sanidad de las familias de toda España, nos tratan por tontos, les sobra el dinero a los madrileños para pagar voluntariamente una póliza, no necesitan ahorrar para una vivienda o para la educación de sus hijos.</seg>
+          <seg>Miren, expulsar a la mitad de los madrileños a una póliza privada ha sido su único método, ¡su único método!, para aliviar parcialmente los tiempos de espera en la sanidad pública, pero se olvidan de que hay muchas familias que no pueden costear esa póliza, ¡a esas que los zurzan!, ¿no? Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="34534" />
+          <seg>Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u58">
+          <pb n="34534" />
+          <seg>Gracias, presidenta. Señoría, el Servicio Madrileño de Salud se ha enfrentado a uno de los momentos de mayor presión de las últimas décadas, un periodo marcado por el impacto de la pandemia, por un incremento muy significativo de la demanda asistencial posterior y, sin embargo, la evolución está siendo positiva, aunque esto no quiera verlo. Hoy, los datos oficiales del Ministerio de Sanidad muestran que la Comunidad de Madrid presenta los mejores resultados del país en los principales indicadores de las listas de espera. Una demora media quirúrgica de 50 días frente a 121 de la media nacional; una menor tasa de pacientes en lista de espera quirúrgica por habitante, con una diferencia superior al 40 por ciento respecto a la media nacional y el menor porcentaje de pacientes con esperas superiores a seis meses, con apenas 0,8 por ciento frente al 21,6 por ciento de media nacional. Si quiere, vamos a ver Ceuta, Melilla o cualquiera de las comunidades gobernadas por el PSOE. Esto significa que los madrileños acceden a la Atención Especializada entre dos y tres meses antes que la media del Sistema Nacional de Salud y no se trata solo de una posición relativa sino también de evolución.</seg>
+          <seg>En 2024 se redujo la demora quirúrgica hasta situarse en torno a los cuarenta y ocho días, se realizaron más de 400.000 intervenciones quirúrgicas y la lista de espera de técnicas diagnósticas se redujo en un 8 por ciento, casi 17.000 pacientes menos en espera. Sobre esta base 2025 ha supuesto</seg>
+          <seg>un punto de inflexión claro, se ha reducido el volumen total de pacientes en espera estructural rompiendo la tendencia de ejercicios anteriores, menos de doce días en la demora de las consultas externas, con 126.000 pacientes menos con esperas prolongadas y veintidós días menos en técnicas diagnósticas con 35.000 pacientes menos en espera y se han realizado más de 400.000 intervenciones, 408.252, para ser exactos, manteniendo una elevada capacidad resolutiva incluso con el aumento de la demanda. Y lo más importante, los datos de 2026 no solo consolidan esta tendencia, sino que la refuerzan. Desde enero la actividad quirúrgica ha aumentado en más de un 23 por ciento, alcanzando cerca de 40.000 intervenciones mensuales, el número de pacientes intervenidos en menos de 30 días ha llegado al 45,59 por ciento, y la demora en consultas y técnicas diagnósticas se ha reducido de manera sostenida, situándose estas en torno a los cincuenta y tres días.</seg>
+          <seg>Señorías, el sistema, tras un periodo de máxima exigencia, ha sido capaz de recuperar su capacidad asistencial, estabilizar sus indicadores y mejorar sus resultados de forma sostenida, gracias a un modelo de gestión en red que optimiza la capacidad del sistema, una gestión activa y continua de las listas de espera y una inversión sostenida con más de 35 millones de euros anuales en programas específicos de reducción de listas de espera. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="34535" />
+          <seg>Señor Moreno, tiene la palabra; le queda un minuto catorce segundos.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.replica" xml:id="u60">
+          <pb n="34535" />
+          <seg>Pues nada, señora directora, ¡qué mala suerte ha tenido este paciente que ha esperado un año y un día para una ecografía del corazón en Aranjuez!, pero, bueno, pronto recibirá la cita de Valdemoro, gestionado por Quirón, ¡no se preocupe, que eso está asegurado!</seg>
+          <seg>En fin, vamos a pasar a analizar las causas de este empeoramiento, porque a esto dedican ustedes muchísimo tiempo, pero no a corregir la causa real sino a buscar excusas y elementos distractores con los que amortiguar el coste político de su pésima gestión, les da igual Muface, la huelga de médicos, la inmigración..., cualquier excusa es buena para buscar un culpable externo para sus listas de espera. Ahora Ayuso se dedica a imitar a Vox con el chistecito de que Madrid no puede ser el hospital del planeta Tierra. Pues, mire, ya han empatado ustedes en falta de valores, porque solo alguien con muy pocos valores es capaz de penalizar en una lista de espera a las personas inmigrantes que trabajan, cotizan y contribuyen a diario al crecimiento del país como el resto de los españoles. Ese crecimiento por el que la Comunidad de Madrid ha recibido del Gobierno de Sánchez 43.000 millones de euros más que en la etapa de Mariano Rajoy. El problema es que Ayuso ha decidido destinar ese dinero no a poner los hospitales públicos a pleno rendimiento para combatir las listas de espera, sino a rebajar repetidamente los impuestos a las grandes fortunas, por lo que ha dejado de recaudar hasta 5.000 millones de euros desde que es presidenta. ¿Ustedes saben cómo mejorarían nuestras listas de espera con esa financiación extra? ¿Cómo pondríamos a funcionar los hospitales públicos por las tardes?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="34535" />
+          <seg>Tiene que terminar.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.replica" xml:id="u62">
+          <pb n="34535" />
+          <seg>Por último, unas palabras para mejorar estas listas de espera. Primero, más inversión, que la mitad de los madrileños tengan que pagar una póliza no es casualidad, es causalidad; después reforzar y reconstruir la Primaria que ustedes han desmantelado...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="34536" />
+          <seg>Termine, por favor.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.replica" xml:id="u64">
+          <pb n="34536" />
+          <seg>Y, por último, los hospitales públicos a pleno rendimiento, porque las esperar médicas de los madrileños son más importantes que los intereses privados de algún particular.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="34536" />
+          <seg>Tiene que terminar.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.replica" xml:id="u66">
+          <pb n="34536" />
+          <seg>Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="34536" />
+          <seg>Señora directora general, le quedan dos minutos treinta y tres segundos.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u68">
+          <pb n="34536" />
+          <seg>Gracias, presidenta. Señoría, si lo que se pretende es cuestionar los datos, conviene decirlo con claridad, porque estamos hablando de datos oficiales publicados por el Ministerio de Sanidad bajo un Gobierno de su propio partido, por tanto, no son datos del Gobierno de la Comunidad de Madrid ni estimaciones interesadas ni interpretaciones. Son los datos del Sistema de Madrid con los mejores indicadores del país en listas de espera, cuestionar estos datos sin aportar ningún elemento objetivo no contribuye a mejorar el debate, lo que hace es debilitarlo.</seg>
+          <seg>En Sanidad no se puede cuestionar todo de forma indiscriminada ni construir un discurso sobre la base de percepciones cuando existen indicadores objetivos comparables y públicos, si existe alguna duda sobre la veracidad de los datos lo que corresponde es plantearlo en los canales adecuados, pero, mientras tanto lo que no es razonable es deslegitimar sistemáticamente la información oficial cuando no encaja con su relato político.</seg>
+          <seg>Señoría, la Comunidad de Madrid presenta los mejores resultados del sistema y, además, ha mejorado sus indicadores en este periodo y lamento mucho que eso no encaje con su discurso político.</seg>
+          <seg>La Comunidad de Madrid cuenta con un sistema sanitario público robusto, con una elevada capacidad asistencial y con los mejores resultados del país en listas de espera, y creo que en este punto conviene desmontar con claridad algunos mensajes que se repiten de forma insistente, pero que no se corresponden con la realidad de nuestro sistema sanitario. Hablar de privatización de desmantelamiento y de deterioro del sistema madrileño no se sostiene cuando se analizan los datos y tampoco son compatibles con la idea de deterioro que usted plantea, al contrario, son reflejo de un sistema que funciona, que resuelve y que atiende a los ciudadanos en mejores condiciones que la media del Sistema Nacional de Salud. La Comunidad de Madrid dispone de un modelo en red que integra recursos propios y mecanismos de apoyo que permiten optimizar la capacidad asistencial del conjunto del sistema y en ese modelo, la utilización de recursos externos es estrictamente subsidiaria y limitada. De hecho, en el ámbito de las pruebas diagnósticas por imagen, por ejemplo, lo hemos hablado aquí muchas veces, más del 98 por ciento de la actividad se realiza en centros propios, lo que evidencia con claridad cuál es el peso real del sistema público en la atención sanitaria.</seg>
+          <seg>Por tanto, señoría, no estamos ante un modelo que sustituya lo público sino ante un modelo que lo refuerza y lo hace más eficiente, permite reducir listas de espera, aumentar la capacidad resolutiva y ofrecer una mejor atención a los ciudadanos, esa es la clave.</seg>
+          <seg>Señor Moreno, esto no va de etiquetas ni de debate ideológicos, se trata de resultados y los resultados son que los ciudadanos madrileños acceden antes a la atención, que el sistema tiene una alta capacidad de resolución y que los indicadores sitúan a la Comunidad de Madrid en la mejor posición del conjunto del Sistema Nacional de Salud.</seg>
+          <seg>Señoría, con el Gobierno de la presidenta, Isabel Díaz Ayuso, la Comunidad de Madrid ha pasado por el momento más exigente de su sistema sanitario y, a pesar de eso, hoy presenta los mejores resultados en lista de espera del conjunto del Sistema Nacional de Salud, no es un relato, son datos. Y de esos resultados, señoría, este Gobierno se siente legítimamente orgulloso. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="34537" />
+          <seg>Muchas gracias, señora directora general. Finalizada la tramitación de esta iniciativa, vamos a pasar al sexto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>PCOC-3836/2025 RGEP.17395. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Considera que durante los meses de verano se ha garantizado una adecuada atención sanitaria durante el periodo comprendido entre el final del embarazo y el puerperio? Comparece para contestar la directora general Asistencial, doña Almudena Quintana. Tiene la palabra, señora Carmona.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u70">
+          <pb n="34537" />
+          <seg>Gracias, presidenta. Entiendo que la formulación era farragosa.</seg>
+          <seg>Antes de entrar en ello, señora Quintana, usted sabe que el ministerio está preparando un real decreto de listas de espera, entre otras cosas porque hay comunidades autónomas que presentan listas de espera más maquilladas que algunas ganadoras de RuPaul´s Drag Race...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="34537" />
+          <seg>Señora Carmona, a la pregunta.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u72">
+          <pb n="34537" />
+          <seg>..., y usted lo sabe perfectamente. Yendo a esto, que también tiene que ver con listas de espera -así que tampoco me estoy yendo tanto de tema, señora presidenta- , le pregunto ahora por cómo fue la atención al final del embarazo y el puerperio el verano pasado, porque cualquiera que conozca el Sermas sabe que los servicios que no tengan a estas alturas las planillas de verano ya organizadas, con nombres y apellidos, de quien va a cubrir los turnos, lo van a pasar francamente mal, y hay muchos servicios del Sermas que no tienen eso.</seg>
+          <seg>Ahora mismo, cualquier mujer que esté embarazada de 25 o 26 semanas tiene dos terrores: uno, que le queda un trecho largo de embarazo todavía con un calor absolutamente infernal, y que a ver las pobres cómo lo aguantan, y otro, ver si van a conseguir cita con su matrona, en la semana 37; una cita posparto, si tienen una crisis de lactancia en las primeras semanas, porque en verano no hay matronas, esto no lo dicen solo las embarazadas, lo dice la Asociación de Matronas de Madrid, lo dicen los sindicatos y lo dice cualquier mujer que necesita una matrona en la Comunidad de Madrid, no hay matronas suficientes, no las hay en Atención Hospitalaria, pero es que en particular en Primaria faltan y faltan muchas. Además, en las zonas donde más matronas faltan es justamente en las zonas con mayor complejidad social.</seg>
+          <seg>No contentos con no dotar suficientemente las plantillas, ustedes han instaurado el Cervicam, el programa de cáncer de cérvix, sin aumentar suficientemente los recursos, de manera que agendas muy saturadas, ahora, de repente, tienen que hacer un montón de citologías, ¡y no seré yo quien hable en contra de internalizar los servicios de cribado!, creo que está bien, pero creo que hay que dotarlos de recursos suficientes, que no ha sido el caso.</seg>
+          <seg>¿Cuántas citas posparto? ¿Cuántas citas de la semana 37 están teniendo que dar las matronas forzando agenda porque hay citas que no se pueden diferir?, ¿cuántas? ¿Tiene usted el porcentaje de cuántas son forzadas y cuántas porque hay hueco en agenda? ¿Tiene un mapa de dónde hay que forzarlas y de dónde las agendas tienen flexibilidad suficiente?</seg>
+          <seg>Decía el otro día una matrona en prensa que cuando en verano no cubren bajas y mi trabajo se triplica el sueldo no aumenta, ¿tienen ustedes previsto, de alguna manera, remunerar o compensar a las matronas que tengan que compensar las carencias del servicio con sobreesfuerzo, como pasa sistemáticamente en el Sermas?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="34538" />
+          <seg>Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u74">
+          <pb n="34538" />
+          <seg>Señoría, como el Scattergories es mío, pues me lo llevo, y eso es lo que les ha pasado con las listeas de espera y el real decreto. En terminología obstétrica, el final del embarazo y el inicio del puerperio coinciden en tiempo y lo debería saber, aunque sea psiquiatra, y es que en el momento del parto simultáneamente termina la gestación y comienza el puerperio. Por tanto, por ser rigurosos, estamos analizando el proceso asistencial que incluye el seguimiento del final del embarazo, la atención al parto y puerperio, tanto inmediato como posterior. Y en ese proceso la Comunidad de Madrid ha garantizado una atención sanitaria adecuada también durante los meses de verano.</seg>
+          <seg>En primer lugar, en el ámbito hospitalario, donde se concentra la atención al parto y al puerperio inmediato los hospitales públicos del Servicio Madrileño de Salud han mantenido durante todo el periodo estival de 2025 la operatividad plena en los servicios de obstetricia, neonatología, urgencias obstétricas, 24 horas paritorios, quirófanos de urgencia activos de unidades de neonatología funcionando con normalidad. Durante el verano del 2025, porque le recuerdo que su pregunta estaba formulada, en pasado, entre junio y septiembre, se atendieron 13.333 partos en la red hospitalaria</seg>
+          <seg>pública, lo que supone un incremento del 4,2 por ciento respecto al verano del 2024 y consolida una tendencia de actividad sostenida en los últimos años. Además, los indicadores de calidad y seguridad se mantuvieron estables a lo largo de todo el año, sin variaciones estacionales que indiquen deterioro de la atención durante los meses de verano. Pero este proceso no termina en el hospital, como bien sabe, la continuidad asistencial en el puerperio y en el seguimiento del final del embarazo se articula fundamentalmente desde Atención Primaria, donde también la actividad se mantuvo con normalidad. Durante el verano de 2025, las matronas de atención Primaria realizaron 291.626 consultas, combinando atención programada y demanda, una actividad asistencial muy elevada y sostenida en el tiempo.</seg>
+          <seg>A esto se suma la actividad específica vinculada a este proceso. Seguimiento tras el alta hospitalaria, educación para la salud atencional, puerperio y actividades comunitarias, que permitieron garantizar la atención integral a las mujeres en esta etapa. Además, implementaron medidas organizativas específicas para el periodo estival, como procedimientos de cobertura de ausencias, reorganización funcional por direcciones asistenciales y contratación de refuerzos para asegurar la continuidad de la asistencia.</seg>
+          <seg>Señoría, estamos hablando de un proceso asistencial especialmente sensible y continuo, como bien sabe, que exige una respuesta coordinada entre todos los niveles asistenciales. Y esa respuesta se produjo también durante los meses de verano de 2025. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="34539" />
+          <seg>Muchas gracias. Señora Carmona, le quedan aún dos minutos treinta y siete segundos.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u76">
+          <pb n="34539" />
+          <seg>Gracias, presidenta. A mí me ha llamado la atención y me pregunto si la próxima vez que vayan ustedes a una unidad de Salud Mental perinatal en alguno de los hospitales van a comentar, la directora general de Asistencial, que los psiquiatras no conocen la naturaleza del puerperio, que es lo que ha dicho exactamente, si quiere, cogemos ese trozo de vídeo y se lo enseñamos a cualquier psiquiatra de la Comunidad de Madrid. Creo, señora Quintana, que, si me quiere contestar en tono duro, no hace falta que descalifique a mis compañeros de profesión, de la misma manera en la que yo para referirme a malas decisiones de su gestión jamás me ha oído meterme con los médicos de Familia, de eso creo que usted es plenamente consciente.</seg>
+          <seg>Dicho esto, entonces, ¿me está diciendo que básicamente la gestión de las matronas en Atención Primaria y la gestión de recursos humanos va a ser exactamente igual que la del 25 en este verano del 26, es decir, que va a haber muchísimas mujeres puérperas, que no van a poder contar con su matrona, que es lo que pasó en el verano del 25? Y, visto lo que me acaba de decir, que en el verano del 26 también va a pasar, ¿qué es lo que va a pasar? Que las pocas matronas que estén trabajando, porque no se cubren bajas y no se cubren vacaciones, van a forzar todo lo que haga falta, porque nadie va a dejar a una mujer que acaba de parir sin su cita posparto en los primeros quince días.</seg>
+          <seg>El problema es que se van a dejar de hacer muchísimas otras actividades y va a haber otras citas y otras atenciones que también son importantes, que inevitablemente se van a demorar. Y ustedes en su contrato programa tienen puesta una cosa absolutamente perversa, y es que consideran que</seg>
+          <seg>cuando las matronas fuerzan muchas citas es porque están gestionando su agenda mal, y penalizan y penalizan económicamente que las matronas atiendan correctamente a las pacientes.</seg>
+          <seg>Y, mire, hay una cosa en la que estoy de acuerdo. Una agenda con muchas citas forzadas es un sinónimo de mala gestión, pero no de mala gestión por parte de la profesional, como hacen ustedes, y como interpretan ustedes, es una mala gestión por parte de la consejería, que no contrata personal suficiente, porque lo que nunca van a hacer las matronas es dejar a las mujeres sin atender, y nunca van a dejar citas de la semana 37 sin dar, o crisis de lactancia sin atender, o citas posparto sin dar. Pero ustedes lo que van a hacer con sus maravillosos contratos programas hechos para desviar la atención, y para maltratar a profesionales y pacientes, es decir que son las profesionales quienes hacen mal su trabajo. ¿Usted considera que es justo, señora Quintana? ¿Usted considera que cuando una matrona está forzando su agenda para no dejar ni una puérpera sin atender, está gestionando mal su agenda? Si no lo piensa así, ¿por qué lo ponen en el contrato programa, el contrato programa que usted, en calidad de directora general Asistencial, ha respaldado? Explíqueme, por favor.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="34540" />
+          <seg>Señora directora general, tiene la palabra; le quedan dos minutos cuarenta.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u78">
+          <pb n="34540" />
+          <seg>Gracias, presidenta. Se lo dije hace dos semanas y se lo vuelvo a decir, no ponga en mi boca palabras ni haga interpretaciones de cosas que yo no he dicho. Señoría, un proceso como el final del embarazo, el parto y puerperio requiere de una atención continuada, memorable y especialmente sensible, en la que el sistema no puede fallar. Y no lo ha hecho. Los hospitales del Sermas han mantenido todos sus servicios de obstetricia, neonatología, plenamente operativos, sin cierres ni reducción de capacidad, atendiendo en el verano de 2025 más de 13.000 partos, incluso por encima del año anterior. Atención Primaria ha seguido dando continuidad a ese proceso asistencial, con casi 300.000 consultas de matronas durante esos meses, garantizando seguimiento del embarazo y del puerperio.</seg>
+          <seg>Por tanto, señoría, estamos ante un sistema que ha seguido funcionando con normalidad en uno de los procesos asistenciales más críticos. Otra cosa es el intento de generar una imagen de deterioro que no se sostiene con los datos, porque, de hecho, si usted se fija en las memorias del Sermas, en los últimos tres años se ha incrementado la plantilla de matronas de Atención Primaria. Los datos además reflejan que la actividad se mantiene, que la calidad no se resiente, y la continuidad asistencial está garantizada.</seg>
+          <seg>Señoría, es legítimo debatir, pero en lo que se refiere a sanidad este debate debe hacerse sobre una base de realidad. Y la realidad es que durante los meses de verano de 2025 la atención del embarazo, el parto y puerperio se garantizó en la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="34540" />
+          <seg>Señora Carmona, le quedan trece segundos.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u80">
+          <pb n="34540" />
+          <seg>A expensas de forzar citas, a expensas de que no se haga un grupo de suelo pélvico o de menopausia, y a expensas de que se les diga las matronas que quiten</seg>
+          <seg>grupos posparto para hacer citologías o para hacer otras atracciones forzadas, así es cómo se atiende. Y así es como si consigue atender forzando la atención...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="34541" />
+          <seg>Termine, por favor.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u82">
+          <pb n="34541" />
+          <seg>..., y, mientras tanto, ustedes lo que podrían es no racanear los complementos, el servicio, para que no pase como pasa en Madrid, que más de la mitad de las matronas que terminan la formación se van a otra comunidad autónoma, como bien sabe usted. ¿Se forman matronas? Sí, se van la inmensa mayoría, lo sabe, porque no lo están haciendo bien.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="34541" />
+          <seg>Señora directora general, le queda un minuto veinticinco.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u84">
+          <pb n="34541" />
+          <seg>Gracias, presidenta. Señoría, insisto, el respaldo de los ciudadanos nos obliga a ser rigurosos desde nuestros argumentos, especialmente cuando de salud se trata. Mire, sus visiones sesgadas no se sostienen con los datos, ya se lo he explicado. Lo que demuestran los hechos es que el sistema sanitario madrileño ha seguido funcionando con total normalidad en un proceso especialmente sensible, como es el del final del embarazo, el parto y puerperio, también durante los meses de verano, con actividad mantenida, servicios plenamente operativos y continuidad asistencial garantizada. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="34541" />
+          <seg>Muchas gracias. Hemos terminado la tramitación de esta iniciativa, así que muchas gracias, señora directora general, por sus respuestas. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>PCOC-1842/2026 RGEP.7210. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Raquel Barrero Alba, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Qué medidas tomará la Comunidad de Madrid garantizar la sostenibilidad del sistema sanitario madrileño ante la ampliación de cobertura sanitaria derivada del decreto del Gobierno central? Comparece para contestar en representación del Gobierno la señora directora general de Aseguramiento, Adecuación y Supervisión Sanitaria, doña Victoria Bueza Díaz Merino, a quien le ruego que se incorpore a la mesa. (Pausa.) Buenas tardes, señora directora. Señora Barrero, tiene la palabra para formular.</head>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u86">
+          <pb n="34541" />
+          <seg>Gracias, presidenta. Buenas tardes, señora directora general. Ahora va a oír algo diametralmente opuesto a lo que ha estado oyendo hasta ahora. Vamos a traer aquí una cuestión que afecta directamente a la viabilidad o nosotros consideramos que afecta directamente a la viabilidad de la sanidad madrileña y al derecho de los madrileños a ser atendidos con rapidez y eficacia. Ya digo que es una valoración diametralmente opuesta, sobre todo cuando se observa desde mi grupo que están constantemente peleándose el Gobierno de la comunidad con la oposición de la izquierda, a ver quién compite por tener menos meses a los españoles en las listas de espera.</seg>
+          <seg>A ver, la pregunta va sobre el decreto aprobado por el Gobierno central, del Decreto 180/2026, que amplía el reconocimiento del derecho a la asistencia sanitaria a cargo de los fondos públicos, todos sabemos que limitados, incluyendo a personas extranjeras en España sin residencia legal y suprimiendo además determinados requisitos que había hasta ahora, que podían ser impuestos por las comunidades autónomas, como era la antigüedad o el empadronamiento. Esto ya no es un debate teórico, sino que es ya una decisión política, porque está publicado en el Boletín Oficial del Estado y, por tanto, tendrá unas consecuencias presupuestarias y asistenciales muy concretas.</seg>
+          <seg>Además de estas consecuencias legales y políticas también hay consecuencias que afectan al día a día de los madrileños, es decir, más presión asistencial, más demanda, más coste, más tensión sobre Primaria, sobre las urgencias, sobre los hospitales, más listas de espera... Curioso que hasta el periódico de cabecera del Gobierno, hace tres días, solamente tres días, haya dicho que en estos momentos en España es cuando más personas están en las listas de espera, hablo de toda España, incluyendo, por supuesto, en Madrid. Por tanto, es increíble esta decisión de gobernar contra los españoles.</seg>
+          <seg>Y esto nosotros ya lo veníamos anunciando desde hace tiempo, por supuesto, todos negándolo, también el Gobierno de la Comunidad de Madrid siempre nos ha negado lo que nosotros decimos. Y por eso nuestra pregunta, porque vemos la situación, es sobre lo que van a hacer, o sea, si tienen cifras, si tienen plazos y si tienen prioridades. Porque ustedes anunciaron un presupuesto récord en Sanidad, concretamente para este año 2026, creo que eran 11.000 millones, de los cuales 2.900 irían a Primaria y 7.200 para Hospitalaria. También anunciaron obras en infraestructuras, en centros de salud, digitalización, refuerzos varios, todo muy bien, pero habría que calcular el impacto concreto de este tipo, de este decreto del Gobierno.</seg>
+          <seg>Por eso nos gustaría saber si tienen una estimación del incremento, por ejemplo, de tarjetas sanitarias, y del posible efecto sobre Primaria y sobre el aumento de las listas de espera. Y, si lo tienen, pues nos gustaría que nos lo dijeran. Y si no lo tienen, pues estaríamos improvisando. Por eso la pregunta concreta es: ¿qué medidas concretas van a adoptar para garantizar la sostenibilidad del sistema madrileño de salud ante esta ampliación de la cobertura? Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u87">
+          <pb n="34542" />
+          <seg>Gracias. Señora Buezas, tiene la palabra; adelante.</seg>
+        </u>
+        <u who="#directora-general-de-aseguramiento-adecuacion-y-supervision-sanitaria-buezas-diaz-merino" ana="#guest #turno.intervencion" xml:id="u88">
+          <pb n="34542" />
+          <seg>Con la venia de la presidencia. Me alegro muchísimo de que me haga esa pregunta, señoría. La Comunidad de Madrid está cumpliendo, como no puede ser de otra manera, el Real Decreto 180/2026, y garantiza la atención sanitaria a todas las personas incluidas en su ámbito de aplicación. Ahora bien, conviene decirlo con claridad, una ampliación de cobertura de esta magnitud no es neutra, tiene efectos inmediatos sobre la organización del sistema, sobre la actividad asistencial y obviamente sobre el gasto sanitario. Y, precisamente, por responsabilidad institucional la Comunidad de Madrid presentó alegaciones a este real decreto con un objeto muy claro, asegurar que</seg>
+          <seg>la ampliación del derecho se haga con rigor administrativo, seguridad jurídica y sostenibilidad del sistema.</seg>
+          <seg>En primer lugar, defendimos la necesidad de mantener el padrón municipal como elemento esencial de acreditación de la residencia efectiva, y no relegarlo a un papel meramente residual. El padrón no es una traba burocrática, es una herramienta básica para planificar recursos, dimensionar servicios y garantizar una respuesta asistencial adecuada. Es importante señalar que la actual normativa prevé una solución en aquellos casos en los que el empadronamiento es factible, como es la emisión de un informe específico por un trabajador social de la red pública, por lo que el fundamento en torno al que se articula la propuesta del real decreto es del todo innecesario.</seg>
+          <seg>En segundo lugar, pusimos de manifiesto que los mecanismos alternativos propuestos para sustituir el padrón no resultaban idóneos, ya que se escapan en gran medida al control de la Administración y pueden dar lugar a situaciones contrarias al rigor exigible en el acceso a los servicios públicos.</seg>
+          <seg>Y, en tercer lugar, advertimos de algo que consideramos imprescindible: el real decreto no evalúa adecuadamente el impacto administrativo, ni fundamentalmente el incremento del gasto sanitario que una ampliación de cobertura con financiación pública implica necesariamente para las comunidades autónomas.</seg>
+          <seg>En la memoria de dicho decreto se obvia el impacto económico que se produce por el incremento de la carga de trabajo para los empleados públicos, y, lo que es más importante, el impacto en el coste de la asistencia por el incremento de la cobertura sanitaria, que afecta directamente a los mayores recursos de los que debe disponer cada comunidad autónoma para este capítulo. Precisamente por esas razones la Comunidad de Madrid ha desplegado medidas operativas concretas para ordenar el acceso, reforzar controles y proteger la sostenibilidad mediante reorganización de procedimientos, diferenciación de circuitos asistenciales y administrativos, refuerzo del control documental y mecanismos de protección financiera, porque garantizar derechos requiere algo más que proclamarlos, requiere gestión, control y responsabilidad en el uso de los fondos públicos. Gracias, señoría.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u89">
+          <pb n="34543" />
+          <seg>Muchas gracias. Señora Barrero, tiene todavía un minuto veintiséis.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.replica" xml:id="u90">
+          <pb n="34543" />
+          <seg>Ya sabe, nosotros decimos las cosas muy claro, y seguimos diciendo que la sanidad madrileña debe estar al servicio, en primer lugar, de los españoles y de los residentes legales. Es una cuestión de justicia, de sostenibilidad y de sentido común. Insisto, los recursos son limitados, y en el caso de las personas en situación ilegal, para que nadie se equivoque -además de esto incluso nos acusó la señora Ayuso- la atención estaría circunscrita a la situación de urgencias vitales, a todas enfermedades infectocontagiosas, embarazo y parto. Así es en la mayoría de los países de la Unión Europea.</seg>
+          <seg>Está claro que el Gobierno de Sánchez no está ampliando cobertura, sino que está bajando el listón, porque, como ustedes ya saben, desde 2018 ya se había dado este tipo de cobertura universal,</seg>
+          <seg>incluso antes, aunque se plasmó en un decreto, lo que pasa es que con este decreto nosotros estamos seguros de que tiene un efecto llamada, pero no solo en exclusiva por la sanidad, sino por el efecto de la regularización sin control, que lógicamente va aparejada a la necesidad de más recursos, y entre ellos está la sanidad. Esto está trasladando mucha más carga a las comunidades autónomas...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u91">
+          <pb n="34544" />
+          <seg>Señoría, termine, tiene que terminar.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.replica" xml:id="u92">
+          <pb n="34544" />
+          <seg>..., por eso le sigo preguntando, si me lo puede decir, si va a exigir al Gobierno de Sánchez una financiación por el sobrecoste. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u93">
+          <pb n="34544" />
+          <seg>Gracias. Señora directora general, tiene la palabra; le quedan aún dos minutos once segundos.</seg>
+        </u>
+        <u who="#directora-general-de-aseguramiento-adecuacion-y-supervision-sanitaria-buezas-diaz-merino" ana="#guest #turno.duplica" xml:id="u94">
+          <pb n="34544" />
+          <seg>Gracias, señoría. Desde la Dirección General de Aseguramiento hemos actuado con una prioridad muy clara, garantizar el acceso cuando procede, verificar que se cumplen los requisitos y proteger la sostenibilidad del sistema, evitando trasladar cargas administrativas innecesarias a los profesionales sanitarios. Para ello se han introducido cambios urgentes en los procedimientos de tramitación del derecho de la asistencia sanitaria, estableciendo un doble acceso: uno, una vía de acceso específica para la asistencia no demorable desde el propio centro sanitario, como establece el real decreto, que debemos aplicar, porque es normativa vigente, y, otro, para la atención de demorable mediante unidades de tramitación administrativa con cita previa.</seg>
+          <seg>Además se ha reforzado el control documental y temporal. El acceso provisional queda condicionado a la presentación de documentación por registro en un plazo máximo de diez días hábiles, y antes de reconocer un derecho definitivo se realizan verificaciones efectivas, cruzando datos con Extranjería, el Instituto Nacional de la Seguridad Social y terceros obligados al pago. Y cuando se detecta falsedad se actúa. El derecho puede quedar sin efecto y exigir el reintegro de las prestaciones. Esto no limita el derecho, lo protege y lo hace viable.</seg>
+          <seg>La Comunidad de Madrid, señorías, está garantizando la atención sanitaria conforme al Real Decreto 180/2026 y lo está haciendo con medidas concretas, desde el aseguramiento, con ordenación del acceso, de verificación de requisitos que la propia norma exige, con controles efectivos, con documentación en plazo, trazabilidad en el sistema poblacional Cibeles, que tiene 7.200.000 ciudadanos incluidos, cruzando con INSS, con Extranjería, protección financiera..., y estamos haciendo un seguimiento permanente tanto del impacto asistencial como del presupuestario.</seg>
+          <seg>Sustraer del proceso la intervención pública es contrario al rigor exigible cuando se pretende disponer de fondos públicos, y por completo ajena al deber de vigilancia que compete a estos en el adecuado y justo reparto de los bienes y servicios de los que es titular por imperativo legal...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u95">
+          <pb n="34544" />
+          <seg>Tiene que terminar.</seg>
+        </u>
+        <u who="#directora-general-de-aseguramiento-adecuacion-y-supervision-sanitaria-buezas-diaz-merino" ana="#guest #turno.duplica" xml:id="u96">
+          <pb n="34545" />
+          <seg>..., porque la sostenibilidad del sistema sanitario público no es un obstáculo al derecho, es la condición necesaria para que ese derecho pueda mantenerse hoy en el futuro; la sostenibilidad no limita el derecho, lo hace posible.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u97">
+          <pb n="34545" />
+          <seg>Tiene que terminar.</seg>
+        </u>
+        <u who="#directora-general-de-aseguramiento-adecuacion-y-supervision-sanitaria-buezas-diaz-merino" ana="#guest #turno.duplica" xml:id="u98">
+          <pb n="34545" />
+          <seg>Es un compromiso de mi dirección general. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u99">
+          <pb n="34545" />
+          <seg>Muchas gracias, señora directora general. Finalizada la tramitación de esta iniciativa, vamos a pasar al siguiente y penúltimo punto del orden del día, que es el punto octavo.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-9">
+        <head>PCOC-1846/2026 RGEP.7218. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Raquel Barrero Alba, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Qué formulas ha pensado el Gobierno autonómico para salvaguarda el derecho a la objeción de conciencia de los profesionales si finalmente aplica la sentencia del Tribunal Superior de Justicia de Madrid? Comparece para contestar en representación del Gobierno la señora directora general de Inspección y Ordenación Sanitaria, doña Pilar Jimeno Alcalde, a quien ruego que se incorpore a la mesa. (Pausa.) Buenas tardes, señora directora. Señora Barrero, tiene la palabra de nuevo.</head>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u100">
+          <pb n="34545" />
+          <seg>Gracias, presidenta. Buenas tardes y muchas gracias, señora directora general. Le voy a preguntar por una cuestión que no es técnica ni administrativa, sino que es un problema político generado por una imposición ideológica. Le pregunto si Comunidad de Madrid va a defender la libertad de los médicos y del personal sanitario en general en la aplicación de un derecho fundamental, o si, por el contrario, va a convertirse en la correa de transmisión de una imposición ideológica en la sanidad pública.</seg>
+          <seg>Hay que decirlo con claridad, porque parece ser que hay personas que no saben lo que es la objeción de conciencia. La objeción de conciencia no es ni una anomalía ni una molestia burocrática que la Administración deba gestionar, como quien reparte un turno o hace un cuadrante, la objeción de conciencia es un derecho fundamental vinculado a la libertad ideológica y moral de la persona. Entonces, cuando hablamos además de personas que están ligadas con profesiones sanitarias, como puede ser medicina, enfermería, farmacia, etcétera, estamos además hablando de profesionales sometidos a principios deontológicos, no al capricho de un gobernante de turno. Esta pregunta la hice en pleno y se quedó sin respuesta clara; es más, me dijo la señora consejera que no planteara mi grupo una respuesta simplista, lo cual me sorprendió, porque yo no había dado ninguna respuesta, sino que estaba esperando la suya, por eso solo pedimos con absoluta firmeza que la ejecución de una sentencia no se convierta en una coartada perfecta para restringir libertades fundamentales, no puede ser el pretexto</seg>
+          <seg>para someter a los profesionales a un sistema de vigilancia, de señalamiento, de coacción, ni a la injerencia en las convicciones de los que sostienen la sanidad pública.</seg>
+          <seg>Por eso exigimos ciertas garantías, pero esas garantías no nos las explicaron. Hay que tener en cuenta, y esto no es simplista, una serie de cosas; por ejemplo, la objeción de conciencia. No basta decir que se respeta, hay que articular un mecanismo para que ningún profesional sea obligado, directa o indirectamente, a participar en decisiones contrarias a sus convicciones, porque la libertad solo existe cuando se puede ejercer sin miedo a represalias.</seg>
+          <seg>En segundo lugar, porque cuando una Administración empieza a clasificar ideológicamente a sus sanitarios deja de proteger derechos y empieza a invadir conciencias, y eso es incompatible con una sociedad libre, de la que hacemos gala.</seg>
+          <seg>Tercero, porque sabemos cómo funciona esto: primero, se aprueba una medida ideológica, después se dicta a la Administración que la ejecute a toda costa, y, finalmente, se traslada al médico, al enfermero o al facultativo la responsabilidad de resolver un conflicto que ha creado el poder público.</seg>
+          <seg>Y, en cuarto lugar, porque me preocupa la objeción de conciencia en los jóvenes médicos, que debe ser especialmente protegida, porque, en la práctica, declararse objetor no es un trámite ordinario, ya que en contextos de alta dependencia jerárquica inscribirse en un registro requiere ser bastante valiente, una valentía poco habitual para quien está iniciando su carrera, y eso es algo que sabemos que han pensado los que han trabajado en coartar libertades; eso lo tenemos muy claro.</seg>
+          <seg>Por eso la pregunta es la siguiente: ¿qué fórmulas concretas han pesado desde la consejería para salvaguardar este derecho a la objeción de conciencia de los profesionales? Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u101">
+          <pb n="34546" />
+          <seg>Gracias. Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-inspeccion-y-ordenacion-sanitaria-jimeno-alcalde" ana="#guest #turno.intervencion" xml:id="u102">
+          <pb n="34546" />
+          <seg>Buenas tardes. Gracias, presidenta. Señorías, intervengo para responder a la cuestión planteada en relación con las fórmulas que ha previsto el Gobierno autonómico para salvaguardar el derecho a la objeción de conciencia de los profesionales sanitarios en el caso de que finalmente se procederá a la aplicación de la sentencia del TSJ de Madrid.</seg>
+          <seg>En primer lugar, quiero reiterar con total claridad que la Comunidad de Madrid va a cumplir en todo momento con la legislación vigente y con el conjunto del ordenamiento jurídico; este cumplimiento se llevará a cabo garantizando de forma equilibrada y efectiva tanto los derechos de los profesionales sanitarios como los derechos de las mujeres, todo ello desde el máximo rigor técnico, jurídico y organizativo, y siempre en el marco del respeto a las resoluciones judiciales.</seg>
+          <seg>Nuestro compromiso es firme: actuar con responsabilidad institucional, con seguridad jurídica y con pleno respeto al Estado de derecho, evitando cualquier interpretación que pueda generar incertidumbre entre los profesionales o en la ciudadanía.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u103">
+          <pb n="34547" />
+          <seg>Gracias. Señora Barrero, tiene la palabra de nuevo; le queda un minuto quince.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.replica" xml:id="u104">
+          <pb n="34547" />
+          <seg>Gracias. De todas maneras, no le pedíamos una declaración genérica de buenas intenciones, que estoy segura de que sus declaraciones siempre van a decirnos las buenas intenciones que tienen y no a decirnos que va a ser una lista abierta para todo el público.</seg>
+          <seg>Nos gustaría que nos diera alguna respuesta un poco más concreta; por ejemplo, ¿qué pasaría cuando un médico se encuentre ante una determinada situación?, ¿puede negarse en ese momento?, porque la conciencia es personal, no es burocratizable, porque es dinámica, es decir, ¿es válida solamente si se ha declarado previamente en un registro?, porque una persona puede declararse objetor en un caso concreto, se llama objeción de conciencia sobrevenida, está recogida en todos los códigos deontológicos. ¿Van a proteger esa objeción de conciencia sobrevenida?</seg>
+          <seg>Y, por último, ante el poco tiempo que me queda, me gustaría confirmar si han recurrido la sentencia.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u105">
+          <pb n="34547" />
+          <seg>Gracias. Señora directora general, tiene la palabra; le quedan tres minutos cincuenta y siete segundos.</seg>
+        </u>
+        <u who="#directora-general-de-inspeccion-y-ordenacion-sanitaria-jimeno-alcalde" ana="#guest #turno.duplica" xml:id="u106">
+          <pb n="34547" />
+          <seg>Gracias, presidenta. En este contexto, la Comunidad de Madrid va a asegurar que todos los profesionales del sistema sanitario tengan plenamente garantizado su derecho a la objeción de conciencia, reconocido tanto en nuestro marco constitucional como en la normativa vigente. Asimismo, este Gobierno respetará escrupulosamente el principio de separación de poderes, cumpliendo las sentencias y demás resoluciones firmes de jueces y tribunales; en consecuencia, y ante la insistencia de una medida cautelar, corresponde acatarla en los términos establecidos, actuando con lealtad institucional y responsabilidad.</seg>
+          <seg>Desde esta perspectiva, la actuación del Gobierno autonómico se fundamentará en varios principios esenciales: en primer lugar, el respeto absoluto al carácter individual, confidencial y voluntario de la objeción de conciencia; este derecho pertenece a cada profesional de manera personalísima y su ejercicio no puede ser objeto de injerencias indebidas. En segundo lugar, se reconoce que la objeción de conciencia puede ser sobrevenida. Y, en tercer lugar, se garantiza de manera expresa que el ejercicio de este derecho no tendrá ninguna consecuencia laboral negativa para los profesionales sanitarios, ni directa ni indirectamente, en ningún ámbito de su desarrollo profesional.</seg>
+          <seg>Además, el sistema se organizará desde el rigor técnico y la planificación sanitaria adecuada, de manera que se pueda asegurar en todo momento la prestación de los servicios y la atención integral a las mujeres, sin que ello suponga presión, coacción o condicionamiento alguno sobre los profesionales que decidan ejercer su derecho a la objeción de conciencia; se trata, por tanto, de compatibilizar derechos fundamentales, evitando confrontaciones innecesarias y garantizando la libertad individual de los profesionales.</seg>
+          <seg>Bueno, por concluir, señorías, la Comunidad de Madrid respetará en todo momento la normativa vigente, y asimismo aplicará de manera rigurosa la jurisprudencia, asegurando siempre el equilibrio entre los derechos de los profesionales sanitarios y la adecuada atención a las mujeres. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u107">
+          <pb n="34548" />
+          <seg>Muchas gracias, señora directora general. Finalizada la tramitación de esta iniciativa, pasamos al siguiente punto del orden día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-10">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u108">
+          <pb n="34548" />
+          <seg>¿Hay algún ruego o alguna pregunta? (Pausa.) Sí, ya hemos preguntado por él y está el pobre presidente..., que estoy hablando con él... (Rumores.) Es horrible, sí. Bien, pues, si no hay ruegos ni preguntas, finalizado el orden del día y en virtud del artículo 109, se levanta la sesión. Muchas gracias a todos.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 17 horas y 28 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
