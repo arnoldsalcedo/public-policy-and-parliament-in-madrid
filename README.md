@@ -40,9 +40,11 @@ Hueco que deja la matriz frente a esta metodología: ningún estudio de los 20 c
 Primer ejemplo de codificación TEI según Parla-CLARIN/ParlaMint en
 [`ejemplo-tei/`](ejemplo-tei/README.md): Comisión de Sanidad del
 06-04-2026 (Diario 737), 83 turnos en 9 `debateSection`, **válido contra
-el esquema estricto `ParlaMint-TEI.rng`** con la puerta de validación
-reproducible en la propia carpeta (`validar_tei.py` + esquemas oficiales
-CC BY 4.0). Es la capa de datos propuesta bajo la metodología: la skill
+el esquema estricto `ParlaMint-TEI.rng`**, con raíz `teiCorpus`
+(`ParlaMint-ES-MAD.xml`: `listOrg`/`listPerson` enlazando los `@who`,
+taxonomías de roles, **válida contra `ParlaMint-teiCorpus.rng`**) y la
+puerta de validación reproducible en la propia carpeta (`validar_tei.py`
++ esquemas oficiales CC BY 4.0). Es la capa de datos propuesta bajo la metodología: la skill
 `analisis_intervencion_parlamentaria` no se altera por este proyecto
 paralelo.
 

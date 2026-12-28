@@ -1,0 +1,337 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="ParlaMint-ES-MAD" xml:lang="es">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Corpus parlamentario de la Asamblea de Madrid (ejemplo TEI Parla-CLARIN)</title>
+        <title type="sub" xml:lang="es">Public Policy and Parliament in Madrid</title>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+        <respStmt>
+          <persName>Arnold Salcedo Córdoba</persName>
+          <resp xml:lang="es">Compilación y codificación TEI del corpus</resp>
+        </respStmt>
+        <funder>
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid (sin financiación externa)</orgName>
+        </funder>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="83" xml:lang="es">83 intervenciones</measure>
+        <measure unit="words" quantity="15437" xml:lang="es">15437 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-28">2026-12-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 737</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/watch?id=OGViMWU0MzItZjU1YS00M2E0LWFlMzctOTg4YTY4ZDkwNTQ0&amp;start=4885</idno>
+          <date when="2026-04-06">2026-04-06</date>
+        </bibl>
+        <bibl>
+          <title xml:lang="es">Mediateca de la Asamblea de Madrid: índice de personas (legislatura actual)</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1</idno>
+          <date when="2026-12-28">2026-12-28</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Raíz teiCorpus del ejemplo TEI Parla-CLARIN: registro de organizaciones y personas (listOrg/listPerson) al que enlazan los @who del componente de sesión, taxonomías de roles y de reunión, y XInclude de los componentes. De momento un componente: Comisión de Sanidad, 2026-04-06, Diario 737.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction>
+          <p xml:lang="es">Sin corrección del texto literal del Diario; las erratas se conservan y se declaran.</p>
+        </correction>
+        <normalization>
+          <p xml:lang="es">Sin normalización ortográfica.</p>
+        </normalization>
+        <hyphenation>
+          <p xml:lang="es">Guiones de fin de línea del PDF reunidos al convertir.</p>
+        </hyphenation>
+        <quotation>
+          <p xml:lang="es">Citas tal cual en el Diario.</p>
+        </quotation>
+        <segmentation>
+          <p xml:lang="es">Un u por turno literal y un seg por párrafo.</p>
+        </segmentation>
+      </editorialDecl>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="affiliation" occurs="12">affiliation</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="2">bibl</tagUsage>
+          <tagUsage gi="catDesc" occurs="5">catDesc</tagUsage>
+          <tagUsage gi="category" occurs="5">category</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="classDecl" occurs="1">classDecl</tagUsage>
+          <tagUsage gi="correction" occurs="1">correction</tagUsage>
+          <tagUsage gi="date" occurs="4">date</tagUsage>
+          <tagUsage gi="desc" occurs="2">desc</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="editorialDecl" occurs="1">editorialDecl</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="forename" occurs="12">forename</tagUsage>
+          <tagUsage gi="funder" occurs="1">funder</tagUsage>
+          <tagUsage gi="hyphenation" occurs="1">hyphenation</tagUsage>
+          <tagUsage gi="idno" occurs="3">idno</tagUsage>
+          <tagUsage gi="include" occurs="1">include</tagUsage>
+          <tagUsage gi="langUsage" occurs="1">langUsage</tagUsage>
+          <tagUsage gi="language" occurs="1">language</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="listOrg" occurs="1">listOrg</tagUsage>
+          <tagUsage gi="listPerson" occurs="1">listPerson</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="1">meeting</tagUsage>
+          <tagUsage gi="name" occurs="1">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="normalization" occurs="1">normalization</tagUsage>
+          <tagUsage gi="occupation" occurs="1">occupation</tagUsage>
+          <tagUsage gi="org" occurs="6">org</tagUsage>
+          <tagUsage gi="orgName" occurs="10">orgName</tagUsage>
+          <tagUsage gi="p" occurs="7">p</tagUsage>
+          <tagUsage gi="particDesc" occurs="1">particDesc</tagUsage>
+          <tagUsage gi="persName" occurs="13">persName</tagUsage>
+          <tagUsage gi="person" occurs="12">person</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="3">publisher</tagUsage>
+          <tagUsage gi="quotation" occurs="1">quotation</tagUsage>
+          <tagUsage gi="resp" occurs="1">resp</tagUsage>
+          <tagUsage gi="respStmt" occurs="1">respStmt</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="roleName" occurs="12">roleName</tagUsage>
+          <tagUsage gi="segmentation" occurs="1">segmentation</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sex" occurs="12">sex</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="surname" occurs="24">surname</tagUsage>
+          <tagUsage gi="tagUsage" occurs="60">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="taxonomy" occurs="2">taxonomy</tagUsage>
+          <tagUsage gi="teiCorpus" occurs="1">teiCorpus</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="term" occurs="7">term</tagUsage>
+          <tagUsage gi="title" occurs="4">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+        </namespace>
+      </tagsDecl>
+      <classDecl>
+        <taxonomy xml:id="parla-roles" xml:lang="es">
+          <desc xml:lang="es"><term>parla-roles</term> Roles de intervención en sesión.</desc>
+          <category xml:id="chair">
+            <catDesc xml:lang="es"><term>presidencia</term> Preside la sesión y ordena los turnos.</catDesc>
+          </category>
+          <category xml:id="guest">
+            <catDesc xml:lang="es"><term>compareciente</term> Comparece en representación del Gobierno.</catDesc>
+          </category>
+          <category xml:id="regular">
+            <catDesc xml:lang="es"><term>diputada/o</term> Interviene como miembro de la cámara.</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="parla-meetings" xml:lang="es">
+          <desc xml:lang="es"><term>parla-meetings</term> Tipos de reunión parlamentaria.</desc>
+          <category xml:id="parla.sitting">
+            <catDesc xml:lang="es"><term>sesión</term> Sesión de un órgano de la cámara.</catDesc>
+          </category>
+          <category xml:id="parla.term">
+            <catDesc xml:lang="es"><term>legislatura</term> Periodo legislativo completo.</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <date when="2026-04-06">2026-04-06</date>
+        </setting>
+      </settingDesc>
+      <particDesc>
+        <listOrg xml:lang="es" xml:id="organizaciones">
+          <org role="parliament" xml:id="asamblea-madrid">
+            <orgName full="yes" xml:lang="es">Asamblea de Madrid</orgName>
+          </org>
+          <org role="parliamentaryGroup" xml:id="grupo-popular">
+            <orgName full="yes" xml:lang="es">Grupo Parlamentario Popular</orgName>
+          </org>
+          <org role="parliamentaryGroup" xml:id="grupo-mas-madrid">
+            <orgName full="yes" xml:lang="es">Grupo Parlamentario Más Madrid</orgName>
+          </org>
+          <org role="parliamentaryGroup" xml:id="grupo-socialista">
+            <orgName full="yes" xml:lang="es">Grupo Parlamentario Socialista</orgName>
+          </org>
+          <org role="parliamentaryGroup" xml:id="grupo-vox-madrid">
+            <orgName full="yes" xml:lang="es">Grupo Parlamentario Vox en Madrid</orgName>
+          </org>
+          <org role="government" xml:id="gobierno-comunidad-madrid">
+            <orgName full="yes" xml:lang="es">Gobierno de la Comunidad de Madrid</orgName>
+          </org>
+        </listOrg>
+        <listPerson xml:lang="es" xml:id="personas">
+          <person xml:id="presidenta">
+            <persName xml:lang="es">
+              <forename>Susana</forename>
+              <surname>Pérez</surname>
+              <surname>Quislant</surname>
+            </persName>
+            <sex value="F"/>
+            <affiliation ref="#grupo-popular" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Diputada</roleName>
+            </affiliation>
+            <occupation xml:lang="es">Presidenta de la Comisión de Sanidad</occupation>
+          </person>
+          <person xml:id="barrero-alba">
+            <persName xml:lang="es">
+              <forename>Raquel</forename>
+              <surname>Barrero</surname>
+              <surname>Alba</surname>
+            </persName>
+            <sex value="F"/>
+            <affiliation ref="#grupo-vox-madrid" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Diputada</roleName>
+            </affiliation>
+          </person>
+          <person xml:id="moreno-vinues">
+            <persName xml:lang="es">
+              <forename>Carlos</forename>
+              <surname>Moreno</surname>
+              <surname>Vinués</surname>
+            </persName>
+            <sex value="M"/>
+            <affiliation ref="#grupo-socialista" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Diputado</roleName>
+            </affiliation>
+          </person>
+          <person xml:id="carmona-osorio">
+            <persName xml:lang="es">
+              <forename>Marta</forename>
+              <surname>Carmona</surname>
+              <surname>Osorio</surname>
+            </persName>
+            <sex value="F"/>
+            <affiliation ref="#grupo-mas-madrid" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Diputada</roleName>
+            </affiliation>
+          </person>
+          <person xml:id="marban-de-frutos">
+            <persName xml:lang="es">
+              <forename>Marta</forename>
+              <surname>Marbán</surname>
+              <surname>de Frutos</surname>
+            </persName>
+            <sex value="F"/>
+            <affiliation ref="#grupo-popular" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Diputada</roleName>
+            </affiliation>
+          </person>
+          <person xml:id="director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa">
+            <persName xml:lang="es">
+              <forename>Miguel</forename>
+              <surname>Rodríguez</surname>
+              <surname>Roiloa</surname>
+            </persName>
+            <sex value="M"/>
+            <affiliation ref="#gobierno-comunidad-madrid" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Director General de Recursos Humanos y Relaciones Laborales</roleName>
+            </affiliation>
+          </person>
+          <person xml:id="director-geneal-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa">
+            <persName xml:lang="es">
+              <forename>Miguel</forename>
+              <surname>Rodríguez</surname>
+              <surname>Roiloa</surname>
+            </persName>
+            <sex value="M"/>
+            <affiliation ref="#gobierno-comunidad-madrid" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Director General de Recursos Humanos y Relaciones Laborales</roleName>
+            </affiliation>
+          </person>
+          <person xml:id="morales-porro">
+            <persName xml:lang="es">
+              <forename>Lorena</forename>
+              <surname>Morales</surname>
+              <surname>Porro</surname>
+            </persName>
+            <sex value="F"/>
+            <affiliation ref="#grupo-socialista" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Diputada</roleName>
+            </affiliation>
+          </person>
+          <person xml:id="directora-general-asistencial-quintana-morgado">
+            <persName xml:lang="es">
+              <forename>Almudena</forename>
+              <surname>Quintana</surname>
+              <surname>Morgado</surname>
+            </persName>
+            <sex value="F"/>
+            <affiliation ref="#gobierno-comunidad-madrid" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Directora General Asistencial</roleName>
+            </affiliation>
+          </person>
+          <person xml:id="bonmati-garcia">
+            <persName xml:lang="es">
+              <forename>Sara</forename>
+              <surname>Bonmati</surname>
+              <surname>García</surname>
+            </persName>
+            <sex value="F"/>
+            <affiliation ref="#grupo-socialista" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Diputada</roleName>
+            </affiliation>
+          </person>
+          <person xml:id="gonzalez-moreno">
+            <persName xml:lang="es">
+              <forename>María Belén</forename>
+              <surname>González</surname>
+              <surname>Moreno</surname>
+            </persName>
+            <sex value="F"/>
+            <affiliation ref="#grupo-vox-madrid" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Diputada</roleName>
+            </affiliation>
+          </person>
+          <person xml:id="directora-general-de-salud-publica-andradas-aragones">
+            <persName xml:lang="es">
+              <forename>Elena</forename>
+              <surname>Andradas</surname>
+              <surname>Aragonés</surname>
+            </persName>
+            <sex value="F"/>
+            <affiliation ref="#gobierno-comunidad-madrid" role="member" source="https://mediateca.asambleamadrid.es/people?gbody_id=default&amp;leg_id=current&amp;page=1&amp;sort=1">
+              <roleName xml:lang="es">Directora General de Salud Pública</roleName>
+            </affiliation>
+          </person>
+        </listPerson>
+      </particDesc>
+      <langUsage>
+        <language ident="es" usage="100" xml:lang="es">español</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-28">Creación de la raíz teiCorpus con listOrg/listPerson, taxonomías, respStmt y funder; validada contra ParlaMint-teiCorpus.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <xi:include href="diario-737-2026-04-06-comision-sanidad.xml"/>
+</teiCorpus>

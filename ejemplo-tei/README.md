@@ -22,6 +22,15 @@ Enlace de mediateca pedido el 2026-12-28:
 - **Informe de sesión:** [`informe-sesion-diario-737.md`](informe-sesion-diario-737.md)
   extrae del XML estructura, orden del día, oradores, grupos, turnos,
   palabras, réplicas observables, incidentes y límites del corpus.
+- **Raíz del corpus:** `ParlaMint-ES-MAD.xml` (`teiCorpus`, generado por
+  `construir_raiz_corpus.py`) con `listOrg` (6 organizaciones: Asamblea,
+  cuatro grupos parlamentarios y Gobierno), `listPerson` (12 registros,
+  los oradores del Diario 737 enlazados por sus `@who`; Rodríguez Roiloa
+  dos veces por la errata «Director Geneal…»), taxonomías de roles
+  (`chair`/`guest`/`regular`) y de reunión (`parla.sitting`/`parla.term`),
+  `respStmt`/`funder` y XInclude del componente. **Válida contra
+  `ParlaMint-teiCorpus.rng`**; ningún `@who` ni `@ana` del componente
+  queda sin registro/categoría.
 
 ## Método
 
@@ -44,9 +53,8 @@ Enlace de mediateca pedido el 2026-12-28:
      para acotaciones. Roles: `#chair` presidencia (44 turnos), `#guest`
      comparecientes del Gobierno (14), `#regular` resto (25).
    - Las listas de personas y organizaciones no van en el componente: en
-     ParlaMint viven en la cabecera de la raíz `teiCorpus`. El conversor
-     imprime el registro por stdout (abajo) para construir esa raíz
-     cuando haya varias sesiones.
+     ParlaMint viven en la cabecera de la raíz `teiCorpus`
+     (`ParlaMint-ES-MAD.xml`, construida por `construir_raiz_corpus.py`).
 3. El ajuste a la cabecera ParlaMint no tocó el texto: los 83 turnos con
    sus `seg` son idénticos a la primera versión, que era XML bien formado
    pero no válida (7 errores de cabecera/estructura).
@@ -62,6 +70,9 @@ esquemas oficiales `ParlaMint-TEI.rng`, `ParlaMint.rng` y
 python3 validar_tei.py diario-737-2026-04-06-comision-sanidad.xml
 # XML bien formado: diario-737-2026-04-06-comision-sanidad.xml (raíz <TEI>)
 # Esquema: ParlaMint-TEI.rng -> VÁLIDO
+python3 validar_tei.py ParlaMint-ES-MAD.xml ParlaMint-teiCorpus.rng
+# XML bien formado: ParlaMint-ES-MAD.xml (raíz <teiCorpus>)
+# Esquema: ParlaMint-teiCorpus.rng -> VÁLIDO
 ```
 
 Sin VÁLIDO la sesión no entra al corpus ni se generan fichas desde ella.
@@ -91,10 +102,14 @@ el Diario, sin afiliación inventada.
 
 ## Límites declarados
 
-- Sin raíz `teiCorpus` todavía: faltan `listPerson`/`listOrg`,
-  taxonomías de roles y la decisión de `respStmt`/`funder` que exige su
-  esquema. Los `@who` apuntan a las fichas de esa raíz pendiente, como en
-  los corpus ParlaMint publicados.
+- Registro de personas parcial: la fuente prevista es el índice de
+  personas de la mediateca
+  (<https://mediateca.asambleamadrid.es/people?gbody_id=default&leg_id=current&page=1&sort=1>,
+  todas las páginas), pero su lectura de texto devuelve HTTP 400; el
+  `listPerson` actual cubre los oradores de la sesión codificada,
+  verificados en el Diario 737 y en fuentes oficiales de la
+  Asamblea/Comunidad. Ampliarlo al registro completo de la mediateca
+  queda pendiente de acceso en navegador en vivo.
 - Dos `xml:id` para Rodríguez Roiloa por una errata del Diario
   («Director Geneal…» en un encabezado): se conserva tal cual y se
   unificará en el registro de personas, sin tocar el texto.
