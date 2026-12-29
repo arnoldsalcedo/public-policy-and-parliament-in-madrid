@@ -284,3 +284,37 @@ procesamiento, 135 completas en `salida/` e integradas). Bloqueo:
 ninguno; Diario 672 sigue declarado no descargable. Traducción al
 inglés: al final, tras descarga y etiquetado completos (decisión de
 Rojo de las 17:07 CET).
+
+## Tanda 8 y séptima interrupción (2026-12-29 ~20:28 CET, revisión programada)
+
+El bucle relanzado a las 19:43 CET murió de nuevo sobre las 19:44 CET:
+descarga en la ficha 233/1.056 y procesamiento tras completar el
+Diario 731 (el 732 pleno quedó a medias, solo TEI/.ana/txt), sin
+procesos vivos al revisar a las 20:27 CET. Relanzado a las 20:28 CET
+de forma reanudable y sin traducción: descarga y procesamiento vivos
+(descarga ya en la ficha 239/1.056 y lista local reconstruida con 179
+sesiones con Diario en el primer minuto; las completas se saltan).
+
+Integrada la tanda 8: 4 sesiones (Diarios 728 Digitalización, 729
+Medio Ambiente/Agricultura/Interior, 730 Estudio de la Droga —órgano
+nuevo en la raíz— y 731 Presupuestos y Hacienda, sin traducción), solo
+ligero (TEI, -meta, .registry; derivados pesados .ana/.conllu/.vert
+quedan en local para release por órgano). Raíz reconstruida con
+`--incluir-organos` y validada RNG: **188 sesiones** (49 Sanidad +
+139 resto), 16.191 turnos, 419 personas, 0 @who sin registro. Base de
+datos partida regenerada: 188 sesiones, 23 particiones.
+
+Hecho por órgano (integrado): Sanidad 49; Presupuestos y Hacienda 19;
+Digitalización y Medio Ambiente/Agricultura/Interior 11; Educación/
+Ciencia/Universidades, Turismo y Deporte y Pleno 10; Presidencia/
+Justicia/Administración Local 9; Familia y Asuntos Sociales 8;
+Vivienda/Transportes/Infraestructuras y Cultura 7; Economía y Empleo
+6; Mujer, Juventud, Radio Televisión Madrid y Políticas Integrales de
+la Discapacidad 5; Vigilancia de las Contrataciones 4; Participación
+y Estudio «ley de Nietos» 3; Estudio de la Droga 1. Pendiente: resto
+del denominador (1.056 fichas; descarga en curso en 239/1.056 al
+integrar; 179 sesiones con Diario en la lista local de procesamiento,
+139 completas en `salida/` e integradas fuera de Sanidad). Bloqueo:
+ninguno; Diario 672 sigue declarado no descargable. Traducción al
+inglés: al final, tras descarga y etiquetado completos (decisión de
+Rojo de las 17:07 CET).
