@@ -47,7 +47,7 @@ SECTION = re.compile(r"^\s*─+\s*(.+?)\.?\s*─+\s*$")
 # Pie editorial del Diario: no es texto de la sesión.
 EDITORIAL = re.compile(r"^\s*DIRECCIÓN DE GESTIÓN PARLAMENTARIA")
 SESSION_NOTE = re.compile(r"^\(Se (?:abre|levanta) la sesión.*\)\.$")
-AGENDA = re.compile(r"^\s*((?:PCOC|PCOP|PNL|C|PL|PROP\.?L)-[\d/]+(?:\s+RGEP\.[\d.]+)?\..*)$")
+AGENDA = re.compile(r"^\s*((?:(?:PCOC|PCOP|PNL|C|PL|PROP\.?L|I|M)-[\d/]+(?:\s+RGEP\.[\d.]+)?|Enmienda a la totalidad.*|Toma en consideración.*)\..*)$")
 PAGE = re.compile(r"^\s*(\d{5})\s*$")
 HEADER = re.compile(r"DIARIO DE SESIONES DE LA ASAMBLEA DE MADRID")
 
@@ -82,12 +82,21 @@ def el(parent, tag, text=None, **attrs):
         e.text = text
     return e
 
+def normalize_name(name):
+    """Quita acotaciones del encabezado que no son identidad: en pleno,
+    «PÉREZ (Desde los escaños.)» y «CONSEJERO … (García Martín.- Desde
+    los escaños.)» duplicaban persona frente al encabezado sin acotación."""
+    name = re.sub(r"\.?\s*-?\s*Desde los escaños\.?\s*(?=\))", "", name, flags=re.I)
+    name = re.sub(r"\s*\(\s*\)\s*$", "", name)
+    return re.sub(r"\s+", " ", name).strip()
+
 def role(name):
     """Rol ParlaMint del turno (@ana): presidencia, compareciente o resto."""
-    if name.startswith("PRESIDENT"):
+    if name.startswith(("PRESIDENTE", "PRESIDENTA", "VICEPRESIDENT", "SECRETARI")) and "COMUNIDAD" not in name:
         return "#chair"
-    if "DIRECTOR" in name:  # director/a general compareciente del Gobierno
-        return "#guest"
+    if any(k in name for k in ("DIRECTOR", "CONSEJER", "PRESIDENTA DE LA COMUNIDAD",
+                               "PRESIDENTE DE LA COMUNIDAD", "VICECONSEJER")):
+        return "#guest"  # Gobierno/compareciente
     return "#regular"
 
 ORAL_QUESTION = re.compile(r"^(?:PCOC|PCOP)-")
@@ -244,7 +253,17 @@ def build_tei(a, debates, persons):
                     sep = "&" if "?" in a.mediateca_url else "?"
                     fuente = (f"{a.mediateca_url}{sep}"
                               f"start={int(a.tiempos[f'u{n}'])}")
-                u = el(div, "u", who="#" + slug(name),
+                who = slug(name)
+                # Genéricos de Mesa colisionan entre órganos (@presidenta de
+                # Sanidad != presidenta de otra comisión): sufijo de órgano
+                # fuera de Sanidad, donde el id histórico se conserva.
+                if who in ("presidente", "presidenta", "vicepresidente",
+                           "vicepresidenta", "vicepresidente-primero",
+                           "vicepresidenta-primera", "vicepresidente-segundo",
+                           "vicepresidenta-segunda", "secretario", "secretaria",
+                           "letrado", "letrada") and slug(a.organo) != "comision-de-sanidad":
+                    who = f"{who}-{slug(a.organo)}"
+                u = el(div, "u", who="#" + who,
                        ana=f"{role(name)} #turno.{tipo}", id=f"u{n}",
                        source=fuente)
                 if pg:
@@ -325,7 +344,7 @@ def main():
         s = SPEAKER.match(line)
         if s and s.group(2).strip().isupper() or (s and "(" in s.group(2)):
             flush()
-            name = s.group(2).strip()
+            name = normalize_name(s.group(2).strip())
             persons.setdefault(name, GROUPS.get(name))
             turn = [name, [s.group(3).strip()], page]
             continue
