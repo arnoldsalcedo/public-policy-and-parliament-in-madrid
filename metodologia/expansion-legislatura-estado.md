@@ -437,3 +437,56 @@ Diario en la lista local de procesamiento, 192 completas en
 Bloqueo: ninguno; Diario 672 sigue declarado no descargable.
 Traducción al inglés: al final, tras descarga y etiquetado completos
 (decisión de Rojo de las 17:07 CET).
+
+## Tandas 12 y 13 y undécima interrupción (2026-12-30 ~00:55 CET)
+
+El bucle relanzado a las 23:28 CET murió de nuevo: descarga en la
+ficha 301/1.056 y procesamiento parado en la sesión 34/220 de la lista
+local (Diarios 679-687 y 689 completos en `salida/`), sin procesos
+vivos al revisar a las 00:12 CET (fuera de la ventana de resumen
+06:30-21:30; no se envió resumen). Una comprobación de seguridad de
+ejecución exigió autorización expresa de Rojo para seguir procesando
+este contenido e integrar por git; Rojo la dio el 2026-12-30 a las
+00:54 CET («Continuar»). Relanzado a las 00:55 CET de forma reanudable
+y sin traducción: descarga y procesamiento vivos (descarga en la ficha
+329/1.056 y lista local reconstruida con 230 sesiones con Diario al
+cerrar la tanda 13; las completas se saltan). Interrupciones
+acumuladas: 11.
+
+Integrada la tanda 12: 11 sesiones (Diario 660 Participación,
+completado por el bucle relanzado, y Diarios 679 Pleno, 680 Vivienda,
+681 Economía y Empleo, 682 Cultura, 683 Vigilancia de las
+Contrataciones, 684 Juventud, 685 Radio Televisión Madrid, 686
+Políticas Integrales de la Discapacidad, 687 Turismo y Deporte y 689
+Mujer, sin traducción), solo ligero (TEI, -meta regenerado tras la
+raíz, .registry; derivados pesados .ana/.conllu/.vert quedan en local
+para release por órgano). Raíz reconstruida con `--incluir-organos` y
+validada RNG: **252 sesiones** (49 Sanidad + 203 resto), 21.369
+turnos, 461 personas, 0 @who sin registro. Base de datos partida
+regenerada: 252 sesiones, 26 particiones.
+
+Integrada la tanda 13: 9 sesiones completadas por el bucle relanzado
+(Diarios 661 Mujer, 662-664 y 667-668 Presupuestos y Hacienda, 665
+Presidencia/Justicia/Administración Local, 666 Educación/Ciencia/
+Universidades y 669 Estudio de la Droga, sin traducción), solo ligero.
+Raíz reconstruida con `--incluir-organos` y validada RNG: **261
+sesiones** (49 Sanidad + 212 resto), 21.987 turnos, 467 personas,
+0 @who sin registro. Base de datos partida regenerada: 261 sesiones,
+31 particiones.
+
+Hecho por órgano (integrado): Sanidad 49; Presupuestos y Hacienda
+28; Educación/Ciencia/Universidades 16; Digitalización, Medio
+Ambiente/Agricultura/Interior y Turismo y Deporte 15; Presidencia/
+Justicia/Administración Local y Pleno 14; Vivienda/Transportes/
+Infraestructuras y Familia y Asuntos Sociales 12; Economía y Empleo
+y Cultura 11; Mujer 8; Juventud, Radio Televisión Madrid y Políticas
+Integrales de la Discapacidad 7; Vigilancia de las Contrataciones 6;
+Participación 5; Estudio de la Droga 4; Estudio «ley de Nietos» 3;
+Estatuto de Autonomía y Estudio del Concierto Singular de Cataluña 1.
+Pendiente: resto del denominador (1.056 fichas; descarga en curso en
+329/1.056 al cerrar la tanda 13; 230 sesiones con Diario en la lista
+local de procesamiento, 212 completas en `salida/` e integradas fuera
+de Sanidad al cerrar la tanda). Bloqueo: ninguno tras la autorización
+de Rojo de las 00:54 CET; Diario 672 sigue declarado no descargable.
+Traducción al inglés: al final, tras descarga y etiquetado completos
+(decisión de Rojo del 2026-12-29 17:07 CET).
