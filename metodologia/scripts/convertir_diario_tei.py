@@ -146,7 +146,7 @@ def build_tei(a, debates, persons):
                     f"({a.legislatura} Legislatura) — codificación TEI Parla-CLARIN",
        type="main", lang="es")
     el(ts, "title", f"Asamblea de Madrid, {a.organo}", type="sub", lang="es")
-    el(ts, "meeting", f"Sesión de la {a.organo}, {a.fecha}",
+    el(ts, "meeting", f"Sesión plenaria, {a.fecha}" if a.organo == "Pleno" else f"Sesión de la {a.organo}, {a.fecha}",
        ana="#parla.sitting", corresp="#asamblea-madrid", lang="es")
     el(ts, "meeting", f"{a.legislatura} Legislatura",
        ana="#parla.term", corresp="#asamblea-madrid", n=a.legislatura, lang="es")
@@ -214,7 +214,7 @@ def build_tei(a, debates, persons):
     pd = el(header, "profileDesc")
     setting = el(el(pd, "settingDesc"), "setting")
     el(setting, "name", "Asamblea de Madrid", type="parliament", lang="es")
-    el(setting, "name", a.organo, type="committee", lang="es")
+    el(setting, "name", a.organo, type="plenary" if a.organo == "Pleno" else "committee", lang="es")
     el(setting, "date", a.fecha, when=a.fecha)
 
     rev = el(header, "revisionDesc")
