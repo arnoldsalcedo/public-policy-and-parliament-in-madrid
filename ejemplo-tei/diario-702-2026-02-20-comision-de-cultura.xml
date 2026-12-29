@@ -1,0 +1,660 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-02-20-comision-de-cultura-702" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 702, Comisión de Cultura, 2026-02-20 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Cultura</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Cultura, 2026-02-20</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="121" xml:lang="es">121 intervenciones</measure>
+        <measure unit="words" quantity="10676" xml:lang="es">10676 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-29">2026-12-29</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 702</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2026-02-20">2026-02-20</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="7">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="7">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="113">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="177">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="121">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Cultura</name>
+          <date when="2026-02-20">2026-02-20</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 2 minutos).</note>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, señorías. Se abre la sesión de la Comisión de Cultura; bienvenidos. Antes de empezar la comisión, ruego a los grupos parlamentarios que comuniquen si hay sustituciones. ¿Grupo Parlamentario Vox? (Pausa.) ¿Grupo Parlamentario Socialista? (Pausa.) Ninguna. ¿Grupo Parlamentario Más Madrid? (Pausa.) ¿Y Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Sí, don Andrés Navarro a nuestra querida María José Martínez de la Fuente.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Perfecto; muchas gracias. Comenzamos con el primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-4433/2024 RGEP.17789. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª María Luisa Escalante Miragaya, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo valora el Gobierno de la Comunidad de Madrid sus políticas para la defensa de los derechos culturales en nuestra región? Voy a pedirle al señor director general de Cultura e Industrias Creativas, don Manuel Lagos, que por favor pase a ocupar el lugar en la mesa, a la derecha. (Pausa.) ¿Está usted ya preparado?</head>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.intervencion" xml:id="u4">
+          <seg>Sí, presidente; muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muchas gracias. Le paso la palabra a doña María Luisa Escalante Miragaya. Muchas gracias; tiene usted la palabra.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>¿Cómo valora el Gobierno de la Comunidad de Madrid sus políticas para la defensa de los derechos culturales en nuestra región?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u8">
+          <seg>Gracias, presidente. Buenos días, señoría. Todo nuestro trabajo se traduce en un acceso real a la cultura. Nuestro consejero de Cultura, Turismo y Deporte, Mariano de Paco, dice: “garantizar ese acceso no pasa por debates terminológicos ni por construir titulares, sino por respetar y fortalecer a la industria cultural y a sus profesionales, que son la única garantía de que la cultura llegue a todos los ciudadanos”.</seg>
+          <seg>Y es que nuestra Constitución española ya reconoce y protege, en su artículo 20.1 b), el derecho a la producción y creación literaria y artística. También reconoce el derecho de acceso a la cultura a través de unos poderes públicos que hemos de promoverlo y tutelarlo, artículo 44.1. Asimismo,</seg>
+          <seg>conforme al artículo 46, los poderes públicos también hemos de garantizar la conservación y promover el enriquecimiento del patrimonio histórico, cultural y artístico de los pueblos de España y de los bienes que lo integran.</seg>
+          <seg>Por ello, nuestra política cultural tiene una fuerte mirada al fortalecimiento de la industria. Como bien sabe, el departamento que tengo el honor de dirigir ha reforzado esta estrategia al renombrarse como Dirección General de Cultura e Industrias Creativas. Esta misma semana, en el pleno del Consejo de Cultura de la Comunidad de Madrid, hicimos balance de la gestión del pasado año, en el que hemos superado los 3 millones de espectadores en nuestra programación, de los que 1,5 acudieron a todos nuestros festivales.</seg>
+          <seg>El derecho de acceso a la cultura lo garantizamos siempre, a través de dos mecanismos: bellas artes y artes escénicas y musicales, que facilitan la oferta cultural a cientos de miles de madrileños de los 179 municipios de la región. Uno de ellos, por ejemplo, es la red de exposiciones itinerantes de la Comunidad de Madrid, la red Itiner, con más de 60.000 asistentes al año. Otro es la red de teatros, con más de 200.000 espectadores al año. Esta última, además, está siendo objeto de análisis para su mejora, con un anunciado aumento presupuestario de 1 millón de euros para este año 2026. Nuestro Gobierno está centrado en esta incomparable oferta cultural accesible y de calidad, que es un referente dentro y fuera de nuestras fronteras y que defiende vivamente los derechos culturales en nuestra región. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="32164" />
+          <seg>Muchas gracias. Tiene la palabra la señora Escalante.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u10">
+          <pb n="32164" />
+          <seg>Muchísimas gracias, señor director general. Imagino que lo que no sabía es que yo le había formulado esta pregunta no solo para que me hablase del derecho de acceso a la cultura. Yo se la he formulado por un caso concreto, que es el recorte de la financiación de la Comunidad de Madrid al Círculo de Bellas Artes. Verá, durante años, la aportación de la Comunidad de Madrid al Círculo se ha situado en torno a 250.000 euros anuales y en 2025 se redujo a 100.000, y para 2026 lo que se ha materializado hasta ahora es una ayuda de 12.500 euros; no es una percepción, o sea, los datos nos dejan claro el ahogo al que ustedes están queriendo someter al Círculo de Bellas Artes.</seg>
+          <seg>Este cambio ha provocado una reacción internacional. Incluso 72 instituciones culturales europeas, agrupadas por la European Alliance of Academies, han pedido a la comunidad que reconsidere este recorte. Les han pedido a ustedes que lo reconsideren y que garanticen una financiación adecuada, vinculando el caso con la libertad artística, y además gracias al Ministerio de Cultura, que ha anunciado que incrementará su aportación al Círculo en 2026 hasta 300.000 euros anuales precisamente para compensar la reducción que su Gobierno ha previsto. Estos son los datos, no son interpretaciones; son datos públicos y confirmados.</seg>
+          <seg>Ahora bien, más allá de las cifras, hay una cuestión de fondo. El Círculo de Bellas Artes no es un espacio accesorio, es una institución centenaria, fundada en 1880, declarada centro de protección de las bellas artes y de utilidad pública; es un lugar donde conviven artes visuales, literatura, cine,</seg>
+          <seg>pensamiento crítico y debate democrático; es un espacio donde se han cruzado generaciones, donde se han presentado obras que seguramente a ustedes les parecen incómodas y donde se ha discutido sobre poder, memoria y sobre futuro. Debilitar financieramente una institución de este calibre no es una decisión neutra que digamos, porque tiene consecuencias estructurales sobre el ecosistema cultural de Madrid.</seg>
+          <seg>Y aquí aparece el elemento más preocupante para nosotras. Según la información trasladada públicamente, ustedes, el Gobierno regional, han señalado que financiarán únicamente aquellas propuestas que resulten idóneas o que casen con el interés de su Ejecutivo. Señorías, el interés del Gobierno no puede ser un criterio cultural, es un criterio político, y, cuando la financiación estructural se sustituye por ayudas condicionadas a la idoneidad, el mensaje es clarísimo: la estabilidad va a depender de la afinidad. Y aquí es donde entramos de lleno en el debate de los derechos culturales - por eso le he hecho esa pregunta-, porque los derechos culturales -en plural, no el derecho al acceso a la cultura- no son un eslogan, implican el derecho de la ciudadanía a participar en la vida cultural, a acceder a propuestas diversas y plurales, y también el derecho de las instituciones culturales a programar con autonomía, sin tutelas ideológicas. Cuando un Gobierno está reduciendo drásticamente una financiación estructural y afirma que solo va a apoyar aquello que encaje con su interés, la pregunta que yo le tengo que hacer es si estamos ante un cambio de modelo o ante un mecanismo de injerencia política, porque eso sería muy grave.</seg>
+          <seg>El Círculo de Bellas Artes no es una entidad marginal, es una institución centenaria, referente nacional e internacional, espacio de artes visuales, literatura, cine, música y pensamiento crítico; es precisamente uno de los motores culturales que sostienen el ecosistema madrileño.</seg>
+          <seg>En un contexto en el que la Comunidad de Madrid es una de las que menos invierte en cultura por habitante de toda España, debilitar la financiación de una institución independiente no es coherente con una política de fortalecer los derechos culturales; no se trata solo de cuánto dinero, se trata de cómo se decide, con qué criterios y con qué garantías. Por eso yo le voy a plantear unas cuestiones muy concretas: ¿qué resolución o instrumento formal establece esta reducción progresiva de la aportación? ¿Cuáles son los criterios objetivos -y me gustaría, por favor, que me los diese por escrito- para determinar qué actividades casan con el interés del Gobierno? ¿Existe una evaluación técnica firmada por su Gobierno que justifique el cambio de modelo? ¿Cuál es la cuantía prevista total para 2026? ¿Bajo qué líneas, con qué calendario y con qué garantías de autonomía institucional para la institución del Círculo de Bellas Artes?, porque la defensa de los derechos culturales no puede depender de sus afinidades políticas, no puede consistir en sustituir financiación estable por ayudas condicionadas a lo que le guste o no le guste a la señora Ayuso, no puede convertir la programación cultural en un examen ideológico permanente; la política cultural no es solo organizar grandes eventos, y usted lo sabe, es cuidar el tejido, es garantizar la estabilidad y es respetar la autonomía.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="32165" />
+          <seg>Tiene que finalizar, señora Escalante.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u12">
+          <pb n="32166" />
+          <seg>Sí, ya termino. La cultura genera pertenencia, identidad y comunidad cuando es libre y diversa, cuando los espacios e instituciones culturales pueden programar sin miedo a que su financiación dependa de si encaja o no con lo que le guste a la señora Ayuso, porque en ese momento tenemos un atentado contra los derechos culturales. Ustedes están enviando un mensaje muy claro a navegantes: el apoyo público va a depender de si la obra o la programación es de la idoneidad ideológica de la señora Ayuso; no solo están dinamitando una partida presupuestaria, están rompiendo la confianza en la neutralidad de las políticas culturales, y, si la cultura solo se financia cuando casa con el interés del Gobierno, entonces no estamos defendiendo los derechos culturales, estamos administrando una red clientelar -ya termino- de afinidades...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="32166" />
+          <seg>Perfecto.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="32166" />
+          <seg>..., y los derechos culturales no pueden depender de las afinidades y las amistades de la señora Ayuso, como ya hemos visto y se ha demostrado con el caso de Castillo Algarra...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="32166" />
+          <seg>Muchas gracias, señora...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="32166" />
+          <seg>... y de “los pocholos”. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="32166" />
+          <seg>A ver, con tranquilidad... (Rumores.) Siempre dejo un poco de margen para que cierren la pregunta. (Rumores.) Está bien, no pasa nada. Luego, iremos viendo también a cada... (El señor Corral Corral pronuncia palabras que no se perciben.) Bueno, tranquilidad. Luego, el resto de grupos también. Siempre dejo un poco de margen para que cierren la pregunta; no pasa nada. Seguimos adelante. Tiene usted la palabra, señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u18">
+          <pb n="32166" />
+          <seg>Muchas gracias, presidente. Qué curioso que haya usted utilizado algo tan importante para todos, como son los derechos culturales, para desviar su pregunta, que me parecía una pregunta interesante, política, que ayuda al establecimiento de lo que hacemos desde el Gobierno, que es la política cultural, de la que venimos a hablar aquí, y haya usted desviado todo ese foco a un centro; un centro muy importante, un centro históricamente muy relevante, pero un centro. Es decir, yo podría, con el mismo criterio, haberle respondido a usted a la pregunta de los derechos culturales hablando de un solo centro; por ejemplo, podría haber hablado de los Teatros del Canal, o podría haber hablado del Ateneo, centro que además se encuentra en la misma situación que hemos establecido para el Círculo de Bellas Artes, porque nosotros hemos entendido que hay que hacer una política coherente con todo el tejido cultural de la Comunidad de Madrid, no una política en donde a un centro se le trata de una manera y a otro centro de otra, y además en este caso concreto son centros que tienen un devenir cultural e histórico casi de los mismos años.</seg>
+          <seg>Ahora bien, como usted me ha centrado el tiro solo en un centro y en un espacio, en cuanto al derecho cultural que este espacio tiene, nosotros no solamente lo respetamos y lo aplicamos, sino que la Comunidad de Madrid históricamente siempre ha aportado muchísimo más que otras</seg>
+          <seg>instituciones; por ejemplo, en todo el periodo de Pedro Sánchez, nosotros hemos aplicado 300.000 euros más al centro al que usted se ha referido.</seg>
+          <seg>En cuanto a las actividades, por supuesto, yo creo que un director general tiene la obligación de establecer una vigilancia en la idoneidad de aquello que se ofrece y que sea coherente con el discurso político en el que se halla inmerso. Evidentemente, el Círculo de Bellas Artes ha hecho unas propuestas determinadas y, de estas propuestas, hemos encontrado idónea la lectura del Quijote; no quiere decir que a lo largo de este ejercicio no encontremos otras actividades idóneas -no podría pasar así con la exposición de Antonio Palacios-, pero esto no incluye lo que ustedes torticeramente quieren desviar a una censura. Nosotros no solamente no censuramos a Antonio Palacios, sino que le hemos hecho ya, anticipándonos, una exposición; sería absurdo volver a hacer una exposición con la misma temática habiendo tantas temáticas que merecen exposición.</seg>
+          <seg>Es una pregunta larga de contestar... Perdóneme, presidente; igual que ella ha tenido su tiempo, yo preciso el mío para cerrar.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="32167" />
+          <seg>No...</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="32167" />
+          <seg>Lo cierro ahora mismo.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="32167" />
+          <seg>¿Lo cierra?</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u22">
+          <pb n="32167" />
+          <seg>En el cierre...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="32167" />
+          <seg>Perdone, un segundo. Le digo que estoy siendo equitativo con los dos, ¿eh?, o sea, que ya le estoy dejando más tiempo, obviamente, porque la señora Escalante ha tenido el suyo...</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u24">
+          <pb n="32167" />
+          <seg>Pero a la señora Escalante -que esta pregunta me la va a centrar para otra comisión; entiendo que en esta ocasión ha querido desviar el tiro de algo tan importante como son los derechos culturales- decirle que en los demás centros en los que nosotros operamos y participamos y colaboramos no hay ningún tipo de censura, y, si no, mírese las programaciones. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="32167" />
+          <seg>Muchas gracias, señor Lagos. Pasamos entonces a la segunda pregunta del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-3833/2025 RGEP.17388. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Santiago José Rivero Cruz, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Considera el Gobierno de la Comunidad de Madrid que el Festival de la Hispanidad cumple una labor social? La responderá también el señor Lagos; tiene usted la palabra.</head>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u26">
+          <pb n="32168" />
+          <seg>Muchas gracias, presidente. Buenos días, señorías. Señor director general, mi pregunta es muy clara y nos gustaría saber si considera el Gobierno de la Comunidad de Madrid que el Festival de la Hispanidad cumple una labor social. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="32168" />
+          <seg>Muchas gracias. Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.intervencion" xml:id="u28">
+          <pb n="32168" />
+          <seg>Gracias, presidente, y disculpe mi anterior exaltación. (Risas.) Señoría, con toda rotundidad, sí, el Festival de la Hispanidad cumple una labor social. Ya en el propio nombre, en la hispanidad, en la conmemoración de la Hispanidad, va incluida su labor social, no solamente por todos los que asisten, dado que desde su primera edición, en 2021, hemos pasado de 100.000 asistentes a 900.000 espectadores en 2025, pero no le voy yo a equivocar pensando que la asistencia de espectadores cumple con una labor social. La labor social es algo que va más allá y, específicamente, en la gran cabalgata que recorre la Gran Vía y que es una cabalgata multicultural, que ha conseguido constituirse como una cita ineludible dentro del festival, reuniendo ya más de 3.000 participantes de los 23 países de habla hispana. En este sentido, se trata de una actividad que redunda positivamente en nuestra sociedad en ambas direcciones: para los espectadores que allí acuden y para los que la realizan, la llevan a cabo. En este año pasado, por ejemplo, como asistentes, disfrutaron cerca de 300.000 personas, pero lo importante es que esta cabalgata está hecha por el tejido social hispano que habita, que vive, que convive en nuestra comunidad.</seg>
+          <seg>Asimismo, el término “hispanidad” va más allá de los asistentes a los conciertos, cuya cifra yo también le podría dar, sino que además realiza un eco de ida y vuelta no solamente con la programación musical sino también con la programación escénica, como vivimos con el convenio suscrito el año pasado con el Teatro San Martín, de Buenos Aires.</seg>
+          <seg>Hispanidad se mantiene socialmente también a través de las exposiciones. Hispanidad se mantiene socialmente a través de las actividades que se desarrollan en las diferentes instituciones culturales que quieren colaborar con nosotros. Por ejemplo, Casa de América, Real Fábrica de Tapices, Casa de México... Son un tipo de actividades que complementan la oferta artística, pero que también complementan la oferta social, por la deriva que estos propios espacios, que estas instituciones tienen con su clientela, con el público que a ellas asiste.</seg>
+          <seg>En consecuencia y concretando su hermosa pregunta, le diré: el impacto social va dirigido a todo el tejido cultural de la Comunidad de Madrid y, por supuesto, en este caso, de hispanidad. Defendemos así que la hispanidad sigue siendo uno de los grandes proyectos culturales de nuestra región. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="32169" />
+          <seg>Muchas gracias. Tiene la palabra, señor Rivero.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="32169" />
+          <seg>Muchas gracias, presidente. Señor director general, es curioso que mencione usted la Casa de México cuando no hace mucho la presidenta de esta región llamó a México... algo así como narcodictadura. En fin... no sé si es que la Casa de México no depende de la Embajada de México o si es que ustedes colaboran con narcodictaduras.</seg>
+          <seg>Mire, yo le he preguntado por la labor social -no por el impacto social, que son dos cosas diferentes- del Festival de la Hispanidad porque entendemos -y si me equivoco, me corrige el director general- que el Festival de la Hispanidad se hace para poner en valor la cultura latina en nuestro país y los lazos que nos unen con los países latinoamericanos, como puede ser la lengua, pero otros muchos lazos culturales. Claro, ustedes han invitado este año al Festival de la Hispanidad a Estados Unidos, y creemos desde este grupo parlamentario -y ya se lo dijimos en pleno- que Estados Unidos... y además, lo maquillan diciendo que es que es el 250 aniversario -creo- de su independencia. Pero se olvidan de que Estados Unidos probablemente sea en la actualidad el país que más está castigando a la comunidad latina en todo el mundo. No sé qué tiene que aportar Estados Unidos. No sé si van a hacer en la cabalgata un desfile de los miembros del ICE o si van a llevar a niños en jaulas, como los tienen en Estados Unidos.</seg>
+          <seg>Yo creo, señor director general, que ustedes deberían repensar que Estados Unidos sea el país invitado. Creo que en América Latina hay países que pueden aportar muchísimo más y con los que tenemos unos lazos culturales mucho mayores que Estados Unidos. Y se lo digo, señoría, señor director general, porque, sinceramente, creo que traer a un país que está presidido por un señor que está persiguiendo y encarcelando a gente inocente y que está convirtiendo el idioma español en algo a lo que tener miedo -la gente tiene miedo a hablar en español en la calle en Estados Unidos, y usted lo sabe- es un insulto a toda la comunidad latina que vive en Madrid y en España.</seg>
+          <seg>Por tanto, si está usted de acuerdo conmigo en que el Festival de la Hispanidad, aunque podamos tener modelos muy diferentes, cumple una labor social, yo creo que ustedes deberían ser responsables; retirarle no solo la invitación a Estados Unidos sino también la medalla infame que se le va a dar, e invitar a otro país, que tienen ustedes muchos y además tienen algunos muy de su cuerda política que no están cometiendo las atrocidades que está cometiendo el señor Trump en Estados Unidos. Por tanto, si de verdad cumple una labor social, no traigan ustedes a un país presidido por un señor que está persiguiendo a la comunidad latina en Estados Unidos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="32169" />
+          <seg>Muchas gracias. Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="32169" />
+          <seg>Muchas gracias, señoría. Fíjese, en el fondo, subsiste la misma idea en lo que usted ha dicho de México y en lo que usted ha dicho de Estados Unidos; y la misma idea es confundir al país con el Gobierno que tiene actualmente, en el momento determinado de la historia. No podemos confundir la relación que España ha tenido con México y no podemos confundir, desde luego, en este caso, Casa de México, que es una institución privada, es decir, no es una institución que represente a un Gobierno determinado;</seg>
+          <seg>pero, aunque lo representara, la relación que España ha tenido con México está muy por encima del gobierno que en este momento tenga. Imagínese usted que a nosotros nos juzgaran, que a España la juzgaran por el gobierno que tiene en este momento. No sería posible. Es decir, nos tienen que juzgar por lo que España ha supuesto a lo largo de su historia y supondrá en el futuro, no por un momento determinado y actual.</seg>
+          <seg>Pero también le diré una cosa: Estados Unidos, la medalla, el protagonismo que va a tener en Hispanidad no lo tiene por el Gobierno actual que tiene Estados Unidos y por las medidas políticas que este desarrolle, sean o no de su apetencia y conveniencia, sino que la representatividad que Estados Unidos tiene en la hispanidad viene por la influencia que ha tenido la entrada del español como idioma en sus fronteras; viene por la presencia que tuvo y la importancia que tuvo Bernardo de Gálvez en la historia de Estados Unidos; viene por todo aquello que usted va a poder ver en los cines a partir de abril, por todo aquello que construye el discurso fílmico de López Linares; el reconocimiento de Estados Unidos viene por lo que supuso la llegada al cine de Hollywood de los españoles en los años treinta; viene también por esa vuelta que tuvo el cine hollywoodiense de Samuel Bronston en nuestro país, y viene porque, fíjense, en la escultura de la Libertad, el poema que viene a los pies de la escultura es de una sefardita. Es decir, que la unión entre Estados Unidos y la hispanidad va más allá de un momento político concreto. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="32170" />
+          <seg>Muchas gracias. Tiene la palabra el señor Rivero.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u34">
+          <pb n="32170" />
+          <seg>Muchas gracias, presidente. ¡Hombre!, no sé si están ustedes para hablar de repercusión internacional de España cuando el presidente que peor repercusión ha tenido fue el que nos metió en una guerra ilegal e injusta, que fue la guerra de Irak. No sé si tiene usted la caradura de hablar, cuando España está situada ahora mismo en el mundo con los mejores datos económicos y es un faro económico, cosa que no ha conseguido ningún presidente del Partido Popular; no sé si está usted ni su grupo parlamentario para hablar de la repercusión de España a nivel mundial. Y no sé si están ustedes para hablar cuando tienen ustedes a todas las noticias de “los pocholos”, que han tenido repercusión internacional, porque un señor que pasaba por allí se hace colega de la presidenta y le mete a dirigir las políticas culturales, de diversidad y sociales de esta región.</seg>
+          <seg>Pero si ustedes dicen que los gobiernos no representan a los países, ¿por qué no invitan a Venezuela o a Cuba? ¿Por qué no invitan a Venezuela o a Cuba? (Rumores.) Ah, la dictadura no le gusta, pero lo que pasa en Estados Unidos no es una dictadura. Cuando se está censurando a periodistas, cuando se está censurando a jueces... (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="32170" />
+          <seg>A ver, por favor... está hablando el diputado; muchas gracias. Continúe, señor Rivero.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="32170" />
+          <seg>¡Vienen hoy animadas sus señorías del Partido Popular!</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="32170" />
+          <seg>Continúe; muchas gracias.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u38">
+          <pb n="32171" />
+          <seg>Voy a continuar, presidente. Mire, no se pueden disociar los gobiernos, como usted bien sabe, de los países. Y yo no digo que no tenga usted razón en lo que ha dicho de los lazos culturales que nos unen con Estados Unidos, pero creo que no podemos situarnos con equidistancia de lo que está sucediendo en Estados Unidos con la comunidad latina. ¿Va a invitar el señor Almeida al alcalde de Nueva York, por ejemplo? ¿O es que ese no les gusta? No, es que ¿qué va a hacer Estados Unidos como país invitado? A mí me gustaría que me lo dijera, porque es que me parece una vergüenza, sinceramente, que el país, el gobierno que está teniendo un grupo paramilitar deteniendo a niños... ¡es que se nos debería caer el alma a todos! ¡Que están deteniendo a niños! ¡Y ustedes cogen y le dan una medalla, y le invitan al festival que supuestamente ensalza la cultura latina! ¡Es que es de vergüenza!</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="32171" />
+          <seg>Debe finalizar la idea.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u40">
+          <pb n="32171" />
+          <seg>Me quedan treinta segundos, presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="32171" />
+          <seg>No. Le quedan exactamente... usted lleva cinco minutos y diez segundos, y por eso le digo que debe finalizar, que le dejo. Cinco y diez...</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="32171" />
+          <seg>Bueno, termino. Yo de verdad que les pediría, les rogaría que reconsideraran esa decisión, porque, además, si habla usted del idioma español, no hay presidente ni gobierno que haya torturado más al idioma español en Estados Unidos que el señor Trump. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="32171" />
+          <seg>Muchas gracias, señor Rivero. Pasamos entonces al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-136/2026 RGEP.705. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Velasco Vidal-Abarca, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿De qué modo fiscaliza el Gobierno las subvenciones nominativas que entrega cada año a las entidades culturales? Plantea la pregunta la señora Ana María Velasco; tiene usted la palabra. Muchas gracias.</head>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u44">
+          <pb n="32171" />
+          <seg>Muchas gracias. Señor Lagos, en la última Comisión de Cultura nos leyó usted una parte de la carta que el señor De Paco escribió al director de la Casa Árabe, en la que decía que el Tribunal de Cuentas venía a confirmar sus dudas sobre la gestión de la entidad; es decir, que ustedes ya tenían dudas. Me gustaría, por favor, que nos aclarase desde cuándo tenían esas dudas y de qué información disponían antes de que se hiciera público ese informe del Tribunal de Cuentas, porque es bastante sospechoso que, después de treinta años de estar en el consorcio, decidan ustedes salirse justo en el momento en que se hace público dicho informe.</seg>
+          <seg>Pero, bueno, no vamos a centrarnos solamente en este caso de la Casa Árabe, sino que yo querría que nos explicase usted de qué forma el Gobierno de la Comunidad de Madrid fiscaliza las subvenciones nominativas que entrega cada año a las entidades culturales, porque creo que esta es una cuestión muy importante, ya que entregan subvenciones nominativas a bastantes entidades y por cantidades bastante elevadas: la Fundación Orquesta y Coro de la Comunidad de Madrid, 9 millones; el Ballet Español de la comunidad, 2,5 millones; Teatro de la Abadía, 2.050.000; el Teatro Real, 4.400.000; Escuela de la Cinematografía y Audiovisual, 1.800.000; la asociación Círculo de Bellas Artes aparece en los presupuestos de 2026, pero resulta que ya no; la Casa Árabe, a la que también le daban, resulta que ya no aparece, y a la Casa de América y Casa Sefarad-Israel, en los presupuestos nosotros no hemos encontrado la cantidad que les entregan; si nos la puede decir, yo se lo agradecería.</seg>
+          <seg>Ustedes dicen que defienden la transparencia en la gestión de las instituciones y los estándares que exige la sociedad actual. Me gustaría que nos aclarase cuáles son esos estándares que ustedes consideran que exige la sociedad actual, porque mire, le pongo un ejemplo. El Teatro de la Abadía les contradice a ustedes radicalmente con respecto a lo que dicen. En su página web lo único que publica respecto a la transparencia es la subvención que recibió en el año 2024 de las instituciones públicas: Comunidad de Madrid, Ministerio de Cultura y ayuntamiento. Por cierto, la Comunidad de Madrid entrega el 80 por ciento del dinero público que recibe esta entidad. Es decir, el Ministerio de Cultura, 419.000; el ayuntamiento, 75.000, y ustedes, como ya le he dicho, más de 2 millones. Nosotros en su día solicitamos las cuentas del Teatro de la Abadía; hicimos una petición de información aquí, en la Asamblea, y nos respondieron que no disponían de la información solicitada. ¿Esos son los estándares que exige la sociedad actual? ¿Entregar más de 2 millones de euros al año a una fundación privada y no tener acceso a su contabilidad? ¿Esos son los estándares? Porque, mire, si comparamos con el Teatro Real, al que ustedes entregan 4.400.000 euros, resulta que este organismo sí que publica en su página web, con todo rigor, su contabilidad y sus fuentes de ingresos, incluidos los de ventas de entradas, y, además, la aportación de la comunidad autónoma supone aproximadamente un 14 por ciento de los ingresos totales de la entidad, mientras que, con respecto al Teatro de la Abadía, la aportación de la comunidad autónoma es el 80 por ciento. ¡El 80 por ciento! Fíjese, hablaban ustedes antes del Círculo de Bellas Artes. La aportación de la comunidad autónoma de Madrid al Círculo es del 7 por ciento. ¡El Círculo de Bellas Artes! O sea, me parece que el trato de favor al Teatro de la Abadía es absolutamente escandaloso, sobre todo, como ya le he dicho, sabiendo que no tienen acceso a sus cuentas y no tenemos ni idea ni de cuánto ingresan por venta de entradas ni del sueldo de sus directivos ni de nada de nada; son pura opacidad. Así que, en este caso, ¿dónde está la transparencia que exigen ustedes?</seg>
+          <seg>En fin, mi pregunta es de qué modo fiscaliza el Gobierno las subvenciones nominativas que entrega cada año a las entidades culturales. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="32172" />
+          <seg>Muchas gracias, señora Velasco. Le informo de que dispondrá todavía de cuarenta y cinco minutos o un poquito más... (Rumores.) Cuarenta y cinco segundos -gracias, secretaria- si quiere cerrar la pregunta; muchas gracias. Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.intervencion" xml:id="u46">
+          <pb n="32173" />
+          <seg>Muchas gracias, presidente. Señoría, mire, yo he tenido que escuchar que el señor Rivero, por mis respuestas, me llame caradura. Se lo agradezco, porque nunca me lo habían llamado, la verdad. Pero, en segundo lugar, las preguntas que ustedes me hacen también llevan una cierta caradura detrás. Y es que hacen ustedes unas preguntas y luego venimos aquí y las preguntas son otras. Da igual, porque traemos los datos en la cabeza y, para que usted no se vaya con dudas, tanto Casa Sefarad como Casa Árabe perciben 60.000 euros del presupuesto de esta dirección general.</seg>
+          <seg>Pero, claro, es que usted, en su no pregunta, mezcla los patronatos que hemos creado nosotros, que ha creado la Comunidad de Madrid, como es el caso de la Abadía, y los patronatos en los que nosotros colaboramos o participamos; y además, me lo mezcla con las entidades que son directamente nuestras, como es Madrid Cultura y Turismo, la Orcam y el Ballet Español. Es decir, cada uno ocupa un lugar diferente en la política cultural de esta consejería y por eso cada uno percibe una economía diferente, y esas economías están clarísimamente justificadas en el desarrollo de la actividad a lo largo del ejercicio para el que está destinado ese dinero.</seg>
+          <seg>La Abadía no sé si lo tiene publicado en su página web, pero lo que sí sé perfectamente es que en todas las reuniones de patronato nos aportan la claridad pertinente a estas cifras y a la actividad que ellos desarrollan. El Teatro Real lo tiene publicado en su web -me parece maravilloso; es un magnífico ejemplo-, pero es que en las reuniones de patronato ellos nos aclaran, nos explican y nos trasladan la cuantía económica y su inversión en las diferentes actividades que realizan.</seg>
+          <seg>Pero lo que me llama la atención es que ponga usted el foco en el Teatro de la Abadía, que es un teatro regido por un miembro de la Real Academia de la Lengua, y que además es un espacio que cumple una labor cultural y social ampliamente destacada y reconocida por todos aquellos que estamos en esta comunidad y por todos aquellos que nos visitan y que, muy probablemente, llevan en su agenda acudir al Teatro de la Abadía. Pero que ponga usted el foco ahí y no ponga el foco en otra serie de aportaciones que hacemos, que controlamos también... Porque, en el fondo, la palabra “fiscalizar” que había en su pregunta encierra si nosotros hacemos un seguimiento de estas instituciones. ¡Pues por supuesto!, porque las que son nuestras, porque son nuestras, y las que no son nuestras directamente, porque el desarrollo que hacen a través de sus actividades es absolutamente encomiable para la vida de esta región. Por ejemplo, no se ha fijado usted en el festival de cine que realiza el Ayuntamiento de Alcalá de Henares; en el Museo Picasso que está en Buitrago de Lozoya; en el Museo Ulpiano Checa, que está en Colmenar de Oreja; en el Museo Etnográfico de Horcajuelo de la Sierra... Es decir, nosotros estamos presentes en todo aquel rincón donde se desarrolla la cultura con mayúsculas, incluida la Fundación del Teatro de la Abadía, que, además, desarrolla un programa paralelo por encargo de la comunidad en el corral de Alcalá de Henares. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="32173" />
+          <seg>Muchas gracias, señor Lagos; le informo también de que dispondrá de un poquito más de un minuto cuando la señora Velasco termine su intervención. Tiene usted la palabra, señora Velasco.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="32174" />
+          <seg>Muchas gracias, señor Lagos. ¡Si yo no estoy cuestionando su presencia y su actividad cultural en los pueblos de la Comunidad de Madrid ni en la Comunidad de Madrid!, le estoy diciendo que de qué modo fiscalizan ustedes o tienen ustedes información de cómo ejecutan sus cuentas. Porque el caso de la Casa Árabe es paradigmático. Ustedes se han ido del consorcio cuando ya habían aprobado la cantidad que les iban a entregar en el año 2026 porque se han enterado por la prensa del caos financiero que tenía la Casa Árabe.</seg>
+          <seg>Y el caso del Teatro Real precisamente se lo he puesto como ejemplo contrapuesto a la opacidad del Teatro de la Abadía. Es que nosotros hemos hecho una petición de información aquí, en esta Asamblea, y nos han denegado las cuentas. Nos han dicho que no disponen de esa información. Entonces, usted está llevando la contraria a esa información que nos han facilitado a nosotros de que no disponen de las cuentas. ¿Disponen de las cuentas o no disponen de las cuentas? ¿Son públicas o no son públicas? Porque es que 2 millones de euros es mucho dinero, ¡mucho dinero!, sobre todo, si lo comparamos con el dinero que dan ustedes a otras entidades que son, por lo menos, igual de importantes.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="32174" />
+          <seg>Señora Velasco, le informo de que ha agotado el tiempo; le he dejado un poquito más también. Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u50">
+          <pb n="32174" />
+          <seg>Pues es que no debí explicarme yo bien el otro día en la respuesta a Casa Árabe. Evidentemente, en la respuesta que le dimos el otro día, ya decíamos que veníamos observando en diferentes anualidades - y que así se dejaba constar en acta- la vigilancia que se estaba estableciendo en el desarrollo de las cuentas. Y luego, en el último patronato, al que yo tuve la ocasión de asistir, por supuesto que no confirmamos la cuantía. Dejamos abierta la cuantía a la aprobación en los presupuestos, porque, además, ese patronato se realizó con anterioridad a la aprobación de los presupuestos. Esa cuantía siempre, además, depende del establecimiento que se lleve a cabo con la casa a la que se le otorga, y en este caso, en Casa Árabe, no ha habido una continuidad, pero no porque se haya notificado en los medios de comunicación: porque nosotros somos conscientes de cada uno de los pasos que van dando las entidades en las que colaboramos, y, lógicamente, fiscalizamos según los diferentes cauces administrativos que tenemos todo aquello que tienen en sus cuentas.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="32174" />
+          <seg>Debe finalizar.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u52">
+          <pb n="32174" />
+          <seg>Señora Velasco, voy a investigar sobre el Teatro de la Abadía y creo que en breve le podré solucionar sus cuitas y sus dudas; y, si tiene ocasión, no se pierda de la programación, por ejemplo, Casting Lear...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="32174" />
+          <seg>Muchas gracias...</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u54">
+          <pb n="32174" />
+          <seg>Es decir, algunas de las producciones que hace la Abadía, que son magníficas y de una altura cultural encomiable.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="32175" />
+          <seg>Muchas gracias, señor Lagos, por su comparecencia en esta comisión. Pasamos entonces al cuarto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-5550/2025 RGEP.24848. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Santiago José Rivero Cruz, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Cuáles son los principales actos que está preparando el Gobierno de la Comunidad de Madrid para la conmemoración del centenario de la Generación del 27? La pregunta será respondida por el señor Bartolomé González, que es el director general de Patrimonio Cultural y Oficina del Español. Cuando esté preparado..., adelante. Le paso la palabra a la señora Bernardo, del Grupo Socialista; muchas gracias.</head>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u56">
+          <pb n="32175" />
+          <seg>Gracias, presidente. La pregunta es clara: ¿qué actos está preparando el Gobierno de la Comunidad de Madrid para la conmemoración del centenario de la Generación del 27?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="32175" />
+          <seg>Tiene la palabra el señor González.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u58">
+          <pb n="32175" />
+          <seg>Muchas gracias, señor presidente. Señorías, muy buenos días. Permítanme, en primer lugar, enmarcar brevemente el trabajo que se está realizando en la Comunidad de Madrid para la conmemoración del centenario de la Generación del 27.</seg>
+          <seg>En enero del año 2025 constituimos el grupo de trabajo para el centenario de la Generación del 27, integrando a quienes ya participaban en la Comisión Sectorial de Archivos, Bibliotecas y del Libro, sumando nuevas instituciones de referencia, como son la Real Academia de Bellas Artes de San Fernando, la Fundación Ortega-Marañón, la Asociación de Editores de Madrid, la Asociación Vicente Aleixandre y otras entidades que aportaban una mirada plural, especializada y rigurosa. Asimismo, este grupo de trabajo incluye representación de los distintos grupos políticos, entre ellos el Grupo Parlamentario Socialista, cuyas aportaciones también se han incorporado a la reflexión colectiva. A lo largo de 2025 celebramos cinco sesiones en las que todas las instituciones nos presentaron sus proyectos. Se organizaron por áreas y se constituyeron los subgrupos de trabajo educación y universidad, exposiciones, artes escénicas, cinematografía, publicaciones y audiovisuales, itinerarios e Hispanoamérica, además del subgrupo de nuevas tecnologías. En paralelo, la dirección general está manteniendo reuniones bilaterales con cada una de estas entidades para concretar actividades y coordinar recursos.</seg>
+          <seg>Quiero subrayar desde el inicio que el principal hito del centenario ya está conseguido: la compra de la casa de Vicente Aleixandre, Velintonia, por parte de la Comunidad de Madrid. No solo se ha rescatado un inmueble emblemático sino un símbolo de la cultura española del siglo XX, punto de</seg>
+          <seg>encuentro de generaciones de poetas, escritores e intelectuales y que les avanzo que ya está en fase de proyecto. El proyecto ha sido aprobado por la Comisión Local de Patrimonio y en breve licitarán y empezará la obra. En la segunda intervención le detallaré algunas de las actuaciones concretas en las que ya se está trabajando.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="32176" />
+          <seg>Muchas gracias. Tiene la palabra la señora Bernardo.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u60">
+          <pb n="32176" />
+          <seg>Gracias. La conmemoración del centenario de la Generación del 27 es una de esas citas con la historia que no podemos permitirnos desaprovechar. Estamos hablando, sin exageración, de un momento fundamental de la cultura española contemporánea; una constelación de creadores y, sobre todo, también de creadoras que durante demasiado tiempo han permanecido en la penumbra de los manuales. Ellas transformaron para siempre la poesía, el teatro, el arte y el pensamiento de este país. Celebrar este legado no es solo una obligación institucional: es sobre todo una responsabilidad democrática que debemos asumir con rigor, con honestidad y con amplitud de miras. Me parece necesario el esfuerzo por recuperar la memoria y la obra sobre todo de las mujeres del 27; esas figuras como Leonora Carrington, Concha Méndez, Maruja Mallo o María Zambrano, o la gran Rosa Chacel, cuya contribución fue sistemáticamente arrinconada por la historia oficial y cuyo talento empieza por fin a ocupar el lugar que merece.</seg>
+          <seg>Dicho esto, una conmemoración pública que aspire a ser verdaderamente significativa no puede limitarse a una celebración estética, por muy brillante que sea. La Generación del 27 no fue solo un fenómeno literario: fue también una generación atravesada por la historia en su forma más trágica. Porque no podemos hablar de Lorca sin recordar el fusilamiento, no podemos nombrar a Alberti o a Cernuda sin evocar el exilio, la represión, la censura, el desarraigo, ni a Aleixandre sin acercarnos a su obra conociendo lo que significó su exilio interior. Y aprovecho para preguntarle -a ver si me pueden contestar- cómo va el tema del archivo.</seg>
+          <seg>Detrás de los versos y de los lienzos hay vidas rotas por la guerra, por la intolerancia, por una España que decidió amputarse buena parte de lo mejor de sí misma. Si queremos estar a la altura de este centenario, debemos integrar esa dimensión histórica y política de forma clara y valiente. No se trata de reabrir heridas -ni mucho menos- desde el rencor, sino de reconocer que la cultura fue víctima de la intolerancia y que la libertad creativa es inseparable de la libertad política. La memoria no es un añadido incómodo que podamos obviar para no molestar; es parte esencial del homenaje. Honrar a la Generación del 27 es también recordar lo que perdimos cuando el odio se impuso a la razón y reivindicar que la democracia y la cultura son vasos comunicantes que nunca deberían volver a romperse.</seg>
+          <seg>Pero, además, permítame que insista en una cuestión que me parece crucial. Esta conmemoración debe ser madrileña en el sentido más extenso y generoso del término. Y digo extenso porque Madrid no es solo la capital, no es solo el triángulo de oro de los grandes museos y los auditorios institucionales. Madrid es también los barrios, los pueblos del sur, la Sierra Norte, las comarcas del este y del oeste, y la cultura pública tiene obligación de llegar a todos estos lugares, de no concentrarse únicamente en los espacios de siempre. Por eso, proponemos articular una red de colaboración real con</seg>
+          <seg>los ayuntamientos de la Comunidad de Madrid, una red dotada de recursos suficientes y de una programación compartida que permita que los recitales, el teatro, los talleres y las exposiciones itinerantes lleguen a los centros culturales y a las bibliotecas municipales, a las plazas públicas de cada pueblo y cada barrio; que una vecina de Fuenlabrada pueda sentir también que el centenario le pertenece; que un estudiante de Aranjuez pueda descubrir a Lorca en su casa de la cultura; que una asociación de mayores en Collado Villalba pueda reivindicar a los poetas del 27, y que una biblioteca, como en el pueblo de Valdaracete, sienta como suya esta celebración por ser parte de ella. Esto es hacer cultura democrática y eso es lo que deberíamos aspirar a construir. Por eso le preguntaba qué actos hay ya programados, sabiendo perfectamente las reuniones que ustedes tienen y sabiendo perfectamente la persona que tenemos como Grupo Parlamentario Socialista. Gracias.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u61">
+          <pb n="32177" />
+          <seg>Muchas gracias, señora Bernardo... (El Sr. CORRAL CORRAL: Señor presidente....).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u62">
+          <pb n="32177" />
+          <seg>Un momento. ¿Sí?</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u63">
+          <pb n="32177" />
+          <seg>Intervenir por el 113.5; apostillar un comentario...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u64">
+          <pb n="32177" />
+          <seg>Un segundo; terminemos el...</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u65">
+          <pb n="32177" />
+          <seg>De la señora Bernardo...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u66">
+          <pb n="32177" />
+          <seg>Que sí; ahora lo solicita, en cuanto terminemos el acto y...</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u67">
+          <pb n="32177" />
+          <seg>No, es después de la intervención del orador.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u68">
+          <pb n="32177" />
+          <seg>Bueno, yo lo interpreto al final del punto, ¿de acuerdo? Yo le pasaré la palabra y me dice entonces si es un dato concreto y un hecho concreto, ¿de acuerdo? Continuemos. Estaba la señora Bernardo, ¿no? (Pausa.) Perdón, el señor Lagos; adelante, señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u69">
+          <pb n="32177" />
+          <seg>Bueno, el señor Lagos, como está ahora en la retaguardia..., intervendré yo. Señora Bernardo, las reflexiones que usted hace son las reflexiones que hemos hecho en esas comisiones desde hace mucho tiempo, en las que ha estado su compañero. Han estado representados, en algunas sí y en otras no. Pero decirle que se ha tenido en cuenta todo eso que usted dice y yo le voy a decir algunas cosas muy concretas. El primer objetivo es abrir Velintonia en 2027, pero para eso ya le he dicho que han empezado la obra.</seg>
+          <seg>Y, además de este gran hito, desde la Consejería de Cultura estamos coordinando más de cuarenta actividades en más de diez disciplinas para la conmemoración, entre las que destacan -y le voy a enumerar no el acto concreto sino en lo que se está trabajando- un congreso internacional del centenario de la Generación del 27 organizado en colaboración con la Residencia de Estudiantes, el Ateneo de Madrid, la Fundación Ortega-Marañón, la Universidad Complutense y la Biblioteca Regional,</seg>
+          <seg>donde tendrá su sede parte del mismo; actividades para adultos, jóvenes y niños en las bibliotecas públicas, todas, las de Madrid capital y Madrid región, que incluirán clubes de lectura, talleres literarios, itinerarios guiados y teatralizados, así como ciclos de conferencias y conciertos en torno a la Generación del 27; recitales poéticos interpretados por artistas reconocidos entre el público juvenil, que tendrán lugar tanto en Velintonia como en otros espacios culturales de la Comunidad de Madrid; producciones de artes escénicas dedicadas a la Generación del 27 que formarán parte de la programación específica en nuestros teatros, los de Madrid y región; un nuevo portal digital que reunirá biografías de los autores, la relación de sus obras, bibliografía, materiales multimedia y otros recursos especialmente orientados a estudiantes e investigadores; una campaña de difusión en redes sociales para acercar la Generación del 27 al público joven mediante microvídeos, semblanzas y breves lecturas de textos; la edición de textos descatalogados u olvidados de la Generación del 27 junto con la publicación de catálogos de obra destinados a rescatar y preservar el patrimonio literario del periodo; un amplio programa de exposiciones en las salas y museos de la Comunidad de Madrid, como la muestra de Lorca en la Casa Museo Lope de Vega, la exposición en la sala Arte Joven -que pondrá en diálogo a la generación artística actual con la Generación del 27- o la gran exposición prevista en la sala Alcalá 31, entre otras muchas; programas educativos específicos para institutos de Secundaria y Bachillerato orientados a acercar la Generación del 27 al alumnado mediante actividades participativas y con la colaboración directa del profesorado universitario; programas, exposiciones y ciclos de conferencias sobre otras disciplinas vinculadas a la Generación del 27, como la ciencia, la arquitectura, la música o el cine, que permitirán mostrar la riqueza cultural y la transversalidad de esta generación. Como verán, varias de las actividades que estamos preparando recogen expresamente la principal sugerencia planteada por el representante del Grupo Parlamentario Socialista en el grupo de trabajo, que fue acercar la Generación del 27 al público joven y reforzar su presencia en la educación media.</seg>
+          <seg>Para finalizar, quiero subrayar que este es un proyecto colectivo, nacido del esfuerzo conjunto de instituciones culturales, universidades, academias, entidades de la sociedad civil y representantes de todos los grupos presentes en el grupo de trabajo, pero le digo que desde la consejería mantenemos nuestra plena disposición para seguir incorporando sugerencias, enriquecer el programa con nuevas aportaciones y trabajar de manera conjunta para que la conmemoración del centenario de la Generación del 27 esté a la altura de lo que esta generación representa para la Comunidad de Madrid y, sobre todo, para España.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u70">
+          <pb n="32178" />
+          <seg>Muchas gracias; le informo, si quiere un último turno, que dispondrá de unos diez o quince segundos o un poquito más por si quiere decir algo. Le paso la palabra a la señora Bernardo.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u71">
+          <pb n="32178" />
+          <seg>Gracias. Señor director general, no sabe lo que me alegro de lo que me acaba de decir, porque, efectivamente, estamos en consonancia con las aportaciones que se han hecho desde nuestro grupo parlamentario en esas reuniones que tienen ustedes con relación a la conmemoración de la Generación del 27.</seg>
+          <seg>Yo creo que usted no me ha contestado, porque venía ya con un discurso y pensaba que yo iba a atacar aquí y a hacer algo. No. Simplemente, yo creo que hemos venido a dar incluso más ideas de las que están contempladas.</seg>
+          <seg>Y sí que es verdad que usted ha hecho una relación de actos que están no programados, sino que se están hablando en esas reuniones. No está cerrado absolutamente nada. De hecho, si nosotros buscamos qué actos están cerrados para el año 2027 por la conmemoración de la Generación del 27, en la Comunidad de Madrid no encontramos ninguno. Otra cosa es que se están intentando programar, que me parece bien y que ya le digo que nos parece bien cómo se está llevando el tema.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u72">
+          <pb n="32179" />
+          <seg>Tiene usted que finalizar, señora Bernardo.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u73">
+          <pb n="32179" />
+          <seg>Termino ya. El tema de las bibliotecas iba a comentárselo ahora, igual que el tema de los colegios. Sobre las bibliotecas, ya de paso, señor director general, espero que en la de Villa de Vallecas se pueda hacer algún acto antes de que se caiga, porque se está cayendo a cachos.</seg>
+          <seg>Y simplemente decirle que, por nuestra parte, van a tener toda la colaboración, porque consideramos que es una conmemoración muy importante. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u74">
+          <pb n="32179" />
+          <seg>Muchas gracias. Para finalizar este punto, tiene la palabra el señor Bartolomé.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u75">
+          <pb n="32179" />
+          <seg>Señora Bernardo, lo raro sería que estuviera ya colgada la programación del 27. Estamos en 2026, en el primer trimestre de 2026. Usted sabe que la programación se va colgando a medida que se va avanzando en el año. ¿Está colgada la programación que va a haber en la Comunidad de Madrid o en España en el último trimestre de 2026? (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u76">
+          <pb n="32179" />
+          <seg>A ver...</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u77">
+          <pb n="32179" />
+          <seg>¿Está colgada la programación con fechas concretas? ¡Imposible! Por lo tanto, usted no pretenda... (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u78">
+          <pb n="32179" />
+          <seg>A ver, señores, por favor, que esto no funciona así.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u79">
+          <pb n="32179" />
+          <seg>Desde luego, usted sabe que no, pero bueno. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u80">
+          <pb n="32179" />
+          <seg>A ver, por favor, que esto no funciona así y ya lo saben ustedes. No pregunten... (Rumores.) Bueno, ha agotado su tiempo.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u81">
+          <pb n="32180" />
+          <seg>Tenía quince segundos y me ha dado veinte..., pues gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u82">
+          <pb n="32180" />
+          <seg>No, le he dado veintiocho segundos concretamente. Bien. Ahora sí, señor Corral, dígame por qué artículo quiere hablar usted.</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u83">
+          <pb n="32180" />
+          <seg>Sí, por el 113.5, para rebatir hechos concretos o datos objetivos expuestos por un orador.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u84">
+          <pb n="32180" />
+          <seg>Bien, hechos concretos o datos objetivos; ¿me puede decir cuáles son?</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u85">
+          <pb n="32180" />
+          <seg>113.5.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u86">
+          <pb n="32180" />
+          <seg>Sí, pero, obviamente, ¿qué hecho o dato concreto objetivo? (Rumores.) A ver, por favor... déjeme a mí...</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u87">
+          <pb n="32180" />
+          <seg>Sí, en relación con el exilio interior de Vicente Aleixandre, la trayectoria de Vicente Aleixandre o de la Generación del 27 en la Guerra Civil. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u88">
+          <pb n="32180" />
+          <seg>Bueno..., es que a ver, por favor...</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u89">
+          <pb n="32180" />
+          <seg>Es una enmienda de adición.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u90">
+          <pb n="32180" />
+          <seg>Bien, pues sabe usted que una enmienda de adición no cabe en el 113.5. Yo le agradezco que lo haya aludido, pero es un dato concreto o hecho objetivo, porque imagínese usted lo que sería esto..., sería muy largo. En otro momento...</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u91">
+          <pb n="32180" />
+          <seg>El dato concreto es que, según el relato de la señora Bernardo, a la que agradezco la pregunta, parece que la represión solo hubiera venido de un lado hacia la Generación del 27, y, lamentablemente, la Generación del 27 sufrió represión por los dos bandos de la Guerra Civil.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u92">
+          <pb n="32180" />
+          <seg>Dato, tiene que ser... (Rumores.) Perdone, un segundo... (Rumores.) No, es que... (Rumores.) A ver, señor Corral... (Rumores.) Señor Corral... (Rumores.) A ver, señor Corral, no tiene usted la palabra. (Rumores.) Perfecto, no tiene usted la palabra; no está dando un dato concreto o algo objetivo. (El Sr. CORRAL CORRAL: ¡Sí es un dato concreto!, es una visión de parte en la que solo se recuerda la mitad de la verdad.) Bueno, no es un dato concreto, y no tiene usted la palabra. Continuemos; muchas gracias, señor Corral, por su intervención. Pasamos al quinto punto del orden del día. (Rumores.) A ver, por favor, el resto guarden silencio.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-804/2026 RGEP.3460. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Diana Carol Paredes Choquehuanca, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cuál es la valoración que hace el gobierno regional de su gestión de las bibliotecas públicas? En este caso, la pregunta será planteada también al señor Bartolomé González por la señora Paredes Choquehuanca; tiene usted la palabra.</head>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u93">
+          <pb n="32181" />
+          <seg>Gracias, presidente. Bienvenido, señor director. La verdad es que, por lo que se ha dicho, a mí me gustaría decir aquí que me sorprende la frivolidad del... iba a decir de los diputados del Partido Popular, porque yo creo que cuando un diputado denuncia que hay niños enjaulados, niños latinos en Estados Unidos, y cuando se denuncia esto, se nos debería caer a todas y a todos la cara de vergüenza, máxime cuando la presidenta de esta comunidad está premiando esto. Porque por más que haya dicho el señor director de Industrias Creativas que lo que se premia es al país y no al gobierno, fíjese que la señora Ayuso no está apoyando a los ciudadanos y ciudadanas estadounidenses que están defendiendo a las personas migrantes perseguidas por el ICE...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u94">
+          <pb n="32181" />
+          <seg>A ver, señora Paredes... (El señor Corral Corral pronuncia palabras que no se perciben.) Señor Corral... (Rumores.) Guarden silencio. A ver, señora Paredes...</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u95">
+          <pb n="32181" />
+          <seg>..., sino que lo que ha hecho la señora Ayuso es enviar un vídeo de apoyo a los MAGA en la residencia privada...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u96">
+          <pb n="32181" />
+          <seg>Señora Paredes, haga usted el favor...</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u97">
+          <pb n="32181" />
+          <seg>Y voy ahora a mi pregunta... en la residencia privada de Trump.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u98">
+          <pb n="32181" />
+          <seg>No, va usted...</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u99">
+          <pb n="32181" />
+          <seg>Y lo peor no es que esto lo diga un señor director a los diputados y diputadas de acá, sino que es que tomen por... (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u100">
+          <pb n="32181" />
+          <seg>A ver, señora Paredes, le llamo al orden... le llamo al orden por primera vez.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u101">
+          <pb n="32181" />
+          <seg>Vale.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u102">
+          <pb n="32181" />
+          <seg>Obedezca, por favor, a esta presidencia, porque hay un reglamento, ¿de acuerdo? Ya le he llamado al orden por primera vez. Entonces, hay una cuestión...</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u103">
+          <pb n="32181" />
+          <seg>Vale. Termino mi...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u104">
+          <pb n="32181" />
+          <seg>No. Déjeme, porque ahora, cuando le dé la palabra, usted habla. Ahora estoy hablando yo, que soy el presidente de aquí, ¿de acuerdo? (Rumores.) Le voy a pedir por favor... le voy a pedir... puede hacer una valoración política, como se ha hecho; no pasa nada. Pero, claro, si se mete usted en una pregunta, que es “¿cuál es la valoración que hace el Gobierno regional de su</seg>
+          <seg>gestión...?” y abre toda una historia, pues yo le tengo que interrumpir. Entonces, le pido por favor... Ya ha hecho la valoración; continúe con lo que tenía. (Rumores.) Gracias.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u105">
+          <pb n="32182" />
+          <seg>¡Qué risa! ¡Qué risa que haya niños! ¡Qué risa, señor Corral! ¡Es que es...! De verdad, es que es... es increíble la frivolidad con la que ustedes toman estas cosas, de verdad.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u106">
+          <pb n="32182" />
+          <seg>A ver, por favor... (Rumores.) A ver, señor Corral... (Protestas.) (El señor Corral Corral y el señor Martínez Abarca pronuncian palabras que no se perciben.) Señor Corral, señor Corral... Le llamo al orden. Señor Corral... (El señor Corral Corral pronuncia palabras que no se perciben.) (El Sr. MARTÍNEZ ABARCA: ¡Que no grites!, ¡que dejes de gritar!) Señor Corral, le llamo al orden por primera vez. (El señor Corral Corral pronuncia palabras que no se perciben.) Le llamo al orden por segunda vez, señor Corral. Si le tengo que llamar otra vez al orden, le voy a tener que expulsar. El resto, por favor... (El Sr. MARTÍNEZ ABARCA: ¡Que interprete lo que le dé la gana, hombre!, ¡ya faltaría!) Señor Martínez Abarca..., señor Martínez Abarca, por favor... (Protestas.) Hagan ustedes el favor...</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u107">
+          <pb n="32182" />
+          <seg>Nadie ha insultado a nadie.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u108">
+          <pb n="32182" />
+          <seg>Oigan... hagan ustedes el favor... Voy a aplicar el Reglamento con todo rigor porque, si no... (Rumores.) Señor Corral, por favor... le he llamado dos veces al orden. ¿Sabe usted lo que ocurre si le tengo que llamar al orden por tercera vez? (Rumores.) Señor Corral, ¿de acuerdo? (Rumores.) A ver, por favor... Ya está bien, ¿de acuerdo? Tengan en cuenta que esto se tiene que regular como un Parlamento, y no cualquier cosa. (Rumores.) Por favor se lo pido... hagan ustedes... (Rumores.) Ya está bien, ya está bien. (El señor Corral Corral pronuncia palabras que no se perciben.) Bueno, perfecto. A ver, señor Corral..., de verdad... (Rumores.) (El señor Martínez Abarca pronuncia palabras que no se perciben.) ¿Ya empezamos otra vez? (Protestas.) Vamos a ver... (Protestas.) ¡Le voy a tener que echar!, ¡le voy a tener que echar! ¡Hagan ustedes el favor!, ¿de acuerdo? Estamos en un Parlamento -lo recuerdo a todo el mundo, a todos los que estamos aquí- y tenemos que obedecer un Reglamento. Entonces, si ustedes quieren empezar a hacer esto como si fuera una cafetería o lo que sea... pues no se puede así, ¿de acuerdo? Lo digo a todo el mundo: hagan ustedes el favor de ayudar a esta presidencia; ¡a todos lo digo! Muchas gracias. Continuemos. Tiene usted la palabra, señora Paredes.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u109">
+          <pb n="32182" />
+          <seg>Solamente me gustaría decir eso de que a nosotros nos pueden decir muchas cosas, pero de verdad que, por favor, no tomen por tonta a la ciudadanía madrileña con estas cosas. Le formulo la pregunta, señor director: ¿cuál es la valoración que hace el Gobierno regional de su gestión de las bibliotecas públicas?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u110">
+          <pb n="32182" />
+          <seg>Muchas gracias. Tiene la palabra el señor Bartolomé.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u111">
+          <pb n="32182" />
+          <seg>Muchas gracias, señor presidente. Señora Paredes, voy a empezar por el final,</seg>
+          <seg>porque como el problema que tengo cada vez que pregunta usted es que nunca sé lo que va a preguntar porque la pregunta no coincide luego con la que hace... pues le tengo que decir, para finalizar al inicio, que la gestión bibliotecaria de la Comunidad de Madrid presenta fortalezas significativas: una red amplia y estable, procesos administrativos regulados, una programación cultural diversificada y una estrategia clara de modernización tecnológica. El sistema muestra profesionalidad, planificación y alineación con los objetivos estratégicos de promoción cultural y accesibilidad al servicio público. Por ello, la valoración es positiva.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u112">
+          <pb n="32183" />
+          <seg>Sí. Tiene usted aproximadamente cuatro minutos; adelante, señora Paredes.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u113">
+          <pb n="32183" />
+          <seg>Gracias. Señor director, la Comunidad de Madrid tiene tan solo 16 bibliotecas públicas. En los últimos diez años no se ha construido ninguna; muy al contrario, se están cerrando salas de lectura en Madrid, por ejemplo, en la calle Paseo de Extremadura. A las pequeñas librerías de barrio se las obliga a cerrar sin una política cultural con enfoque de barrio o enfoque local. Ya sabemos que a la señora Ayuso lo que le gusta es la Fórmula 1 y los macroeventos que convierten a Madrid en una carrera de obstáculos a todo aquel pequeño proyecto cultural que quiera salir adelante.</seg>
+          <seg>Mire, en el año 2023 sacaron ustedes la licitación del mantenimiento de las bibliotecas de la Comunidad de Madrid. El contrato se le dio, por supuesto, a la empresa que presentaba la oferta más barata, la empresa Clide Mantenimiento, a pesar de que ya presentaba problemas de liquidez. Hablamos de un contrato importante, que lleva el mantenimiento integral de trece de las dieciséis bibliotecas públicas y bibliometros de la Comunidad de Madrid y que se adjudicó en noviembre de 2023 por un precio inferior al que ustedes habían sacado la licitación; un contrato que debía garantizar algo básico, que los edificios públicos destinados a la lectura, al estudio y a la cultura funcionaran en condiciones de seguridad, de salubridad y de confort. Sin embargo, lo ocurrido fue exactamente lo contrario. Me gustaría volver a formularle la pregunta, señor Bartolomé: ¿creen ustedes que han llevado a cabo una buena gestión de las bibliotecas públicas?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u114">
+          <pb n="32183" />
+          <seg>Muchas gracias. Tiene la palabra el señor Bartolomé.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u115">
+          <pb n="32183" />
+          <seg>Me reitero en mi intervención previa: sí, es altamente positiva. Sí es cierto -y como ya lo ha adelantado la señora Bernardo, me imagino que va usted a hablar de ello- que la biblioteca Luis Martín-Santos que tiene problemas, problemas por ese contrato de mantenimiento con una empresa a la que se le adjudica de la forma más transparente, que es el precio más barato. Hay muchas veces que esto... yo soy de los que cuestiona que muchas veces el precio más barato no tiene por qué ser el mejor, pero en este caso ha habido problemas. Hay que recuperar el servicio, se ha tardado y eso es lo que ha supuesto que tengamos algunos problemas de goteras, algunos problemas que tuvimos el verano pasado con el aire acondicionado y estamos teniendo ahora con el tema de la calefacción.</seg>
+          <seg>Pero en cuanto a que no se han abierto bibliotecas, tengo que decirle -quizá usted no lo sepa- que la competencia de las bibliotecas es de los ayuntamientos y municipios de menos de 5.000 habitantes; que son los ayuntamientos quienes tienen que abrir bibliotecas. No es la Comunidad de Madrid. La Comunidad de Madrid exclusivamente gestiona las quince bibliotecas públicas heredadas de la antigua Diputación. Pero respecto a eso, que son competencias de los ayuntamientos, simplemente, para que tenga usted una memoria de lo que es la política en bibliotecas, el Ayuntamiento de Madrid, en la época de Carmena, anuncia a bombo y platillo que iba a abrir ocho bibliotecas nuevas ¿y sabe lo que hace? No inicia ninguna obra sino que cierra tres. Esa es la política que ustedes han desarrollado donde han gobernado. En el resto de ayuntamientos de la Comunidad de Madrid, los de menos de 5.000 habitantes -que son los que tienen competencia- tienen el servicio de bibliotecas, salvo uno, que ya lo sabe. Es el de Nuevo Baztán, porque por cuestiones diversas no tiene biblioteca. El resto la tienen. Lo que hace la Comunidad de Madrid es gestionar esas bibliotecas, y en eso tengo que decirle que se invierten 2,5 millones al año solamente en la adquisición de libros.</seg>
+          <seg>Como el tiempo se me acaba y hay una segunda intervención suya, si me permite el presidente, me reservo un poquito de tiempo para la última intervención.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u116">
+          <pb n="32184" />
+          <seg>Muy bien. Tiene la palabra la señora Paredes.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u117">
+          <pb n="32184" />
+          <seg>A mí me sorprende, la verdad, ver cómo en un contrato y una licitación que sacan ustedes como Gobierno, luego dicen que ha funcionado mal e intentan eludir responsabilidades y limpiarse las manos. ¡Es que esto no puede ser así, señor director! Y ustedes tampoco cumplen con lo que dice de construir bibliotecas en pequeños municipios, porque al final son muchas veces los municipios los que acaban construyendo sus propias bibliotecas.</seg>
+          <seg>Mire, voy a seguir. Debido al incumplimiento sistemático de este contrato del que hablábamos, al final ustedes han tenido que rescindir el contrato con esta empresa, con Clide Mantenimiento, por incumplimientos graves y reiterados, como poner en peligro la seguridad de los lectores, estudiantes y visitantes, la no realización del mantenimiento previo obligatorio, sistemas de protección contra incendios sin revisar y fuera de servicio, puertas de emergencia defectuosas, alarmas que saltaban sin que esta empresa diera una atención inmediata... No tenían un técnico responsable, como se exigía en los pliegos, y tampoco tenían el personal cualificado que se habían comprometido a tener. Ahora, la Comunidad de Madrid les ha impuesto una penalización económica que no creo siquiera que puedan pagar, porque la empresa, como ustedes ya sabían desde el principio de la licitación, ha caído en una falta de liquidez muy grave. ¿Cree usted que podrán cobrar la indemnización que se le ha puesto a esta empresa, Clide Mantenimiento? Porque aquí hay dos problemas: el primero es la pérdida de estos recursos públicos que el Gobierno de la Comunidad de Madrid no va a poder cobrar, y el segundo, el deterioro integral de las bibliotecas públicas causado por esta falta de servicio sistemático y continuado.</seg>
+          <seg>Y mire, más allá de su pésima gestión, hay una cuestión política aquí de fondo que no podemos obviar, que es la política de abandono de inversión en las bibliotecas públicas. Si ustedes licitan contratos basura adjudicando exclusivamente por criterios económicos y bajas temerarias, sin pedir ni exigir una</seg>
+          <seg>solvencia técnica y económica real, lo que ocurre es esto: lo que ocurre es que al final ustedes obtienen servicios basura. Al final, el resultado ha sido exactamente lo que todo el mundo puede prever: servicios deficientes, trabajadores sin cobrar, reparaciones sin arreglar ni solucionar, salas de estudio funcionando en olas de calor con la climatización sin funcionar, estropeada y averiada, alarmas averiadas durante semanas y semanas, etcétera, etcétera. Al final, el resultado ha sido exactamente lo que todo el mundo se puede imaginar.</seg>
+          <seg>Y aquí no estamos hablando de un servicio complementario o accesorio: estamos hablando de la red de bibliotecas públicas madrileñas, espacios que utilizan millones de personas al año, espacios de estudio para jóvenes, de acceso a la lectura para familias y un lugar de encuentro para personas mayores. Y tampoco estamos ante un accidente aislado. Estamos ante el modelo de la señora Ayuso, un modelo que al final nos acaba costando más dinero a los madrileños y un modelo que acaba generando más problemas a ustedes mismos, a la Administración.</seg>
+          <seg>Y termino ya. Es una muestra de que no creen en la cultura como una herramienta que nos iguala a todos y que, al final, ustedes acaban deteriorando nuestras bibliotecas públicas y negando un servicio que es fundamental, que es de calidad para todos los madrileños y madrileñas. Me gustaría saber, por hacerle una pregunta final, si ustedes van a volver a sacar la licitación, si ustedes van a incorporar en esta nueva licitación algún criterio de calidad y que no sea solamente el económico, que al final nos lleva a estos fracasos y a estas pérdidas. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u118">
+          <pb n="32185" />
+          <seg>Muchas gracias, señora Paredes. Tiene la palabra para cerrar el turno de intervención el señor González.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u119">
+          <pb n="32185" />
+          <seg>Muchas gracias, señor presidente. Le voy a perdonar que algunas de sus incoherencias son debidas a su bisoñez e inexperiencia. Quizá la falta que usted tiene de la gestión... porque, vamos a ver, cuando se convoca un concurso, lo más objetivo y en lo que no hay posibilidad de que intervengan otros factores para dárselo a un amigo o a alguien cercano -que eso puede haber pasado en gobiernos de los que ustedes forman parte- es el precio, porque ahí sí que no hay arbitrariedad.</seg>
+          <seg>En este caso, cuando se da el problema de que una empresa a la que le has dado un servicio quiebra, para que la Administración recupere ese servicio, el trámite es largo, que es lo que ha pasado en este, y se lo he reconocido al principio. Ha habido un problema por esa situación de una empresa que quiebra. Ha quebrado por la situación que sea, pero cuando se convoca el concurso y se le adjudica era porque era la empresa que mejor oferta presentaba, de la forma más objetiva.</seg>
+          <seg>Y usted dice que sigue habiendo ayuntamientos pequeños que hacen bibliotecas. ¡Es que las tienen que hacer! ¡Es que es su competencia! Es que los municipios de menos de 5.000 habitantes, como marca la ley, son los responsables de garantizar el servicio bibliotecario a sus habitantes. Y lo cumplen todos, ya le he dicho, menos uno. En cuanto al resto, decirles que las bibliotecas regionales, las que gestionamos, son quince. El resto de bibliotecas son gestionadas por los entes municipales. Y</seg>
+          <seg>la gestión bibliotecaria y de coordinación tengo que decirle que es buena. ¿Con esas deficiencias del mantenimiento en algunas de ellas? Lo asumimos, por supuesto, porque es verdad y sería por mi parte una negligencia evidente no asumirlo, pero lo he asumido yo desde el principio. Entonces, el concurso saldrá y saldrá con todas las garantías para poder dar el mejor servicio.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u120">
+          <pb n="32186" />
+          <seg>Muchas gracias, señor Bartolomé González, por su visita. Pasamos al último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u121">
+          <pb n="32186" />
+          <seg>(Pausa.) No habiendo ningún ruego ni ninguna pregunta, se levanta la sesión; muchas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 11 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

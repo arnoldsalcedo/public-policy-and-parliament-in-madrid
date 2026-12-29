@@ -392,3 +392,48 @@ completas en `salida/` e integradas fuera de Sanidad al cerrar la
 tanda). Bloqueo: ninguno; Diario 672 sigue declarado no descargable.
 Traducción al inglés: al final, tras descarga y etiquetado completos
 (decisión de Rojo de las 17:07 CET).
+
+## Tanda 11 y décima interrupción (2026-12-29 ~23:27 CET, revisión programada)
+
+El bucle relanzado a las 22:43 CET murió de nuevo: descarga en la
+ficha 281/1.056 y procesamiento tras completar el Diario 747, sin
+procesos vivos al revisar a las 23:27 CET (fuera de la ventana de
+resumen 06:30-21:30; no se envió resumen). Relanzado a las 23:28 CET
+de forma reanudable y sin traducción: descarga y procesamiento vivos
+(descarga en la ficha 296/1.056 y lista local reconstruida con 220
+sesiones con Diario al integrar; las completas se saltan).
+Interrupciones acumuladas: 10.
+
+Integrada la tanda 11: 40 sesiones (Diarios 674-678, 690, 692-703,
+705-708, 713-717 y 733-747 con Diario, sin traducción; órgano nuevo
+en la raíz: Comisión de Estudio del «acuerdo Bilateral del Concierto
+Singular de Cataluña»), solo ligero (TEI, -meta regenerado tras la
+raíz, .registry; derivados pesados .ana/.conllu/.vert quedan en local
+para release por órgano). Por órgano en la tanda: Educación/Ciencia/
+Universidades, Digitalización, Medio Ambiente/Agricultura/Interior y
+Economía y Empleo 4 cada una; Presupuestos y Hacienda, Familia y
+Asuntos Sociales, Presidencia/Justicia/Administración Local,
+Vivienda/Transportes/Infraestructuras y Cultura 3; Turismo y Deporte
+y Estudio de la Droga 2; Estudio del Concierto Singular de Cataluña,
+Pleno, Vigilancia de las Contrataciones, Juventud y Radio Televisión
+Madrid 1. Raíz reconstruida con `--incluir-organos` y validada RNG:
+**241 sesiones** (49 Sanidad + 192 resto), 20.335 turnos, 453
+personas, 0 @who sin registro. Base de datos partida regenerada:
+241 sesiones, 25 particiones.
+
+Hecho por órgano (integrado): Sanidad 49; Presupuestos y Hacienda
+23; Digitalización, Educación/Ciencia/Universidades y Medio
+Ambiente/Agricultura/Interior 15; Turismo y Deporte 14; Pleno y
+Presidencia/Justicia/Administración Local 13; Familia y Asuntos
+Sociales 12; Vivienda/Transportes/Infraestructuras 11; Cultura y
+Economía y Empleo 10; Mujer, Políticas Integrales de la
+Discapacidad, Juventud y Radio Televisión Madrid 6; Vigilancia de
+las Contrataciones 5; Participación 4; Estudio «ley de Nietos» y
+Estudio de la Droga 3; Estatuto de Autonomía y Estudio del Concierto
+Singular de Cataluña 1. Pendiente: resto del denominador (1.056
+fichas; descarga en curso en 296/1.056 al integrar; 220 sesiones con
+Diario en la lista local de procesamiento, 192 completas en
+`salida/` e integradas fuera de Sanidad al cerrar la tanda).
+Bloqueo: ninguno; Diario 672 sigue declarado no descargable.
+Traducción al inglés: al final, tras descarga y etiquetado completos
+(decisión de Rojo de las 17:07 CET).
