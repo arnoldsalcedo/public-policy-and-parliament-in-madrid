@@ -81,6 +81,8 @@ con CSV de codificación auditable cuando aplica):
 - `informe-comision-sanidad-legislatura.pdf` — temáticas por grupo en la legislatura, con radar temático.
 - `informe-origen-posicionamientos-legislatura.pdf` — nacionalidad/origen como causa raíz y posicionamientos sobre aborto, eutanasia y financiación pública, legislatura.
 
+Base de datos etiquetada consolidada, un registro por turno (5.014 turnos con orador, grupo, tipo de turno, texto literal y etiquetas ya codificadas): [`base-datos/`](base-datos/README.md) (`turnos.tsv` / `turnos.csv`).
+
 Trazabilidad en [`metodologia/`](metodologia/README.md): estrategia,
 enlaces, scripts usados y logs de validación. La skill
 `analisis_intervencion_parlamentaria` no se altera por este proyecto
