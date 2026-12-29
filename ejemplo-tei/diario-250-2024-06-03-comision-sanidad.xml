@@ -1,0 +1,749 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2024-06-03-comision-de-sanidad-250" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 250, Comisión de Sanidad, 2024-06-03 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Sanidad</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Sanidad, 2024-06-03</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="122" xml:lang="es">122 intervenciones</measure>
+        <measure unit="words" quantity="16363" xml:lang="es">16363 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-28">2026-12-28</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 250</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/watch?id=ZTM2MTM5ZTAtZTQxNy00YTkwLWEwNmQtMWQ2YTZiNmI5OTJm</idno>
+          <date when="2024-06-03">2024-06-03</date>
+        </bibl>
+        <recordingStmt>
+          <recording type="video">
+            <media mimeType="text/html" url="https://mediateca.asambleamadrid.es/watch?id=ZTM2MTM5ZTAtZTQxNy00YTkwLWEwNmQtMWQ2YTZiNmI5OTJm"/>
+            <time from="2024-06-03T16:31:00" to="2024-06-03T18:09:00">16:31:00–18:09:00 (apertura y levantamiento según el Diario)</time>
+          </recording>
+        </recordingStmt>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="2">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="11">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="11">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="media" occurs="1">media</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="0">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="115">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="recording" occurs="1">recording</tagUsage>
+          <tagUsage gi="recordingStmt" occurs="1">recordingStmt</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="243">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="46">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="time" occurs="1">time</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="122">u</tagUsage>
+        <tagUsage gi="desc" occurs="11">desc</tagUsage><tagUsage gi="incident" occurs="9">incident</tagUsage><tagUsage gi="vocal" occurs="2">vocal</tagUsage></namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Sanidad</name>
+          <date when="2024-06-03">2024-06-03</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-28">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    <change when="2026-12-28">Capa mínima: relaciones explícitas de respuesta (@corresp al turno respondido en preguntas orales) y acotaciones como eventos (incident type=pause/break/entering/leaving/sound, vocal type=murmuring/laughter, gap reason=inaudible); las acotaciones dentro de head de sección quedan pendientes de segmentación.</change></revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <incident type="entering"><desc xml:lang="es">Se abre la sesión a las 16 horas y 31 minutos.</desc></incident><u who="#vicepresidente" ana="#regular #turno.intervencion" xml:id="u1">
+          <seg>Buenas tardes, señorías. Se abre la sesión. En primer lugar, se ruega a los señores portavoces que anuncien las sustituciones producidas en sus respectivos grupos parlamentarios. ¿Por el Grupo Parlamentario Vox en Madrid?<incident type="pause"><desc xml:lang="es">Pausa.</desc></incident> Gracias. ¿Por el Grupo Parlamentario Socialista?</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Sí; buenas tardes. La pregunta referida al centro de salud de Abrantes, que la iba a defender Sara Bonmati, la defenderá el diputado Daniel Rubio. Muchas gracias.</seg>
+        </u>
+        <u who="#vicepresidente" ana="#regular #turno.intervencion" xml:id="u3">
+          <seg>Gracias. ¿Por el Grupo Parlamentario Más Madrid?</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Sí, el señor Sánchez Pérez sustituye a la señora Borrás Vergel.</seg>
+        </u>
+        <u who="#vicepresidente" ana="#regular #turno.intervencion" xml:id="u5">
+          <seg>Gracias. ¿Y por el Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Sí, buenas tardes. El señor Miguel Rumayor va a sustituir a doña Alma Ezcurra. Muchas gracias.</seg>
+        </u>
+        <u who="#vicepresidente" ana="#regular #turno.intervencion" xml:id="u7">
+          <seg>Muchas gracias. En segundo lugar, se propone a sus señorías, a iniciativa de esta presidencia, una alteración en el orden del día consistente en que se tramite el punto tercero, esto es, la PCOP 1279/24, entre las preguntas que conforman el sexto y el séptimo punto, esto es la PCOP 3049 y la PCOP 3149. Para que la comisión apruebe esta alteración del orden del día, conforme al artículo 107 del Reglamento, se requiere la unanimidad de la misma. ¿Se acepta esta alteración del orden del día por parte de la comisión?<incident type="pause"><desc xml:lang="es">Pausa.</desc></incident> Se acepta por asentimiento. Damos paso, en consecuencia, al primer punto del orden del día.</seg>
+          <seg>Elección de Presidente.</seg>
+          <seg>De conformidad con el artículo 65.5 del Reglamento de la Asamblea, las vacantes que se produzcan en las Mesas de las comisiones durante la legislatura se cubrirán por acuerdo de la comisión, que procederá a designar al diputado que proponga el grupo parlamentario al que perteneciera el integrante de la Mesa. Como quiera que la señora diputada que ostentaba hasta ahora el cargo de la presidencia de la comisión doña Alma Lucia Ezcurra Almansa, perteneciente al Grupo Parlamentario Popular, corresponde a la señora portavoz de este grupo efectuar la propuesta de quien haya de sustituirla en dicho cargo. ¿Portavoz del Grupo Parlamentario Popular?</seg>
+          <seg>La Sra. MARBÁN DE FRUTOS. Muchas gracias. Proponemos a doña Susana Pérez Quislant. El Sr. VICEPRESIDENTE: ¿Acepta la comisión esta propuesta de designación?<incident type="pause"><desc xml:lang="es">Pausa.</desc></incident></seg>
+        <seg>Se acepta por asentimiento. Se ruega al elegido o elegida que ocupe su puesto en la Mesa de la comisión, y le damos la bienvenida y le deseamos mucha suerte en sus funciones.<incident type="pause"><desc xml:lang="es">Pausa.</desc></incident> .</seg></u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u8">
+          <pb n="11433"/>
+          <seg>Muy buenas tardes a todos. Muchas gracias. En primer lugar, quiero dar mi agradecimiento a Alma Ezcurra, que ha sido una magnífica presidenta de esta comisión, una presidenta muy flexible además; dar nuestro agradecimiento, creo que el de todos los miembros de esta comisión, que asienten además, porque así ha sido, y a ella desearle todo lo mejor.</seg>
+          <seg>Por otra parte, decirles que espero estar a la altura de todos los grupos, ser una figura institucional, que no tenga prioridad por ningún partido, sino que sea esta comisión para y por los madrileños, que es para lo que estamos aquí; así que espero que todos podamos trabajar para ello. Y lo único que les voy a pedir a todos es mucha puntualidad a la hora de empezar, porque creo que, por respeto a los miembros de esta comisión, que somos puntuales, y, por supuesto, a todos los representantes del Gobierno de la Comunidad de Madrid, que vienen puntualmente, es decir, son los primeros en llegar además, merecen que seamos puntuales; la impuntualidad es un abuso del tiempo ajeno, así que seamos todos puntuales para poder empezar a las cuatro y media de momento. Muchas gracias a todos. Continuamos con la sesión.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-1268/2024 RGEP.4044. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas está implementando el Gobierno regional para proteger al personal sanitario y administrativo de posibles agresiones en su puesto de trabajo? Tiene la palabra, señora Bonmati, para formular su pregunta... (Rumores.) Pero tiene que subir antes..., ¡claro, es que no lo tengo en el guion!, perdón. Vamos a ver, por el Gobierno, si no me equivoco, está el señor don Miguel Ángel Rodríguez Roiloa, director general; adelante. ¡Hoy me tienen que perdonar!, porque ha sido todo así como muy rápido... (Pausa.) Muchas gracias, señor director general. Ahora sí, señora Bonmati, tiene la palabra para formular su pregunta, adelante.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u9">
+          <pb n="11433"/>
+          <seg>Buenas tardes, director general. Me gustaría saber que hacen desde su dirección general en cuanto a los datos de agresiones al personal sanitario, así como a qué atribuyen el aumento de estas agresiones, y si cree que desde la Consejería de Sanidad hacen lo suficiente para proteger al conjunto de los profesionales. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u10">
+          <pb n="11433"/>
+          <seg>Muchas gracias. Señor director general, tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.intervencion" xml:id="u11" corresp="#u9">
+          <pb n="11433"/>
+          <seg>Muchas gracias, señora presidenta, y enhorabuena por su designación. Señoría, en primer lugar y, como he expuesto en anteriores intervenciones en esta comisión, quiero poner de manifiesto que los profesionales del Servicio Madrileño de Salud son el mayor valor de la sanidad pública madrileña y, por ello, uno de los principales compromisos de la Consejería de Sanidad es mejorar la gestión de su personal y sus condiciones laborales.</seg>
+          <seg>En ocasiones estos profesionales, en el ejercicio de su actividad, se pueden ver expuestos a agresiones de distinta naturaleza que, sin ninguna duda, exigen de esta Administración la máxima implicación para evitar efectos nocivos en la seguridad y salud de los mismos y por ende en la calidad del servicio que se presta. El compromiso y la preocupación de esta consejería con la materia a la que nos estamos refiriendo no es nuevo y se ha manifestado a través de distintas actuaciones a lo largo de los años.</seg>
+          <seg>La Orden 2012/2004, de 4 de marzo, de la Consejería de Sanidad comenzó a dar pasos decididos en la elaboración de directrices y líneas generales para la elaboración de planes de prevención y atención frente a situaciones conflictivas con los ciudadanos, creando, además, para ello una comisión central de seguimiento. En el seno de esta comisión se aprobó el plan marco para la prevención y detección frente a potenciales situaciones conflictivas con los ciudadanos. Por otra parte, la Comunidad de Madrid se encuentra entre las pioneras en la implantación de un registro de situaciones conflictivas con usuarios y pacientes con el objetivo de disponer de información que permita actuar con rapidez tanto en las medidas preventivas como de protección en el caso de agresiones al personal del Sermas.</seg>
+          <seg>En ese sentido, señoría, la Orden 22/2008, de 21 de enero, de la Consejería de Sanidad, creó el fichero de datos de carácter personal denominado Plan Regional de Situaciones Conflictivas. Este fichero tiene por objeto articular actuaciones integrales dirigidas a prevenir situaciones de conflicto en el marco de la Orden 212/2004.</seg>
+          <seg>Asimismo, por resolución de 29 de noviembre de 2009 se implanta en los centros sanitarios el citado registro a través del cual se registran las agresiones a trabajadores por ciudadanos en su centro de trabajo.</seg>
+          <seg>Continuando con las actuaciones llevadas a cabo en materia objeto de su pregunta, a partir del acuerdo de 9 mayo de 2017, el Consejo de Gobierno aprobó el protocolo general de prevención y actuación frente a todos los tipos de violencia en el trabajo en la Administración de la Comunidad de Madrid, este protocolo estableció un plazo de seis meses para que cada organismo público elaborara un protocolo específico de adaptación de aquel, de acuerdo con los sindicatos de sus respectivos ámbitos de actuación. En virtud de ello, mediante la Resolución 92/2019, de 1 de marzo, la Dirección General del Servicio Madrileño de Salud, aprobó el protocolo de prevención y actuación frente a la violencia en el trabajo en las instituciones sanitarios del Sermas.</seg>
+          <seg>En el esquema general de ese protocolo, que acabo de leer aparece en su apartado quinto una identificación general de los riesgos y, a continuación, en su apartado sexto la enumeración de las medidas preventivas que se deben llevar a cabo. Así pues, en función de los factores de riesgos se deciden una serie de medidas preventivas entre las que destacan, en el caso de los riesgos relacionados con el profesional, medidas de formación específica en habilidades de comunicación, medidas en manejo de situaciones conflictivas y en manejo de situaciones de estrés laboral, entre otras.</seg>
+          <seg>La implantación de ese protocolo en las instituciones del Sermas ha conllevado la divulgación de una serie de recomendaciones, así como la creación de unidades de referencia específicas para</seg>
+          <seg>atención al trabajador objeto de la agresión, en las que se garantiza el asesoramiento jurídico y administrativo al personal agredido, así como la defensa jurídica en las posibles acciones judiciales que deban seguirse. Todo ello sin perjuicio de la incorporación en los planes anuales de formación de cada una de las gerencias hospitalarias y de otros centros del Sermas y de las acciones formativas para la difusión del meditado protocolo, así como aquellas otras dirigidas a la mejora de la protección y adquisición de habilidades en materia de comunicación, manejo de situaciones de tensión y duelo, gestión de conflictos y actuaciones de auxilio y ayuda de trabajadores en caso de agresión. Esas son las medidas que se han tomado. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u12">
+          <pb n="11435"/>
+          <seg>Señora Bonmati, tiene la palabra en su segundo turno.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u13" corresp="#u11">
+          <pb n="11435"/>
+          <seg>Bueno, muchas gracias. Le solicitaría que en la segunda intervención me respondiera a qué atribuyen este tipo de agresiones, y, reitero, si creen que la actuación que hace la dirección general, el Gobierno, es suficiente para proteger al conjunto de los trabajadores.</seg>
+          <seg>Bueno, en primer lugar, me gustaría señalar que desde el Partido Socialista consideramos inaceptable el uso de la violencia como respuesta ante cualquier problema. Sin embargo, conocer cuáles son las circunstancias que motivan estas agresiones, y que, reitero, en ningún caso las justifican, nos permiten adelantarnos y prevenir las situaciones.</seg>
+          <seg>En el ámbito sanitario, que es, por definición, un espacio sensible caracterizado por una alta tensión ambiental, las personas que acuden a los centros sanitarios a recibir asistencia o que acompañan a otras, lo hacen en un estado de intranquilidad e incertidumbre máximo. Este estado anímico de tensión se acrecienta aún más cuando nos encontramos ante una situación de emergencia o urgencia.</seg>
+          <seg>Recientemente se ha publicado una encuesta realizada por Comisiones Obreras en el Hospital Universitario La Paz, entre todas las categorías profesionales y que arroja unos datos muy preocupantes, el 87 por ciento del personal reconoció haber sufrido alguna agresión a lo largo de su carrera profesional y atendiendo solo a los últimos dos años, el 56 por ciento reconoció haber recibido gritos e insultos; un 29 por ciento haber sufrido amenazas y golpes a objetos con la intención de infundirles miedo y un 7 por ciento asegura haber sufrido directamente agresiones físicas. Es decir, el 92 por ciento del personal reconoce haber sufrido algún tipo de violencia o intimidación en su puesto de trabajo en los últimos veinticuatro meses. Este porcentaje indica que no nos encontramos ante un problema puntual, sino sistémico. Y lo mismo podemos decir de la macroencuesta de Satse, en el que el 76 por ciento de las enfermeras madrileñas afirma haber tenido que hacer frente a situaciones de violencia.</seg>
+          <seg>Sin embargo, esta realidad, que denuncian los trabajadores y las trabajadoras y que reclaman también los diferentes sindicatos y colegios profesionales, contrasta con los datos de notificaciones oficiales, y no es casual. Estos mismos profesionales denuncian el escaso asesoramiento por parte del Gobierno y de la consejería en los trámites necesarios para su notificación, así como un escaso compromiso de su Gobierno y falta de medidas para garantizar la seguridad en sus puestos de trabajo, así como el apoyo posterior una vez se ha producido esta situación de violencia. Así que les animaría a que trabajen más en este protocolo que usted mismo ha desarrollado en su primera intervención para</seg>
+          <seg>ponerlo más al conocimiento de los propios trabajadores. Estos episodios no solo ponen en riesgo la integridad y seguridad de los trabajadores, sino que comprometen el normal funcionamiento del sistema sanitario.</seg>
+          <seg>Señor director general, esta situación también es consecuencia de las condiciones laborales de los profesionales y la calidad asistencial del servicio. Las agresiones son otra manifestación más de la precariedad a la que el Gobierno de la señora Ayuso condena al personal sanitario de la región, cuando profundizamos en los diversos informes que abordan esta problemática se identifica claramente que la demora en la asistencia y la percepción en la atención son las principales causas que motivan las actitudes violentas.</seg>
+          <seg>Estos conatos no pueden aislarse de las políticas que ustedes ponen en marcha, del cierre de las urgencias de Atención Primaria y atención rural, de la inexistencia de equipos completos en los centros sanitarios. Esto también desmiente los fantásticos datos de listas de espera que ustedes esperan que nos creamos, aunque, también están repuntando las acciones violentas en urgencias, tampoco es casual que la mayoría de estas agresiones se produzcan en citas ya programadas, así como en Atención Primaria; una vez más, Atención Primaria.</seg>
+          <seg>Por cierto, unas agresiones de las que las mujeres trabajadoras son especialmente víctimas. ¿Están incluyendo adecuadamente el impacto de género en estas acciones desde su Gobierno? En este sentido, desde el Partido Socialista les vamos a hacer dos propuestas, no son nuevas, porque se las llevamos repitiendo años y ustedes siguen años ignorándolas. En primer lugar, presupuesten dignamente el servicio sanitario madrileño, como se merece, dótenlo de recursos materiales y humanos necesarios. Y, en segundo lugar, respeten la profesionalidad de los trabajadores y las trabajadoras. Y le digo esto porque que la propia presidenta Ayuso diga que en algunos centros de salud no todos quieren trabajar y arrimar el hombro o que en algunos centros de salud no cogen los teléfonos, se cuelgan, de repente, no hay médicos, pues, no contribuye precisamente a rebajar la tensión. ¿Comparte usted estas declaraciones? ¿Cree que sus colegas son unos vagos y están politizados, o, por el contrario, como nosotros, que lo que están es precarizados?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u14">
+          <pb n="11436"/>
+          <seg>Tiene que terminar, señora Bonmati, por favor.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u15" corresp="#u11">
+          <pb n="11436"/>
+          <seg>Sí, un último aspecto. Por cierto, en estos mismos centros de salud no hay médicos, porque han ofrecido un tipo de libertad, la que les gusta a ustedes, la libertad a la madrileña, según la cual deben elegir entre irse al paro o acatar la pésima caótica reorganización que ustedes han puesto en marcha desde la consejería. Una vez más, pónganse a trabajar en este aspecto. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u16">
+          <pb n="11436"/>
+          <seg>Muchas gracias. Tiene la palabra el señor director general.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.duplica" xml:id="u17" corresp="#u15">
+          <pb n="11436"/>
+          <seg>Muchas gracias, señora presidenta. Señoría, respondiendo a la pregunta que me ha dirigido. En primer lugar, reiterar el compromiso de la consejería con las mejoras de las condiciones</seg>
+          <seg>laborales de los profesionales del Sermas, con su protección ante las posibles agresiones, y, bueno, remarcar que, por supuesto, creemos y mantenemos la dignidad de los profesionales de este Servicio Madrileño de Salud.</seg>
+          <seg>Por otra parte, señoría, entendemos que las medidas adoptadas, y que he expuesto anteriormente, y las herramientas implantadas, entre ellas el registro madrileño de agresiones, son eficaces y responden a la necesidad de protección de los profesionales, todo ello sin perjuicio de poder hacer las mejoras y escuchar todas las propuestas que serán bienvenidas en esta dirección general, en esta consejería.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u18">
+          <pb n="11437"/>
+          <seg>Tiene que terminar, señor director general; cuando pueda, termine, por favor.</seg>
+        </u>
+        <u who="#director-general-de-recursos-humanos-y-relaciones-laborales-rodriguez-roiloa" ana="#guest #turno.duplica" xml:id="u19" corresp="#u15">
+          <pb n="11437"/>
+          <seg>En concreto, el protocolo de prevención y actuación frente a la audiencia, que le he citado antes, define otros factores de riesgo, pero, bueno, resumiendo, como hay poco tiempo, simplemente decirle que, sin perjuicio de la incorporación de nuevas medidas, consideramos que se ha trabajado y se trabaja de forma adecuada en la protección del puesto de trabajo del profesional del Sermas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u20">
+          <pb n="11437"/>
+          <seg>Muchas gracias, señor director general. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-2727/2024 RGEP.9704. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: planes de su Gobierno para garantizar un acompañamiento de calidad en el final de la vida por parte de los equipos de atención primaria de la región. Invito a la directora general, doña Almudena Quintana Morgado, directora general Asistencial, a que nos acompañe aquí, en el estrado, para poder contestar a la pregunta. (Pausa.) Señora Carmona Osorio, tiene la palabra.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u21">
+          <pb n="11437"/>
+          <seg>Buenas tardes. Enhorabuena por su nombramiento, presidenta. Y, bueno, venimos a preguntar por la situación de acompañamiento al final de la vida en Atención Primaria. Uno de los rasgos fundamentales de la cultura occidental es nuestra negación de la muerte, intentamos no hablar de ella, esconderla lo más posible, retrasar al máximo el momento en el que los niños se enteran de qué es, y, en suma, ante la muerte nos dejamos llevar por el mecanismo de defensa más precario y más inmaduro, que es la negación. En Más Madrid somos muy respetuosos con todas las culturas, incluyendo esta, es nuestra cultura y hay que respetarla y no pretendemos cambiar eso, pero sí señalarlo, y sí, al menos, que las instituciones no estén atravesadas de esa negación de la muerte</seg>
+          <seg>y en particular el Servicio Madrileño de Salud, que, a veces, sí parece que lo está. En su texto, convertido en clásico imprescindible desde su misma publicación, Ayudar a morir, Iona Heath, se pregunta por qué son tan pocas las personas que tienen lo que se calificaría de una buena muerte. Y más aún, se pregunta, qué es esa buena muerte, y, como médica de familia de formación, estoy segura de que está muy familiarizada con esta reflexión.</seg>
+          <seg>Lo cierto es que, si intentamos pensar en el final de la vida, y más en particular, si quisiéramos preguntar sobre qué es esa buena muerte, si queremos preguntar por el final de la vida, desde el punto de vista político, lo primero que viene a la cabeza es ese falso dilema que la derecha y la extrema derecha se han empeñado en instaurar, que es eutanasia versus cuidados paliativos, como si hubiera que escoger, como si la eutanasia y los cuidados paliativos fueran mutuamente excluyentes o como si no pudieran formar parte de un continuo comprendido desde esa buena muerte de Iona Heath.</seg>
+          <seg>Desde Más Madrid, desde cualquier posición progresista en general, siempre hemos defendido que, aunque numéricamente sean muy pocos los que piden la eutanasia, deben, todos aquellos que lo soliciten, tener derecho a ella. Tienen derecho a finalizar sus días con dignidad, con paz y con amor. Ni una sola eutanasia surge de circunstancias felices y alegres, pero sí se puede conseguir para quien lo desee que en ese recuperar el control sobre el final de la vida se recupere esa dignidad, que el proceso de enfermedad ha robado, y, para todos aquellos que no desean adelantar ese final, sino dejar a la naturaleza seguir su curso, también tenemos la obligación de procurar esa buena muerte. Los cuidados paliativos son imprescindibles en ambos escenarios, en la eutanasia activa y en el de seguir la historia natural de la enfermedad. Y es una pena que el barro político generado por la extrema derecha, tanto una vez fuera del Partido Popular como cuando todavía estaba dentro, hayan jugado durante décadas a intoxicar, mezclando conceptos como sedación terminal, eutanasia, o medidas de confort.</seg>
+          <seg>Afortunadamente desde la entrada en vigor de la Ley 3/21, de 25 de marzo, el acceso a la eutanasia ha mejorado, pero en la Comunidad de Madrid distamos mucho de poder hablar de esa buena muerte, respecto a la eutanasia nos encontramos bloqueos políticos que permiten objetar a instituciones en bloque cuando la objeción de conciencia, por definición, debería ser individual. Gracias a las decisiones tomadas por la Consejería de Sanidad, además, el propio registro de solicitudes de eutanasia es tramposo, mientras que otras comunidades notifican todas y cada una de las solicitudes, aquí solamente se solicitan cuando ya se ha activado el comité, es decir, si quien la solicita se ha topado con un objetor, se ha quedado fuera, y no se eleva.</seg>
+          <seg>Si salimos de la eutanasia y nos vamos al registro de instrucciones previas, es decir, personas que no quieren una eutanasia, pero tampoco quieren un encarnizamiento terapéutico nos encontramos con problemas, por ejemplo, que el registro de instrucciones previas no se puede hacer en todos los centros de salud, valga de ejemplo Parla que tiene 130.000 habitantes y cuatro centros de salud, pero solamente se puede cumplimentar en uno de ellos, que tiene meses y meses de lista de espera.</seg>
+          <seg>Escuchaba hace poco a una señora de casi 80 años, que había conseguido separarse después de una historia de maltrato de prácticamente toda una vida, que estaba aterrorizada, porque si no tenía</seg>
+          <seg>tiempo suficiente de hacer ese registro de instrucciones previas, a lo mejor, iba a ser su maltratador, antes de que finalizara legalmente el proceso de divorcio quien iba a tomar esas decisiones por ella. Yo no sé si desde la consejería se paran a pensar en ese tipo de situaciones cuando ven esas demoras en un proceso que debería ser sencillo, mucho más natural y estar mucho menos negado.</seg>
+          <seg>Añadimos que ese registro puede ser que se pueda localizar desde la app Madrid, pero, desde luego, no conozco a nadie que haya sido capaz de encontrarlo. Además, es un registro que tiene cosas curiosas, como, por ejemplo, que exista la opción, en el registro de instrucciones previas, de marcar la casilla: rechazo de medidas inútiles. Como si algún médico, alguna vez, fuera a proponerle algo como: oiga, señora, le propongo a usted una medida inútil. Claro, yo entiendo a qué se refiere ese texto, pero planteado así al final se convierte en un documento precario que roza lo absurdo, que está muy lejos de esa idea de la buena muerte y que se centra exclusivamente en crear una protección jurídica a los profesionales basada en esta idea, absolutamente disparatada, de que, a lo mejor, algún día ingresas en el hospital o te toca una mala médica en el centro de salud y van y te asesinan, que es a lo que jugó la derecha y la ultraderecha durante muchísimos años con esa batalla cultural que a quien ha dañado es a las personas que necesitaban, precisamente, esa buena muerte.</seg>
+          <seg>A eso tenemos que añadir que para que los equipos paliativos de Atención Primaria funcionen bien, necesitan que Primaria funcione bien, en aquellos cupos en los que no hay longitudinalidad o en aquellos cupos en los que sí que hay una médica, pero tiene que hacerse cargo de los pacientes de seis cupos diferentes es muy difícil que pueda existir una atención paliativa digna. Si alguien pide una eutanasia, si alguien pide unas instrucciones previas, esto lleva un proceso deliberativo que tiene muchísimas horas, que merece muchísimas horas y que ahora mismo en Atención Primaria nadie trabaja en las condiciones como para poder atenderlo con dignidad. ¿Qué van a hacer para mejorar todo esto?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u22">
+          <pb n="11439"/>
+          <seg>Muchas gracias. Tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u23" corresp="#u21">
+          <pb n="11439"/>
+          <seg>Buenas tardes. Gracias, presidenta, y enhorabuena por su llegada. Señoría, el Gobierno de la comunidad garantiza un acompañamiento de calidad en el final de la vida de los pacientes, basado fundamentalmente en la prevención y alivio del sufrimiento de los mismos y de sus familias, respetando siempre la autonomía y dignidad de la persona. Todo ello se articula desde los equipos de Atención Primaria, una vez valorada su complejidad comparte la atención con los equipos de cuidados paliativos domiciliarios. Desde Atención Primaria, en coordinación con estos equipos, se realiza un seguimiento atendiendo a las necesidades del paciente y de su familia, así como en el acompañamiento en el posterior duelo.</seg>
+          <seg>Este modelo mejora la calidad de vida de los pacientes, tanto adultos como niños, y la de sus familias, que afrontan los problemas asociados a una enfermedad potencialmente mortal. Más allá de la Atención Primaria, la unidad de atención paliativa continuada -PAL24-, junto a los recursos del Summa 112, da respuesta a las demandas de asistencia paliativa fuera del horario laboral de los equipos de Atención Primaria. Es decir, 24 horas. Actualmente la comunidad cuenta con once equipos de soporte</seg>
+          <seg>de atención paliativa domiciliaria dentro de Atención Primaria, y seis unidades de cuidados paliativos domiciliarios concertados con la Asociación Española contra el Cáncer.</seg>
+          <seg>En el ámbito hospitalario son los profesionales de Atención Hospitalaria los que atienden a estos pacientes, y, cuando identifican situaciones muy complejas comparten esta atención con los equipos de cuidados paliativos hospitalarios dentro de los hospitales de agudos o dentro de los de media estancia. Por otra parte, existe una unidad de atención integral paliativa pediátrica, ubicada en el Hospital Niño Jesús que desarrolla su actividad en los dos ámbitos, con una asistencia continuada 24 horas, 365 días del año. Los recursos específicos de cuidados paliativos están coordinados por la Oficina Regional de Cuidados Paliativos, donde, además, se ofrece un asesoramiento sobre las actividades y los recursos de estos cuidados.</seg>
+          <seg>Por otra parte, en el ámbito de Atención Primaria, la cartera de servicios dispone del servicio de atención al paciente con necesidad de cuidados paliativos, dirigido especialmente a personas diagnosticada de enfermedad avanzada o terminal, incurable y progresiva. En 2023, este servicio tuvo una cobertura del 120 por ciento. Es decir, atendió a más pacientes de los asignados y mejoró con respecto a 2022 en todos los criterios de buena atención obteniendo una puntuación de 3,17 sobre 5. Además, en 2017 se estableció un plan de actuación para dar cumplimiento a las garantías establecidas de la Ley 4/2017, de 9 de marzo, y así los ciudadanos pueden otorgar sus instrucciones previas en las unidades administrativas de los centros de salud, dentro de la red de Atención Primaria; instrucciones que recogen la voluntad de una persona de forma expresa, libre y anticipada sobre los cuidados y tratamientos de su salud o el destino de su cuerpo, que será obligado cumplimiento si en algún momento no puede expresar su voluntad.</seg>
+          <seg>Actualmente, setenta y tres centros de salud y cinco consultorios locales están habilitados como puntos de tramitación y registro de estas instrucciones, en cuarenta y tres localidades distintas, divididos entre las siete direcciones asistenciales, cubriendo así toda la población. En 2023 se generaron 8.107 citas en sesenta y siete centros de salud y cuatro consultorios locales en relación con estas instrucciones previas y en lo que va de 2024, 3.945 en setenta y tres centros de salud y ocho consultorios.</seg>
+          <seg>Para mejorar la cualificación y el desempeño de los profesionales que ofrecen atención a estos pacientes en el final de su vida la comunidad dispone, además, de un plan específico de formación en cuidados paliativos dentro del Plan Anual de Formación continuada. Respecto a lo que me contaba sobre la eutanasia sabe que desde la Comunidad de Madrid garantizamos el proceso de eutanasia, cumplimos en rigor la normativa vigente y garantizamos el derecho de los madrileños a solicitarlo cuando consideren.</seg>
+          <seg>En cuanto al registro de objetores respetamos el derecho de los profesionales a entrar y salir de ese registro cuando ellos consideren necesario y en virtud de su propio derecho. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u24">
+          <pb n="11440"/>
+          <seg>Muchas gracias, señora directora general. Señora Carmona, a usted no le queda nada de tiempo; lo siento. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-2873/2024 RGEP.10374. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Cuartero Lorenzo, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Es la reproducción asistida una medida estratégica de este Gobierno para revertir la baja natalidad de la región durante la presente legislatura? Contesta a la pregunta la directora general, doña Almudena Quintana; le ruego que permanezca aquí, en el estrado, para poder contestar. La pregunta la formula la portavoz del Grupo Parlamentario Vox, y tiene la palabra la señora Cuartero; adelante.</head>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u25">
+          <pb n="11441"/>
+          <seg>Muchas gracias. Bienvenida de nuevo, señora Quintana; como siempre, un placer tenerla en esta comisión para responder a nuestras preguntas. La pregunta que le dirijo hoy es para conocer si la reproducción asistida es una medida estratégica del Gobierno de la Comunidad de Madrid para revertir la baja natalidad de la región durante la presente legislatura.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u26">
+          <pb n="11441"/>
+          <seg>Muchas gracias. Tiene la palabra, señora directora general.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u27" corresp="#u25">
+          <pb n="11441"/>
+          <seg>Gracias, presidenta. Señoría, el Gobierno de la Comunidad de Madrid está firmemente comprometido con el apoyo a la natalidad y la protección de la maternidad. Así, en enero de 2022 se aprobó la estrategia de protección a la maternidad y paternidad y de fomento de la natalidad y la conciliación 2022-2026. Una estrategia que se ha convertido en uno de los tres ejes más importantes de esta legislatura, y que tan buenos resultados nos está dando, Madrid es la región con mayor tasa de natalidad de España, con 52.300 nacimientos en 2023, un 2,7 por ciento más que en 2022. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u28">
+          <pb n="11441"/>
+          <seg>Muchas gracias, señora directora general. Tiene la palabra la señora Cuartero; adelante.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u29" corresp="#u27">
+          <pb n="11441"/>
+          <seg>Muchas gracias, presidenta. Señora Quintana, el número medio de hijos nacidos por mujer en España se situó en el año 2023 en 1,12 niños, y la edad media de maternidad fueron los 32,6 años en el año 2022. Estas no son buenas cifras, supone que nacen 52.319 niños en comparación con los 94.526 que nacieron el año que nací yo, en el 74. Es crucial entender que la baja natalidad no es simplemente una cuestión de capacidad biológica, sino que también está profundamente enraizada, la natalidad, en factores socioeconómicos, culturales y personales. Por eso, me preocupa especialmente la promoción que actualmente está llevando la Comunidad de Madrid en relación con los métodos de reproducción asistida, porque, si bien es verdad que los métodos de reproducción asistida, incluso la fecundación in vitro, pueden solucionar determinados problemas de fertilidad, desde nuestro grupo parlamentario estamos muy preocupados porque se lleve a las mujeres a considerar que pueden recurrir a la fecundación in vitro, a los procedimientos de promoción de la fecundidad, como sustitutivos de lo que es la fertilidad natural.</seg>
+          <seg>Le digo esto, porque en el año 2023 hubo más nacimientos de madres mayores de 40 años que de madres menores de 25 años. De hecho, 2.761 nacimientos fueron de madres mayores de 40</seg>
+          <seg>años frente a 2.662 de madres menores de 25 años. Y es bien conocido que a partir de los 40 años se recurre con mucha mayor frecuencia a los procedimientos de fecundación asistida, a los procedimientos de fertilización.</seg>
+          <seg>Bien, con estos datos, usted podría decirme cuál es la tasa de probabilidad de nacimiento de un niño sano a partir de los 40 años en la sanidad pública de la Comunidad de Madrid acudiendo a métodos de fertilización o de fecundación in vitro; insisto, porcentaje de niños sanos nacidos cuando una mujer mayor de 40 años recurre a un método de reproducción asistida. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u30">
+          <pb n="11442"/>
+          <seg>Muchas gracias, señoría. Tiene la palabra para contestar la señora directora general; adelante.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u31" corresp="#u29">
+          <pb n="11442"/>
+          <seg>Pues la tasa como tal no se la puedo decir porque no me lo he traído. Pero volviendo a sobre nuestra estrategia para fomentar la natalidad, la maternidad y la paternidad dentro de la Comunidad de Madrid, sí que le puedo contar que, en relación con esta estrategia de protección, de las 80 medidas de la estrategia, 32 están dirigidas a apoyar la natalidad. Algunas de ellas son muy novedosas.</seg>
+          <seg>En relación con la reproducción asistida: 1. Se establece el desarrollo de una nueva regulación de los centros para mejorar su calidad y su seguridad y con ello se pretende incrementar las garantías en la aplicación de estas técnicas y contribuir a la consolidación de los centros a la vanguardia europea.</seg>
+          <seg>2. Además, se desarrollan medidas para mejorar el diagnóstico precoz de problemas de fertilidad y adelantar los inicios de tratamiento para evitar retrasos en la gestación que pueden suponer futuros riesgos, y se están desarrollando actuaciones como mejorar la accesibilidad desde Atención Primaria a las consultas monográficas. Se refuerza el papel del médico de Atención Primaria en el asesoramiento, estableciendo un protocolo que agiliza la derivación de las pacientes y de los pacientes a los hospitales. Para ello, se crean agendas monográficas para consultas de reproducción humana asistida dependientes de los servicios de ginecología, y Atención Primaria puede derivar directamente a dicha consulta si procede. También se han puesto en marcha consultas de alta resolución para agilizar la atención y los diagnósticos y poder adelantar, en su caso, el inicio del tratamiento. Se facilita a los pacientes que lleguen a la consulta de ginecología con las pruebas necesarias para ser valoradas. Se incrementa también el número de hospitales con técnicas en diagnóstico genético preimplantacional. Además, se potencian los bancos de gametos y embriones, dotando de recursos al banco de ovocitos del Hospital Universitario Príncipe de Asturias para poder desarrollar su actividad de forma adecuada. Para ello está en proceso la compra de ovocitos a través de un banco externo, al tiempo que se tramita para el resto de hospitales que realizan técnicas de fecundación in vitro.</seg>
+          <seg>3. En cuanto al acceso a los tratamientos, se apuesta por la flexibilización y la ampliación de los criterios. Se está incrementando progresivamente hasta los 45 años la edad el acceso a estos tratamientos. Las mujeres podrán someterse a tratamientos de reproducción asistida después de haber tenido el primer hijo y el número de intentos completos pasa de tres a cuatro.</seg>
+          <seg>4. Se propone también la reducción de las listas de espera en consultas y se garantiza la libertad de elección de hospital para generar así una lista de espera común. Está en marcha el plan de fertilidad en red. Además, se establece en sesenta días la demora media para pacientes de prioridad normal y se está desarrollando la cartera de servicios en las unidades existentes y valorando la apertura de nuevas. En 2024 se ha abierto consulta de reproducción humana asistida con técnicas de inseminación artificial en el Hospital Infanta Sofía, el Rey Juan Carlos, y el General de Villalba. Además, en los hospitales que solo realizan la inseminación con semen de pareja, se facilitará su acreditación para hacerlo con semen de donante.</seg>
+          <seg>Y 5. Por último, la estrategia plantea la puesta en marcha del banco madrileño de ovocitos y potencia el de embriones.</seg>
+          <seg>Señoría, este Gobierno trabaja para romper barreras que demoren e impidan tener hijos, y en el ámbito asistencial estamos trabajando en medidas para mejorar la accesibilidad, disminuir los tiempos de demora, permitir la libre elección, flexibilizar y ampliar los criterios de acceso y activar el banco de ovocitos. Es un compromiso manifestado con la aprobación de la Resolución 555 /2022, en la que se establece el acceso al tratamiento de la reproducción humana asistida de mujeres sin hijos o con un hijo sano, la ampliación desde julio de 2023 del límite para acceder al tratamiento de los 43 años cumplidos y la incorporación cada año de un nuevo tramo de edad hasta los 45 cumplidos en 2025. Y, asimismo, se establece la ampliación del límite máximo de ciclos de fecundación in vitro a cuatro intentos con gametos propios, como donados; actuaciones que no existen en otras comunidades y que demuestran nuestro compromiso por mejorar la accesibilidad y el alcance de todos a la reproducción asistida. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u32">
+          <pb n="11443"/>
+          <seg>Muchas gracias, señora Cuartero; tiene algo más de un minuto y medio para su siguiente intervención.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u33" corresp="#u31">
+          <pb n="11443"/>
+          <seg>Gracias, presidenta. Señora Morgado, pues, mire, ya le voy diciendo que, por favor, vayan mirando el dato de la tasa de éxito en reproducción asistida para mujeres mayores de 40 años, particularmente entre los 40 y los 45 años, porque yo sí le voy a dar datos. Hay un investigador español, Francisco Güell, bastante prestigioso -puede encontrar usted bastante información sobre sus trabajos, sobre todo, sobre los trabajos que últimamente ha realizado de investigación- acerca, precisamente, de este dato por el que yo le estoy preguntando, que es el porcentaje, la probabilidad de que nazca un niño de una mujer mayor de 40 años con un tratamiento de reproducción asistida. Los datos oficiales de los institutos más prestigiosos reales son del 1,7 por ciento, las clínicas en la Comunidad de Madrid dan rangos totales, es decir, de cualquier mujer, sea cual sea su edad, cercanos al 90 por ciento, que son mentira.</seg>
+          <seg>Usted dice que va a trabajar por la natalidad. Bueno, pues yo voy a trabajar porque a las mujeres españolas no se las engañe, porque se las diga alto y claro que a partir de los 40 años la tasa de éxito de tener un niño, es decir, de llegar a dar a luz un niño vivo cuando uno acude a procedimientos de reproducción asistida, máxime cuando es con sus propios embriones, con sus propios ovocitos, no</seg>
+          <seg>llega al 2 por ciento. Y no son datos míos. Insisto, son datos de una investigación, además, pagada por alguien que no es una institución provida sino por la propia Unión Europea. Yo voy a trabajar porque los hospitales de la Comunidad de Madrid informen a todas las mujeres de estos datos.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u34">
+          <pb n="11444"/>
+          <seg>Termine, por favor, señora Cuartero, se ha terminado su tiempo.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u35" corresp="#u31">
+          <pb n="11444"/>
+          <seg>Termino. También voy a trabajar porque les digan que entre el 20 y el 24 por ciento aumenta el riesgo de que los niños que nacen tras una fecundación in vitro tengan problemas de salud y problemas de salud mental. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u36">
+          <pb n="11444"/>
+          <seg>Muchas gracias. Señora directora general, tiene cuarenta y un segundos por si los quiere utilizar; adelante.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u37" corresp="#u35">
+          <pb n="11444"/>
+          <seg>Gracias, presidenta. Señoría, en la Comunidad de Madrid estamos firmemente comprometidos con la protección de la natalidad, así como con el fomento de la misma y por ello estamos haciendo de la reproducción asistida el eje principal de nuestra tarea. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u38">
+          <pb n="11444"/>
+          <seg>Muchas gracias, señora directora general; le ruego que se quede porque nos queda una pregunta más con usted.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-3049/2024 RGEP.10928. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Diego Figuera Álvarez, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: planes del gobierno para mejorar la atención a la salud mental de las personas mayores de la región. Le corresponde la palabra al Grupo Parlamentario Más Madrid, al señor Figuera Álvarez, a quien le doy la palabra para su formulación; adelante.</head>
+        <u who="#figuera-alvarez" ana="#regular #turno.intervencion" xml:id="u39">
+          <pb n="11444"/>
+          <seg>Buenas tardes a todos y todas. Bienvenida, presidenta; espero que pueda hacer una buena labor, y esperamos cumplir nosotros también con la nuestra de puntualidad.</seg>
+          <seg>Y, bueno, lo que le quería preguntar a la directora general era sobre los planes del Gobierno para mejorar la atención de la salud mental de las personas mayores en la región. Espero que esta vez haga usted una excepción y no me cuente la línea 5 del Plan de Salud Mental 22-24, que es una línea para la atención a las personas mayores, que sé que es novedosa y que celebramos. Lo que quiero que nos cuente es cómo va la ejecución de ese plan a la mitad de su trayectoria, porque no hemos tenido ni un solo dato y, sobre todo, específicamente para la prevención y la atención a las personas mayores en nuestra región. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u40">
+          <pb n="11444"/>
+          <seg>Tiene la palabra la directora general para contestar aquello que ella considere; adelante.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u41" corresp="#u39">
+          <pb n="11445"/>
+          <seg>Gracias, presidenta. Señoría, no hay salud sin salud mental, y creo que usted ya me la ha escuchado muchas veces. Por ello, el Gobierno de la Comunidad de Madrid trabaja desde hace años para atender y mejorar la salud mental de todos los madrileños, también de las personas mayores. Los cambios demográficos tienen gran relevancia a la hora de planificar y gestionar la asistencia en los recursos que los ciudadanos necesitan para cubrir sus necesidades, tanto en el ámbito sanitario como en el social. El aumento de la esperanza de vida en la comunidad, unido a la disminución de la natalidad, está modificando el perfil de la población, con una tasa de envejecimiento en el año 2021 del 18,1 por ciento y una tasa de sobre envejecimiento del 49,4 por ciento.</seg>
+          <seg>En relación con la salud mental, el incremento de la población mayor va a determinar una mayor carga de enfermedad, tanto por la patología específica, que se inicia en edades tardías, como por la evolución temporal de cuadros iniciados en la juventud. No podemos obviar que la atención a los trastornos mentales en las personas de edad avanzada presenta características que la diferencian de la población general, lo que hace diferente, también la forma de abordarlo.</seg>
+          <seg>En este contexto, la Consejería de Sanidad, a través de la Oficina Regional de Coordinación de Salud Mental y Adicciones, abordaba la atención a la salud mental de las personas mayores con actuaciones puntuales en el Plan de Salud Mental 18-20. Y, sin embargo, en la actualidad el Plan 22-24 lo hace a través de una línea estratégica completa. Es una línea exhaustiva, que marca la ruta a seguir en los próximos años, y que contiene actuaciones para las personas mayores, tanto a nivel comunitario como hospitalario. Asimismo, contempla acciones a desarrollar para este grupo como trastorno mental grave, deterioro cognitivo y otras necesidades de salud mental. Además, establece especialmente coordinación entre las distintas instancias sociosanitarias implicadas.</seg>
+          <seg>Esta línea estratégica, desarrollada a través de un grupo de trabajo multiprofesional, establece los siguientes objetivos: en primer lugar, mejorar la atención. En este sentido, establece una mejor coordinación y gestión de la atención en cada área clínica o equivalente, la promoción y mejora de la atención a mayores de 65 años, así como los casos de violencia y maltrato. El segundo objetivo es mejorar la atención hospitalaria a personas mayores con problemas de salud mental, ampliando el acceso a los recursos hospitalarios y proporcionando asistencia hospitalaria especializada a pacientes con perfil psicogeriátrico. En tercer lugar, atender a personas mayores con trastorno mental grave, mejorando su identificación y diagnóstico y promoviendo la efectividad de las intervenciones. El cuarto objetivo busca mejorar la atención de pacientes con deterioro cognitivo, mejorando la detección precoz y el abordaje multidisciplinar también de sus familias y cuidadores. Y, en quinto lugar, se establece la coordinación entre las instancias implicadas, centros de atención sanitaria y de salud mental, de dependencia, centros de ingresos de carácter involuntario o de cuidados prolongados. Y, por último, dibuja líneas para reforzar y enriquecer el conocimiento en el ámbito de la psicogeriatría.</seg>
+          <seg>Señoría, la Comunidad de Madrid dispone de una valiosa herramienta, el Plan de Salud Mental y Adicciones, que busca mejorar la salud mental de la población con especial consideración hacia las personas mayores. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u42">
+          <pb n="11446"/>
+          <seg>Muchas gracias. Señor Figuera, tiene la palabra.</seg>
+        </u>
+        <u who="#figuera-alvarez" ana="#regular #turno.replica" xml:id="u43" corresp="#u41">
+          <pb n="11446"/>
+          <seg>Quisiera saber si a la directora general le queda tiempo para una siguiente intervención.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u44">
+          <pb n="11446"/>
+          <seg>Le quedan dos minutos.</seg>
+        </u>
+        <u who="#figuera-alvarez" ana="#regular #turno.replica" xml:id="u45" corresp="#u41">
+          <pb n="11446"/>
+          <seg>Vale, porque, como me podía imaginar, pues, simplemente nos ha leído las líneas maestras de la línea 5 del Plan de Salud Mental y no sabemos apenas nada de cómo va en su ejecución. La transparencia es cero. Cuando preguntamos sobre esto todavía nos dicen que está en curso. ¿Cuándo se va a hacer la evaluación, si estamos a mitad del plan?, porque, efectivamente, hay 1,2 millones de personas mayores, el 18 por ciento de la población, va aumentando. Afortunadamente, la longevidad de la población va siendo cada vez mayor, y tenemos una gran esperanza de vida, pero las condiciones de vida de estas personas mayores no han mejorado significativamente, y eso es muy importante, porque la atención a la dependencia, de la cual depende la prevención a la salud mental, está en sus momentos más bajos. El dinero que se gasta en dependencia y en atención a esa prevención de salud mental prácticamente es el mismo que hace quince años y estamos a la cola de todas las comunidades autónomas.</seg>
+          <seg>Nosotros pensamos que la persona mayor no debe ser solo un sujeto de consumo, sino un sujeto de derecho, porque así lo dice la Convención de las Personas con Discapacidad y Dependencia, pero nada ha cambiado, seguimos en una línea absolutamente continuista y, desde luego, celebramos la línea 5, pero es que no sabemos absolutamente nada de ella, ni cuáles son las condiciones para mejorar las condiciones de vida de esta población, sobre todo mujeres en el ámbito rural, como en otros ámbitos como Castilla y León, que, precisamente no tienen un Gobierno progresista, ha puesto en marcha cambios en las líneas de vida, como, por ejemplo, A gusto en casa o las supermanzanas en Barcelona. Hay muchos ejemplos de cambio en la en la convivencia, para que las personas mayores sigan teniendo vida independiente, que mejora sus condiciones de vida y en general, así mejoran su prevención de problemas de salud mental, que, desde luego, sabemos que van a aparecer.</seg>
+          <seg>Tampoco sabemos cómo se va a reforzar la Atención Primaria, de lo que se habla también en la línea 5 para que las personas mayores puedan tener una longitudinalidad a la hora de ser atendidas. Se sabe que el mismo médico de Atención Primaria va a mejorar hasta un 25 por ciento la calidad de vida y la expectativa de vida de estas personas mayores.</seg>
+          <seg>¿Cómo vamos a hacer para cambiar el modelo de convivencia en el sentido de la atención en las residencias? El modelo de residencias y la atención sanitaria, y no digamos de salud mental, está bajo mínimos, porque los profesionales de Atención Primaria apenas pueden funcionar, y aquí no se ha puesto en marcha el gestor de casos, y esto es absolutamente fundamental.</seg>
+          <seg>Y a nivel ya de centro de salud mental, la psicogeriatría o la atención a los problemas de salud mental en los centros de salud mental prácticamente se resume en una prescripción de un psicofármaco. Nosotros desde el ministerio, a pesar de todo el revuelo que se ha creado con el tema de la nueva línea</seg>
+          <seg>del ministerio, en tanto Atención Primaria, justo hoy se reunían a nivel europeo con la comisionada de Salud Mental, estamos intentando y vamos a intentar que el consejo interterritorial apruebe medidas de mejora de esa atención con psicoterapia, con medidas psicosociales, para estas personas mayores y por cambiar el modelo residencial. Me gustaría que me especificara más si esto se va a hacer así y cómo va el Plan de Salud Mental en el sentido de la línea 5. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u46">
+          <pb n="11447"/>
+          <seg>Muchas gracias. Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u47" corresp="#u45">
+          <pb n="11447"/>
+          <seg>Gracias, presidenta. Señoría, como sabe, además del Plan de Salud Mental al que me he referido, la Comunidad de Madrid dispone del Plan de Prevención del Suicidio 2022-2026. Es una herramienta con un enfoque de salud pública, multisectorial y participativo, tal y como recomienda la OMS, que trascienda a la línea estratégica de prevención del suicidio, enmarcada solo en el ámbito sanitario recogido en el Plan 1820.</seg>
+          <seg>El suicidio es la primera causa de muerte externa no natural en España, por encima de los accidentes de tráfico. Si bien es cierto que la Comunidad de Madrid se sitúa por debajo de la media de España en el global de la población, no es menos cierto que las tasas más altas se dan en personas entre 65 y 74 años. Para reducirlas, los aspectos más relevantes del plan son, en primer lugar, la coordinación y organización entre las entidades administrativas que trabajan en las necesidades específicas de la población mayor. En segundo lugar, los sistemas de información y vigilancia epidemiológica, como base de ayuda para implementar medidas de apoyo y actuaciones preventivas efectivas. El tercer aspecto, la limitación de acceso a los medios, como el control en Administración de medicamentos o la reducción del consumo de alcohol y droga.</seg>
+          <seg>Y, señoría, ya sé que, frente a un uso correcto de los fármacos, ustedes prefieren la participación en servicios sociales, poniendo en duda el trabajo de los psiquiatras, los psicólogos y todos los profesionales que con su buen hacer llevan siglos mejorando la calidad de vida de pacientes con una enfermedad mental. Establece este plan también acciones para concienciar a la sociedad, así como para prevenir el suicidio y promocionar la salud mental en grupos selectivos y vulnerables. Y, por último, la necesidad de dirigirse a los supervivientes mediante el apoyo y los tratamientos necesarios.</seg>
+          <seg>En definitiva, señoría, tenemos dos herramientas, el Plan de Prevención del Suicidio en la Comunidad de Madrid y el Plan de Salud Mental, que reflejan la importancia que tiene la salud mental de las personas mayores para este Gobierno. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u48">
+          <pb n="11447"/>
+          <seg>Muchas gracias. Señor Figuera, le quedan veinticinco segundos en su último turno; adelante.</seg>
+        </u>
+        <u who="#figuera-alvarez" ana="#regular #turno.replica" xml:id="u49" corresp="#u47">
+          <pb n="11447"/>
+          <seg>Gracias. Yo creo que la directora general no se ha leído las palabras ni el trabajo que se está haciendo desde el ministerio. Nosotros no estamos en contra de la prescripción de psicofármacos, yo soy psiquiatra y la doctora Marta Carmona, los dos diputados, somos psiquiatras y estamos en el servicio de la Comunidad de Madrid y estamos prescribiendo psicofármacos. Lo que decimos es que hay que hacer algo más, hay que invertir más en esas otras líneas alternativas,</seg>
+          <seg>que mejoren y que prevengan la salud, y en este caso la salud de las personas mayores. Para eso necesitamos mejores condiciones de vida y trabajar sobre los condicionantes de la salud mental y sobre el deterioro físico de muchas personas mayores que al ser mal atendidas en Atención Primaria, en Atención Hospitalaria, realmente tienen menos posibilidades de vivir más y mejor.</seg>
+          <seg>Esto es lo que queremos y espero que la Comunidad de Madrid y la Consejería de Sanidad, en consonancia con la Consejería de Asuntos Sociales, se pongan las pilas e inviertan más recursos y con mayor continuidad. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u50">
+          <pb n="11448"/>
+          <seg>Muchas gracias. Señora directora general, le queda medio minuto más o menos.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u51" corresp="#u49">
+          <pb n="11448"/>
+          <seg>Gracias, presidenta. Señoría, el compromiso del Gobierno de la Comunidad de Madrid de ofrecer y garantizar la mejor asistencia sanitaria a todos los madrileños es incuestionable. También la atención a los problemas de salud mental que sufren las personas mayores y prueba de ello son las numerosas actuaciones que en este ámbito, desde hace más de una década estamos poniendo en marcha. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u52">
+          <pb n="11448"/>
+          <seg>Muchas gracias. Vamos a pasar al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-1279/2024 RGEP.4068. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿En qué estado de desarrollo se encuentra el proyecto relativo al nuevo centro de salud anunciado en Abrantes? Le pido, por favor, a la directora general de Infraestructuras Sanitarias, señora Cabrero López, que suba para poder contestar a la siguiente pregunta. (Pausa.) Muchas gracias, directora general. Tiene la palabra para la formulación de la pregunta la señora Bonmati García; adelante.</head>
+        <u who="#rubio-caballero" ana="#regular #turno.intervencion" xml:id="u53">
+          <pb n="11448"/>
+          <seg>Sí, una cuestión previa: iba a intervenir yo, como anunciamos, ¿de acuerdo?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u54">
+          <pb n="11448"/>
+          <seg>¡Ah!, perdone, no lo tengo aquí; pues nada, señor Rubio, adelante.</seg>
+        </u>
+        <u who="#rubio-caballero" ana="#regular #turno.replica" xml:id="u55">
+          <pb n="11448"/>
+          <seg>Muchas gracias. Muchas gracias, directora. En primer lugar, queremos saludar a la vecina de Carabanchel que ha venido a acompañarnos para interesarse por la situación del centro de salud, y queremos preguntarle en qué estado de desarrollo se encuentra el proyecto actual del centro de salud anunciado en Abrantes hace dos semanas, escasamente nosotros hablábamos con usted de veinte años de promesas incumplidas, de sectarismo territorial y de falta de asignación suficiente en los presupuestos para poder atender los compromisos.</seg>
+          <seg>Les decíamos también que ustedes hace años que decidieron desmantelar la sanidad pública, empezando por la Atención Primaria, y esa política de demolición de los servicios públicos ha llegado a su máxima expresión esta legislatura con la señora Ayuso. Y un claro ejemplo del incumplimiento que ustedes hacen en materia de centros de salud lo tienen en los centros de salud de Abrantes, de Comillas, o en el del 15 de Mayo. En el centro de salud de Abrantes hay un proyecto básico, que es 2020, usted hace quince días dijo que el expediente iba camino de la Comisión de Gobierno, y nosotros lo que no oímos es que el expediente, primero, iba a recorrer África, Asia, América y Oceanía. Porque, desde 2020 que hay un proyecto básico de ejecución en 2024 ha pasado tiempo más que suficiente como para que hubieran empezado con alguna actuación.</seg>
+          <seg>Lo que queremos son compromisos claros y compromisos concretos con los vecinos y vecinas de Carabanchel y le preguntamos en qué fecha se va a llevar la aprobación de la construcción al Consejo de Gobierno, ¿se va a llevar esta misma semana, que pasado mañana hay Consejo de Gobierno? ¿Qué plazos concretos hay planificados para la puesta en funcionamiento del centro? ¿Qué presupuesto finalista hay destinado para la construcción de este centro? ¿Se compromete usted hoy en sede parlamentaria a que se comience, al menos, la construcción este año? Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u56">
+          <pb n="11449"/>
+          <seg>Muchas gracias. Señora directora general, tiene la palabra; adelante.</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.intervencion" xml:id="u57" corresp="#u55">
+          <pb n="11449"/>
+          <seg>Buenas tardes, presidenta, señorías. Enhorabuena, presidenta. A ver, el Servicio Madrileño de Salud dispone de una parcela ubicada en la avenida de Abrantes, 113, que tiene una superficie de 3.020 metros cuadrados aproximadamente, de la que se realizó un convenio de cesión. Siendo esta parcela donde se ubicará el futuro centro de salud de Abrantes, sustituyendo al que actualmente está ubicado en la avenida de Abrantes, 55. El proyecto, que está definido, comprende la construcción de doce consultas de medicina de familia, de diez consultas de enfermería, tres consultas de pediatría y enfermería pediátrica, una unidad de psicoprofilaxis, una unidad de fisioterapia, una unidad de salud bucodental, así como una zona de extracciones, apoyo administrativo, zona de instalaciones y servicios con una previsión de 4.500 metros cuadrados construidos. Esto es en referencia a lo que vamos a construir.</seg>
+          <seg>En octubre de 2019 se iniciaron los trámites para el expediente de contratación de la redacción del proyecto básico y ejecución de obra. Esto dio lugar a la licitación del expediente para realizar el proyecto, que es a lo que usted se refiere, en 2020, quedó suspendida en marzo de 2020 por la declaración del estado de alarma. A partir de 2020, ha habido cambios normativos, cambió el código técnico de edificación, además, la situación geopolítica hizo que subieran mucho el precio de las materias primas, lo que nos ha llevado a tener que actualizar el proyecto de ejecución y replanteárnoslo con ese nuevo código técnico. El proyecto de ejecución se actualizó con fecha 29 de diciembre de 2023 y se encuentra totalmente supervisado con fecha 22 de mayo de 2024.</seg>
+          <seg>Actualmente la ejecución de las obras del centro de salud de Abrantes se encuentran incluidas en la tramitación de un expediente para la licitación de 16 centros de salud, tal y como les indiqué hace</seg>
+          <seg>quince días. También está incluida la dirección facultativa y el control de calidad de las obras. Teniendo en cuenta los plazos actuales para la tramitación del expediente, se prevé, tal y como les dije, que las obras se puedan iniciar en diciembre de 2024, con un plazo de ejecución de veinticuatro meses.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u58">
+          <pb n="11450"/>
+          <seg>Gracias. Señor Rubio, tiene la palabra en su segundo turno.</seg>
+        </u>
+        <u who="#rubio-caballero" ana="#regular #turno.replica" xml:id="u59" corresp="#u57">
+          <pb n="11450"/>
+          <seg>Muchas gracias. Pues decíamos veinte años de promesas incumplidas, porque el centro de salud de Abrantes, por lo que usted dice, no va a estar este año, como se había comprometido el concejal de distrito con las asociaciones. El concejal de distrito, hace escasas fechas, aseguró que se iba a construir este año, tal y como usted lo está planteando, el centro de salud no va a estar disponible, calculamos, hasta la primavera de 2027, justo un mes y medio o dos antes de las elecciones, volverán a hacer lo mismo que hicieron antes de las elecciones de 2023, colocar un cartel y, luego, los vecinos y vecinas de Carabanchel tendrán que esperar a que pasen las elecciones, un montón de meses, para poder disfrutar de un centro de salud con plenas garantías. Sí que es cierto que hubo problemas con la pandemia y con la tramitación de los expedientes y los costes de los productos de todo tipo, pero ustedes no tuvieron ningún problema en gastar el dinero en el Zendal, porque el Zendal para ustedes sí era prioritario, y el centro de salud de Abrantes y otros centros de salud no eran prioritarios.</seg>
+          <seg>Miren ustedes, nosotros les decíamos también que hay un sectarismo territorial que afecta a la salud de las personas, ustedes intentan defender o hablan de defender la igualdad política entre todos los españoles, pero no son capaces de defender la igualdad de salud ni siquiera en los distritos de Madrid capital. Porque, miren ustedes, por sus decisiones políticas, por la dificultad de acceso a los servicios de urgencias, por el cierre de las urgencias extrahospitalarias, por todas las decisiones políticas que han adoptado ustedes nos encontramos con que los distritos, como Hortaleza, Carabanchel, Villaverde, Usera, Vicálvaro, Puente de Vallecas y Villa de Vallecas tienen menor esperanza de vida media que los madrileños de los distritos del norte de la capital. No son capaces, ni siquiera de garantizar el acceso en igualdad de condiciones a algo tan básico como la esperanza de vida de los madrileños y madrileñas.</seg>
+          <seg>¿Qué más tiene que ocurrir en Abrantes para que ustedes den prioridad a este centro? Usted sabe perfectamente, que es la directora general de Infraestructuras, que este local está en un bajo y en un sótano de un edificio de viviendas, consultas que no tienen ventilación que los residuos biológicos están en un espacio también sin ventilación, que no hay intimidad para los pacientes, que los sistemas de refrigeración y climatización son absolutamente deficientes. Por no hablar también de que es un centro caído en cuanto a los profesionales, los vecinos de Abrantes, de Carabanchel, en multitud de ocasiones se han encontrado con demoras de cuarenta cinco días para poder tener una cita en Atención Primaria e incluso a finales de noviembre llegó a ocurrir que no había forma humana de citarse, porque no había condiciones. Nosotros hablamos de eso y de que faltan muchos médicos, enfermeras y demás, pero también hablamos de que ustedes hacen una mala gestión del presupuesto.</seg>
+          <seg>Ustedes anunciaron un hospital de pandemias –hicieron muchos anuncios, publirreportajes, parecía una teletienda lo que hicieron con el Zendal-, pero, yendo a lo serio y a lo importante, ustedes en el Zendal llevan invertidos, bajo nuestro punto de vista, gastados, más de 200 millones de euros, con 8 o 10 millones de euros el centro de salud de Abrantes estaría construido, pero son sus decisiones políticas las que castigan a los vecinos y vecinas de muchos distritos de la ciudad y lo único que les interesa son las políticas de bombo y escaparate.</seg>
+          <seg>Señora directora general, le pedimos que reconsideren lo que están haciendo y que, por favor, por el bien de los vecinos y vecinas de Carabanchel, de Latina, de Usera y de Villaverde, reconduzcan el presupuesto de la Comunidad de Madrid para reflotar la Atención Primaria, que es lo que se merecen los vecinos y vecinas.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u60">
+          <pb n="11451"/>
+          <seg>Muchas gracias. Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.duplica" xml:id="u61" corresp="#u59">
+          <pb n="11451"/>
+          <seg>Mire, señoría, lo único que puedo decir a los vecinos de Abrantes es que empezaremos Abrantes y quince más este año y que tendrán 4.500 metros cuadrados de las mejores instalaciones sanitarias en su barrio, es todo lo que tengo que decirle.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u62">
+          <pb n="11451"/>
+          <seg>Muchas gracias. Aprovecho para dar la bienvenida a la Asamblea a la vecina de Carabanchel; bienvenida a esta Asamblea, que es la Asamblea de todos los madrileños, así que sea muy bienvenida. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>PCOC-3149/2024 RGEP.11343. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Cuartero Lorenzo, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Qué acciones prevén desde el Gobierno de la Comunidad de Madrid para mejorar la infraestructura de transporte y accesibilidad al nuevo centro de salud de Paracuellos de Jarama? Para responder a la pregunta sigue con nosotros la directora general de Infraestructuras. Tiene la palabra la señora Cuartero para su formulación; adelante.</head>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u63">
+          <pb n="11451"/>
+          <seg>Muchas gracias, presidenta. Agradezco de nuevo la presencia aquí de la directora general de Infraestructuras Sanitarias para hablar del plan previsto para la planificación y construcción de un nuevo centro de salud en Paracuellos del Jarama.</seg>
+          <seg>El pasado mes de noviembre, como usted sabe, bueno, si no lo sabe se lo cuento yo, nuestro grupo parlamentario trajo a esta comisión una pregunta sobre la valoración del Gobierno en relación con la prestación de los servicios de Primaria en el municipio de Paracuellos del Jarama, mencionamos que en el año 2000 este municipio tenía una población de tan solo 6.000 habitantes, y supera ya los 26.000 con una zona de influencia que llega a las 40.000 personas. Este municipio se caracteriza por una población infantil de las mayores de la Comunidad de Madrid y también por tener una gran población</seg>
+          <seg>mayor. Los vecinos llevan tiempo demandando un nuevo centro de salud, porque el que hay se ha quedado pequeño, no tiene posibilidades de ser ampliado por su capacidad de infraestructura.</seg>
+          <seg>Sabemos que el pasado 11 de abril la Consejería de Sanidad de la Comunidad de Madrid se reunió con el alcalde de Paracuellos para hablar sobre la idoneidad de la parcela propuesta por el ayuntamiento, para construir este nuevo centro de salud, que, en teoría, es válida. Sabemos también que abordaron la cuestión de la inscripción de la parcela, para prever una futura licitación y la correspondiente dotación económica para la obra.</seg>
+          <seg>Sin embargo, no se habló de los plazos, no sabemos cuánto tiempo creen que necesitarían para tener construido este centro de salud, o, por lo menos, esa información no ha sido facilitada a los concejales de otros grupos municipales, entre los que se encuentran hoy aquí con nosotros los concejales de Vox en esa corporación municipal, a los que aprovecho para saludar y agradecer su presencia.</seg>
+          <seg>Nuestro grupo municipal ha propuesto en varias ocasiones una alternativa, que yo misma le comenté en la anterior sesión de la comisión, viable y creemos que fácil de llevar a cabo, que es utilizar el actual complejo asistencial conocido, como Villafal, situado en la calle de los Sauces. En su día, el ayuntamiento cedió las parcelas ECU-1 y ECU-02 para su explotación durante un plazo de 75 años a la Fundación AFAL para construir una residencia para enfermos de Alzheimer, estas parcelas, de acuerdo con el plan general, solo pueden tener un uso sanitario. La fundación llevó a cabo la construcción integral del complejo e inició su explotación, pero transcurrido el tiempo se declaró en quiebra y desde 2011 el ayuntamiento está viendo cómo recuperar ese activo y ponerlo en explotación, mientras que las instalaciones, una de las mayores del municipio, vienen sufriendo un constante deterioro por abandono y por la vandalización, que suele acompañar estos abandonos.</seg>
+          <seg>Este complejo tiene 18.000 metros cuadrados construidos, distribuidos en tres pisos de altura y un sótano, adaptándose a la topografía del terreno y alcanza, en su parte más alta una cota de 12 metros con una superficie de 12.235 metros cuadrados, de los que quedan como área libre 6.300.</seg>
+          <seg>Rehabilitar este complejo supondría entre 10 y 12 millones de euros, de acuerdo con la información facilitada en el pleno municipal el pasado 25 de abril, teniendo en cuenta que la valoración inmobiliaria es de aproximadamente 20 millones; se abre, por tanto, desde nuestro punto de vista, una ventana de oportunidad para aprovechar ese centro y construir en todo o en parte el centro de salud previsto y, a la vez, estudiar la posibilidad de instalar en el mismo complejo un centro geriátrico. Yo sé que esta solución incluso la Comunidad de Madrid ya la está viendo con buenos ojos, en Rivas- Vaciamadrid, donde el hospital HM, el nuevo hospital HM tiene conectada con el mismo la residencia de mayores, donde estuvimos la semana pasada concejales y miembros de todos los grupos parlamentarios.</seg>
+          <seg>Creo que esta idea se podría exportar muy bien a Paracuellos sin necesidad de que tengan que ser las instituciones privadas, creo que también a través de los medios que puede poner a disposición de las residencias de mayores, la propia Atención Primaria, podríamos tener en Paracuellos</seg>
+          <seg>una parte de centro de salud y otra parte de residencia geriátrica, teniendo en cuenta, además, que ya solo el movimiento de personas resultaría incluso beneficioso para nuestros mayores, que lejos de estar aislados en un local recóndito estarían mucho más integrados en la vida diaria del municipio. Para ello, es esencial que exista voluntad del Gobierno de la Comunidad de Madrid de contribuir a este proyecto, y por eso hoy hemos traído esta pregunta.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u64">
+          <pb n="11453"/>
+          <seg>Señoría, tiene que terminar.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u65">
+          <pb n="11453"/>
+          <seg>¿Consideran ustedes que sería viable trabajar en esta propuesta que ya nuestros compañeros han llevado a Paracuellos del Jarama? Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u66">
+          <pb n="11453"/>
+          <seg>Muchas gracias. Tiene la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.intervencion" xml:id="u67" corresp="#u65">
+          <pb n="11453"/>
+          <seg>Pues es que la pregunta no era esa, pero vamos...<vocal type="laughter"><desc xml:lang="es">Risas.</desc></vocal> Lo que tenemos ahora es una propuesta de cesión de una parcela, como usted bien ha dicho, que aún no se ha cedido, y yo creo que es un tema municipal.</seg>
+          <seg>Por supuesto que estaremos encantados de hablar con ustedes o con el Ayuntamiento y tener todas las opciones, pero esto excede de nuestras competencias, es un tema más municipal que de la Consejería de Sanidad, más de infraestructuras sanitarias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u68">
+          <pb n="11453"/>
+          <seg>Señora Cuartero, lo siento, pero no tiene más tiempo. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>PCOC-3150/2024 RGEP.11345. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Cuartero Lorenzo, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Qué plan tienen previsto para para la planificación y construcción del nuevo centro de salud en Paracuellos de Jarama? Por parte del Gobierno responderá a la pregunta la directora general de Infraestructuras, señora Cabrero. Le doy la palabra, señora Cuartero, para su formulación.</head>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u69">
+          <pb n="11453"/>
+          <seg>Gracias, presidenta. Tengo que discrepar con usted, señora directora general, porque, si la construcción de centros de salud no es competencia de la Consejería de Sanidad, espero que en la próxima campaña electoral no se prometa por parte de la Comunidad de Madrid, por parte de aquel que se presente a la presidencia de la Comunidad de Madrid, la construcción de centros de salud. Lo que usted me está diciendo no es cierto, la construcción de centros de salud no es solo competencia municipal...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u70">
+          <pb n="11453"/>
+          <seg>Señora Cuartero, el tiempo de su pregunta anterior ya ha terminado; ahora tiene que formular la Pregunta 3150, así que le ruego, por favor, que se atenga al tema.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u71">
+          <pb n="11454"/>
+          <seg>La Pregunta 50, presidenta, también se refiere al nuevo centro de salud y su accesibilidad; por tanto, es relevante la ubicación del nuevo centro de salud para poder valorar su accesibilidad...</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.intervencion" xml:id="u72" corresp="#u71">
+          <pb n="11454"/>
+          <seg>Creo que ha habido una confusión con las preguntas. La Pregunta 3149 dice: ¿qué acciones prevén desde el Gobierno de la Comunidad de Madrid para mejorar la infraestructura de transporte y accesibilidad al nuevo centro de salud de Paracuellos? La infraestructura de transporte y accesibilidad no es competencia de la Dirección General de Infraestructuras, que es a lo que me refería; y esa es la 49.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="11454"/>
+          <seg>La 49, que era la anterior.</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.duplica" xml:id="u74" corresp="#u71">
+          <pb n="11454"/>
+          <seg>La anterior. La 50 es: ¿qué plan tiene previsto para la planificación y construcción del nuevo centro de salud de Paracuellos del Jarama?, que, si quiere, le contesto.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="11454"/>
+          <seg>A ver, señora Cuartero, ha habido un error; usted, en la pregunta anterior, ha hecho la de ahora, y por eso la directora general decía que no entendía la pregunta. Entonces, como le ha contestado a la anterior...</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u76" corresp="#u74">
+          <pb n="11454"/>
+          <seg>Bueno, la verdad es que lo que no se me alcanza es que siendo la pregunta siguiente, al haber yo cambiado el orden, no se me haya advertido del error y lo que se haya hecho sea no contestarme...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="11454"/>
+          <seg>Ya, pero el que no se le advierta del error...; a ver, señora Cuartero, su competencia es saber qué preguntas hace, ¡no la nuestra!</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.duplica" xml:id="u78" corresp="#u76">
+          <pb n="11454"/>
+          <seg>Si quiere, señora Cuartero, le contesto a la de para mejorar las infraestructuras de transporte y accesibilidad...</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u79" corresp="#u78">
+          <pb n="11454"/>
+          <seg>Pues la próxima vez le agradecería a la presidencia que me llame a la cuestión. Ya que es usted tan absolutamente rigurosa, señora presidenta, en la primera pregunta, si yo no he preguntado lo que estaba registrado, usted debería haberme llamado a la cuestión.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u80">
+          <pb n="11454"/>
+          <seg>Efectivamente, yo soy rigurosa, y lo seré en lo sucesivo, especialmente con aquellas personas que traen una pregunta y hacen otra, sobre todo por respeto a las personas que vienen en nombre del Gobierno...</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u81" corresp="#u78">
+          <pb n="11454"/>
+          <seg>¡Claro, claro!, y por respeto a los diputados también ¿verdad?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u82">
+          <pb n="11454"/>
+          <seg>Déjeme terminar, señora Cuartero, haga el favor, que yo la he escuchado con mucho gusto; entonces, por respeto a las personas...</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u83" corresp="#u78">
+          <pb n="11455"/>
+          <seg>Yo con gusto también la escucho a usted, ya lo sabe.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u84">
+          <pb n="11455"/>
+          <seg>Sí, pero usted interrumpe siempre a todo el mundo y da lecciones a todo el mundo; entonces, yo le ruego que me deje terminar.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u85" corresp="#u78">
+          <pb n="11455"/>
+          <seg>¡Claro!</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u86">
+          <pb n="11455"/>
+          <seg>Entonces, usted tiene que saber qué preguntas trae y tiene que saber el orden de sus preguntas. Es el primer día que yo presido esta comisión, y, claro, cometo errores, por supuesto; si me hubiera dado cuenta antes, por supuesto que la hubiera llamado al orden. No obstante, la he llamado en la segunda, porque usted se ha puesto, una vez más, a utilizar su tiempo para hablar de lo anterior, que es lo que le gusta. En todo caso, da lo mismo; señora directora general, conteste usted a la pregunta que quiera puesto que hay este desastre de preguntas. Entonces, conteste usted...</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u87" corresp="#u78">
+          <pb n="11455"/>
+          <seg>Señora presidenta, espero que no vuelva usted a hacer valoraciones...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u88">
+          <pb n="11455"/>
+          <seg>Señora Cuartero, no tiene la palabra.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u89" corresp="#u78">
+          <pb n="11455"/>
+          <seg>... acerca de lo que a mí me gusta o no me gusta hablar...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u90">
+          <pb n="11455"/>
+          <seg>Usted no tiene la palabra. Señora directora general...</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u91" corresp="#u78">
+          <pb n="11455"/>
+          <seg>..., porque creo que los diputados podemos hablar de lo que consideremos...</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u92">
+          <pb n="11455"/>
+          <seg>Señora Cuartero, ¿no me ha escuchado? ¡No tiene la palabra! Adelante, señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.duplica" xml:id="u93" corresp="#u91">
+          <pb n="11455"/>
+          <seg>Si le parece, le contesto a las dos. Respecto a la mejora de las infraestructuras de transporte y accesibilidad, como usted sabe, no es de nuestra competencia, pero, aun así, la Consejería de Sanidad está dispuesta a ayudar en todo lo que sea necesario a la corporación y a los habitantes de Paracuellos, por supuesto.</seg>
+          <seg>En respuesta a qué plan tiene previsto para la planificación y construcción del nuevo centro de salud en Paracuellos del Jarama. Pues le comento, usted ha dicho que Paracuellos del Jarama tiene ahora mismo centro que es del año 95, que hoy tiene una superficie de 2.500 metros cuadrados, en el año 2022 el Ayuntamiento de Paracuellos de Jarama manifiesta su interés de ceder al Servicio Madrileño de Salud una parcela en su municipio, para la construcción de un centro de salud, con este fin remite información a Gerencia Asistencial de Atención Primaria sobre varias parcelas, tiene varias opciones. Con fecha 13 de mayo de 2024 se formalizó por parte de la directora general Asistencial la petición de una de las parcelas municipales para la futura construcción de un nuevo centro de salud de Atención Primaria.</seg>
+          <seg>La parcela es la G-06 situada en la avenida de Juan Pablo II número 50 y la superficie es de 4.8843,73 metros cuadrados. A fecha de hoy, el ayuntamiento se encuentra realizando los trámites internos necesarios para la cesión de la parcela y, a partir de esta tramitación comienza un procedimiento del que le voy a hacer enumeración para que se haga más o menos una idea de tiempos. La cesión de la parcela por parte del ayuntamiento, que requiere de la siguiente documentación: acuerdo del pleno del ayuntamiento, donde se acuerda ceder la parcela; certificado del secretario del ayuntamiento, adjuntando dicho acuerdo; el acuerdo debe recoger la mutación demanial subjetiva y la cesión temporal del uso de la parcela al Sermas, con la transferencia de titularidad; certificado de inscripción en el inventario municipal; documento que acredite que la parcela a ceder pertenece al ayuntamiento, la escritura pública; nota simple registral en la que se vea que no hay cargas; certificado catastral; certificado que diga que el terreno figura en su inventario de bienes, y planos de la parcela - todo esto para cederla-. El informe de idoneidad y existencia de crédito para la construcción de un centro de salud en dicho terreno –eso lo hacemos-; aprobación por la Dirección General de Patrimonio de la Consejería de Economía, Empleo y Hacienda; aceptación de la parcela municipal cedida por el ayuntamiento por orden del consejero de Economía e inscripción en el inventario de bienes y derechos de la Comunidad de Madrid; inicio por parte del Sermas de las actuaciones administrativas que resulten precisas para la tramitación de la licitación de los diferentes contratos necesarios; estudio geotécnico de la parcela, previa licitación correspondiente; redacción del proyecto, previa licitación correspondiente; ejecución de la obra, previa licitación correspondiente; inclusive dirección facultativa, control de calidad y coordinación de seguridad y salud. Esto después de la cesión de la parcela. Vale, ya está, y así estamos.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u94">
+          <pb n="11456"/>
+          <seg>Muchas gracias, señora directora general. Tiene la palabra la señora Cuartero, y le quedan cuatro minutos; señora Cuartero, adelante.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u95" corresp="#u93">
+          <pb n="11456"/>
+          <seg>Bien, bueno, lo primero es que no me ha contestado a ninguna de las dos preguntas que yo le he planteado. Lo primero, porque lo que usted me acaba de decir es una secuencia de tramitación administrativa no para la construcción del nuevo centro de salud, sino para la adjudicación de la parcela. Entonces, usted puede utilizar todos los trucos que considere para no contestar a mi pregunta porque la realidad es que mi pregunta es: por un lado, si se plantean que el centro de salud se pueda construir, como hemos sugerido desde la corporación municipal. a través de nuestro grupo municipal, en una infraestructura que ya existe, o si por el contrario ustedes no se plantean esa posibilidad, entonces usted a eso no ha contestado, ¿vale?</seg>
+          <seg>Y lo siguiente es que, además, creemos que es imprescindible que se valore la accesibilidad al centro de salud a través de medios de transporte, y se valore también que el centro de salud quede o no dentro de zonas de restricción, de zonas en las que se prohíba la entrada de vehículos y tanto una u otra cosa son competencia de la Comunidad de Madrid. Entonces, podemos dar todas las vueltas que usted quiera, así he formulado la pregunta de una manera o he formulado la pregunta de otra.</seg>
+          <seg>Pero para lo que yo la he traído hoy, directora general, aquí y creo que es lo que agradecerían todos los madrileños, y en particular los vecinos de Paracuellos del Jarama, es para conocer esto: ¿se</seg>
+          <seg>plantean ustedes la posibilidad de que se utilice ese edificio que ya está construido, que ya fue cedido y que está en una parcela que solo puede ser utilizada para uso sanitario para construir allí el centro de salud?, ¿sí o no? ¿Ustedes prevén que el centro de salud se quede dentro de las zonas de restricción al tráfico y, por tanto, los vecinos de Paracuellos de Jarama tengan problemas ya no solo para que les den la cita, sino para poder llegar en un vehículo privado de diésel hasta la puerta del centro de salud para ser atendidos?, ¿sí o no? Para contestar a esto es para lo que la he traído yo hoy aquí. Y a esto es lo que creo que esperamos que usted responda.</seg>
+          <seg>Usted me puede responder en la anterior pregunta, me puede responder en esta o me puede responder en la que usted quiera, pero yo le agradecería que, ya que ha venido usted aquí, y se ha tomado la molestia de venir a responder a nuestras preguntas, me respondiera claramente, con las palabras que quisiera y en el orden que usted quisiera, a estas dos cosas: a si desde la consejería se plantean, sí o no, la solución que nosotros vamos a llevar al pleno del ayuntamiento, y a si desde la consejería son conscientes de los problemas derivados de las zonas de bajas emisiones cuando los centros de salud se quedan dentro en poblaciones en las que los pacientes, en su mayor medida, no pueden acudir solos, como es el caso de los niños y de los ancianos, ¿sí o no? Y a partir de aquí yo soy todo oídos y estaré encantada de escuchar las respuestas a mis preguntas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u96">
+          <pb n="11457"/>
+          <seg>Muchas gracias. Señora directora general, tiene dos minutos todavía para contestar.</seg>
+        </u>
+        <u who="#directora-general-de-infraestructuras-sanitarias-cabrero-lopez" ana="#guest #turno.duplica" xml:id="u97" corresp="#u95">
+          <pb n="11457"/>
+          <seg>Pues, mire, señoría, no la voy a poder contestar con sí o no. La documentación que tenemos remitida por el ayuntamiento es de la parcela que le he informado, pero no se preocupe que cuando salga de aquí indagaré a ver si existe otra posibilidad y hablaremos, ¿Vale?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u98">
+          <pb n="11457"/>
+          <seg>Muchas gracias. Señora Cuartero, tiene un minuto y un poquito más; adelante.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.replica" xml:id="u99" corresp="#u97">
+          <pb n="11457"/>
+          <seg>Pues muchas gracias por su contestación, señora directora general; ya sabe que por mi parte estaré encantada siempre de traer cuantas más opciones sean posibles para conseguir que realmente todos los municipios disfruten de las infraestructuras tan necesarias, que entiendo que es el objetivo que tenemos todos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u100">
+          <pb n="11457"/>
+          <seg>Muchas gracias. Gracias, directora general. Pasamos al siguiente punto del orden del día, para lo que le pido a la directora general de Salud Pública, a la señora Andradas, que, por favor, se acerque para poder contestar.<incident type="pause"><desc xml:lang="es">Pausa.</desc></incident> .</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-9">
+        <head>PCOC-3727/2024 RGEP.13400. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Carlos Moreno Vinués, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué importancia se otorga a los determinantes sociales de la salud en la Comunidad de Madrid? Le doy la palabra al señor Moreno Vinués para que pueda formular la pregunta; adelante.</head>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u101">
+          <pb n="11458"/>
+          <seg>Muchas gracias, presidenta. Señora directora, tenemos que aproximarnos a la salud de los madrileños desde una visión amplia, porque son muchos los factores que la determinan más allá del sistema sanitario. Los determinantes sociales de la salud son una serie de condiciones de vida, socioeconómicas, culturales, medioambientales y también políticas, que tienen un verdadero impacto en la salud y la esperanza de vida de los madrileños. Fíjese el caso extremo, el conflicto bélico, la masacre de Gaza, qué impacto va a tener en la salud entre su población. Y, en este sentido, porque como la salud -estará conmigo- no entiende de fronteras, tengo que reivindicar el orgullo del anuncio hoy del presidente del Gobierno en cuanto a que vamos a acoger, como país a 30 niños gazatíes con cáncer y con traumatismos severos derivados de la masacre. Y le quería preguntar si la consejería ha puesto a disposición del Gobierno de España al Servicio Madrileño de Salud para la acogida de estos niños, porque en caso negativo, pues, sería de lamentar.</seg>
+          <seg>Mire, los resultados en salud, pues, dependen de factores biológicos, genéticos, del sistema sanitario, pero un 43 por ciento depende del estilo de vida, que no siempre elige el ciudadano, y en lo que las Administraciones pueden influir con sus políticas de equidad y de accesibilidad para que la elección más fácil para el ciudadano sea siempre la más saludable. Y sí, la OMS asume que la salud también depende de la forma de distribuir el dinero, el poder y los recursos en cada sociedad.</seg>
+          <seg>Sin duda, a mayor intensidad de políticas redistributivas, menor desigualdad de los determinantes sociales y mejores resultados globales en salud y de equidad en el acceso a la salud. El Estado del Bienestar en España, con sus cuatro pilares, impulsó mejoras en la salud de nuestros ciudadanos, pero a veces se distribuyeron de forma injustamente desigual, y la inequidad es esa parte corregible de la desigualdad que se puede combatir con determinadas políticas encaminadas a alcanzar el máximo nivel de salud, independientemente de nuestra edad, el género o el nivel socioeconómico.</seg>
+          <seg>En Madrid, los determinantes sociales más estudiados, y son fuente de inequidades flagrantes son los siguientes: lugar de residencia, a nadie se le escapa que el código postal sigue influyendo más en la salud de los madrileños que el código genético; la población rural, peor acceso al sistema sanitario, mejor salud para quien vive cerca de zonas verdes. El nivel educativo, por el acceso a la información sanitaria; el nivel socioeconómico, le irá siempre mejor al que se pueda permitir una póliza privada por el escape de las esperas del sistema sanitario; la salud mental también se ve afectada por migración, por desempleo, por empleo precario, por sinhogarismo, etcétera.</seg>
+          <seg>Por todo ello, no queda ninguna duda que invertir en educación y en sanidad pública e impulsar políticas sociales de acceso a la vivienda o que generen empleo de calidad, son medidas que contribuyen también de forma muy efectiva a la mejora de la salud. Es, por tanto, también una cuestión de justicia social, ¿le sonará?, esa que tanto combate la señora Ayuso en su reciente alineamiento con</seg>
+          <seg>el presidente Milei, cuyo mandato, pues, tendrá seguro un impacto negativo muy importante -ya les adelanto- en la salud de los argentinos.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u102">
+          <pb n="11459"/>
+          <seg>Tiene la palabra la señora directora general para contestar.</seg>
+        </u>
+        <u who="#directora-general-de-salud-publica-andradas-aragones" ana="#guest #turno.intervencion" xml:id="u103" corresp="#u101">
+          <pb n="11459"/>
+          <seg>Buenas tardes. Gracias, presidenta, y enhorabuena. Buenas tardes, señorías. Señor Moreno, hace más de un siglo que realmente ya conocemos cómo la educación, el nivel socioeconómico, la calidad del aire, del agua, el transporte, la vivienda, el acceso a la alimentación saludable, la discriminación y, en definitiva, las condiciones de vida, como ya ha comentado, son determinantes de la mayor parte de las enfermedades, de las muertes y de las diferencias que pueden existir entre el nivel de salud, no solamente entre países, sino también dentro de un mismo país.</seg>
+          <seg>Cada uno de estos factores es importante en sí mismo, pero, además, todos ellos están interrelacionados y actúan en distintos niveles. Unos son acumulativos, causales o protectores, y reflejan el estado de salud, como consecuencia de comportamientos individuales, pero también de los contextos sociales, además, de las características genético, biológicas. Todos y cada uno de estos factores que inciden en la salud de las personas son importantes para nosotros, porque la salud y el bienestar de la población madrileña es una prioridad para el Gobierno de la Comunidad de Madrid.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u104">
+          <pb n="11459"/>
+          <seg>Gracias. Señor Moreno, tiene la palabra en su segundo turno; adelante.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.replica" xml:id="u105" corresp="#u103">
+          <pb n="11459"/>
+          <seg>¡Si no me ha dicho nada de la acogida, los niños gazatíes! Mire, si desde tanto tiempo hace que lo conocen, yo no acabo de entender por qué desde la consejería o desde su dirección general no se rebelan cuando el Gobierno de la Comunidad de Madrid se opone a topar el precio del alquiler en zonas tensionadas, cuando no acepta la gratuidad escolar para rentas inferiores a 35.000. Pues, no entiendo, si ustedes conocen los determinantes sociales de la salud, por qué no garantizan médicos en los servicios de urgencias rurales de proximidad y tampoco una mínima equidad en el acceso a la Atención Primaria.</seg>
+          <seg>Tampoco me encaja que, si ustedes conocen los determinantes de la salud, pues, reduzcan la inversión sanitaria por habitante a la mínima expresión en Atención Primaria, que es el nivel que más impacto tiene en la salud comunitaria, más próximo a los efectos de los determinantes sociales de la salud. Y no será posible defender los determinantes de la salud con una política fiscal de menos impuestos para unos pocos, como la bonificación del cien por cien del impuesto de patrimonio a los madrileños más ricos, comprometiendo la recaudación y con la consiguiente reducción del gasto en los servicios públicos fundamentales, como la sanidad.</seg>
+          <seg>En fin, señora directora, no podemos profundizar en esta dirección. En Madrid, las personas con menos recursos concentradas en distritos y municipios del sur de la comunidad tienen peor calidad y esperanza de vida y, como ha dicho el compañero Rubio, viven tres o cuatro años menos que en</seg>
+          <seg>aquellas con mayor poder adquisitivo. Dicho de otra forma, en el Madrid de Ayuso impera la desigualdad y no se está peleando por conseguir una salud determinada por todos estos condicionantes sociales.</seg>
+          <seg>Por esto, el Grupo Socialista se muestra favorable a la propuesta del Ministerio de Sanidad de incluir los condicionantes sociales y del contexto familiar en la historia de salud digital, y quería también recabar su opinión al respecto. En fin, la importancia de estos determinantes sociales de salud también se puso de manifiesto. durante lo peor de la pandemia; Madrid tuvo un descenso en la esperanza de vida muy importante, superior al del conjunto de España debido a la desigualdad social, y los mapas de mortalidad reflejaron de nuevo una caída especialmente pronunciada de la supervivencia en el sur de la ciudad, coincidiendo con los distritos con condiciones de vida más precarias. No sé si usted tiene que decir algo al respecto.</seg>
+          <seg>En ese sentido, quería preguntarle cuándo van a elaborar el próximo atlas de mortalidad y desigualdades socioeconómicas de la Comunidad de Madrid, el último publicado es de 2007 al 2015, financiado ya con fondos estatales del Carlos III. Ese atlas corroboró, en sus conclusiones, la existencia de desigualdades socioeconómicas en la mortalidad y señaló ya en 2015 patrones geográficos de la Comunidad de Madrid con exceso de riesgo y susceptibles de una intervención sociosanitaria prioritaria. ¿Lo han llevado a cabo, señora directora? Lejos de mejorar, ha empeorado la situación socioeconómica de estos distritos o municipios en la última década. ¿Qué impacto está teniendo en la salud de los madrileños la creciente desigualdad desde que gobierna la presidenta Ayuso? ¿Por qué esta dirección general no se planta y actúa, si, de verdad, comparte conmigo la importancia de todos estos determinantes sociales? Muchas gracias.</seg>
+          <seg>El Sra. PRESIDENTA: Muchas gracias. Tiene la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-salud-publica-andradas-aragones" ana="#guest #turno.duplica" xml:id="u106" corresp="#u105">
+          <pb n="11460"/>
+          <seg>Sí. Pues, como decía anteriormente, estos determinantes influyen, por supuesto, en el nivel de salud y, por eso, nosotros realizamos una vigilancia continua de ellos, por tanto, en los sistemas de vigilancia de salud pública de la Comunidad de Madrid se presenta una información analizada de acuerdo a los diferentes determinantes de salud, porque la vigilancia en salud pública es una recogida sistemática y continua, un análisis y una interpretación del nivel de la salud y de los factores que la condicionan, porque esta es la esencia de la vigilancia en salud pública, que sirve, no solamente para monitorizar, sino para actuar y para intervenir; es decir, a partir de los datos de vigilancia nosotros analizamos el contexto y proponemos medidas que se transforman en acciones sobre la salud de los ciudadanos de la Comunidad de Madrid.</seg>
+          <seg>Hemos publicado recientemente el informe del estado de salud de la población de la Comunidad de Madrid de 2023, que incluye, entre otros apartados, el de desigualdades sociales en salud y ofrece además 1.000 indicadores, que están disponibles de forma interactiva en la web oficial, relativos a morbimortalidad, a hábitos y estilos de vida, a violencia de pareja contra las mujeres, y analizando por las diferentes factores sociodemográficos, socioeconómicos, como la edad, sexo, país de nacimiento, nivel educativo, situación laboral, clase social o ingresos que existen en el hogar; el empleo</seg>
+          <seg>y las condiciones laborales son importantes determinantes de la salud, razón por la que en la Comunidad de Madrid, además, realizamos un seguimiento epidemiológico de la salud de los trabajadores conjuntamente con otros programas que monitorizan diferentes riesgos para la salud con el fin de avanzar en la determinación de enfermedades profesionales.</seg>
+          <seg>Tengo que destacar por su relevancia también el sistema de vigilancia de factores de riesgo asociados a enfermedades no transmisibles, cuyo propósito es estimar la distribución, evaluación y evolución de la prevalencia de los diferentes factores de riesgo asociados con los estilos de vida. Todo ello lo analizamos por edad, sexo, nivel educativo y nivel socioeconómico, con el fin de establecer prioridades y planificar líneas de acción en prevención y en promoción de la salud, siempre con un enfoque de equidad. Y, además, después evaluamos los efectos de las intervenciones de las actuaciones de salud pública, que realizamos.</seg>
+          <seg>Quiero mencionar también la vigilancia que efectuamos sobre las adicciones con y sin sustancia, donde analizamos de igual manera los determinantes sociales para la salud y como seguramente conoce, también son objeto de vigilancia por parte de la Dirección General de Salud Pública los factores medioambientales, calidad del aire, polen atmosférico, extremos térmicos, vigilancia de vectores, calidad del agua de bebida y de zonas de baño recreativo, así como la seguridad alimentaria para garantizar que llegan los alimentos y las aguas con suficiente calidad al consumidor y libres de residuos y contaminantes que pueden afectar a los ciudadanos.</seg>
+          <seg>Concluyo ya, confirmando que la perspectiva de determinantes sociales para la salud y su consideración transversal la integramos en todos los programas de prevención, vacunas, cribados o los de promoción de la salud. Usted ha hecho referencia al programa de salud pública en colectivos vulnerables, que está vigente, está centrado en colectivos de especial vulnerabilidad por su origen, por su situación económica, por su interacción con el género, con la salud mental, con la edad y con la orientación sexual, así como también en las acciones que llevamos a cabo en el marco del plan de prevención y control de VIH-ITS, con un enfoque también de equidad de diversidad sexual y cultural y con un enfoque absolutamente participativo con todas las instituciones implicadas.</seg>
+          <seg>Finalizo ya comentándole que estaría bien que revisasen las diferencias en la esperanza de vida por los diferentes distritos del municipio de Madrid, porque no llega ni a un año, esa diferencia en la esperanza de vida de los tres municipios y eso está publicado, son estadísticas oficiales...<vocal type="murmuring"><desc xml:lang="es">Rumores.</desc></vocal> .</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u107">
+          <pb n="11461"/>
+          <seg>Señor Moreno, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-salud-publica-andradas-aragones" ana="#guest #turno.duplica" xml:id="u108" corresp="#u105">
+          <pb n="11461"/>
+          <seg>Concluyo con la red de vigilancia. La red de vigilancia nos ofrece una información continuada y fundamental que, desde luego, siempre tiene en cuenta los determinantes para la salud con objeto de mejorar el bienestar de los ciudadanos que viven en la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u109">
+          <pb n="11461"/>
+          <seg>Muchas gracias. Y lo siento, señor Moreno; no tiene más tiempo. Vamos a pasar a la última pregunta del orden del día de hoy.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-10">
+        <head>PCOC-3749/2024 RGEP.13443. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: planes para armonizar los protocolos de acompañamiento de familiares hasta la sedación efectiva en los procedimientos quirúrgicos pediátricos. Pido, por favor, a la directora general de Humanización, Atención y Seguridad del Paciente que nos acompañe. Le doy la palabra a la señora Carmona para la formulación de la pregunta; adelante.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u110">
+          <pb n="11462"/>
+          <seg>Buenas tardes. Bien decía Terry Pratchett, en Tiempos interesantes: “Las cosas se han hecho siempre así y un millón de muertos no pueden estar equivocados”. Uno de los ámbitos donde más fácilmente es trasladable esta falacia es en el ámbito sanitario. A veces, los profesionales arrastramos durante décadas, cuando los siglos, usos y costumbres que no cuentan con evidencia que lo respalde, que no aportan ningún beneficio y que incluso solo sirven para hacer más dolorosa la realidad de los enfermos.</seg>
+          <seg>Durante muchísimo tiempo la ciencia mantuvo la teoría de que no era necesario administrar ningún tipo de anestesia a los bebés a la hora de operarles, porque lo cierto es que por poder se les puede operar sin anestesia. La cuestión no es si se puede o no, si no, si se debe o no. La ciencia y la humanidad de quienes practican la ciencia han avanzado bastante en estas últimas décadas y hoy nadie discute si los niños deben recibir o no sedación para que se les practique una cirugía.</seg>
+          <seg>Sin embargo, desde un futuro que yo quiero pensar que no es lejano, y por eso traigo la pregunta, hoy van a mirar nuestro presente con la misma estupefacción con la que nosotros miramos a ese pasado. Si nos resulta inconcebible que un bebé fuera abierto en canal y operado sin anestesia, creo que en el futuro va a resultar inconcebible que hagamos a niños pequeños quedarse sin el apoyo de sus adultos de referencia en algo tan angustioso para ellos como es el rato previo a una cirugía. Esto yo creo que se ilustra muy bien con un ejemplo que es muy tonto, pero muy gráfico, que es la película ET, que la ha visto todo el mundo, que tiene esta escena en la que de repente ET se pone muy malito y aparecen unos señores que yo, con mi mente infantil, cuando la vi de pequeña, lo que vi fue unos señores vestidos de astronauta que le hacen cosas muy malas a ET. Claro, ahora que la veo de mayor, lo que veo es gente con un EPI de alta seguridad que le está haciendo una RCP avanzada. Es decir, le están intentando salvar, todo lo que hacen está perfectamente justificado y es para ayudarle, pero la escena desde los ojos de un niño es absolutamente terrorífica y esto, que Spielberg capta muy bien en esta peli es lo que vive un niño cada vez que deja a sus padres y se lo llevan unos extraños que pueden ser majísimos y llevar nariz de payaso, pero que son unos extraños, y se lo llevan a algo que, aunque es muy bueno para él, para el crío resulta tremendamente angustioso.</seg>
+          <seg>Claro, si lo trasladamos a la Comunidad de Madrid, pues, nos encontramos a padres y madres que llevan recogidas más de 75.000 firmas para que esta humanización básica, como es quedarte con tu hijo pequeño hasta que la anestesia le haga efecto. Pues, por ahora en muchos sitios no se está haciendo. Hay un “change.org” que, a iniciativa de Tania Murcia Martínez, lleva este número de firmas,</seg>
+          <seg>porque no se quiere separar de su bebé con leucemia cada vez que necesita un tipo de intervención, concretamente en el Gregorio Marañón.</seg>
+          <seg>Si miramos al resto de la Comunidad de Madrid, varía muchísimo de los centros, hay centros sanitarios volcados en el niño, como puede ser el Niño Jesús, que es un hospital monográfico infantil, permiten o no el acompañamiento de forma muy variable, en urgencias y endoscopias sí se puede, pero a cirugía solamente para niños autistas, graves o con grandes trastornos de conducta, porque no tienen circuito para niños sanos que no ponga en riesgo a otros niños, a niños inmunodeprimidos, por ejemplo.</seg>
+          <seg>En otros centros sanitarios, la variable recae fundamentalmente en la voluntad del personal, a veces el factor limitante es la infraestructura, porque, en efecto, hay infraestructuras muy viejitas que no dan para una duplicidad del circuito, pero, a veces, tiene que ver también con una falta de renovación de la cultura asistencial y la mayoría de las veces es una mezcla de las dos cosas, infraestructuras que están obsoletas; infraestructuras que por poder podrían ser más polivalente si se utilizaran con más creatividad, pero no pasa, e infraestructuras renovadas, que permiten la duplicidad de circuito, pero que no se ha renovado la mentalidad de los profesionales. A veces lo impide anestesia; a veces es anestesia quien lo propone, pero es cirugía, quien no quiere; a veces, todo el mundo que va a participar quiere, pero hay un superior que dice que no, etcétera. En todas partes hay profesionales que apuestan por renovar la forma que tendemos de renovar la asistencia, y hay gentes al borde de la edad de jubilación, que toda la vida han intentado renovar las instituciones y hay gente muy joven y muy conservadora, pero en general hay un punto de lucha generacional en esto. Pero, a la vez, los profesionales más jóvenes, que son los que generalmente más pujan por hacer estas transformaciones asistenciales, son también los más precarios, los que más rápido renuevan su contrato y los que más difícil tienen transformar esa cultura asistencial.</seg>
+          <seg>Claro, aquí la pregunta es si son los profesionales quienes en la mayoría de centros empujan un cambio que debería venir de la Dirección General de Humanización o, por lo menos, ser más proactivo, pero que, al final, acaba siendo casi siempre desde el entusiasmo profesional, yo quiero pensar que a la directora general de Infraestructuras se la tiene ganada y todo bloque quirúrgico- pediátrico nuevo que se haga ya va a tener en cuenta esto, pero, ¿qué está haciendo su dirección general para promover ese cambio cultural asistencial en las infraestructuras, que no son tan modernas y no se diseñaron pensando en esto?</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u111">
+          <pb n="11463"/>
+          <seg>Muchas gracias. Tiene la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-humanizacion-atencion-y-seguridad-del-paciente-garcia-menendez" ana="#guest #turno.intervencion" xml:id="u112" corresp="#u110">
+          <pb n="11463"/>
+          <seg>Muchas gracias, señora presidenta, y enhorabuena por su nombramiento.</seg>
+          <seg>Señoría, desde la puesta en marcha del I Plan de Humanización, consolidado ya en el II Plan de Humanización en vigor hasta 2027 de la Comunidad de Madrid, tenemos como objetivo prioritario garantizar un cuidado humanizado e integral en la atención al paciente y su familia, que incluye, por supuesto, el acompañamiento durante su proceso asistencial. Este objetivo, en el I Plan se trabajó de</seg>
+          <seg>forma específica para el paciente pediátrico y se ha desarrollado en el II Plan de forma transversal para todos los pacientes vulnerables y de forma especial al final de la vida.</seg>
+          <seg>En relación con los pacientes pediátricos, el I Plan estratégico plantea en su tercera línea estratégica, humanización de la asistencia en las primeras etapas de la vida, infancia y adolescencia. El siguiente objetivo es facilitar el acompañamiento del niño por padres, familiares o tutores en los centros sanitarios durante todas las fases del proceso asistencial. En el II Plan de Humanización se mantiene y continua el objetivo de promover, desarrollar y desplegar, acciones que garanticen la humanización del proceso asistencial en los centros sanitarios del Sermas y también en el Summa 112, la necesidad de asegurar el acompañamiento del paciente durante el proceso asistencial se ha enfocado en aquellos pacientes, especialmente vulnerables, como son los menores, las personas con discapacidad y las personas en el final de la vida.</seg>
+          <seg>El eje primero, del II Plan de Humanización, en su línea 1.1, Atención personalizada, incluye el objetivo: mejorar la accesibilidad en los centros. Y, se establece, como actuación, la elaboración y difusión de recomendaciones sobre procedimientos de accesibilidad, acogida y acompañamiento personalizados en los distintos ámbitos asistenciales, y el indicador que vamos a poner en marcha es la realización de una documentación común de recomendaciones sobre procedimientos de accesibilidad acogida y acompañamiento personalizados, esta acción está programada en este plan para ser realizada a lo largo de este año 2024. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u113">
+          <pb n="11464"/>
+          <seg>Muchas gracias. Señora Carmona, tiene la palabra; adelante.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u114" corresp="#u112">
+          <pb n="11464"/>
+          <seg>A parte de la elaboración de esta documentación, en aquellas infraestructuras en las que, por poder es posible, en condiciones de seguridad hacerlo, y hay profesionales que se nieguen, ¿qué acciones concretas tienen planteadas para que todos los profesionales estén de acuerdo? La elaboración de la documentación está bien, pero creo que se queda un poco corta para el nivel de escasa penetración que tenemos de este funcionamiento.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u115">
+          <pb n="11464"/>
+          <seg>Muchas gracias. Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-humanizacion-atencion-y-seguridad-del-paciente-garcia-menendez" ana="#guest #turno.duplica" xml:id="u116" corresp="#u114">
+          <pb n="11464"/>
+          <seg>Señoría, el desarrollo del objetivo referido en la línea 1.1 del II Plan de Humanización de la Comunidad de Madrid está programado para el año 2024 y le voy a referir las fases. Lo primero ha sido el análisis de situación, que hemos hecho en el primer semestre de este año; lo segundo está siendo la creación de un grupo de trabajo, en el segundo trimestre de este año. Después este grupo de trabajo elaborará este documento que le he indicado, que se realizará durante el tercer y cuarto trimestre de este año y, a partir de entonces se hará la difusión. Para la primera fase se ha realizado una consulta a las direcciones-gerencias de los hospitales adscritos al Servicio Madrileño de Salud y también a los vinculados, que cuentan con servicio de pediatría e incluyen cirugía pediátrica, sobre la existencia de protocolos de acompañamiento de familiares hasta la sedación efectiva en los procedimientos quirúrgicos y diagnósticos pediátricos que lo requieran.</seg>
+          <seg>De esta manera, disponemos de la información de que todos los hospitales tienen procedimientos de este tipo, aunque con diferentes alcances. Siete hospitales tienen en marcha protocolos de acompañamiento de familiares hasta la sedación efectiva en los procedimientos quirúrgicos pediátricos, y le voy a referir cuáles son los que tienen por escrito. El Hospital Universitario La Paz tiene el documento Procedimientos pediátricos con Anestesia; el Hospital Universitario Puerta de Hierro-Majadahonda tiene el documento Recomendaciones de Cuidados al Paciente Pediátrico en el hospital de día quirúrgico. El Hospital Gregorio Marañón, que es el hospital que usted ha comentado, tiene un protocolo escrito de procedimientos de seudoanalgesia en Urgencias de Pediatría, es verdad que ha habido un problema con la sala de procedimientos, el problema que ha surgido en el Gregorio Marañón ha sido en la sala de procedimientos, que estaba activa hasta 2017, que no cumple con ciertas características de infraestructura, como usted bien comenta y, entonces, por eso se ha cerrado. Están viendo cómo habilitar una sala en condiciones que cumpla todos los criterios, y mientras tanto los procedimientos se están haciendo en los quirófanos, de manera que no tenían organizado este acompañamiento de los pacientes.</seg>
+          <seg>Quiero relatarle que la semana que viene van a hacer un piloto de CMA, porque han hablado también con esta madre y con todos los implicados, y me ha dicho la directora gerente que van a hacer un piloto para empezar a trabajar en todo el procedimiento, además, de todo lo que estamos haciendo nosotros para unificar los criterios. El Hospital Clínico San Carlos tiene el Proyecto de Acompañamiento Parental en Quirófano, que lo tiene desde diciembre del año pasado. El Infanta Sofía, el Procedimiento de Acompañamiento Parental Durante la Inducción Anestésica en Pediatría, también desde diciembre. El Hospital Universitario de Fuenlabrada tiene el Procedimiento de Acompañamiento al Paciente Pediátrico o Personas con Capacidades Psíquicas Diferentes en el Área Quirúrgica, que está vigente desde el año 2020, y luego hay tres hospitales, a uno de ellos se ha referido usted, que lo tienen muy bien desarrollado, pero no tienen el procedimiento escrito, creemos que los procedimientos tienen que estar escritos y tienen que ser comunes, estos hospitales son: el Hospital Infantil Universitario Niño Jesús, es verdad que tiene diferentes alcances, el Hospital Universitario Ramón y Cajal y el Hospital Universitario Infanta Cristina.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u117">
+          <pb n="11465"/>
+          <seg>Muchas gracias. Señora Carmona, tiene apenas once segundos si los quiere utilizar; adelante.</seg>
+        </u>
+        <u who="#carmona-osorio" ana="#regular #turno.replica" xml:id="u118" corresp="#u116">
+          <pb n="11465"/>
+          <seg>Se agradece la evolución, pero desde 2017, que se cerró la procedimental, que haga falta que se haga un “change.org” para que se hagan esos cambios, yo, de verdad, les animo a ser lo más proactivos posible en esto, porque son las pequeñas cosas que, de verdad, cambian la asistencia por completo. Gracias.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u119">
+          <pb n="11465"/>
+          <seg>Muchas gracias. Y no tiene tiempo, señora directora general, lo ha agotado; lo siento, lo siento mucho. Con esto damos por terminadas las preguntas del orden del día de hoy y pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-11">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u120">
+          <pb n="11466"/>
+          <seg>¿Algún ruego o alguna pregunta?<incident type="pause"><desc xml:lang="es">Pausa.</desc></incident> Adelante, señor Moreno.</seg>
+        </u>
+        <u who="#moreno-vinues" ana="#regular #turno.intervencion" xml:id="u121">
+          <pb n="11466"/>
+          <seg>Muy brevemente, porque no tenemos tiempo en las preguntas tan cortas. Nosotros, desde el Grupo Parlamentario Socialista, queremos transmitir nuestro agradecimiento a la anterior presidenta, doña Alma Ezcurra, por la cordialidad y flexibilidad con la que nos ha tratado, sobre todo a los diputados que debutamos en esta legislatura. Y también queremos darle a usted la enhorabuena y la bienvenida como presidenta de la comisión, y ojalá entre todos podamos seguir trabajando con esa cordialidad, esa mano izquierda, esa flexibilidad, que nos ha venido muy bien, y yo creo que es la que nos piden también todos los madrileños.</seg>
+        </u>
+        <u who="#presidenta" ana="#chair #turno.intervencion" xml:id="u122">
+          <pb n="11466"/>
+          <seg>¡Sin duda alguna! Muchas gracias; le agradezco mucho sus palabras, que comparto al cien por cien además. ¿Algún ruego o alguna pregunta más?<incident type="pause"><desc xml:lang="es">Pausa.</desc></incident> Pues se levanta la sesión.</seg>
+        </u>
+        <incident type="leaving"><desc xml:lang="es">Se levanta la sesión a las 18 horas y 9 minutos.</desc></incident></div>
+    </body>
+  </text>
+</TEI>
