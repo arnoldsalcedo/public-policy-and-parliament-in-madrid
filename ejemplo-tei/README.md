@@ -42,6 +42,31 @@ Enlace de mediateca pedido el 2026-12-28:
   y audita el registro (`--check`); al codificar sesiones de 2023-2025 se
   amplía con sus comparecientes y sustituciones.
 
+## Corpus Comisión de Sanidad 2026
+
+Denominador verificado el 28-12-2026 en el buscador oficial de sesiones
+de la XIII Comisión de Sanidad: **14 sesiones en 2026, 13 codificadas**
+(16-02 D691, 02-03 D704, 16-03 D725, 06-04 D737, 20-04 D757, 04-05
+D765, 18-05 D784, 01-06 D795, 15-06 D814, 21-09 D833, 05-10 D842,
+19-10 D861, 16-11 D889). La única faltante es la del **02-02-2026,
+Diario 672, no descargable** (adjunto de mediateca 404 el 27-12-2026;
+PDF oficial 403 a lectura de texto el 28-12-2026: exige navegador en
+vivo, el 403 no prueba ausencia). **En diciembre no hubo sesión de
+Sanidad** (14-12 Presupuestos y Hacienda, 17-12 Pleno), así que no hay
+Diario de diciembre que descargar. Detalle y fuentes en
+[`SESIONES-SANIDAD-2026.md`](SESIONES-SANIDAD-2026.md).
+
+Cada sesión codificada tiene, solo con condiciones ParlaMint por
+defecto: componente TEI válido contra `ParlaMint-TEI.rng`, anotación
+lingüística `.ana` válida contra `ParlaMint-TEI.ana.rng`, derivados
+CoNLL-U/vertical/`-meta.tsv`/`.registry` regenerados desde el `.ana`
+(columnas lingüísticas pobladas; raíz UD con HEAD 0) y traducción
+automática al inglés `-en.xml` válida contra `ParlaMint-TEI.rng`. La
+raíz `ParlaMint-ES-MAD.xml` incluye las 13 sesiones por XInclude y es
+válida contra `ParlaMint-teiCorpus.rng`, sin `@who`/`@ana` sin
+registro. Totales: **1.322 turnos, 9.976 frases, 306.481 tokens**
+(270.592 palabras `w`).
+
 ## Método
 
 1. Texto del Diario con `pdftotext -layout`.
