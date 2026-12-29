@@ -90,3 +90,27 @@ Ciencia y Universidades 1; Medio Ambiente, Agricultura e Interior 1.
 Pendiente: resto del denominador (1.056 fichas; descarga en curso,
 190/1.056 al morir el bucle). Bloqueo: ninguno; Diario 672 de
 Sanidad sigue declarado no descargable.
+
+## Tanda 3 y segunda interrupción (2026-12-29 15:57 CET, revisión programada)
+
+El bucle relanzado a las 15:18 CET murió de nuevo sobre las 15:21 CET,
+tras completar los Diarios 758–760 y dejar el 761 a medias (descarga
+con 191 ficheros en `transcripciones/`, enumeración en la página 20).
+Relanzado de forma reanudable a las 15:58 CET (descarga y procesamiento
+vivos; las sesiones completas se saltan, verificado en el log).
+
+Integrada la tanda 3: 3 sesiones (Diarios 758 Presidencia/Justicia/
+Administración Local, 759 Educación/Ciencia/Universidades, 760
+Digitalización), solo ligero; derivados pesados en local para release.
+Raíz reconstruida y validada RNG: **71 sesiones** (49 Sanidad + 22
+resto), 6.733 turnos, 294 personas, 0 @who sin registro. Base de datos
+partida regenerada: 71 sesiones, 12 particiones.
+
+Hecho por órgano (integrado): Sanidad 49; Presupuestos y Hacienda 8;
+Digitalización 3; Estudio «ley de Nietos» 3; Educación, Ciencia y
+Universidades 2; Presidencia/Justicia/Administración Local 2; Turismo
+y Deporte 2; Pleno 1; Medio Ambiente, Agricultura e Interior 1.
+Pendiente: resto del denominador (1.056 fichas; descarga en curso,
+191 ficheros al relanzar; 144 sesiones con Diario en la lista local de
+procesamiento). Bloqueo: ninguno; Diario 672 sigue declarado no
+descargable.
