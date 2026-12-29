@@ -244,3 +244,43 @@ relanzar; 144 sesiones con Diario en la lista local de procesamiento,
 99 completas en `salida/` e integradas). Bloqueo: ninguno; Diario 672
 sigue declarado no descargable. Traducción al inglés: al final, tras
 descarga y etiquetado completos (decisión de Rojo de las 17:07 CET).
+
+## Tanda 7 y sexta interrupción (2026-12-29 ~19:42 CET, revisión programada)
+
+El bucle relanzado a las 18:58 CET murió de nuevo sobre las 19:08 CET:
+descarga en la ficha 222/1.056 y procesamiento en la sesión 125/144
+de la lista local, sin procesos vivos al revisar. Relanzado a las
+19:43 CET de forma reanudable y sin traducción: la descarga conserva
+sin red lo ya válido (avanzó a la ficha 223 en el primer minuto) y el
+procesamiento salta las sesiones completas; lista local reconstruida
+con 171 sesiones con Diario.
+
+Integrada la tanda 7: 36 sesiones (Diarios 849–888 con Diario, sin
+traducción), solo ligero (TEI, -meta, .registry; derivados pesados
+.ana/.conllu/.vert quedan en local para release por órgano). Por
+órgano en la tanda: Pleno, Vivienda/Transportes/Infraestructuras,
+Economía y Empleo, Cultura y Presupuestos y Hacienda 3 cada uno;
+Radio Televisión Madrid, Políticas Integrales de la Discapacidad,
+Juventud, Participación, Mujer, Familia y Asuntos Sociales,
+Educación/Ciencia/Universidades, Medio Ambiente/Agricultura/Interior
+y Turismo y Deporte 2; Vigilancia de las Contrataciones,
+Presidencia/Justicia/Administración Local y Digitalización 1. Raíz
+reconstruida con `--incluir-organos` y validada RNG: **184 sesiones**
+(49 Sanidad + 135 resto), 15.893 turnos, 413 personas, 0 @who sin
+registro. Base de datos partida regenerada: 184 sesiones, 22
+particiones.
+
+Hecho por órgano (integrado): Sanidad 49; Presupuestos y Hacienda
+18; Educación/Ciencia/Universidades, Digitalización, Medio
+Ambiente/Agricultura/Interior, Turismo y Deporte y Pleno 10 cada
+uno; Presidencia/Justicia/Administración Local 9; Familia y Asuntos
+Sociales 8; Vivienda/Transportes/Infraestructuras y Cultura 7;
+Economía y Empleo 6; Mujer, Juventud, Radio Televisión Madrid y
+Políticas Integrales de la Discapacidad 5; Vigilancia de las
+Contrataciones 4; Participación y Estudio «ley de Nietos» 3.
+Pendiente: resto del denominador (1.056 fichas; descarga en curso en
+222/1.056 al relanzar; 171 sesiones con Diario en la lista local de
+procesamiento, 135 completas en `salida/` e integradas). Bloqueo:
+ninguno; Diario 672 sigue declarado no descargable. Traducción al
+inglés: al final, tras descarga y etiquetado completos (decisión de
+Rojo de las 17:07 CET).

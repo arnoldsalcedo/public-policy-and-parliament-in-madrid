@@ -1,0 +1,665 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-10-09-comision-de-cultura-852" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 852, Comisión de Cultura, 2026-10-09 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Cultura</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Cultura, 2026-10-09</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="124" xml:lang="es">124 intervenciones</measure>
+        <measure unit="words" quantity="9698" xml:lang="es">9698 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-29">2026-12-29</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 852</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2026-10-09">2026-10-09</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="7">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="7">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="120">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="169">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="124">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Cultura</name>
+          <date when="2026-10-09">2026-10-09</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 1 minuto).</note>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, señorías. Se abre la Comisión de Cultura. Antes de empezar con los puntos del orden del día, ruego a sus señorías me comuniquen las posibles sustituciones. ¿Grupo Parlamentario Vox? (Pausa.) No hay sustituciones. ¿Grupo Parlamentario Socialista? (Pausa.) No hay sustituciones. ¿Grupo Parlamentario Más Madrid? (Pausa.) Tampoco hay sustituciones. ¿Y Grupo Parlamentario Popular? (Pausa.) ¿Señor Corral?</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Gracias, señor presidente. Eva María Gallego sustituye a Beatriz Pérez Abraham y Andrés Navarro sustituye a Isabel Vega de la Vara. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Perfecto, muchas gracias. Entonces pasamos al primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-3997/2026 RGEP.18216. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Alicia Torija López, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo va a garantizar el Gobierno de la Comunidad de Madrid la protección del yacimiento de arqueología industrial conocido como «La China», en Galapagar, ante el desarrollo urbanístico previsto en Los Altos de la Navata? Vamos a pedir al señor director general de Patrimonio Cultural y Oficina del Español, don Bartolomé González Jiménez, que pase a ocupar el lugar en la mesa. (Pausa.) Muchas gracias y bienvenido, como siempre, a esta comisión, señor Bartolomé. Tiene la palabra la señora Alicia Torija López. Muchas gracias.</head>
+        <u who="#torija-lopez" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Buenos días. Bienvenido, señor director general. El 5 de junio le pregunté por el tema de los catálogos de protección, que, como sabe, son competentes desde su consejería. Y le pregunté por ellos porque estamos hablando probablemente del instrumento más importante de protección preventiva del patrimonio cultural de la Comunidad de Madrid.</seg>
+          <seg>Le decía entonces que resulta difícil sostener que los catálogos son un instrumento estratégico de protección patrimonial y actuar después como si fueran una cuestión secundaria, porque, si los catálogos son tan importantes como dice su propia dirección general, ¿por qué el Gobierno del que usted forma parte impulsa una reforma que los debilita? Me refiero, como sabe, a la Ley Lider. ¿Son el principal instrumento de protección de patrimonio cultural o son un instrumento residual cuya función puede reducirse progresivamente sin consecuencias?</seg>
+          <seg>Esta ley tiene un nombre muy cuqui, Lider, pero detrás del nombre estamos ante una nueva Ley del Suelo que, tal y como está redactada, empobrece las garantías con las que protegemos el patrimonio de nuestra región. Por eso, en Más Madrid hemos intentado presentar unas enmiendas con unas garantías muy básicas: que el patrimonio cultural esté presente desde el principio cuando se planifica, que los catálogos de bienes protegidos sean verdaderos planes urbanísticos normativos y</seg>
+          <seg>vinculantes, que antes de remover suelo sepamos si estamos destruyendo patrimonio arqueológico y que una entidad privada colaboradora no pueda sustituir a la arqueología en decisiones que afectan a nuestro patrimonio, porque a la hora de desoír es que ni siquiera cuando la propia Dirección General de Patrimonio Cultural advierte de algunos de estos temas graves se ha tenido en cuenta por su Gobierno en la redacción de la ley. ¿Es que la Consejería de Cultura no tiene suficiente fuerza?, porque yo creo que una ley del suelo no puede desoír lo que es la arqueología preventiva.</seg>
+          <seg>Imagino que conoce el proyecto que el Gobierno está tramitando por medio de la Aceleradora Urbanística, la modificación puntual de las normas subsidiarias del polígono 40, Los Altos de La Navata, de Galapagar; y digo que supongo que lo conoce porque es preceptivo que ustedes hagan un informe que sea vinculante. Un proyecto de 200 chalés, 154 viviendas de libre mercado y 298 con la peor protección posible, que ha puesto en pie de guerra a los vecinos de La Navata y de Galapagar, que ya se han organizado en una plataforma cuyos miembros están deseando escuchar qué es lo que va a suceder con su patrimonio cultural. ¿Tiene usted algo que decirles sobre la protección del yacimiento arqueológico industrial conocido como La China? Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u5">
+          <pb n="39324" />
+          <seg>Muchas gracias, señoría. Tiene la palabra el señor González.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u6">
+          <pb n="39324" />
+          <seg>Muchas gracias, señor presidente. Señorías, muy buenos días. Señora Torija, en el año 2012 se realizaron estudios documentales y se llevaron a cabo actuaciones arqueológicas que pusieron de manifiesto la relevancia patrimonial del conjunto denominado Casa de la China, considerado un testimonio singular del pasado industrial de Galapagar. Como resultado de dichas actuaciones, la resolución dictada entonces por la dirección general estableció diversas medidas destinadas a compatibilizar cualquier desarrollo urbanístico futuro con la adecuada protección del bien.</seg>
+          <seg>Entre estas determinaciones se encontraba la necesidad de completar la documentación arqueológica de los restos antes del inicio de las obras de urbanización, profundizando en el conocimiento de la edificación, su funcionalidad, los posibles elementos auxiliares vinculados a la actividad industrial y su evolución histórica. Asimismo se preveían medidas de conservación y protección física de los restos arqueológicos, así como la obligación de que cualquier intervención fuese realizada mediante proyectos autorizados y dirigidos por equipos técnicos especializados. Posteriormente, el 17 de julio de 2026 tuvo entrada en nuestra dirección general una solicitud de informe relativa a la ordenación pormenorizada del Sector P-40, Los Altos de La Navata, y al correspondiente anteproyecto de urbanización -expediente info 137/2026-. La documentación remitida incorpora referencias expresas a la resolución emitida por la Comunidad de Madrid en el año 2014 y recoge las condiciones de protección que entonces fueron establecidas; de hecho, tanto la memoria urbanística como las normas urbanísticas del documento refundido de la modificación puntual reproducen las prescripciones formuladas por la Dirección General de Patrimonio. En ella se reconoce expresamente la existencia de los restos vinculados a La China y se establece la necesidad de compatibilizar el desarrollo urbanístico con la protección integral del conjunto. La ordenación propuesta incorpora además una medida especialmente relevante desde el punto de vista patrimonial: el ámbito en el que se localizan los restos</seg>
+          <seg>se integra en una parcela de cesión destinada a la red general de equipamiento social, circunstancia que contribuye a alejar dicho espacio de los aprovechamientos residenciales previstos y facilita la preservación de los valores identificados.</seg>
+          <seg>Durante la tramitación del expediente, los servicios técnicos de la dirección general han revisado la documentación presentada y se han valorado medidas adicionales dirigidas a reforzar la protección efectiva del enclave, entre ellas la conveniencia de ampliar las reservas de suelo destinadas a protección patrimonial o a establecer franjas libres de edificación y ocupación en las parcelas colindantes a los restos conservados. Asimismo se ha señalado la necesidad de aclarar determinados aspectos de la ordenación previstos en las proximidades de los restos arqueológicos para garantizar que las soluciones urbanísticas adoptadas sean plenamente compatibles con la conservación del yacimiento.</seg>
+          <seg>La actuación de la dirección general se ha enfocado en garantizar que cualquier transformación urbanística del ámbito se produzca con pleno respeto a los valores patrimoniales identificados y conforme a las determinaciones de protección establecidas por la normativa y por los informes técnicos especializados; por ello puedo comunicar que el informe técnico correspondiente al expediente urbanístico ya ha sido elaborado y remitido a la administración actuante, incorporando las consideraciones necesarias para asegurar la adecuada protección del enclave y de los restos asociados a la denominada Casa de la China. Del mismo modo, esta dirección general procedió a la catalogación del yacimiento industrial en el catálogo gestionado por la Comunidad de Madrid, reforzando así su identificación, conocimiento y tutela administrativa; esta actuación permite dotar al bien de una mayor visibilidad dentro de los instrumentos de gestión patrimonial y facilita su consideración en los procedimientos urbanísticos y de planificación territorial que le afecte.</seg>
+          <seg>En definitiva, la Comunidad de Madrid ha actuado de forma diligente, realizando los estudios técnicos necesarios para el conocimiento del bien, incorporando medidas de protección al planeamiento urbanístico, emitiendo el informe preceptivo correspondiente y procediendo a la catalogación del yacimiento con el objetivo de asegurar la conservación de este testimonio del patrimonio industrial de Galapagar para las generaciones futuras.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="39325" />
+          <seg>Muchas gracias. Tiene la palabra la señora Torija.</seg>
+        </u>
+        <u who="#torija-lopez" ana="#regular #turno.replica" xml:id="u8">
+          <pb n="39325" />
+          <seg>Gracias, señor director general. Me ha parecido entenderle -aunque usted no se ha atrevido a decirlo, me temo- que ha sido ahora cuando han incorporado este yacimiento arqueológico al catálogo de la Comunidad de Madrid, porque, como usted sabe, este catálogo no tenía registrado este yacimiento.</seg>
+          <seg>No me ha hablado tampoco de en qué estado de conservación se encuentra, si se han realizado intervenciones desde aquellas de 2013, si las estructuras siguen conservadas, si hay algún plan para detectar aquellos espacios como el horno, que ya la propia publicación dice que no se encontraron. Le recuerdo que, además de este testimonio de arqueología industrial, en esa zona de desarrollo existen vallas tradicionales de piedra seca -protegidas también-, pozos ganaderos y la vereda de la cuesta de la mina.</seg>
+          <seg>Señor director general, hay algo que me preocupa especialmente: el catálogo municipal de bienes protegidos de Galapagar, que tiene 153 páginas y es posterior a esas intervenciones arqueológicas, no tiene recogido este yacimiento arqueológico; entonces, usted lo que me está diciendo no se contempla en la realidad registral que tiene ahora mismo el yacimiento. E, insisto, no estamos hablando de un hallazgo reciente. ¿Cómo explica que no se incorporara al catálogo municipal? ¿Informó favorablemente su dirección general de ese catálogo sin exigir su inclusión? Ahora me ha dicho que figura en el catálogo, a ver si me aclara desde cuándo.</seg>
+          <seg>Me ha dicho qué medidas concretas se van a adoptar. Desde luego pediremos ese escrito para conocerlo, porque, insisto, están muy preocupados los vecinos de allí.</seg>
+          <seg>Quiero terminar diciendo que ayer recibí una respuesta del Gobierno absolutamente inquietante que no quiero dejar de comentar. Hemos convertido el Museo Arqueológico Regional, que nació casi como una referencia de la arqueología española, en un museo paleontológico y arqueológico y el coste -todo tiene un coste-, que en este caso yo creo que más que técnico es ideológico, es que el siglo XIX, el XX y el XXI no estén representados en el museo. ¿Tiene algo que ver esto con este yacimiento de arqueología industrial? ¿Están ustedes desoyendo la protección de la arqueología industrial, que ni está en el museo ni está en los catálogos? Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="39326" />
+          <seg>Muchas gracias. Tiene la palabra el señor González.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u10">
+          <pb n="39326" />
+          <seg>Señora Torija, me sorprende que usted utilice cualquier cosa para crear un ambiente nebuloso, de duda y de desconfianza. El Museo Arqueológico Regional, arqueológico o paleontológico, sigue siendo la estrella de la museografía madrileña. Yo creo que es uno de los mejores museos arqueológicos provinciales o regionales, con todo lo que conlleva.</seg>
+          <seg>En cuanto al resto, usted me habla de otros bienes que existen en el municipio; hoy me ha preguntado por La China y yo le he contestado por la China. Que Galapagar no tenga actualizado su catálogo sabe que es un problema del propio ayuntamiento, y ahí está la autonomía municipal. Sabe que todos los ayuntamientos tienen la obligación -tenían la obligación- de cumplir con un precepto que marcaba la norma, que no ha cumplido casi ninguno, y que tendremos que darle la oportunidad de que lo hagan; han sido muy poquitos los ayuntamientos que han aprobado su catálogo y prácticamente esos catálogos que hay son los que tenían que haber estado de la anterior ley y que tampoco se hicieron. Nosotros vamos a hacer hincapié y animamos a los ayuntamientos a que actualicen su catálogo, porque habrá bienes que tengan protegidos que ya no tengan el valor y hay otros que no aparecen en los catálogos que son susceptibles de ser incorporados, entre ellos muchos de arqueología industrial, que coincido con usted en que también es arqueología y también es patrimonio.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="39326" />
+          <seg>Muchas gracias. Tendría usted derecho a un tercer turno, ¿lo va a usar? (Pausa.) De acuerdo; entonces, queda sustanciada la pregunta y le damos las gracias por habernos visitado otra vez, señor González. Pasamos al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-4050/2026 RGEP.18382. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Velasco Vidal-Abarca, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Cómo valora la programación de la temporada 26-27 del Teatro de la Abadía? Pedimos al señor director general de Cultura e Industrias Creativas, don Manuel Lagos Gismero, que nos acompañe. (Pausa.) Como siempre, le doy las gracias por estar aquí con nosotros, y, cando usted me indique, empezamos con la pregunta. (Pausa.) Pues, si ya está preparado, tiene la palabra la señora Ana María Vidal-Abarca.</head>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u12">
+          <pb n="39327" />
+          <seg>Muchas gracias. Buenos días, señor Lagos. Mi pregunta es: ¿cómo valora usted la programación de la temporada 2026-2027 del Teatro de La Abadía? Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="39327" />
+          <seg>Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.intervencion" xml:id="u14">
+          <pb n="39327" />
+          <seg>Muchas gracias, presidente. Señoría, la programación de 2027 del Teatro de La Abadía da continuidad a su actividad dentro de la amplísima oferta escénica de la Comunidad de Madrid. Esta nueva temporada combina la exhibición de espectáculos con la participación en producciones y coproducciones, así como otras iniciativas vinculadas a la actividad teatral.</seg>
+          <seg>La propuesta incluye distintos formatos y líneas de programación, con obras y profesionales de reconocida trayectoria. Entre otros ejemplos, figuran Largo viaje hacia la noche, de Eugene O'Neill, dirigida por Ernesto Caballero y con Carlos Hipólito al frente del reparto; La intérprete, una pieza inédita de Juan Mayorga, y Casting Lear, de Andrea Jiménez, una adaptación de la obra de William Shakespeare, en la que la creadora dirige en directo a un actor diferente cada noche. En conjunto, la temporada combina textos contemporáneos, grandes autores y distintas generaciones de creadores e intérpretes. A ello se suma la gestión del Corral de Comedias de Alcalá de Henares, que en estos días tiene en escena La gitanilla, a partir de la novela ejemplar de Miguel de Cervantes.</seg>
+          <seg>La temporada concreta esta oferta con una programación amplia en ambos espacios: 24 espectáculos en La Abadía y 36 espectáculos en el Corral de Comedias de Alcalá de Henares; diez producciones y coproducciones propias, junto con montajes procedentes de otras comunidades autónomas. Hay continuidad para estas propuestas ya estrenadas y nuevas oportunidades para los creadores españoles, así como alianzas que permiten compartir recursos y dar mayor recorrido a los proyectos. Luego lo valoramos positivamente. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="39327" />
+          <seg>Muchas gracias. Tiene la palabra la señora Velasco.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="39327" />
+          <seg>Muchas gracias, señor Lagos. Yo le voy a mencionar alguna obra de las que usted no ha hablado. En el pasado debate sobre el estado de la región, la presidenta de la comunidad dijo que la cultura tenía que estar libre de sectarismo y criticó las subvenciones culturales que se entregan a entidades -y le voy a citar literalmente- “aunque vendan</seg>
+          <seg>cuatro entradas y la subvención haya costado 1 millón de euros” -estas fueron sus palabras literales-. Como usted sabe muy bien, el Teatro de La Abadía está subvencionado por la Comunidad de Madrid desde hace treinta años y, en concreto, en el año 2026 o en 2025 ha recibido 2.300.000 euros. Yo he repasado su programación para esta temporada y he encontrado algunas obras programadas de las que usted no ha mencionado ninguna, pero se las voy a mencionar yo.</seg>
+          <seg>LIBRES!!! se presenta como una obra que trata sobre una organización anarcosindicalista que defendió la emancipación femenina, el antifascismo y la revolución social; un movimiento que buscaba liberar a las mujeres de su triple esclavitud: de ignorancia, de mujer y de productora -yo no sé qué significa eso de productora-. Se apropia la obra del lenguaje del cabaret de las reinas lúbricas del cuplé, que sacaron la lengua al patriarcado. Y, luego, aparecen cameos, por ejemplo, de Federica Montseny y de La Pasionaria o de la propia República. LIBRES!!! quiere ser un homenaje y celebración de la lucha por las libertades que llevaron a cabo infinidad de mujeres anónimas cuyo activismo con perspectiva de clase sigue siendo hoy un referente. Esta es una de las obras, que, por cierto, es una coproducción con el Teatro del Barrio. Ya saben, ese teatro que surgió como respuesta a las inquietudes del 11M y que se enfoca, se presentan ellos a sí mismos, como herramienta de transformación social, cultural y política. Y también es una coproducción con el Comisionado para la celebración de los cincuenta años de España en libertad. Todo muy aséptico, ¡muy muy aséptico!</seg>
+          <seg>Y resulta que el Teatro de La Abadía colabora también asiduamente con el Teatre Lliure. El Teatre Lliure es una institución cultural separatista catalana, con una programación que se centra en cuestiones políticas y sociales de izquierda -ellos mismos se presentan así- y que ha programado obras de apoyo manifiesto al golpe de Estado de Cataluña, véase Pàtria, y que también desarrolla proyectos sobre memoria LGTBI, disidencia sexual, etcétera, o sea, ¡lo de siempre! Y ahora el Teatro de La Abadía acaba de representar su obra El imperativo categórico, que se pregunta cuáles son las fronteras éticas de un sistema que solo permite sobrevivir a costa de la miseria de los demás, o sea, ¡la acampada de la Puerta del Sol más o menos!</seg>
+          <seg>Otros ejemplos: este mes, La Abadía también va a representar la obra No mires, sobre la represión en Chile, de la productora Cultura i Conflicte, que es un equipo multidisciplinario que utiliza la cultura, el periodismo y las artes escénicas como herramientas de transformación social y de diálogo. ¡Todo, todo, en el Teatro de La Abadía está impregnado de activismo político!, eso sí, con el dinero de los contribuyentes madrileños.</seg>
+          <seg>Otro ejemplo: Mantener fuera del alcance de los niños, quejido de las infancias no normativas; la producción Piedra Libre cuestiona las familias convencionales y la terminología, el lenguaje que utilizan, es, por supuesto, el que establecen estos movimientos. “Infancia no normativa”, a mí me gustaría que me explicaran qué quiere decir eso.</seg>
+          <seg>Otro ejemplo más: La Barraca del Zurdo, sobre una familia anarquista y, ¡cómo no!, la memoria histórica. Y una obra más: Dysphoria, sobre el activismo trans. Francisco Ferrer. ¡Viva la Escuela Moderna!, recreación del juicio al activista y pedagogo Francisco Ferrer Guardia, padre de la</seg>
+          <seg>llamada escuela moderna, reconstruyendo los interrogatorios y testimonios que rodearon su controvertida condena.</seg>
+          <seg>Señor Lagos, estas son algunas de las obras que se representan esta temporada en el Teatro de La Abadía. Resulta que con el dinero de los contribuyentes madrileños se está haciendo activismo político siempre, ¡siempre!, en la misma dirección, y resulta que la señora Ayuso dice que no quiere sectarismo en la política, que lo rechaza, pero luego lo está subvencionando y lo estamos pagando de nuestro bolsillo; así que, por favor, explíqueme si esto le parece a usted bien, si esto a usted le parece libertad de expresión...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="39329" />
+          <seg>Ha agotado su tiempo, señora Velasco.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="39329" />
+          <seg>..., y a ver qué tiene que decir al respecto. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="39329" />
+          <seg>Muchas gracias. Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="39329" />
+          <seg>Gracias, presidente. Querida señoría, efectivamente, es libertad de expresión, y nuestra Comunidad de Madrid, nuestra Consejería de Cultura, ha fiado plenamente siempre en la dirección de Juan Mayorga, cuyos reconocimientos no le voy a traer al caso, aunque le voy a recordar que es Premio Nacional y Premio Princesa de Asturias y que además es miembro de la Real Academia de la Lengua; luego el criterio que él tiene a la hora de hacer y establecer su programación es completamente libre, como el título de la fallida obra a la que usted ha hecho referencia, y es plenamente consciente de lo que programa y cuenta con el apoyo de la dirección general, de la consejería y de la Comunidad de Madrid. ¿Por qué cuenta con el apoyo? Porque nosotros no somos censores, nosotros establecemos un paradigma en la cultura que se ofrece desde el Teatro de La Abadía que llega -le recordaré- a 72.089 espectadores; es decir, nosotros estamos trabajando para la Comunidad de Madrid. El Teatro de La Abadía tiene una ocupación media del 87 por ciento y el Corral de Comedias de Alcalá de Henares, que alcanzó los 13.193 espectadores, tiene un 82 por ciento de ocupación media.</seg>
+          <seg>Efectivamente, yo le he citado unos títulos que, si los ponemos en una balanza, se equilibran con los que ha citado usted, porque cada uno, dentro de esa programación, elegimos aquello que nos gusta más o que nos compete mejor a la hora de asistir a un espectáculo; nadie está obligado a verlo, somos libres también de elegir. Y siento repetir este título porque estoy de acuerdo con usted en que no es un título que artísticamente haya conseguido su finalidad, puesto que el mundo del cuplé -que usted ha citado-, y más en concreto del sicalíptico de los años veinte y treinta, es verdaderamente un mundo riquísimo que no han sabido leer bien y que han confundido con otros géneros. No así, por ejemplo, que les recomiendo, porque está muy bien estudiado, visto y plasmado en la pantalla, La bola negra. Luego, evidentemente, gracias a que nosotros no censuramos, tenemos la oportunidad de ver espectáculos en los que algunas veces se acierta y otras veces no, pero lo que hay que hacer es poner los medios para que nuestros artistas, nuestros creadores, desarrollen su labor y desarrollen sus trabajos y sus proyectos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="39330" />
+          <seg>Muchas gracias, señor Lagos. Pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-2539/2026 RGEP.10575. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Santiago José Rivero Cruz, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Cuál es el motivo de la realización de un convenio entre la empresa Madrid Cultura y Turismo y el Instituto de Cultura de Aguascalientes (IMAC) por valor de 116.000 euros? El señor Lagos continúa con nosotros en esta pregunta también. Le doy la palabra a la señora Marta Bernardo.</head>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u22">
+          <pb n="39330" />
+          <seg>Gracias, presidente. Señor Lagos, mi pregunta es muy sencilla: ¿cuál es el motivo de un convenio de 116.000 euros entre Madrid Cultura y Turismo y el Instituto de Cultura de Aguascalientes?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="39330" />
+          <seg>Muchas gracias. Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.intervencion" xml:id="u24">
+          <pb n="39330" />
+          <seg>Gracias, presidente. Señoría, esta misma cuestión ya la debatimos antes del verano, pero a veces está bien recuperar en el otoño aquello que pudo quedar en el verano con alguna sombra de duda. Yo di la respuesta a una pregunta similar del Grupo Parlamentario Más Madrid y le contesté que se trataba de un convenio de colaboración para la participación de compañías artísticas españolas en la programación cultural de la Feria Nacional de San Marcos; dicha participación tenía como finalidad principal el fortalecimiento de la oferta cultural de la feria, la difusión de las artes escénicas españolas y el fomento del intercambio cultural entre España y el Estado de Aguascalientes.</seg>
+          <seg>Recuerdo brevemente los compromisos, que eran que Madrid Cultura y Turismo, en concepto de cachés artísticos, abonaba un importe de 116.704 euros, IVA incluido, y por parte del Instituto Cultural de Aguascalientes se abonaban 100.000 euros por los gastos derivados de dichas compañías, vuelos internacionales y nacionales, alojamiento, traslados internos y dietas. Las compañías participantes -vuelvo a recordarlas dada su relevancia- eran: Juan Valderrama y Clara Montes, el grupo La Paloma -grupo emergente que ya había colaborado con nosotros en Sesión Vermú y Radar Joven-, La Revolución de las Flores de Mariana Collado, dentro de las propuestas de Canal Baila, y El Corral de la Morería, que incluía a María Moreno y David Coria en el panorama del flamenco nacional. Esa fue la oferta cultural y ese fue el objeto del convenio por el que usted nos ha preguntado. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="39330" />
+          <seg>Muchas gracias. Tiene la palabra la señora Bernardo.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u26">
+          <pb n="39330" />
+          <seg>Gracias, señor Lagos. Nosotros insistiremos en esta pregunta las veces que consideremos, aunque otros grupos parlamentarios lo hayan solicitado, igual que la representante de Vox pregunta por el Teatro de La Abadía cada vez que considera oportuno; con</seg>
+          <seg>lo cual, creo que no es una contestación. Y le digo que si le hemos vuelto a preguntar otra vez es por algo, evidentemente.</seg>
+          <seg>Según las informaciones publicadas, esta empresa pública firmó dos convenios, uno de 193.000 euros y otro de 116.000 euros, con el Patronato de la Feria de San Marcos y el Instituto de Aguascalientes; son más de 300.000 euros para que Madrid fuera región invitada en esta feria. Y el concepto que los agrupa, según estas mismas informaciones, es hacer un seguimiento de las actividades culturales y asistir a la gala de los Premios Platino.</seg>
+          <seg>Espero que no haya la misma opacidad que tiene su Gobierno con todas las empresas públicas que gestionan -no vamos a hablar de Planifica Madrid, pero sí de Madrid Cultura y Turismo-. Permítame que lo diga con claridad: no hablamos de financiar a creadores madrileños ni de apoyar a las salas de la región, hablamos de pagar a una institución extranjera por hacer un seguimiento. La pregunta sería: ¿qué se compra con 116.000 euros o qué se compra con 193.000 euros? Y usted me dirá: ya la he contestado, porque le he dicho parte del convenio -que, por cierto, si lo colgaran en Transparencia no se lo tendríamos que preguntar tantas veces-; pero quizá la pregunta sería: ¿qué entrega concreta, ¡concreta!, qué prestación y qué contraprestación hay para los madrileños?, porque de la parte del convenio que usted nos ha mencionado realmente que beneficie a los madrileños todavía no sabemos nada.</seg>
+          <seg>Y aquí viene lo que más nos preocupa: la opacidad, como le he dicho antes, porque esta historia no empieza en esta comisión, sino que, efectivamente, empieza en un viaje, un viaje a México. Mire, la presidenta de la Comunidad de Madrid viajó a México con una agenda que, según se ha publicado, no recogía actos relevantes; la reunión con la gobernadora de Aguascalientes o la entrega de la Medalla de la Libertad no figuraban en su agenda pública, y de sus gastos solo constan 623 euros. Solo el consejero, señor Lagos, declaró 6.609 euros entre el día 2 y el día 11, y la presidenta al frente de ese viaje, de esa delegación de diez días, 623 euros. ¿De verdad nos piden que creamos que ese es el coste real del viaje? Eso saben ustedes que es imposible y eso sabemos todos que no es así.</seg>
+          <seg>Se lo planteo con respeto pero con firmeza: cuando una Administración gasta dinero público fuera de España, tiene obligación doble de transparencia, porque es fuera de la vista de los ciudadanos, porque no hay un público madrileño que pueda verificar el resultado y porque nadie en la región puede comprobar qué ocurrió allí; por eso le pregunto, señor Lagos, con concreción, primero, ¿por qué un convenio? ¿Por qué se hizo un convenio? Un convenio exige que ambas partes colaboren con un fin común. ¿Cuál es la aportación de Aguascalientes y cuál es el mecanismo para comprobar que eso se ha cumplido? Segundo, ¿qué justificación económica ha presentado? ¿Se ha pagado ya? ¿Se ha exigido memoria de actividades y facturas? Tercero, ¿quién decidió que Madrid fuera la región invitada y con qué criterios? ¿Hubo un estudio previo del retorno cultural y turístico o fue una decisión política y se buscó el motivo después? ¿Comparte usted que el contexto lo agrava? La presidenta de la Comunidad de Madrid, un viaje con agenda parcial, gastos que no cuadran y dos convenios de más de 300.000 euros con entidades mexicanas, todo ello dentro del área que forma parte de su dirección general.</seg>
+          <seg>Señor Lagos, la cultura madrileña tiene problemas reales: salas que cierran, compañías que no llegan a final de mes, bibliotecas con presupuestos ajustados... Cuando un Gobierno encuentra 300.000 euros para una feria en el extranjero pero no explica en qué se han gastado, los ciudadanos tienen derecho a preguntarse cuáles son sus prioridades. No le pedimos que renuncie a proyectar Madrid en el exterior, ¡ni muchísimo menos!, desde nuestro grupo parlamentario le pedimos algo mucho más básico: que explique, que publique y que rinda cuentas. Se lo digo con unas palabras muy simples: hasta el mes de agosto, que es cuando tenemos nosotros los últimos datos de las modificaciones presupuestarias del presupuesto que ustedes controlan, hay 1.758.942 euros precisamente para incrementar el presupuesto de Madrid Cultura y Turismo, ¿ha tenido algo que ver el viaje a México? Me gustaría que nos contestara a todas estas cuestiones. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="39332" />
+          <seg>Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u28">
+          <pb n="39332" />
+          <seg>Muchas gracias, presidente. No sé si me va a dar tiempo a contestarlo todo ni si he sido capaz de mantener en la cabeza tanta duda, pero lo que sí es verdad es que la Feria Nacional de San Marcos es uno de los eventos más importantes que se celebran en el mundo como feria y Aguascalientes es un Estado que, con toda su libertad, nos ha invitado como comunidad autónoma a estar presentes en su feria y hemos aceptado la invitación. Es verdad que yo le he contestado porque usted me ha hecho solo la pregunta a un convenio, pero, efectivamente, hay otro convenio que aporta Madrid Cultura y Turismo, como usted ha dicho, de 193.000 euros y, en relación, el patronato de la Feria de San Marcos aporta 102.528, porque eso es un convenio; cuando se convenia, uno aporta una parte y la otra parte aporta otra parte. Y cada cifra, cada financiación, va destinada a una serie de actividades, a una serie de elementos, como pueden ser la promoción, la publicidad, la difusión, el arrendamiento del propio espacio en el que se establecieron las actividades dinámicas para la difusión de la Comunidad de Madrid, todo eso está ahí, y, desde luego, ha tenido además una repercusión. ¿Por qué? Porque ese viaje cultural ha tenido después una repercusión en los Teatros del Canal, donde ahora se está exhibiendo el Ferial de Calaveras. ¡Entre calaveras y canciones!, y en Alcalá 31 tenemos un altar de muertos que ha traído y que ha montado esta feria de San Marcos de Aguascalientes. Luego ¿qué quiero decirle con todo esto? Pues que culturalmente el viaje ha estado cumplido, que ese dinero del que usted me habla, un millón y pico -que he sido incapaz de retener- para Madrid Arte y Cultura no tiene nada que ver con este viaje a México, es para otras actividades. Es una pregunta que espero que me haga para la siguiente comisión, y entonces se la responderé. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="39332" />
+          <seg>Muchas gracias. Señora Bernardo, tendría usted cinco segundos.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="39332" />
+          <seg>Por aclarar, yo creo que vamos a seguir con este tema más tiempo, y, efectivamente, la pregunta ya está hecha por escrito. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="39332" />
+          <seg>Señor Lagos, tendría usted cuarenta y nueve segundos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="39332" />
+          <seg>Quiero resaltar en estos cuarenta y nueve segundos que proyectar la Comunidad de Madrid allá donde</seg>
+          <seg>sea, abrir oportunidad a nuestros creadores y permitirles que se exhiban y estrechar vínculos con un mercado estratégico como es el de México no puede ser motivo de sospecha, sino de orgullo y obligación de los que ejercemos con rigor y responsabilidad este cometido de llevar la cultura allende nuestras fronteras. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="39333" />
+          <seg>Muchas gracias, señor Lagos, por responder a esta pregunta. Pasamos al cuarto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-3096/2026 RGEP.13854. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª María Luisa Escalante Miragaya, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: valoración del Consejo de Gobierno de la programación de la Hispanidad 2026. El señor Lagos se va a quedar para responder esta pregunta, si es tan amable. Y le paso la palabra a la señora Paredes Choquehuanca para que sustancie la pregunta. Muchas gracias.</head>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u34">
+          <pb n="39333" />
+          <seg>Gracias, señor presidente. Buenos días, señor Lagos. Le pregunto por la valoración que hace de la Hispanidad de este año.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="39333" />
+          <seg>Muchas gracias. Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.intervencion" xml:id="u36">
+          <pb n="39333" />
+          <seg>Gracias, presidente. Muchas gracias, señoría. La valoración del Consejo de Gobierno es inequívocamente positiva. Hispanidad 2026 ofrece una programación ambiciosa y plural, con exposiciones, conferencias, música, teatro, danza, cine, patrimonio e incluso deporte. Esta comparecencia se produce con el festival todavía en marcha. Se han celebrado los actos del 2 al 8 de octubre, pero quedan todavía cuatro jornadas completas, del 9 al 12. No sé si tuvo usted la oportunidad de disfrutar el pasado domingo de la maravillosa cabalgata de la Hispanidad, el mayor despliegue realizado hasta la fecha, con quince carrozas, delegaciones de veintidós países y más de 4.500 participantes, asociaciones y colectivos variados y numerosas fraternidades, junto a conservatorios, bandas y agrupaciones tradicionales que llenaron la Gran Vía de música, danza, circo, teatro y folklore ante miles de espectadores. También hemos disfrutado ya de Corsi en la galería de las Colecciones Reales, del Ballet Español de la Comunidad de Madrid en los Teatros del Canal, del concierto de Marta Espinós, junto a actividades dedicadas a figuras esenciales de nuestra cultura como Carmen Amaya y Antonio el Bailarín. Y todavía nos queda para disfrutar en este fin de semana de artistas como Marta Sánchez, Sebastián Yatra, Arturo Sandoval, Cimafunk y Aymée Nuviola. Y ayer por la noche tuvimos el espectáculo De Broadway a la Gran Vía, homenaje a Jaime Azpilicueta, en la Plaza Mayor de Madrid.</seg>
+          <seg>La infinidad de actividades no la voy a enumerar aquí, pero estamos expectantes a vivirla para que yo le pueda hacer un balance definitivo de la gloriosa Hispanidad que estamos viviendo en estos días. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="39334" />
+          <seg>Muchas gracias. Tiene la palabra la señora Paredes.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u38">
+          <pb n="39334" />
+          <seg>No le voy a preguntar, señor director, nuevamente por qué ustedes han elegido Estados Unidos como país invitado este año a la Hispanidad. Yo creo que ayer el señor Mariano “de poco” lo dejó más que claro en el pleno, nos dijo que no nos enteramos de que la invitación es a la nación y no a un gobierno; sin embargo, la foto de Ayuso ha sido en la cabalgata con el embajador de Estados Unidos en España, ¡que claro que representa al Gobierno de Trump! Sabemos que lo que quieren hacer ustedes es un lavado de imagen al Gobierno de Trump en Madrid; ustedes no han hecho un hermanamiento con todo el pueblo norteamericano sino con una ciudad muy particular que es Miami, ¡y no lo digo yo!, lo dice hasta la propia Embajada norteamericana, y por eso ustedes no invitaron a la cabalgata de la Hispanidad a desfilar..., no sé, por ejemplo, a una asociación de estadounidenses en Madrid, ¡no!, ustedes invitaron a la Freedom Tower, del Miami Dade College, precisamente cuando la Administración de Trump está llevando a cabo una campaña de deportaciones masivas de personas latinoamericanas a través del ICE, así que ¡claro que esto va de blanquear y aplaudir las políticas antiinmigratorias de Trump!, o, si no, señor director, respóndame, por favor: ¿condena usted las políticas de persecución a latinoamericanos en Estados Unidos? Dígamelo, por favor, porque hasta ahora no he escuchado a ningún miembro del Gobierno de la Comunidad de Madrid ni del Partido Popular hacerlo.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="39334" />
+          <seg>Muchas gracias. Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u40">
+          <pb n="39334" />
+          <seg>¡Qué triste sería que yo contestara a algo que no conozco!, porque mi trayectoria está vinculada a la cultura. Yo estoy -creo, presidente, que no me equivoco- en una Comisión de Cultura, y yo siempre le voy a hablar y le voy a responder a preguntas que estén vinculadas con actividades, presupuestos y acciones culturales; luego la pregunta que usted me hace no se la puedo responder porque no estoy preparado para ella. Ya le he dicho que yo en donde estoy cómodo es en la cultura, y precisamente porque estoy cómodo en la cultura le diré que anoche se perdió usted el espectáculo de la Plaza Mayor, cuyo título era verdaderamente referencial de por qué hemos elegido a Estados Unidos como país invitado en la Hispanidad. Estados Unidos ha aportado culturalmente muchísimo a España, como España, como la hispanidad, aportó a Estados Unidos para que lograran su independencia, que es lo que conmemoramos en estos días, en estas fechas. Ayer tuvimos la ocasión de disfrutar de musicales traducidos en español, es decir, el español, por encima de los demás idiomas del mundo, sigue erigiéndose como el idioma preferido para exponer y establecer una cultura, como en este caso es la cultura de los musicales.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="39334" />
+          <seg>Muchas gracias. Tiene la palabra la señora Paredes.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="39334" />
+          <seg>No puede usted responderme, señor Lagos, porque lamentablemente el Gobierno de la Comunidad de Madrid y todo el Partido Popular sabemos que van de patriotas pero en realidad son todos unos lamebotas de Trump y de Netanyahu. Me ha vuelto a repetir lo de que la invitación es a la nación y no al gobierno, pero la señora Ayuso lo único que ha</seg>
+          <seg>hecho hasta ahora es reunirse con los republicanos en Miami y participar en los eventos del movimiento MAGA; de hecho, la señora Ayuso está copiando toda la estrategia electoral de Trump, ambos dicen lo de “comunismo o libertad”, ambos están alzando el miedo del voto por correo, y, por supuesto, las elecciones siempre son un plebiscito sobre sí mismos. Yo solamente estoy esperando el momento en que la señora Ayuso prometa 5.000 dólares -en este caso euros- a cada madrileño o madrileña. En realidad, la deriva trumpista del Partido Popular yo diría que es la deriva natural de un partido que solamente puede encontrar en la extrema derecha su salvavidas, una deriva que queda muy bien representada en su eslogan que aparecía en todos los carteles, que en los últimos años era Todos los acentos caben en Madrid, y este año, ¡oh, sorpresa!, ustedes han puesto Todos los acentos del español caben en Madrid, porque al final nos han dado la razón a cuando les decíamos que su eslogan era una completa falacia.</seg>
+          <seg>Pero hoy voy a hacer algo diferente, voy a intentar ver la Hispanidad como lo dicen la señora Ayuso y el señor Mariano “de poco”. Nos hablan de ese mestizaje maravilloso e idílico y esa hermandad que siempre nos repiten pero que desaparece en cuanto hablamos de derechos, hablan de hermandad pero la señora Ayuso y el Partido Popular han denunciado e intentado bloquear la regularización extraordinaria de las personas migrantes, de las que un 67 por ciento de las solicitudes son de personas de origen latinoamericano, y, no contentos con eso, al ver que la Justicia no les daba la razón con la regularización, les quitaron que puedan obtener el abono transporte, han denunciado el real decreto de la sanidad universal para impedir que si una persona migrante está enferma pueda tener asistencia sanitaria... Citaba ayer el señor Corral a Sergio Ramírez hablando de ese camino de ida y vuelta, pero también han denunciado la “ley de nietos”...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="39335" />
+          <seg>Señora Paredes, pare un segundo.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u44">
+          <pb n="39335" />
+          <seg>..., de la que se beneficiarían cientos de miles de ciudadanos y ciudadanas de origen latinoamericano...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="39335" />
+          <seg>Pare un segundo, por favor.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u46">
+          <pb n="39335" />
+          <seg>..., descendientes de familias españolas que emigraron o se exiliaron a América Latina...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="39335" />
+          <seg>Señora Paredes, deténgase.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="39335" />
+          <seg>... y a los que les quieren negar algo tan sagrado como el voto...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="39335" />
+          <seg>¡Señora Paredes!</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u50">
+          <pb n="39335" />
+          <seg>..., porque, claro, el camino de ida sí pero el camino de vuelta no.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="39336" />
+          <seg>Le llamo al orden por primera vez... (Rumores.) Le estoy pidiendo, por favor, que se detenga. Usted ha hecho una serie de reflexiones, yo le he dejado, pero acuérdese de que estamos hablando de la programación de la Hispanidad; usted está hablando de un montón de cosas que son políticas pero lleva un buen rato hablando de... (La señora Paredes Choquehuanca pronuncia palabras que no se perciben.) Sí, pero ese es el señor Corral y el que ha venido es el señor Lagos, ¿de acuerdo? (La señora Paredes Choquehuanca pronuncia palabras que no se perciben.) Le he llamado a la cuestión, le he llamado al orden porque no paraba de hablar, y le pido, por favor, que atienda cuando yo le estoy hablando. Continúe, pero, por favor, sobre la pregunta, porque para eso ha venido el señor Lagos. (La señora Paredes Choquehuanca pronuncia palabras que no se perciben.) Bueno, citarlo sí, pero usted está hablando de muchas cosas y yo le he dejado flexibilidad. Continúe, por favor. (La señora Paredes Choquehuanca pronuncia palabras que no se perciben.) Sí, pero estamos hablando de la programación de la Hispanidad, ¿vale? Pues adelante.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u52">
+          <pb n="39336" />
+          <seg>... (Palabras que no se perciben al no estar encendido el micrófono.) Perdón. Citaba ayer el señor Corral a Sergio Ramírez hablando de ese camino de ida y vuelta de la hispanidad, pero también han denunciado la “ley de nietos”, de la que se beneficiarían cientos de miles de ciudadanos y ciudadanas de origen latinoamericano, descendientes de familias españolas que emigraron o se exiliaron a América Latina y a los que les quieren negar algo tan sagrado como el voto, y yo digo: ¡claro, porque el camino de ida sí pero el de vuelta ya no!, y es que, en realidad, la Hispanidad de la señora Ayuso es su excusa para que se siga dando la vida padre -todavía no sabemos cuánto dinero se ha gastado en México- y para que siga haciendo clinc, clinc, regalando dinero público en contratos millonarios a Carlos Vives, a su amiguete Carlos Baute, a Facho Cano, a Pedro J. Ramírez, etcétera, etcétera, porque detrás de tanta bandera y tanta verborrea de la señora Ayuso lo que hay es un hermanamiento pero con una élite latinoamericana adinerada y no con el inmigrante de a pie, que, sea 5 de enero o 12 de octubre, sigue jodido por los precios de los alquileres...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="39336" />
+          <seg>Señora Paredes...</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u54">
+          <pb n="39336" />
+          <seg>..., sigue sufriendo los desahucios de los fondos buitre, sigue encadenando trabajos precarios y sigue en contra de...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="39336" />
+          <seg>A ver, señora Paredes, deténgase, por favor.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u56">
+          <pb n="39336" />
+          <seg>..., para acceder a derechos básicos. Ustedes...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="39336" />
+          <seg>Señora Paredes, por favor, escúcheme y luego ya continúa usted. Le pido, por favor, que no utilice palabras de ese estilo en una comisión. (La señora Paredes Choquehuanca pronuncia palabras que no se perciben.) Sí, efectivamente, esto es un parlamento, así que ¿quiere cambiar la palabra o no? (Pausa.) ¿No la va a cambiar? Pues, vale, le llamo al orden por segunda vez, y, si se lo tengo que llamar por tercera vez, le voy a tener que retirar la palabra, ¿de acuerdo? Muy bien, gracias.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="39337" />
+          <seg>Ustedes lo que vienen a decir con su hispanidad a las comunidades latinoamericanas es: oye, todos somos hermanos y todo es genial, pero no pidas derechos, que eso ya, si acaso, ¡para otro día!</seg>
+          <seg>La señora Ayuso quería convertir la Puerta del Sol en el escaparate de su hispanidad, pero la ciudadanía ha terminado convirtiéndola en un símbolo de resistencia frente a los nuevos colonizadores, que son los fondos buitre, y supongo que le debe irritar que la acampada de Sol haya acabado siendo el mayor acto descolonizador que ha sucedido, que se ha quedado sin la exposición 1776 - We The Hispanics, de su amigo Pedro J., que ha tenido que cambiar la ubicación de los conciertos, que se los había puesto a los pies de su despacho, y tiene que entrar cada día por la puerta de atrás; una acampada que además llevará para siempre en su memoria el nombre de Maricarmen, una mujer de 87 años que resistió hasta el final frente a quienes querían arrebatarle su hogar. Mientras la señora Ayuso da la bienvenida a esos nuevos colonizadores, Madrid se levanta contra esos mismos especuladores...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="39337" />
+          <seg>Muy bien.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u60">
+          <pb n="39337" />
+          <seg>Miren, la verdadera historia de Madrid...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="39337" />
+          <seg>Ha finalizado su intervención. Muchas gracias.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u62">
+          <pb n="39337" />
+          <seg>Termino ya, me quedan dos frases.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="39337" />
+          <seg>No, no va a continuar.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u64">
+          <pb n="39337" />
+          <seg>(Palabras que no se perciben al no estar encendido el micrófono.) ... y no quienes defienden una vida y una vivienda digna para todos y para todas. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="39337" />
+          <seg>Tranquilidad, por favor. Muchas gracias; ha terminado usted el tiempo. Señor Lagos, adelante.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u66">
+          <pb n="39337" />
+          <seg>Pues sí quiero contestar, ¡claro!, pero sobre todo por una cosa, porque no me voy a meter en temas políticos ni voy a hablar de Daniel Ortega y su intención de no convocar nunca más elecciones en Nicaragua, porque yo hablo de cultura, como ya les he dicho antes. Verdaderamente cambiaría usted de opinión si hubiera asistido este domingo pasado a la cabalgata, donde hemos comprobado que ese millón de habitantes que tenemos en la Comunidad de Madrid que son hispanohablantes, que vienen de Venezuela, Colombia, Perú, Ecuador, República Dominicana, Honduras, Argentina, Bolivia, están orgullosos, están contentos y están felices de verse reflejados en las actividades que programamos dentro de la Hispanidad, una hispanidad que está siempre hecha desde el foco cultural y por eso damos cabida a todo. Y, como además somos verdaderamente respetuosos con todo lo que sucede en la comunidad, trasladamos nuestras actividades culturales que estaban puestas en los lugares más accesibles para los ciudadanos a otros espacios que, por suerte, tenemos en la propia ciudad de Madrid; entonces, todos los conciertos que iba a disfrutar nuestra presidenta tan cerca ahora los va a poder</seg>
+          <seg>disfrutar un poquito más allá, en Arganzuela, en Matadero..., pero los va a poder seguir disfrutando. E, igualmente, le anunciaremos oportunamente el emplazamiento de la exposición -que próximamente se anunciará- para que la vea y comprenda el fin de Estados Unidos en esta celebración. Gracias. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="39338" />
+          <seg>Dígame, señor Corral. (Rumores.) Por favor, el resto, silencio.</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u68">
+          <pb n="39338" />
+          <seg>Quería solicitar de la Mesa que pidiera a la señora Paredes Choquehuanca que retirara la expresión «Mariano de “poco”»...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="39338" />
+          <seg>A ver, señor Corral...</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u70">
+          <pb n="39338" />
+          <seg>Yo creo que utilizar los nombres y apellidos de las personas para denigrarlas...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="39338" />
+          <seg>Señor Corral...</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u72">
+          <pb n="39338" />
+          <seg>... no es ya ni siquiera cortesía parlamentaria, es mera educación.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="39338" />
+          <seg>Señor Corral, aquí tenemos una comisión en la que esperamos a que el presidente dé la palabra...</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.replica" xml:id="u74">
+          <pb n="39338" />
+          <seg>Sí, pero si yo mañana utilizo el apellido de la señora Paredes para hacer una gracieta...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="39338" />
+          <seg>Señor Corral, haga usted el favor también, vamos a tener un poco de orden aquí. La primera cosa es que me tiene que decir a qué artículo se refiere; entiendo que, por la premura, usted se está refiriendo al 114. Fuera de la corrección que yo le he hecho a la señora Paredes, el resto de cosas me parece que no son objeto de aplicar el 114. Ha sido un comentario poco afortunado..., perfecto, pero dentro de una crítica política, ¿de acuerdo?; por tanto, no le voy a dar la palabra para aplicar el 114. Muchas gracias.</seg>
+          <seg>Pasamos al quinto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-5251/2024 RGEP.20711. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Alicia Torija López, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: se pregunta cómo valora el Gobierno la gestión de la Orquesta y Coro de la Comunidad de Madrid, ORCAM. Manuel se va a quedar, es la última pregunta a la que se queda, así que muchas gracias. Y tiene la palabra la señora Escalante; adelante.</head>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u76">
+          <pb n="39339" />
+          <seg>Buenos días. Muchas gracias, presidente. Buenos días, señor director general. Antes de nada, quiero enviar todo mi cariño y todo mi afecto a la familia de Maricarmen y al Sindicato de Inquilinas, que la han acompañado hasta el último momento en su digna lucha, y condenar el intento de borrado del Partido Popular en esta Cámara, que le ha negado un mísero minuto de silencio a una anciana de 87 años desahuciada de su casa en condiciones miserables. Y ahora le pregunto: ¿cómo valora la gestión de la Orquesta y Coro de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="39339" />
+          <seg>Muchas gracias. Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.intervencion" xml:id="u78">
+          <pb n="39339" />
+          <seg>Gracias, presidente. Señoría, el Gobierno valora positivamente la gestión de la Fundación Orcam, una institución con más de cuatro décadas de trayectoria, que reúne formaciones profesionales como la Orquesta y Coro; educativas, como la Joven Orquesta, Coro Infantil y Pequeños Cantores y Joven Camerata, y sociales, como Coro Abierto y A Tu Ritmo.</seg>
+          <seg>Los resultados respaldan esta valoración positiva. En 2025 alcanzó cerca de 300.000 espectadores con más de 200 actuaciones. Además, entre las temporadas 2023-2024 y 2024-2025, la venta de entradas ha crecido un 210 por ciento, fíjense, un 210, al pasar de 2.000 espectadores a 6.270, mientras que los abonos han aumentado solamente un 56 por ciento. En 2026 destacamos el nuevo ciclo de conciertos que ha tenido lugar en San Lorenzo de El Escorial, dentro de un semestre en el que el Teatro Auditorio superó los 13.000 espectadores gracias a la gestión cultural que hace mi consejero Mariano de Paco. También contamos con la participación en el Festival Internacional de Arte Sacro, con 8.012 espectadores y 91,2 por ciento de ocupación y Escena Escorial, dirigida artísticamente por Alondra de la Parra, con 14 propuestas, más de 200 artistas y una clausura a cargo de Daniel Barenboim, con todas las localidades agotadas, concierto al que, si usted hubiera asistido, haría la misma valoración positiva que yo hago de la Orcam.</seg>
+          <seg>En suma, amplía públicos, refuerza su presencia territorial y consolida su proyecto artístico, equiparable a las grandes orquestas internacionales, espacio en el que ya ha empezado a jugar. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="39339" />
+          <seg>Muchas gracias. Tiene la palabra la señora Escalante.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u80">
+          <pb n="39339" />
+          <seg>Muchas gracias, señor director general. ¿Quién gestiona la orquesta de la Comunidad de Madrid? Ustedes, ¿no?, ¿sí o no?, ¡porque son capaces de decir lo de siempre!, es decir, culpar a Sánchez o a ETA directamente de sus marrones.</seg>
+          <seg>La gente tiene que saber lo que hacen ustedes con nuestra Orquesta y Coro de la Comunidad de Madrid: primero, la dejan morir hasta la quiebra, lo dice su propio boletín oficial, ¡quiebra técnica!, o sea, la ahogaron, la asfixiaron y la gestionaron mal, ¡su Gobierno!, ¡el de Ayuso!, y, después, deciden rescatar un proyecto que han asfixiado ustedes mismos a lo Ayuso, forrando a sus amigos y timando a la gente de Madrid; ¡es el mismo modelo del ático!, tomarnos por imbéciles a los madrileños y quedarse con nuestro dinero a través de empresas, patronatos, pringados y caraduras.</seg>
+          <seg>Alondra de la Parra -quédense con este nombre-, la nueva Rasputín de la Orcam, directora artística de la orquesta desde 2024, directora artística de una orquesta que maneja más de 9 millones de euros de dinero público, elegida por el dedo de la señora Ayuso; una señora a la que Ayuso decide forrar con dinero público por la cara y sin concurso, sin que nadie pueda opinar, ni siquiera la propia orquesta. Curiosamente, la Comunidad de Madrid duplica el presupuesto de la Orcam tras la llegada de esta señora; eso sí, Alondra trae contratos con el gran poder y dinero de la derecha mexicana, ¡y aquí está el interés de Ayuso por Alondra!, ¡estamos pagando todos el toma y daca de favores entre Ayuso y la derecha mexicana a través de nuestra orquesta! Fíjense, ¿cuánto pagamos a Alondra? ¡Un sueldazo!, 457.000 euros de contrato, 132.000 fijos más 325.000 en cachés. ¿Y qué recorta Ayuso mientras tanto? Pues recorta la Camerata Infantil gratuita, eliminada, y el Coro Abierto de personas con enfermedad mental grave ¡fuera!, pero, claro, como solo un sueldo no es suficiente para Alondra, entonces Alondra crea su propia empresa para seguir forrándose con nuestro dinero además de su sueldazo, y sin ningún tipo de pudor, ¡para qué!, justamente entre la firma de su contrato y su incorporación a la orquesta, crea la empresa Elekin Arts -quédense también con este nombre-, ¿y a quién contrata Ayuso para las funciones en el Teatro del Canal? ¡A Elekin Arts también!; 78.000 euros más para Alondra, otra vez a dedo. ¡Esto es lo que pasa en la Orquesta y Coro de la Comunidad de Madrid!</seg>
+          <seg>Pero aquí no acaba la cosa. El festival de música clásica Paax de México, ¿quién lo fundó? ¡Alondra! ¿Quién lo organiza? ¡Alondra! ¿Quién lo paga? ¡Nuestra orquesta!, es decir, Ayuso con nuestro dinero. Primera clase y hotelazo de cinco estrellas: el Hotel Xcaret; les suena, ¿verdad? ¡Han estado ustedes allí!, el mismo en el que estuvo Ayuso en su viaje vergonzoso a México. ¿Cuánto costó? ¡No lo dicen! ¿Quién lo pagó? ¡Tampoco! ¿Y qué hizo Ayuso en México y dónde se alojó? ¡Pues todavía no lo han contado!, pero muy pronto va a salir a la luz. Por cierto, Alondra también es directora del Teatro Auditorio de San Lorenzo de El Escorial y su festival. ¿Es que nos toman por idiotas? ¿En serio?, ¿de verdad? Porque, claro, dirán: pero, bueno, ¡esto es un escándalo!, alguien debe de estar controlando las finanzas de esta orquesta. Sí, pero ¿quién? Mariano de “poco” y Luis Fernando Martín Izquierdo, el consejero y el viceconsejero de Cultura de Ayuso.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="39340" />
+          <seg>A ver, señora Escalante, pare un segundo. Antes he dicho que la expresión era poco afortunada pero no la he corregido, ahora le pido, por favor, que no incida en este tema; no le voy a llamar al orden, pero no incida en el tema porque entonces voy a tener que hacerlo, y es que, si una expresión es poco afortunada y la repite, ya me parece que lo que está haciendo es un poco... En fin, continúe.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u82">
+          <pb n="39340" />
+          <seg>Yo creo que lo de Mariano de “poco” lo hemos oído en una noticia porque, al parecer, entre ustedes, en el Partido Popular, le llaman Mariano de “poco” porque de trabajar... ¡poquito!; eso nos han dicho. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="39340" />
+          <seg>A ver, por favor, el resto... (Rumores.) Vamos a ver, hagan el favor... (Rumores.) Señor Corral, señor Corral... (Rumores).</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u84">
+          <pb n="39341" />
+          <seg>¿Puedo continuar con mi intervención? (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="39341" />
+          <seg>Sí, un segundo. Por favor, señor Corral y el resto, ¡ya! Continúe usted hablando de las cosas de las que está hablando, ¿de acuerdo? Muchas gracias. Adelante; tiene un minuto.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u86">
+          <pb n="39341" />
+          <seg>Pues lo que decía, el que contrata, el que paga y el que vigila en la Orquesta y Coro de la Comunidad de Madrid es la misma persona; ¡es todo un puñetero timo! Si Ayuso quiere ganarse favores del capital de México, que se lo pague ella de su propio bolsillo, ¡que no lo haga timándonos a todos! ¡Es una timadora!, como con el ático, que la pillamos con una filtración, que, si no, ¡ni nos enteramos este verano! ¡Nos estaba timando y se estaba quedando con nuestro dinero! Ha escrito un libro...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u87">
+          <pb n="39341" />
+          <seg>Señora Escalante, lo que está diciendo usted es una acusación bastante grave, esa acusación todavía no está ni siquiera en los tribunales; entonces, le voy a pedir, por favor, que lo retire, porque está llamando a una persona timadora y es la presidenta de la Comunidad de Madrid. ¿Lo quiere retirar?, ¿lo va a retirar?</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u88">
+          <pb n="39341" />
+          <seg>No, no lo voy a retirar.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u89">
+          <pb n="39341" />
+          <seg>Perfecto; le llamo al orden por primera vez. Muchas gracias.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u90">
+          <pb n="39341" />
+          <seg>Como le decía, ha escrito un libro, Íntimo se llama; ¡el inconsciente la ha debido de traicionar! “Yo timo” debería haberse llamado.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u91">
+          <pb n="39341" />
+          <seg>Señora Escalante, le llamo al orden por segunda vez; si le tengo que llamar al orden por tercera vez, a mi pesar, con veinticuatro segundos, le voy a tener que retirar la palabra. Muchas gracias.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u92">
+          <pb n="39341" />
+          <seg>¡Qué alegría volver al curso en esta Comisión de Cultura! Bueno, no nos vamos a quedar aquí, vamos a seguir hasta destapar cada euro nuestro regalado por Ayuso a sus amigos, a sus amigotes, para recibir favores. Han convertido nuestra Orquesta y Coro de la Comunidad de Madrid en una trama de trileros y jetas, ¡y se trata de nuestro dinero! Por favor, conteste, señor director general, y mida bien lo que dice, porque no vamos a permitir ni una sola mentira más. ¡Menudo escándalo y menuda vergüenza! Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u93">
+          <pb n="39341" />
+          <seg>Tiene que terminar.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u94">
+          <pb n="39341" />
+          <seg>Ya está, ya he terminado. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u95">
+          <pb n="39341" />
+          <seg>Muchas gracias, señora Escalante. A ver, por favor, el resto de grupos y de señorías guarden silencio. Tiene la palabra el señor Lagos.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u96">
+          <pb n="39342" />
+          <seg>Muchas gracias, presidente. Como le veo preocupada por el ámbito de la literatura, le voy a recomendar también, en primer lugar, que, antes de comprar el libro de nuestra presidenta, que estamos todos expectantes por leerlo, se compre el libro de poemas de nuestra reciente premio Nobel, Anne Carson, donde habla de la distancia entre lo que contemplamos y lo que comprendemos. Usted contempla una cosa ¡y no comprende absolutamente nada!, no comprende nada de la proyección artística de la Orcam en manos de una mujer como Alondra de la Parra, y siento que ustedes no tengan respeto por una mujer que es directora musical cuando en nuestro país ha costado tanto tener al frente de formaciones orquestales a mujeres. Efectivamente, a dedo..., y a dedo ¿por qué? Porque nuestro consejero tiene criterio cultural, porque nuestro consejero, que trabaja de la mañana a la noche, a troche y moche, como dirían en los cuplés sicalípticos, que en algunos teatros no saben entender, tiene criterio artístico y, como tiene criterio artístico, decide quiénes tienen que estar al frente de las instituciones públicas culturales para mejorar la vida cultural de nuestra Comunidad de Madrid; así es a dedo Juan Mayorga en La Abadía y así es a dedo Alondra de la Parra en la Orcam, porque Alondra de la Parra ha conseguido tener una proyección musical para los miembros de la orquesta que la colocan en un pódium que no estaba, es decir, en el pódium -yo no conozco ese hotel del que usted me habla, porque yo no he estado-... (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u97">
+          <pb n="39342" />
+          <seg>Señora Escalante, no interaccione, por favor; déjele, usted tiene su tiempo. Gracias.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u98">
+          <pb n="39342" />
+          <seg>..., porque yo me sé El dúo de la Africana y puedo interactuar con ella, pero no desde luego desde lo irrespetuoso.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u99">
+          <pb n="39342" />
+          <seg>Sí, pero, por favor, no lo haga, le pido yo que no lo haga.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u100">
+          <pb n="39342" />
+          <seg>¡No, no, en ningún caso yo caería en eso! En lo que sí quiero caer es en decir que los Teatros del Canal tienen toda la libertad para elegir la empresa que tenía por exclusiva un espectáculo como The Silence of Sound, un espectáculo que también usted se ha perdido, por desgracia para nosotros, porque hubiéramos podido interactuar mucho mejor si usted lo hubiera visto. O un espectáculo también poético, como el verso que le acabo de recomendar. Estas funciones se contrataron desde los Teatros del Canal, donde no tiene nada que ver... Por supuesto los espectáculos se contratan todos a dedo, porque hay una discrecionalidad artística; uno quiere a Barenboim, no quiere un pianista, por eso existe el contrato sin publicidad y no existe la búsqueda de un artista...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u101">
+          <pb n="39342" />
+          <seg>Debe finalizar, señor director; perdón que le haya cortado, cierre la idea.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u102">
+          <pb n="39342" />
+          <seg>Por cierto, para finalizar, quiero aclarar que el Coro Abierto sigue funcionando y que 35 personas ensayan semanalmente al frente de Carmen Sanchis. Es decir, que no podemos dejar en el aire que hay formaciones... (Rumores.) Pedro Corral, ¡que le van a llamar al orden! (Risas.) Como decía, no podemos</seg>
+          <seg>dejar en el aire que hay formaciones que no existen cuando mantienen su vida en activo. Muchas gracias, presidente, y perdón por mi vehemencia.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u103">
+          <pb n="39343" />
+          <seg>Muchas gracias, señor Lagos, no se preocupe; le agradezco su visita, como siempre. Y pasamos entonces al último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u104">
+          <pb n="39343" />
+          <seg>(Pausa.) Dígame, señora Escalante.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u105">
+          <pb n="39343" />
+          <seg>Sí, presidente, yo le pediría al señor Corral que, si tanto interés tiene en hablar en las comisiones, active preguntas, que tiene cupo; trabajan poco, como el señor “De poco”, porque pueden activar preguntas y deciden en todas las comisiones no activar nada.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u106">
+          <pb n="39343" />
+          <seg>Esta comisión...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u107">
+          <pb n="39343" />
+          <seg>O sea, que, de trabajar, ¡poquito!</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u108">
+          <pb n="39343" />
+          <seg>Señora Escalante...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u109">
+          <pb n="39343" />
+          <seg>Si tiene tanto interés en intervenir, lo que puede hacer es activar preguntas; es muy sencillo, señor Corral.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u110">
+          <pb n="39343" />
+          <seg>Ha quedado claro el ruego para la Mesa; usted quiere que el señor Corral active preguntas, y ya ha quedado recogido por la Mesa.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u111">
+          <pb n="39343" />
+          <seg>¡Es que aprovecha siempre a intervenir cuando no le corresponde! (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u112">
+          <pb n="39343" />
+          <seg>A ver, señora Escalante, hagan ustedes el favor.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u113">
+          <pb n="39343" />
+          <seg>Si le apetece intervenir, ¡es usted libre de intervenir! (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u114">
+          <pb n="39343" />
+          <seg>Por favor, ¡que estamos en una comisión! (Pausa.) Sí, señor Corral, responda usted, por favor, algo que tenga que ver con ruegos y preguntas, porque si no esto va a ser un debate y además muy salido de lugar. (Rumores.) Ella ha hecho esa reflexión, la Mesa lo recoge... ¿Usted tiene algún ruego o alguna pregunta?</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.intervencion" xml:id="u115">
+          <pb n="39343" />
+          <seg>Yo he intervenido solo cuando he visto que se atacaba la dignidad de una persona retorciendo el apellido...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u116">
+          <pb n="39344" />
+          <seg>Bueno, no tiene usted tampoco que responder...</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.intervencion" xml:id="u117">
+          <pb n="39344" />
+          <seg>..., y ahora se saca que si le llamamos así nosotros. Pero ¡qué mentira más gorda!, o sea, ¡esto es una falacia monumental!</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u118">
+          <pb n="39344" />
+          <seg>Miren, estamos en ruegos y preguntas...</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.intervencion" xml:id="u119">
+          <pb n="39344" />
+          <seg>¡Es una falta a la dignidad de una persona utilizando el apellido!</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u120">
+          <pb n="39344" />
+          <seg>Señor Corral, no vamos a empezar ahora...</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.intervencion" xml:id="u121">
+          <pb n="39344" />
+          <seg>Yo me apellido Corral, ¡imaginen las gracietas que podrían hacer conmigo!, pero no sé si parlamentariamente esto aporta algo.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u122">
+          <pb n="39344" />
+          <seg>¡Ay, Dios mío de mi vida! Señor Corral, que no se trata de... (El señor Corral Corral pronuncia palabras que no se perciben).</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u123">
+          <pb n="39344" />
+          <seg>¡Si nosotras estamos encantadas de escucharle!, pero active preguntas y así le escuchamos. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u124">
+          <pb n="39344" />
+          <seg>¡Oigan, por favor, les voy a pedir a todos los grupos que traten de respetar el Reglamento de la Asamblea! Esta presidencia está tratando de hacerlo, ¡hagan ustedes el favor de hacer el esfuerzo! Yo entiendo también que hay apasionamiento, que hay una situación política..., ¡pero es que si no esto se va a convertir en algo que no queremos y no nos beneficia a nadie!; entonces, hagan ustedes el favor... Están representando a la ciudadanía, así que ayuden también a que se mantenga... Ruegos y preguntas tiene una función, y cada cosa tiene una función. Y yo, por el artículo que no recuerdo en este momento, tengo que estar interpretando cada cosa, ¿de acuerdo? ¡Por favor! Muchas gracias. Se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 5 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

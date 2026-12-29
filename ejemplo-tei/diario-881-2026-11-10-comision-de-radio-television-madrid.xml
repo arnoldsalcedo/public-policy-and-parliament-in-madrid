@@ -1,0 +1,463 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-11-10-comision-de-radio-television-madrid-881" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 881, Comisión de Radio Televisión Madrid, 2026-11-10 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Radio Televisión Madrid</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Radio Televisión Madrid, 2026-11-10</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="68" xml:lang="es">68 intervenciones</measure>
+        <measure unit="words" quantity="10101" xml:lang="es">10101 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-29">2026-12-29</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 881</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2026-11-10">2026-11-10</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="8">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="8">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="62">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="134">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="68">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Radio Televisión Madrid</name>
+          <date when="2026-11-10">2026-11-10</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 5 minutos).</note>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, disculpen el retraso. Damos comienzo a la Comisión. De conformidad con el artículo 64.2 del Reglamento, ruego a los grupos parlamentarios que comuniquen las sustituciones. Por el Grupo Parlamentario Vox. (Pausa.) Ninguna. Por el Grupo Parlamentario Socialista. (Pausa.) Ninguna. Por el Grupo Parlamentario Más Madrid. Ninguna. Y por el Grupo Popular.</seg>
+        </u>
+        <u who="#de-las-heras-tundidor" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Las tenemos todas, presidente, Alicia Sánchez- Camacho será sustituida por Lorenzo Pérez Rojo, Ismael Sirio López por Gema Covadonga, y Pedro Corral por Carlos González Maestre. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>De acuerdo, muchísimas gracias. Pues ruego al señor don José Antonio Sánchez Domínguez, director general de Radio Televisión de Madrid, que suba para responder las preguntas. Antes de sustanciar las preguntas, le recuerdo que, de conformidad con el artículo 196 del Reglamento, el tiempo máximo para la tramitación de una pregunta es de diez minutos, a repartir entre el diputado autor de la pregunta y el representante de Radio Televisión de Madrid, que contesta: tanto el diputado como el administrador de la Revisión de Madrid dispondrán de cinco minutos cada uno. Pasamos al primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-6649/2024 RGEP.26220. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo José Padilla Estrada, diputado del Grupo Parlamentario Más Madrid, al Director General de Radio Televisión Madrid, con el siguiente objeto: ¿Qué criterios utiliza RadioTelevisión Madrid para cubrir aquellos asuntos relacionados con el acceso a la vivienda en la Comunidad de Madrid? Para formular la pregunta, tiene la palabra la señora Aitana Garrido.</head>
+        <u who="#garrido-ali" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Gracias, presidente. Buenos días. Buenos días, señor director general. ¿Qué criterios utiliza Radio Televisión Madrid para cubrir aquellos asuntos relacionados con el acceso a la vivienda en la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muchas gracias. Para contestar, tiene la palabra don José Antonio Sánchez Domínguez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.intervencion" xml:id="u6">
+          <seg>Muchas gracias, señor presidente. Muchas gracias, señoría. Mire, por coherencia, y porque no ha habido cambio, le tengo que recordar que en la anterior comparecencia me hicieron la siguiente pregunta, que fue la 6540. ¿Qué criterio utiliza Radio Televisión Madrid para cubrir los asuntos relacionados con el acceso a la vivienda en la Comunidad de Madrid? Es decir, la misma. Con lo cual, pues me remito a lo que dije, porque no ha habido ningún cambio.</seg>
+          <seg>En cualquier caso, le digo que los criterios de Radio Televisión Madrid no han cambiado, son informar con rigor sobre una cuestión de indudable interés público, atendiendo a su actualidad, su proximidad y su repercusión en la vida de los madrileños, con contrastes de fuente y pluralidad de enfoque. Esa es la política de información que hacemos en los asuntos de vivienda. Muchas gracias, señor presidente. Muchas gracias, señoría.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="40525" />
+          <seg>Muchas gracias. Tiene la palabra la señora Aitana Garrido.</seg>
+        </u>
+        <u who="#garrido-ali" ana="#regular #turno.replica" xml:id="u8">
+          <pb n="40525" />
+          <seg>Señor director, hay un acontecimiento que va a ocurrir mañana, que es la huelga general de mañana 11N, que precisamente va a plantear reivindicaciones como la vivienda y los salarios. El compromiso de la Administración Pública con el derecho a la vivienda se demuestra entregando llaves, igual que la obligación de una cadena pública es la de informar con rigor de esas políticas y de esas acciones, gobierne quien gobierne.</seg>
+          <seg>En este sentido, queremos saber cómo se va a informar de esta movilización, qué espacio tendrán sus reivindicaciones y qué voces se van a escuchar en la cadena. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="40525" />
+          <seg>Gracias, señora Garrido. Tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u10">
+          <pb n="40525" />
+          <seg>Respecto a lo de la huelga, pues sí, efectivamente, la obligación de una cadena de televisión pública es informar con rigor y la obligación, me imagino, del sentido de la huelga es presionar al Gobierno de la nación para que haga una política de vivienda que pueda permitir el acceso a ella de todas las personas posibles y que los salarios puedan ser dignos. Entonces, esa exigencia que se le va a hacer en la huelga al Gobierno de la nación, nosotros la cubriremos con el rigor que nos caracteriza.</seg>
+          <seg>Pero, mire, la vivienda ha seguido ocupando durante todo este tiempo, se lo digo para su conocimiento, aunque lo sabrá, un lugar en nuestra programación informativa, tanto de las movilizaciones ciudadanas como de las novedades del mercado y de las medidas anunciadas por las Administraciones. Hemos seguido, como usted bien sabe, la acampada de la Puerta del Sol; las reivindicaciones de sus participantes; la evolución de la protesta hasta su desalojo el día 3 de noviembre, después de 38 noches. La información, pues, ha recogido también las consecuencias para los vecinos, comerciantes, usuarios del transporte público, así como las posiciones de las Administraciones implicadas.</seg>
+          <seg>También se ha informado sobre el movimiento surgido en torno a esta protesta y sobre la convocatoria de huelga general anunciada para mañana, dando cabida a los argumentos de sus promotores y a las posiciones de otras organizaciones sindicales, tanto de trabajadores como de empresarios y organizaciones sociales. Pero nuestra cobertura no se limita a las movilizaciones. Hemos abordado también la evolución del mercado del alquiler. y de la oferta disponible, las situaciones de desahucio y vulnerabilidad, las promociones de viviendas públicas accesibles, la fórmula de alquiler con opción a compra y los proyectos urbanísticos dirigido a ampliar el parque residencial. En definitiva,</seg>
+          <seg>estamos muy presentes en el mundo de la vivienda día a día en Radio Televisión Madrid. Muchas gracias, señor presidente. Muchas gracias, señoría.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="40526" />
+          <seg>Muchas gracias. Tiene la palabra, señora Garrido.</seg>
+        </u>
+        <u who="#garrido-ali" ana="#regular #turno.replica" xml:id="u12">
+          <pb n="40526" />
+          <seg>La verdad es que nos preocupa cómo se va a cubrir este acontecimiento tan importante para la ciudadanía, a la vista de algunas decisiones editoriales que hemos podido comprobar. El 19 de octubre, Telemadrid destacó en un titular que Comisiones Obreras calificaba la convocatoria de huelga política, pero en el texto publicado se les cayó por el camino parte de las declaraciones de Unai Sordo: todas las huelgas generales son políticas, lo que no significa que sean Partidistas, que oportuno el recorte, conservan la parte que alimenta la sospecha y dejan fuera la explicación que la desmiente.</seg>
+          <seg>Otro ejemplo que queríamos ponerle es la construcción de viviendas en Rivas Vaciamadrid. El 25 de septiembre, Telemadrid publica una noticia que explica la decisión municipal de reservar el aumento del suelo edificable en parcelas públicas y un proyecto con la friolera de más de quinientas viviendas públicas en alquiler. 8 días después publican otra noticia sobre la misma cuestión, pero esta vez presentan a Rivas como un malvado ayuntamiento, enemigo de la construcción en suelo privado, dejando de lado la apuesta que se hace por el suelo público y ya ni siquiera hacen mención a esas quinientas viviendas públicas de alquiler.</seg>
+          <seg>Mire, sacar adelante quinientas viviendas públicas para Rivas va a llevar su tiempo, pero está claro que a ustedes les bastan ocho días para hacerlas desaparecer de las noticias. Y está claro que espacio para explicar políticas de vivienda sí que tienen, porque el 22 de septiembre, cuando la señora Ayuso inaugura The District, sí que desarrollan bien en esos contenidos los beneficios que ve su Gobierno en que los fondos buitres como Blackstone y BlackRock puedan hacer negocio con las casas de la gente y con sus necesidades de tener techo.</seg>
+          <seg>La señora Ayuso puede defender el modelo de política de vivienda que quiera, pero lo que le corresponde a una cadena pública es preguntar a quién beneficia y quién paga las consecuencias. Si tienen espacio para explicar las oportunidades de negocio para los fondos públicos, también deben tenerlo para explicar qué supone vivir con miedo a la próxima subida del alquiler o tener que dejar tu casa, tu barrio, tu ciudad o tu comunidad.</seg>
+          <seg>Y quiero volver por último a la huelga de mañana 11 de noviembre, porque hablar de vivienda es hablar también de Mari Carmen, que no pudo volver a su casa. Es hablar de quienes viven con miedo a ser los siguientes. Detrás de esa convocatoria hay trabajadores con dificultades para pagar un alquiler; jóvenes que no se pueden emancipar y familias preocupadas por el coste de la vivienda y sin saber si van a llegar a fin de mes. Y esas historias merecen tanto o más espacio en esta cadena pública, como los negocios que se celebran en the District. ¿Van a explicar sus reivindicaciones, contrastar sus propuestas y recoger también las respuestas de las Administraciones? Mañana los madrileños y madrileñas necesitamos de esta cadena conocer los hechos y las distintas posiciones para poder tomarnos criterio, por mucho que les incomode. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="40527" />
+          <seg>Muchas gracias, señora Garrido. Para contestar tiene la palabra, señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u14">
+          <pb n="40527" />
+          <seg>Muchas gracias, señor presidente. Muchas gracias, señora Garrido. No he entendido eso de los negocios en Telemadrid, si me lo puede usted explicar, no sé a qué negocio se refiere.</seg>
+          <seg>Mire usted, los servicios mínimos nos limitan, o sea, no podemos hacer sobre la huelga todo lo que usted dice. Es una contradicción, la huelga nos limita y como nos limita, pues no puedo ir más allá. Hay unos servicios mínimos y, por lo tanto, tendremos que cumplirlos y eso pues nos limita mucho y no podemos hacer lo que a usted le gustaría que hiciésemos sobre la huelga, porque no vamos a poder.</seg>
+          <seg>En cuanto a lo de la huelga política, Le diré que no solo Telemadrid, la vicepresidenta del Gobierno del Reino de España, que es de su mismo espectro político, habla de huelga política. Lo hemos visto en todas las televisiones, con lo cual reprochar a Telemadrid que hable de huelga política... no es la vicepresidenta del Gobierno la que lo hace. Gracias, señor presidente, muchas gracias, señoría.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="40527" />
+          <seg>Muchas gracias, señor Sánchez. Pasamos al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-5636/2025 RGEP.25426. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Horacio Díez Contreras, diputado del Grupo Parlamentario Socialista, al Director General de Radio Televisión Madrid, con el siguiente objeto: ¿Qué valoración hace de la relación del Gobierno con Radio Televisión Madrid? Para formular la pregunta, tiene la palabra don Horacio Díez.</head>
+        <u who="#diez-contreras" ana="#regular #turno.intervencion" xml:id="u16">
+          <pb n="40527" />
+          <seg>Vale, muy bien, gracias presidente. Le pregunto hoy qué valoración hace de la relación del Gobierno con Radio Televisión Madrid. Creo que hay razones de sobra para asegurar que Telemadrid se ha convertido en el brazo armado comunicativo del Partido Popular y del Gobierno, y el PP, con su mayoría absoluta, ya modificó en varias ocasiones la Ley 8/2015 para debilitar todas las garantías de independencia, y hemos visto que a más control del Gobierno, peores resultados de audiencia, de ingresos por publicidad y peor contenido.</seg>
+          <seg>Entonces en primer lugar le pregunto qué mecanismos tiene Telemadrid para ser una televisión que no sea controlada por el poder o por el Gobierno del Partido Popular en este caso. Y bueno, también hablar del Consejo de Administración. Tenemos un Consejo con mayoría del Partido Popular en el que se han llegado a tomar decisiones antes de que las conozca el Consejo o ellos se enteran ya a posteriori, cuando ya se ha tomado la decisión. Ha pasado en varias ocasiones y usted lo sabe. Repito, entonces la pregunta es: ¿qué capacidad efectiva tiene el Consejo de Administración para controlar, para supervisar la gestión de Radio Televisión Madrid? A ver, ya del Consejo de Informativos</seg>
+          <seg>ni pregunto, porque es que en Telemadrid no existe. Ustedes hablan mucho de la Televisión Española, en Telemadrid ni existe. Todos los contrapesos democráticos los han eliminado en Telemadrid. No hay crítica posible a la dirección. Por decirlo de otra manera, en Telemadrid no se corta un rosal sin que lo diga la presidenta Ayuso y así son los resultados, que son un desastre. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="40528" />
+          <seg>Gracias, señor Díez. Tiene la palabra el señor Sánchez para contestar.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.intervencion" xml:id="u18">
+          <pb n="40528" />
+          <seg>Bien, pues no entiendo mucho su pregunta y dice que incluso que hemos bajado la audiencia. Le veo a usted muy mal informado, don Horacio. El otro día, por ejemplo, preguntó usted en el pleno sobre dos recursos que su partido había presentado en contra de Telemadrid. Lo que no dijo es que mientras usted estaba haciendo esa pregunta, la Junta Electoral se había pronunciado, le había quitado la razón a su partido y se la había dado a Telemadrid, pero eso usted no lo dijo, con lo cual parece que hay una cierta contradicción entre la realidad de los hechos, las cosas que ocurren, y lo que usted está diciendo.</seg>
+          <seg>En cualquier caso, para ceñirme a su pregunta, le diré que mi valoración es normal. La relación que tenemos entre la Comunidad de Madrid Radio y Radio Televisión Madrid se desarrolla dentro del marco institucional y jurídico previsto para una sociedad pública. Hay que distinguir las funciones que le corresponda a la Comunidad, como accionista único de la empresa, y la autonomía con la que Radio Televisión Madrid y sus órganos desempeñan sus competencias. No hay ahí ningún problema y todo transcurre con normalidad. Gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="40528" />
+          <seg>Muchas gracias, señor Sánchez.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u20">
+          <pb n="40528" />
+          <seg>Vamos a acuñar una nueva expresión que es más raro que un profe en Telemadrid. Está toda la educación de Madrid en pie desde 0 a 3 hasta la universidad y claro, se desborda la protesta. Se colaron unos profes de Secundaria en el programa de la tarde de Cristian Gálvez, y eso fue algo viral, vamos tremendo, profesores de la pública en Telemadrid, una locura, una desubicación en toda regla.</seg>
+          <seg>Mire, una acción mucho más mediática que aquel que sacó una impresora en el Congreso de los Diputados, no sé si se acuerda, todo el mundo comentando que había profesores en Telemadrid, una cosa rarísima. Incluso se ve en la audiencia, que al final del programa sube la audiencia un poquito, todos preguntándose: bueno, qué ha pasado en Telemadrid, que hay profesores. Por cierto, Cristian Gálvez, el presentador se quejó de que le engañaron los profesores y el presumía antes de tener un título de experto en detección de mentiras, supongo que el título era de un chiringuito de esos de poca calidad que ya hay en Madrid.</seg>
+          <seg>Bueno, la obligación de Telemadrid es cumplir las normas, el contrato, programa, garantizar una información plural, equilibrada, rigurosa, neutral. Ya me da hasta risa decirlo tantas veces, pero es que la ciudadanía tiene que formarse una opinión libremente y más en tiempo de elecciones y ustedes hacen de todo menos informar.</seg>
+          <seg>El PSOE de Madrid ha presentado ya dos denuncias ante la junta electoral por dos emisiones de Telemadrid bastante desafortunadas. Usted sabe bien de qué hablo, porque no es compatible con las obligaciones de una televisión pública que los informativos, que los espacios de actualidad sean plataformas de opinión política totalmente de parte, en este caso del Partido Popular y por eso le digo que su relación con el Gobierno de la Comunidad de Madrid es de vasallaje. Que es justo lo contrario, lo que debería ser un periodista o una televisión pública.</seg>
+          <seg>Entrevistas estamos viendo que Víctor Arribas de Informativos está realizando entrevistas a representantes políticos, y yo le quiero preguntar con qué criterios se selecciona a los entrevistados. ¿Se ha dirigido Telemadrid al Partido Socialista de Madrid para ofrecer esa posibilidad? Porque, bueno, ustedes pueden pedir si quieren que vaya Pedro Sánchez, pero es que creo que no se hace así. Es la televisión la que cede el espacio a los partidos y estos deciden quien va, vamos, sería el colmo que Telemadrid se pase el año entero obedeciendo al dictado del Partido Popular y ahora ustedes quieren imponer a los partidos quien va a sus entrevistas. La pregunta es directa, ¿se ha dirigido al Partido Socialista de Madrid para decirle que tiene un espacio y les entrevistamos, porque en las entrevistas, además, como en los debates, debe haber igualdad de criterios, tiene que haber transparencia, tiene que haber respeto a la representación democrática de los madrileños.</seg>
+          <seg>La verdad es que me da cierta calma saber que ahora con las elecciones tienen que plantear una programación que la Junta Electoral va a mirar con lupa, es algo que está totalmente ya por escrito, tasado, más que escaletado, pero estamos en precampaña y, bueno, ustedes yo creo que están intentando lo indecible por colar los mensajes del Partido Popular y veremos qué sorpresas hay de aquí hasta el jueves, que es cuando empieza la campaña, el jueves a las doce de la noche.</seg>
+          <seg>Y bueno, volviendo ya, y por terminar, a su relación con el Gobierno regional, creo que Telemadrid no debería pertenecer al Gobierno de Isabel Díaz Ayuso ni al Partido Popular, porque Telemadrid pertenece a todos los madrileños. Planifica Madrid, esa otra empresa pública le busca áticos, le busca chollos inmobiliarios a la presidenta. Telemadrid lo que hace es inventar noticias a medida de la imagen que quiere proyectar esta corte de los milagros, este califato, y la televisión pública no debería ser o no debería estar al servicio de que gobierna, porque su obligación es informar, fiscalizar al poder, dar voz a la sociedad, que es plural, y garantizar que la ciudadanía pueda decidir libremente. Entonces, ¿qué tiene que cambiar para que Telemadrid sea verdaderamente independiente? Yo se lo digo, en mayo cambiamos de Gobierno en Madrid, se acaba la pesadilla en Madrid y se acaba Telemadrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="40529" />
+          <seg>Gracias, señor Díez. Para contestar, tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u22">
+          <pb n="40529" />
+          <seg>Muchas gracias, señor Díez. Le pido un poquito de paciencia. De aquí a mayo no queda nada y ya cuando el PSOE esté gobernando, como ya sabemos lo que pasa en los sitios donde gobierna, pues esa claridad y esa democracia, pues, invadirá también Radio Televisión Madrid. Entonces, pues le pido un poquito de paciencia y ya está. Le recuerdo lo del otro día, cuando usted se quejó de que había habido</seg>
+          <seg>dos recursos del PSOE, pero no dijo que los dos los había perdido, eso se lo calló. Bien, lo de Cristian Gálvez, bueno, eso fue una gamberrada y como tal gamberrada, pues tiene su eco en las distintas redes sociales y tal. Su pregunta habla de Consejo de Gobierno, no me habla del Consejo de Administración para nada.</seg>
+          <seg>Y en cuanto a lo otro, se lo explico porque veo que no está usted bien informado. Mire, ahora hay unas elecciones generales, no autonómicas, generales. Telemadrid no está obligado a nada, pero por decisión personal mía, yo le mandé una carta, yo personalmente, a todos los líderes políticos de la Comunidad de Madrid que encabezan las listas del 29 de noviembre. Y como tal, solicité y nos ofrecimos a hacerle una entrevista a esos líderes, al señor Abascal; a don Emilio de Frente Amplio, que estuvo; al señor Feijoo y al señor Sánchez, de menor a mayor, como en lógico por seguir las costumbres de nuestra democracia de antiguo. Bien, a esa carta contestó el Frente Amplio, se llama, me parece, Frente Amplio, y estuvo en la entrevista el representante que encabeza la lista por Madrid de esa formación y estuvo, estuve yo personalmente con él, y se le hizo la entrevista. También se hizo la entrevista al señor Abascal. No se pudo hacer justificadamente la entrevista del señor Fejóo, puesto que el día que estaba citado, y había contestado diciendo que venía, fue, desgraciadamente, el día del accidente que costó 69 vidas humanas, de momento, y espero que no haya ninguna más, aunque hay todavía enfermos en la UCI, heridos y tal, pero bueno, 69 muertos, y no era momento para hacer una entrevista y entonces lo aplazó. Y el señor Sánchez, dando ejemplo de buena educación y de cortesía, ni siquiera ha contestado. Esa es la realidad. Por lo tanto, no sé eso como se casa con todo lo que usted ha dicho.</seg>
+          <seg>Y en cuanto a la influencia del Gobierno de la Comunidad de Madrid, de la señora Ayuso con Telemadrid. Bueno, es una apreciación personal que usted hace sin prueba ni fundamento alguno. Si le sirve de algo, le diré que yo no he estado en mi vida en el despacho de la señora Ayuso, no sé si eso le sirve de referencia, no he estado jamás, ¿qué le parece? Pues, mire, o sea que, y bueno, sí he estado, pero cuando era presidenta, si no ha cambiado, doña Esperanza Aguirre. Creo que ahí sí estuve con doña Esperanza alguna vez, pero yo no he estado con la señora Ayuso en su despacho jamás, con lo cual. Bueno, pues haga usted las conclusiones que quiera, y que me parece bien. Gracias, señor presidente. Muchas gracias, señor Díez.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="40530" />
+          <seg>Muchas gracias, señor Sánchez. Le quedan cuatro segundos, ¿quiere aprovecharlos?</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="40530" />
+          <seg>Sí, como tengo cuatro segundos, solo decirle que su obligación es ceder el espacio a los partidos. ¿Por qué se arrincona al PSOE de Madrid? ¿Por qué no se le cede espacio para una entrevista?</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="40530" />
+          <seg>Muchas gracias. Señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u26">
+          <pb n="40530" />
+          <seg>Ya se lo he dicho, porque son unas elecciones generales y entonces invité a los líderes que se presentan a las generales. Cuando haya elecciones en la Comunidad de Madrid no le quepa duda de que haremos lo mismo, pero ahora no tenía sentido. Gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="40531" />
+          <seg>Gracias, señor Sánchez. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-3111/2026 RGEP.14292. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Horacio Díez Contreras, diputado del Grupo Parlamentario Socialista, al Director General de Radio Televisión Madrid, con el siguiente objeto: ¿Qué medidas está adoptando para garantizar el cumplimiento de los objetivos económicos y presupuestarios de Radio Televisión Madrid durante el ejercicio 2026? Para formular la pregunta también tiene la palabra don Horacio Díez Contreras.</head>
+        <u who="#diez-contreras" ana="#regular #turno.intervencion" xml:id="u28">
+          <pb n="40531" />
+          <seg>Vale, bueno, esta pregunta es sencilla. Le pregunto por el cumplimiento de los objetivos económicos y presupuestarios de Radiotelevisión Madrid en 2026. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="40531" />
+          <seg>Gracias, señor Díez. Para contestar, tiene la palabra el señor director general.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.intervencion" xml:id="u30">
+          <pb n="40531" />
+          <seg>Muchas gracias, señor Díez. Con mucho gusto le digo. Mire, garantizar el cumplimiento de los objetivos económicos y presupuestarios exige planificación, seguimiento y, sobre todo, capacidad de reacción. Y ese es el modelo de gestión que aplicamos en Radiotelevisión Madrid desde que yo asumí la dirección y que mantenemos a lo largo de 2026. Nuestra referencia, como usted comprenderá, es el presupuesto anual aprobado. A partir de él planificamos la ejecución del gasto y las inversiones, y realizamos un seguimiento mensual de la evolución de ingresos y los costes. Cuando se detectan desviaciones, analizamos sus causas y adoptamos las medidas de gestión que corresponden. A este control económico se une la gestión operativa orientada al cumplimiento de los objetivos de programación, audiencia y servicio público. Ambos ámbitos deben avanzar de una manera coordinada. Y eso es lo que le puedo decir respecto al tema presupuestario. Gracias, señor presidente. Muchas gracias, señor Díez.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="40531" />
+          <seg>Muchas gracias. Señor Díez, tiene la palabra.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u32">
+          <pb n="40531" />
+          <seg>Gracias, señor Sánchez. Gracias, presidente. A ver, yo le he preguntado en qué momento estamos en 2026, ver la foto, y por posibles problemas que podemos tener, porque ya se han presentado los presupuestos de 2027. A Telemadrid le suben 10 millones más el presupuesto. Yo pregunto 10 millones más ¿para qué? ¿Para bulos? ¿Para toros? ¿Para insultar al presidente del Gobierno? Es cierto que hace falta una subida de las nóminas, el Capítulo Primero del presupuesto sube un 8.34 por ciento, pero qué curioso que Telemadrid incumple de forma reiterada el contrato programa y el Gobierno de la Comunidad de Madrid aun así le sube un 12 por ciento el presupuesto en concepto de contrato programa. Telemadrid no cumple y Ayuso le premia con más presupuesto.</seg>
+          <seg>Y es que, además, yo esperaba que me lo dijera usted, creo que tenemos tres problemas: un préstamo de 24 millones de euros de la Comunidad de Madrid; obligaciones financieras, de unos 12</seg>
+          <seg>millones, que se van pagando sobre la marcha y, además, Telemadrid ha reconocido que no puede hacer frente a esos 60 millones euros, que le reclama la Agencia Tributaria, por aquello del IVA de ejercicios anteriores. Pero, bueno, el Gobierno regional sigue incrementando los recursos de Telemadrid, y bueno se han aprobado fuera del presupuesto más de 7 millones de euros para la plataforma OTT. Aquello parece que tenía truco, primero, eran 2 millones para montar la plataforma y ahora quieren 7 millones más para llenarla de contenido. ¿Y qué es lo que hace Telemadrid si no es producir contenido? Dígame para qué hacían falta esos 7 millones y cómo sabemos que esos 7 millones no los van a usar, al final, para más campaña electoral del Partido Popular.</seg>
+          <seg>Telemadrid quiere más presupuesto, es evidente, pero no está resolviendo esos problemas estructurales. Esto es una constante inyección de dinero público para sostener un modelo. Creemos que ni funciona ni es siquiera de utilidad a la ciudadanía. Solo le sirve, como ya le he dicho varias veces, al Partido Popular. Por hablar de prioridades de la dirección. Si vemos la estructura de gastos de Telemadrid ¡oh sorpresa!, los servicios externalizados representan la mayor partida de gasto de los presupuestos. La plantilla supone 39 millones de euros, que sube en el Capítulo Primero; “Servicios exteriores”, 59 millones de euros. A lo mejor me equivoco, si quieres me corrige.</seg>
+          <seg>Telemadrid destina más de la mitad de sus recursos a contratar fuera lo que se puede hacer dentro, con estructura propia, hacerlo con más calidad en el producto final, generar en periodo de calidad y fortalecer la estructura de Telemadrid, que le hace mucha falta, pero no, la externalización es el eje de su modelo. Le llevamos diciendo tres años que ese no es el camino y además, por un lado, quien paga manda, así es como Telemadrid, y, por tanto, el Partido Popular consigue que se fabrique desinformación a medida externalizando en productoras. Y, por otro lado, es que hablamos de dinero público que va a manos privadas, a productoras, a empresas de medios.</seg>
+          <seg>Pero vamos a seguir el rastro del dinero, Okdiario recibió en 2024 de la Comunidad de Madrid 1,5 millones de euros y 88 campañas. Ya sabemos por elDiario.es que publicó que Okdiario abonó 242.000 euros al despacho de abogados que defiende a Koldo García. Okdiario 1,5 millones. Telemadrid recibe 100 millones.</seg>
+          <seg>¿Qué prioridades está financiando la Comunidad de Madrid? Telemadrid quiere más presupuesto, ya vemos que para empresas afines, para difundir bulos y por supuesto, para más toros. Es que nos gastamos 3 millones de euros al año en toros, que es un sector deficitario, lo sabe, y está sobreviviendo por acciones encubiertas de este tipo; es decir, inyectando dinero a través de Telemadrid, que además ya sabe que un festejo taurino televisado tiene más categoría, tiene ciertas ventajas, todo esto es parte de la misma estrategia, y todo bien regado con dinero público. Por cierto, Okdiario ya se ha llevado 5 millones en tres años a través de una concesión de la Comunidad de Madrid en la Plaza de Toros de las Ventas. Está ahí todo entre eso mismo círculo.</seg>
+          <seg>Siguiente, la Banda Audiovisual, la empresa del hermano de Antonio Naranjo, esto ya se lo he dicho aquí en más de una ocasión, más de 27.000 euros por programa, eso es más del doble de lo que cuesta un programa normal o cualquier programa de los que tenemos en Telemadrid. Y es un gasto</seg>
+          <seg>autorizado de 223.000 euros para ocho domingos. Usted quiere hacerlo pasar por algo normal, pero no es ni medio normal. ¿Qué pasa, que los hermanos naranjo ya mandan más que usted? Y mientras los ingresos por publicidad a peor. No se cumple la labor de servicio público, la programación cada vez de peor calidad y, por tanto, nadie quiere anunciarse en Telemadrid.</seg>
+          <seg>Desde el PSOE hemos reclamado cada año financiación suficiente para Telemadrid, pero la queríamos para reforzar la plantilla, para que se reforzara la estructura, para que tengamos medios técnicos adecuados para cumplir, eso sí, la función de servicio público que se le asigna a Telemadrid, pero no podemos aceptar que se haga todo lo contrario, porque su modelo, desde luego, es opuesto al nuestro.</seg>
+          <seg>Telemadrid no necesita más dinero -por concluir- si al final es para seguir externalizando, si es para seguir precarizando el empleo, si es para seguir enriqueciendo agentes de la buloesfera o acumulando problemas financieros. Los madrileños necesitamos, se lo digo siempre, una televisión independiente, plural y profesional. Muchas gracias, presidente. Gracias, señor Sánchez.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="40533" />
+          <seg>Gracias, señor Díez. Para contestar, tiene la palabra al señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u34">
+          <pb n="40533" />
+          <seg>Muchas gracias, señor Díez. Me lo pone usted muy fácil y no quiero entrar... Vamos a ver, quién paga manda, pero tenía que haber precisado usted que se refiere solo a Radio Televisión Madrid, porque si no, aquí en la Comisión van a pensar. ¿Que si eso que usted dice es verdad, es aplicable a todos los demás, ¿no? Y como no creo que para usted eso sea así, será solamente en Telemadrid que mandará quien paga. En el resto no, en el resto predomina la independencia, el pluralismo y todas esas cosas. Pero si no lo dice usted.</seg>
+          <seg>Mire, el dinero del presupuesto de Telemadrid, ya se lo aclaro, no va ni para bulos, ni para toros, ni para insultar al presidente del Gobierno, va, entre otras cosas, como he dicho, para sacarle a usted cuando dice en un pleno que su partido nos ha puesto dos denuncias y calla que esas dos denuncias fueron archivadas y que le quitaron la razón y que nos la dieron a nosotros, para eso y para otras cosas es para lo que está el presupuesto de Telemadrid. Y, entonces, bueno, pues ahí está toda la información que damos, los informativos y todo eso.</seg>
+          <seg>Sobre el asunto del IVA, no le va a consolar, pero le diré que eso no afecta a Telemadrid solamente, no hay ni una sola televisión que no esté afectada, excepto la del País Vasco, por las razones del concierto económico y que tiene una ley distinta al resto. Todas las hacemos lo mismo. De hecho, hace poco se ha dictado una norma, un decreto, no sé la normativa correspondiente para pagarle y eximir a Televisión Española, porque era muchísimo más dinero. O sea, que supongo que no estará criticando usted eso, esa medida de su partido y de su Gobierno, con lo cual, si no la está criticando ahí, pues pierde autoridad para criticársela a los demás. Hay que tener cuidado con todas esas cosas, y ser un poco coherente, señor Díez, porque si no, no queda usted bien. Se lo digo con todo el cariño que sabe que le tengo.</seg>
+          <seg>Mire, la rendición de cuentas forma parte del procedimiento. Las Cuentas Anuales se someten a auditoría y siguen los trámites, la formulación y aprobación correspondiente. Son el instrumento que permite evaluar los resultados y comprobar el cumplimiento de los objetivos. Nuestra prioridad para el año 26 ha sido mantener el equilibrio financiero y ejecutar los recursos disponibles con eficacia, atendiendo a la función de servicio público que tenemos encomendada. No se trata, por tanto, de una medida puntual ni nada, sino de una disciplina de gestión. Presupuestamos con rigor, supervisamos mensualmente la ejecución y corregimos las desviaciones que se producen. Por lo tanto, lo hacemos todo, como se dice vulgarmente, por libro. Siempre cerramos en equilibrio, nunca tenemos pérdida porque procuramos siempre estar muy pendiente y que el presupuesto se ejecute fielmente. Muchas gracias, señor presidente. Muchas gracias, señor Díez.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="40534" />
+          <seg>Muchas gracias, señor Sánchez. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-4328/2026 RGEP.19372. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Velasco Vidal-Abarca, diputada del Grupo Parlamentario Vox en Madrid, al Director General de Radio Televisión Madrid, con el siguiente objeto: ¿Por qué necesita Radio Televisión Madrid cinco millones de euros para cubrir su tesorería? Tiene la palabra la señora Ana María Velasco.</head>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u36">
+          <pb n="40534" />
+          <seg>Muchas gracias. Me van a permitir que primero haga una observación sobre los profesores en huelga, que el sitio más adecuado donde deben estar, por lo visto, es en los mítines del Partido Socialista.</seg>
+          <seg>En fin, señor Sánchez, yo le quería preguntar también por la cuestión económica. El pasado mes de marzo ustedes publicaron una nota de prensa en la que afirmaban que Telemadrid cerró el año 2025 con superávit, que el Consejo de Administración había aprobado las Cuentas con equilibrio presupuestario y con superávit, un 107 por ciento más de lo previsto. Y bueno, todo estupendo, pero llama la atención que después de presumir de ese equilibrio presupuestario se vean ustedes obligados a solicitar un crédito de 5 millones de euros por necesidades de tesorería. Resulta que tienen ustedes un superávit de 107 por ciento más de lo previsto y ahora unas necesidades de tesorería, que no sé muy bien qué porcentaje mayor de lo previsto representan, pero, en cualquier, caso no parece que hagan ustedes muy bien sus cálculos. Yo le agradecería que nos explicase cuál es la causa de que hayan tenido que solicitar ese crédito. Si se debe a un desfase temporal de ingresos y pagos, si es por una insuficiencia de previsión presupuestaria, porque se han incrementado los gastos de Telemadrid, en ese caso le agradecería mucho que nos dijese qué partidas concretas de gasto han generado la necesidad de disponer de 5 millones de euros adicionales y por qué, o si es a causa de que sus ingresos comerciales y publicitarios no son suficientes para mantener el calendario ordinario de pagos o un poco por todas estas razones o por otras, como por ejemplo, las deducciones indebidas del IVA que les reclama Hacienda.</seg>
+          <seg>La cuestión es que han solicitado ustedes un préstamo de 5 millones de euros y que eso supone claramente una desviación respecto al presupuesto y que deben ustedes explicarlo y adoptar medidas para que no vuelva a ocurrir. ¿Así que mi pregunta es, por qué necesita Radio Televisión Madrid 5 millones de euros para cubrir su tesorería?</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="40535" />
+          <seg>Muchísimas gracias. Para contestar, tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.intervencion" xml:id="u38">
+          <pb n="40535" />
+          <seg>Muchas gracias, señor presidente. Muchas gracias, señora Velasco. Es que no es así. Es como el caso de su anterior compañero de la Asamblea, el señor Díez, cuando dice que nadie se anuncia en Telemadrid. Bueno, pues hay un 15 por ciento de aumento de publicidad en Telemadrid que el año anterior, cuando se habla sin datos y tal, pues, se entra en equivocaciones.</seg>
+          <seg>Conviene aclarar de la premisa de su pregunta que Radiotelevisión Madrid no ha solicitado en ningún momento una financiación adicional de 5 millones de euros para cubrir su tesorería. Nono. Es importante diferenciar una necesidad extraordinaria de fondos con los instrumentos de financiación ya previstos y autorizados. La actividad de Radio Televisión Madrid se financia mediante las aportaciones de la Comunidad de Madrid contempladas en el contrato programa, los ingresos comerciales procedentes de la publicidad en televisión, radio y medios digitales, y otros ingresos, como los derivados de las ventas de imágenes. Todo eso es lo que compone el presupuesto de Radio Televisión Madrid. A ello se añaden las pólizas de crédito a corto plazo para atender desfases temporales entre cobros y pago. El límite conjunto de esas pólizas es de hasta 25 millones de euros. Por supuesto, están contempladas en el presupuesto y se contratan conforme a las condiciones de prudencia financiera aplicable. No son financiación a largo plazo, ni muchísimo menos. Existe, asimismo, un préstamo de 24 millones de euros formalizado con la Comunidad de Madrid en febrero del 2025 para atender tensiones de tesorería relacionadas con devoluciones de IVA pendiente y con el cambio de criterio sobre la deducibilidad del IVA soportado, algo que ocurre en prácticamente todas las televisiones autonómicas.</seg>
+          <seg>Por tanto, señoría, hay que diferenciar 3 conceptos: los recursos ordinarios de financiación, las herramientas de gestión del circulante y el préstamo específico ya formalizado en el pasado año 25. Ninguno de ellos acredita por sí mismo la supuesta petición adicional de 5 millones a la que se refiere su pregunta. Nuestra previsión para este año es cerrar en equilibrio financiero, tanto en términos de resultado como de capital, conforme a los criterios aplicables de la Intervención General De La Administración Del Estado. Espero haber contestado, señora Velasco, a su pregunta. Muchas gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="40535" />
+          <seg>Muchas gracias. Tiene la palabra doña Ana María.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u40">
+          <pb n="40535" />
+          <seg>Muchas gracias, señor Sánchez. Yo en ningún momento he dicho que eso fuera una necesidad financiera, he dicho que es un crédito, un préstamo, no sé de dónde se saca que he dicho que era una necesidad financiera. En fin, lo que le quiero preguntar también es si van a solicitar ustedes nuevos préstamos a corto plazo para hacer frente a esos problemas de desfases temporales que dice que tienen.</seg>
+          <seg>Y luego recalcar lo que usted ya ha mencionado, que en noviembre de 2024 la Comunidad de Madrid tuvo que destinar diversas aportaciones financieras para paliar la caída de ingresos comerciales y el incremento de gastos. El fondo de 7 millones, que ya ha mencionado el representante del Partido Socialista, para la plataforma OTT, y el préstamo de 24 millones vinculado a las reclamaciones del IVA, además de la adenda de 4,23 millones para paliar esa caída de ingresos, que bueno, me alegro de que se hayan recuperado esa esos ingresos por publicidad.</seg>
+          <seg>Ustedes mantienen, como casi todas las televisiones autonómicas, como usted muy bien ha dicho, un gran número de pleitos millonarios contra Hacienda por el pago del IVA, y ese es un problema importante, porque a ustedes les reclaman más de 60 millones de euros de IVA desde el año 2012 al 2022 y Hacienda ha confirmado, corríjame si me equivoco, por favor, que deben ustedes ingresar 17 millones por el IVA deducido indebidamente entre 2012 y 2014, y han paralizado algunas de sus reclamaciones, porque, precisamente, Hacienda se hace cargo de lo que ustedes mismos han dicho, que no pueden asumir esa deuda, es inasumible para ustedes. Tienen una espada de Damocles que está ahí. ¿Qué van a hacer ustedes si pierden esos recursos? ¿Cómo van a salir ustedes de ese embrollo? Porque han dicho, efectivamente, que no tienen disponibles excedentes de tesorería para endeudarse a ese nivel. Sinceramente, yo no sé si creen ustedes que el Gobierno va a aprobar un real decreto para salvarles como ha hecho con Radio Televisión Española. Yo espero que cuando haya un cambio de Gobierno muy próximamente, pues, no sé qué se podrá hacer, pero, desde luego, lo que no puede ser es que la televisión madrileña cada vez necesite más presupuesto procedente de los impuestos de los madrileños y que cada vez tengamos que dedicarle más dinero a la televisión madrileña. O sea, tienen ustedes que ser capaces de generar sus propios recursos a través de la publicidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="40536" />
+          <seg>Muchas gracias, señora Velasco. Para contestar tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u42">
+          <pb n="40536" />
+          <seg>Sí, muchas gracias, señora Velasco. En cuanto a la publicidad, le reitero: de no querer nadie anunciarse en Telemadrid, haber subido un 15 por ciento la publicidad en Telemadrid.</seg>
+          <seg>Mire, la tranquilizo, si esto para usted supone una preocupación, no está previsto pedir ningún crédito a corto plazo, entre otras cosas porque no está contemplado en el presupuesto y, por lo tanto, no se va a pedir nada. Los 24 millones, como ya les he explicado, son un tema del IVA y lo de los 7 millones era para poner en marcha la OTT, no era para el presupuesto de Radio Televisión Madrid, del ordinario.</seg>
+          <seg>Respecto al tema del IVA, y utilizando el román paladino, sin que sea una falta de respeto a la Comisión, tengo que calificarlo de cachondeo, porque es el mismo problema para todos y hay sentencias contradictorias. A la televisión de Aragón le dan la razón, a la de Andalucía no, a la gallega sí, a nosotros no. En fin, esto va a acabar algún día en el Supremo para lo que los juristas llaman la unificación de doctrina. Y, entonces, estará todo ahí. En fin, la que más debe de las autonómicas, por razones obvias, es la televisión catalana y había puesto una enmienda a una ley, que se estaba</seg>
+          <seg>tramitando, pero la disolución de las Cámaras se la ha cortado. En fin, supongo que lo que exigen las televisiones autonómicas es el mismo tratamiento que la televisión pública. Esto acabará en los tribunales y ahí se decidirá. No lo sé, como es un tema que sobrepasa al control y a la gestión ordinaria de las televisiones privadas, los respectivos Gobiernos autonómicos tendrán que tomar una decisión en su día, si pasara lo que usted dice que puede pasar, y que es posible que pase, aunque yo creo que no, que al final el Supremo nos dará la razón, porque esas contradicciones no tienen mucho sentido y, por lo tanto, habrá que unificar el criterio. Muchas gracias, señor presidente. Muchas gracias, señora Velasco.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="40537" />
+          <seg>Muchísimas gracias, señor Sánchez. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-4807/2026 RGEP.21192. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo José Padilla Estrada, diputado del Grupo Parlamentario Más Madrid, al Director General de Radio Televisión Madrid, con el siguiente objeto: ¿Qué necesidades presupuestarias ha calculado que tiene RadioTelevisión Madrid para 2027? Para formular la pregunta, tiene la palabra el señor Padilla.</head>
+        <u who="#padilla-estrada" ana="#regular #turno.intervencion" xml:id="u44">
+          <pb n="40537" />
+          <seg>Gracias, presidente. Buenos días, director general. Queríamos saber qué necesidades presupuestarias ha calculado usted que tiene Radio Televisión Madrid para el año 2027, y si le parece bien que haya aumentado un 12 por ciento el presupuesto que tiene Radio Televisión Madrid desde el año pasado. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="40537" />
+          <seg>Muchas gracias, señor Padilla. Para contestar, tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.intervencion" xml:id="u46">
+          <pb n="40537" />
+          <seg>Muchas gracias, señor presidente. Muchas gracias, señor Padilla. No, no me parece bien, el 12 por ciento me parece poco, tenía que ser más, por lo menos para ponernos en igualdad de condiciones con el resto de las televisiones autonómicas, ¿verdad? Por lo tanto, pues eso me parece.</seg>
+          <seg>Y en cuanto a las necesidades presupuestarias para el año 27. Pues mire, las necesidades presupuestarias se determinan a partir de la previsión de ingreso, los costes de la programación y de la actividad ordinaria y de las inversiones previstas. Es un proceso de planificación que busca equilibrar los recursos disponibles y los objetivos de servicio público. La previsión de ingreso publicitario se elabora a partir de estimaciones sobre la evolución del mercado, con apoyo en referencias sectoriales como Infoades, a ello se suman las aportaciones que corresponden en el marco del contrato programa. Por el lado del gasto, presupuestamos la programación de todas las franjas, información, actualidad, entretenimiento, cine y demás contenido, teniendo en cuenta los costes asociados y los objetivos de audiencia y de servicio público. Muchas gracias, señor presidente. Muchas gracias, señor Padilla.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="40538" />
+          <seg>Muchas gracias. Tiene la palabra el señor Padilla.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="40538" />
+          <seg>Gracias, presidente. Mire, desde que usted es director general. Usted ha recibido más de 400 millones de euros para que Radio Televisión Madrid funcione, y a usted le parece poco, pero es que usted se gasta el 44 por ciento en externalizaciones. Usted ha disminuido un 57,22 por ciento las inversiones reales y no ha tocado la plantilla, porque la plantilla de Radio Televisión Madrid sigue siendo prácticamente la misma, solo ha aumentado en dos personas desde que usted dirige la cadena. Ya digo, 400 millones de euros. ¿A dónde se ha ido ese dinero? ¿A toros? A toros ha ido un poco, ¿no? ¿A las productoras privadas? Ahí ha ido otro poco. Ya le digo, usted ha aumentado un 44 por ciento el presupuesto en externalizaciones. Insisto, ¿cree realmente que es poco lo que ha aumentado el presupuesto de Radio Televisión Madrid, un 12 por ciento? Usted acaba de decir que es poco, ¿lo mantiene?</seg>
+          <seg>Claro, a mí me preocupa. Usted dice que hace las previsiones económicas mirando al mercado. ¿Qué ocurre con la publicidad? Porque usted acaba de decir que ha aumentado la publicidad un 15 por ciento, pero es que yo miro los datos, yo voy a la página de Telemadrid en Transparencia, miro las Cuentas Anuales, y ustedes dijeron en 2022 que iban a recaudar 9,5 millones de euros en publicidad, recaudaron 7 millones; es decir, una desviación del 24,8 por ciento. En el año 2024 ustedes nos dijeron que iban a recaudar 8,9 millones de euros, y solo recaudaron 7,6 millones, es decir, una desviación del 14 por ciento. En el año 2025 dijeron que iban a recaudar 9,8 millones de euros, y solo recaudaron 5,9 millones; es decir, una desviación del 37,4 por ciento. Y en lo que le llevamos del año 2026, según sus datos, ustedes nos aseguraron que iban a recaudar 6 millones de euros en publicidad y solo han recaudado 4,2 millones; es decir, una desviación del 29,3 por ciento. ¡Todos los años usted nos ha dicho que iba a recaudar una cantidad en publicidad y ha recaudado un 20, un 30 por ciento menos! ¿Cómo quiere que le creamos ahora? Usted insiste en que ahora cada vez hay más publicidad. ¿A lo mejor -le pregunto- tiene que ver con que la Comunidad de Madrid se ha convertido en uno de los principales anunciantes en Telemadrid? No le hablo de los 96 millones de euros que usted recibe por el contrato o programa, le hablo de que Telemadrid se ha convertido en la principal televisión a la que la Comunidad de Madrid dedica publicidad institucional. ¿Eso es para salvarle las cuentas a usted? ¿Es para que le salgan las cuentas? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="40538" />
+          <seg>Tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u50">
+          <pb n="40538" />
+          <seg>Muchas gracias, señor presidente. Gracias, señor Padilla. A Radio Televisión Madrid no le tiene que salvar las cuentas nadie porque las cuentas las lleva perfectas, ahí están auditadas y está todo muy bien controlado y muy bien todo. Dice, además que la Comunidad de Madrid se anuncia en Telemadrid. ¡Hombre, no se va a anunciar en la televisión gallega! ¿Dónde se van a anunciar las empresas de la Comunidad de Madrid y tal? Pues en Telemadrid, como es lógico, en la suya, como pasa con todas las televisiones autonómicas y con las empresas de esos ámbitos territoriales.</seg>
+          <seg>Bien, dice usted lo de las externalizaciones, vamos a ver, señor Padilla, como usted es nuevo en esto, no estaba cuando... Aquí en Telemadrid se hizo una reforma de su modelo, se hizo, acuérdese, un ERE que evitó que Radio Televisión Madrid se pudiera cerrar, como ocurrió con Canal Nou, que se perdió en el Supremo y se cerró y fueron 1.600 o 1.800 familias a la calle.</seg>
+          <seg>Aquí se salvó Telemadrid gracias a que en el Supremo se ganó el tema del ERE y se hizo un nuevo modelo de Telemadrid, y ese en nuevo modelo que se aprobó por la Comunidad, me imagino la Asamblea en su día, por el Consejo de Administración y por todo, especifica que lo único que no se externaliza en Radiotelevisión Madrid son los servicios informativos. Esa soberanía no se cede y eso es producción interna. Todo lo demás, para reducir gasto y porque es lo que se lleva en todas las televisiones del mundo, se externaliza con productoras. Ese es el modelo que existe, que naturalmente a unos le gusta y a otros no le gusta. Eso es normal y lógico porque en los gustos está todo.</seg>
+          <seg>Ahora, para ilustrar a la Comisión le voy a dar los últimos datos del año 26. Mire usted, Radiotelevisión Madrid les cuesta a los madrileños 13 euros al año, repito, ¡13 euros al año! La televisión de Galicia les cuesta a los gallegos 51,56 euros al año. La radiotelevisión andaluza le cuesta a cada andaluz cerca de 21 euros al año. La televisión vasca le cuesta a cada vasco 89 euros al año y la televisión de Cataluña les cuesta a los catalanes 42 euros al año. Repito, a los madrileños, a usted, solamente 13 euros al año, y a mí. Gracias, señor presidente. Muchas gracias, señor Padilla.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="40539" />
+          <seg>Gracias, señor Sánchez. Tiene la palabra el señor Padilla.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u52">
+          <pb n="40539" />
+          <seg>Gracias, señor Sánchez. Ustedes tienen externalizado hasta el servicio central, o sea, la señal que ustedes emiten la tienen externalizada. Es evidente que su modelo es el de transferir dinero público a entidades privadas. Eso es evidente, pero usted no diga que este modelo funciona, usted dice que sale barato, no nos sale muy caro. Hablemos de audiencia, hablemos de cuánto le cuesta a cada madrileño la televisión pública por punto de audiencia, porque de eso nunca habla usted. Si usted compara con la televisión de Aragón, que ya le digo que no gobierna ahí la izquierda, le sale mucho más rentable. Ustedes les están saliendo muy caro a los madrileños.</seg>
+          <seg>Usted ha dicho que le parecía poco el incremento de presupuesto de Telemadrid de este año, un 12 por ciento. Le parece poco, pero sabe lo que ocurre, que es el doble de subida que el transporte en la Comunidad de Madrid. Ha aumentado más el presupuesto en Telemadrid que el presupuesto en vivienda, en sanidad, en educación, en atención a personas con discapacidad, en la exclusión social, el presupuesto en mujer o en juventud. Y usted aun así dice que le parece poco. ¿Cuánto dinero quiere usted para seguir dándoselo al señor Naranjo, para dárselo a OKdiario a The Objective? Porque no nos olvidamos, cada euro de dinero público que llega a Telemadrid usted se lo intenta dar a medios de derecha o de extrema derecha y esto es así, y lo hemos comprobado, en cada tertulia. Usted intenta desviar ese dinero para que se lo lleven los medios de derecha y de extrema derecha.</seg>
+          <seg>El artículo 23.2 de la ley de Telemadrid establece que uno de los pocos motivos por los que usted tiene que ser cesado es por la desviación presupuestaria y por eso digo que Telemadrid está permanentemente siendo rescatado por la Comunidad de Madrid. No se olvide de que en el año 2024</seg>
+          <seg>Ayuso le inyectó a usted 4,2 millones de euros para que las cuentas le salieran y no tuviera que dimitir; le dio un préstamo de 24 millones de euros en 2025 y no se olvide, cada año, en noviembre y diciembre, usted ha firmado convenios con todas las consejerías para salvar sus cuentas y eso es evidente porque usted hace con el dinero público lo mismo que con Telemadrid, desperdiciarlo, usarlo mal y contra los madrileños. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="40540" />
+          <seg>Muchas gracias, señor Padilla. Para contestar tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u54">
+          <pb n="40540" />
+          <seg>Sí, como le he dicho alguna otra vez, señor Padilla, sería altamente calumnioso decir que usted tiene unas elementales ideas de lo que es un balance económico. Vamos a ver, hemos invertido más de 10 millones de euros en tecnología, pero, claro, usted de estas cosas no sabe. Después ha dicho una cosa que nos ha dejado, a mí, por lo menos, me ha dejado pasmado, que la señal está externalizada, pero oiga, ¿qué televisión de España no tiene la señal externalizada? ¿Qué televisión tiene una señal propia? (Pausa.) ¿Cuál? (Pausa.) No le oigo, si lo puede decir para ilustrar a la Comisión, yo se lo agradecería, porque eso es la antigua Retevisión, pero si no existe eso, ¿de dónde se saca usted semejante cosa de que la señal de Telemadrid está externalizada, claro, como todas, como televisión española, como Telecinco, como Antena3, ninguno son propietarios de la señal. Pagamos un dineral todos los años por el transporte de la señal. ¿Cómo se puede decir semejante cosa? Y nada, no se preocupe, si yo tengo motivos para ser cesado, pues no se preocupe que me cesarán.</seg>
+          <seg>Le repito, las inversiones han aumentado, la publicidad ha aumentado, hemos invertido 10 millones en tecnología y, naturalmente, la señal está externalizada. Efectivamente, muchas gracias, señor presidenta. Muchas gracias, señor Padilla.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="40540" />
+          <seg>Muchas gracias, señor Sánchez. Pasamos al último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>PCOC-4869/2026 RGEP.21335. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Paula Raquel de las Heras Tundidor, diputada del Grupo Parlamentario Popular, al Director General de Radio Televisión Madrid, con el siguiente objeto: ¿Qué plan de cobertura informativa tiene previsto Radio Televisión Madrid para las elecciones generales del 29 de noviembre de 2026? Para formular la pregunta tiene la palabra la señora De las Heras.</head>
+        <u who="#de-las-heras-tundidor" ana="#regular #turno.intervencion" xml:id="u56">
+          <pb n="40540" />
+          <seg>Buenos días, director general. Sé que ustedes, como medio audiovisual público autonómico, tienen los tiempos y las formas tasadas para estas elecciones. Pero mi pregunta nace de la preocupación que compartimos muchos madrileños, en realidad muchos españoles, del rumbo que está tomando España. Cada vez que hay elecciones, los políticos decimos</seg>
+          <seg>que estas son las más importantes, pero es que estas sí que son las más importantes. Nos va la vida en ello. Llevamos ocho años de socialismo podemizado.</seg>
+          <seg>España ya no aguanta otros cuatro años más de desgobierno u otros cuatro años más de involución con el PSOE. Por eso quiero asegurarme de que en Televisión Madrid tengan cabida a todas las propuestas y todas las formaciones políticas con una cobertura preparada para este momento tan importante que vamos a vivir, tanto en televisión como en radio, como en plataformas digitales. Es necesario que todos los españoles escojan bien su papeleta, la papeleta que más les convenza, pero que estén muy informados y que con esa información ellos tomen ya su propio criterio. Por eso le pregunto, ¿qué papel va a desempeñar Telemadrid para que los madrileños conozcan no solamente lo que se decide en España, sino también lo que se decide sobre Madrid desde el Gobierno de España? Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="40541" />
+          <seg>Gracias. Para contestar, tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.intervencion" xml:id="u58">
+          <pb n="40541" />
+          <seg>(Palabras que no se perciben al no estar encendido el micrófono.) Si valorásemos el presupuesto comparándola con cada punto de audiencia, también sería muy favorable a Telemadrid.</seg>
+          <seg>En cuanto a su pregunta de la cobertura informativa en estos momentos tan delicados en que nos encontramos por ser periodo electoral y a partir del viernes ya campaña electoral, como servicio público, pues, efectivamente tenemos que estar muy a las órdenes, por así decirlo, de las juntas electorales correspondientes. El Consejo de Administración, le quiero subrayar, aprobó el pasado 4 de noviembre el plan de cobertura informativa de las elecciones generales de este día 29 próximo. La campaña se desarrollará del 13 al 27 y toda la cobertura se ajustará a la normativa electoral y a las instrucciones que nos dicten tanto la Junta Electoral Central como la Junta Electoral provincial de Madrid.</seg>
+          <seg>Los espacios electorales tendrán una duración de 150 segundos que se han repartido entre los distintos partidos y coaliciones que se presentan y que tienen representación parlamentaria, de forma proporcional a los resultados obtenidos en las últimas elecciones, equivalente en el ámbito de difusión de Radio Televisión Madrid, esto es, en la Comunidad de Madrid. Así lo disponen las normas de las juntas electorales. La cobertura informativa garantizará el respeto a los derechos y libertades que se reconocen en la Constitución española, la objetividad, la veracidad y la imparcialidad de las informaciones, la libertad de expresión y el pluralismo político. Durante los quince días de campaña. Un equipo específico de informativos velará por los contenidos y minutados de los bloques electorales. Tendrán como responsable a un periodista con experiencia en este contenido.</seg>
+          <seg>En Telemadrid, los bloques informativos se emitirán en “Buenos días”, el “TN1” y el “TN2”. Los fines de semana, los informativos del “TN1 y del “TN2” emitirán también los bloques de idéntica forma. Dichos informativos se emitirán en simultáneo a través de La Otra y los canales digitales como telemadrid.es y la plataforma Telemad. También se cubrirá la cobertura y el cierre de campaña los días 13 y 27 de noviembre, respectivamente, en la segunda edición del Telenoticias. El día de las elecciones se informará puntualmente sobre la evolución de esta, emitiéndose un programa especial a partir de</seg>
+          <seg>las 7 de la tarde. En cuanto a los debates, dado de que se trata de unas elecciones generales de carácter nacional y que, por tanto, es previsible que los candidatos que encabecen las listas de cada una de las formaciones políticas debatan en plataforma de ámbito nacional, Telemadrid solamente contempla su emisión siempre y cuando resulte viable que nos dieran la señal, si no, pues no podemos.</seg>
+          <seg>El plan no prevé organizar entrevistas electorales propias. Por su parte, nuestra emisora de radio Onda Madrid ofrecerá tres bloques diarios de información electoral y dos bloques durante el fin de semana en “Buenos días, Madrid”, “Noticias de las 14 horas” y “El enfoque”. Los fines de semana. Los bloques se incluirán en el boletín de las 15 horas y en el boletín de las 20 horas. En el caso de que la emisión de un bloque electoral coincida con una retransmisión deportiva, el bloque se emitirá en el descanso del partido. También se emitirá un boletín especial el día de la apertura y el día de cierre de campaña. El día de las elecciones se emitirán boletines informativos. A las 7:30 comenzará un informativo especial que cubrirá el cierre de los colegios electorales, incluirá conexiones con los centros de control de datos y con la sede de los partidos, y contará con una mesa de análisis hasta el cierre del escrutinio esa misma noche. Por último, también se efectuará una importante cobertura informativa en el ecosistema digital de Radio Televisión Madrid. Muchas gracias, señora De las Heras. Muchas gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="40542" />
+          <seg>Muchas gracias, señor Sánchez. Tiene la palabra la señora De las Heras.</seg>
+        </u>
+        <u who="#de-las-heras-tundidor" ana="#regular #turno.replica" xml:id="u60">
+          <pb n="40542" />
+          <seg>Gracias, presidente. Gracias, director general. Como decía, estamos a diecinueve días de las elecciones generales que van a ser especiales para España y para el futuro de la Comunidad de Madrid.</seg>
+          <seg>Madrid es hoy escenario de importantes controversias políticas e institucionales con el Gobierno de Pedro Sánchez. Tenemos choques permanentes sobre financiación autonómica, sobre fiscalidad, sobre vivienda, sanidad, educación, incluso con cosas tan fundamentales como la seguridad y el orden. Hablamos de un Gobierno que negocia con los independentistas un modelo de financiación singular mientras los demás Comunidades tienen que preguntarse qué lugar ocupan en este reparto. Hablamos de un Gobierno que interviene en el mercado de la vivienda, anuncia miles de viviendas que todavía no han llegado a los jóvenes madrileños y chantajea las políticas de las Comunidades que no siguen sus recetas fracasadas. Hablamos de decisiones sobre infraestructuras, Cercanías y Renfe desmantelando servicios públicos, lo que tiene consecuencias directas sobre las vidas de los españoles. Lo hemos visto reciente y tristemente en Urda y en Adamuz. Si hablamos de Cercanías, en Madrid se han registrado 2012 incidencias en este año y también hablamos de episodios como el de la acampada del Sol, que se prolongó durante treinta y ocho días y que abrió un debate sobre la actuación de la Delegación de Gobierno y el cumplimiento de las normas de convivencia y seguridad.</seg>
+          <seg>Mientras tanto, Madrid sigue siendo el motor económico de España, generando empleo y atrayendo empresas. Los madrileños tienen la sensación de que sus intereses quedan relegados en las decisiones del Gobierno de España, que sus aportaciones no se reconocen y que en ocasiones incluso se les penaliza por las políticas que decide implantar en la Comunidad de Madrid bajo el Gobierno</seg>
+          <seg>autonómico. Han llegado hasta el punto de amenazar a Madrid con un 155 si no se cumple estrictamente un artículo de una ley que además es potestativo, por poner un ejemplo. Y aquí es donde entra la responsabilidad de los medios públicos, porque una televisión pública no puede mirar hacia otro lado cuando existen decisiones del Gobierno de España que afectan directamente a los ciudadanos de su Comunidad, a los madrileños, y tampoco puede limitarse a reproducir las declaraciones de unos y de otros. Tiene que contrastar, investigar y explicar. Por eso me preocupa especialmente lo que sucede en Radio Televisión Española, una televisión pública financiada por todos los españoles, que debería estar al servicio de todos, pero no, solamente lo está para Moncloa o para Ferraz. Y las controversias también sobre su independencia editorial y su pluralismo merecen una atención muy especial, sobre todo, cuando vienen desde los propios trabajadores, porque ven como el medio público está yendo a la deriva y lo estamos viendo también en el tratamiento informativo de demasiados asuntos de actualidad. Por poner un ejemplo, basta con recordar el tuit con el que Radio Televisión Española anunció el fallecimiento de la exministra de Trabajo, Fátima Báñez, y que inmediatamente después aprovechó para recordar una huelga general celebrada durante su mandato. Ni una televisión pública ni, en realidad, nadie debería tratar así un tema tan triste, ¿no? Debería dar una noticia sobre el fallecimiento de una persona sin ningún tipo de valoración política ni de su trayectoria.</seg>
+          <seg>Y ya que abro el tema de las huelgas, mañana hay una huelga convocada, una huelga general, porque, ¡uyyy! ya viene la derecha, y sin gobernar ya tiene la culpa. Pero hay que decirlo todo, catorce años calladitos, pero cobrando lo suyo. Eso sí, que sirvan de algo esos 594 millones que han recibido los sindicatos del Gobierno de España entre 2022 y 2026. Porque esas son las prioridades que elige el Gobierno de Pedro Sánchez.</seg>
+          <seg>Y sí, la televisión pública debe retransmitir las huelgas, pero no significa permitir que nadie se cuele en un programa de televisión para convertirlo en una plataforma de propaganda partidista. El rigor, la profesionalidad y el respeto deben estar siempre por encima de cualquier discrepancia partidista. Frente a eso, apelo a su responsabilidad, a la responsabilidad informativa de Telemadrid. El medio de comunicación regional como Telemadrid empieza en la Puerta del Sol y tiene que llegar hasta la Moncloa, porque allí se toman decisiones que afectan directamente a los madrileños y los ciudadanos tienen derecho a conocerlas, a que se expliquen y a que se cuente lo que hacen con la misma exigencia que a cualquier otra Administración. Gracias, señora De las Heras.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="40543" />
+          <seg>Muchas gracias, señora De las Heras. (Pausa.) Bueno, para todos igual. Señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u62">
+          <pb n="40543" />
+          <seg>Sí, solamente añadir a todo lo que dije anteriormente, que tanto Telemadrid.es como Telemad retransmitirán en directo y ofrecerá bajo demanda los programas informativos y especiales electorales que emitan la cadena el 29 de noviembre. Los contenidos estarán disponibles a través de Telemadrid.es y de la plataforma Telemad, y las aplicaciones de Telemadrid y el resto de las plataformas digitales de la cadena, donde corresponda su difusión. Por lo tanto, todos los madrileños tendrán acceso a todos los informativos. Gracias, señor presidente. Muchas gracias, señoría.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="40544" />
+          <seg>Muchas gracias, señor Sánchez. Muchas gracias por comparecer. Ya se puede retirar. Y pasamos al último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u64">
+          <pb n="40544" />
+          <seg>¿Algún ruego?, ¿alguna pregunta? (Pausa.) Sí, diga, señor Díez.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.intervencion" xml:id="u65">
+          <pb n="40544" />
+          <seg>Yo tengo una pregunta. Bueno, antes de decir eso, que no habrá sesión de control de esta comisión en diciembre, porque cae en un día festivo. La Mesa de la Asamblea, por la razón que sea, con mayoría del Partido Popular, decidió que no se buscaba otra fecha. Entonces mi pregunta es eso, ¿por qué ha sido así, si tanto miedo da esta Comisión para que no se celebre hasta febrero una sesión?</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u66">
+          <pb n="40544" />
+          <seg>Esto no compete a esta Comisión, decide la Mesa y la Junta de Portavoces; su portavoz puede trasladarlo a la Junta de Portavoces.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.intervencion" xml:id="u67">
+          <pb n="40544" />
+          <seg>Muy bien. Vale.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u68">
+          <pb n="40544" />
+          <seg>¿Una pregunta más? (Pausa.) Es que depende de la Mesa grande no de nosotros. Muchas gracias. Finalizamos la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 6 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
