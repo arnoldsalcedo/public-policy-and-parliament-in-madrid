@@ -50,6 +50,43 @@ anotación lingüística .ana válida contra `ParlaMint-TEI.ana.rng` (508 frases
 `analisis_intervencion_parlamentaria` no se altera por este proyecto
 paralelo.
 
+## Corpus Comisión de Sanidad, XIII Legislatura
+
+El ejemplo del Diario 737 se amplió a toda la Comisión de Sanidad de la
+XIII Legislatura, desde el 13-06-2023: **49 de 50 sesiones codificadas**
+(2023: 6/6; 2024: 15/15; 2025: 15/15; 2026: 13/14), con 5.014 turnos y
+1.028.666 palabras en `seg`. La única sesión no codificada es la del
+02-02-2026 (Diario 672), no descargable por la vía automática
+(404 en mediateca y 403 en el PDF oficial, declarados); en diciembre
+de 2026 no consta sesión de la Comisión según el buscador oficial.
+
+Cada sesión lleva TEI válido contra `ParlaMint-TEI.rng`, anotación
+lingüística `.ana` válida contra `ParlaMint-TEI.ana.rng`, derivados
+CoNLL-U/vertical y traducción automática al inglés válida contra
+`ParlaMint-TEI.rng`, solo con las condiciones por defecto de
+ParlaMint y sin capas propias nuevas. La raíz
+[`ejemplo-tei/ParlaMint-ES-MAD.xml`](ejemplo-tei/ParlaMint-ES-MAD.xml)
+incluye las 49 sesiones por XInclude en orden cronológico, con 198
+registros de persona y ningún `@who` sin registro, válida contra
+`ParlaMint-teiCorpus.rng`. Denominador, método y límites por año en
+[`ejemplo-tei/SESIONES-SANIDAD-LEGISLATURA.md`](ejemplo-tei/SESIONES-SANIDAD-LEGISLATURA.md)
+y en los documentos `SESIONES-SANIDAD-2023/2024/2025/2026.md`.
+
+Informes derivados del corpus, en `ejemplo-tei/` (PDF y DOCX editable,
+con CSV de codificación auditable cuando aplica):
+
+- `informe-tematicas-grupo-sanidad-2026.pdf` — temáticas por grupo, 2026.
+- `informe-listas-espera-sanidad-2026.pdf` — listas de espera y causa raíz según grupo, 2026.
+- `informe-valores-grupo-sanidad-2026.pdf` — valores por grupo (seis fundamentos, dos polos), 2026.
+- `informe-comision-sanidad-legislatura.pdf` — temáticas por grupo en la legislatura, con radar temático.
+- `informe-origen-posicionamientos-legislatura.pdf` — nacionalidad/origen como causa raíz y posicionamientos sobre aborto, eutanasia y financiación pública, legislatura.
+
+Trazabilidad en [`metodologia/`](metodologia/README.md): estrategia,
+enlaces, scripts usados y logs de validación. La skill
+`analisis_intervencion_parlamentaria` no se altera por este proyecto
+paralelo; la escala de veredictos y demás capas de análisis son
+metodología propia, no de CLARIN/ParlaMint.
+
 ## Procedencia
 
 Glosario extraído de una búsqueda profunda en papers y journals relacionados con políticas públicas, con fuentes leídas el 2026-12-28 (confianza `index`: búsqueda y lectura de resúmenes/textos indexados; sin verificación en vivo de mediatecas ni de paywalls). Las referencias son verificables por autor, revista/editorial, año y URL/DOI cuando la fuente indexada lo daba.
