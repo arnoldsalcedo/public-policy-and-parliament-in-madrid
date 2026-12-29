@@ -6,7 +6,7 @@ Solo biblioteca estándar. Secuencial, con pausa entre peticiones. Si se relanza
 no redescarga archivos cuyo tamaño y SHA-256 coinciden con el manifiesto.
 Ante 403/429 se detiene sin intentar rodear el bloqueo.
 """
-import csv, hashlib, html, os, re, sys, time, unicodedata
+import csv, hashlib, html, json, os, re, sys, time, unicodedata
 import urllib.request, urllib.error
 from datetime import date
 from pathlib import Path
@@ -32,17 +32,24 @@ class Bloqueo(Exception):
 
 
 def fetch(url, binary=False):
-    time.sleep(PAUSE)
-    req = urllib.request.Request(url, headers=UA)
-    try:
-        with opener.open(req, timeout=90) as r:
-            data = r.read()
-            ctype = r.headers.get_content_type()
-    except urllib.error.HTTPError as e:
-        if e.code in (403, 429):
-            raise Bloqueo(f"HTTP {e.code} en {url}; parada sin rodear el bloqueo")
-        raise
-    return (data, ctype) if binary else data.decode("utf-8", "replace")
+    # Reintentos ante timeouts/cierres transitorios del sitio (mataron el
+    # bucle varias veces el 2026-12-29); 403/429 sigue parando sin rodear.
+    for intento in range(4):
+        time.sleep(PAUSE if intento == 0 else 5 * intento)
+        req = urllib.request.Request(url, headers=UA)
+        try:
+            with opener.open(req, timeout=90) as r:
+                data = r.read()
+                ctype = r.headers.get_content_type()
+            return (data, ctype) if binary else data.decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429):
+                raise Bloqueo(f"HTTP {e.code} en {url}; parada sin rodear el bloqueo")
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError):
+            if intento == 3:
+                raise
+            print(f"  reintento {intento + 1} tras error transitorio en {url}", flush=True)
 
 
 def clean(s):
@@ -128,6 +135,13 @@ def main():
             for row in csv.DictReader(f):
                 prev[row["url_ficha"]] = row
 
+    cache = ROOT / "enumeracion.json"
+    if cache.exists() and "--refrescar-enumeracion" not in sys.argv:
+        datos = json.loads(cache.read_text(encoding="utf-8"))
+        results, total_site, pages = datos["results"], datos["total_site"], datos["pages"]
+        print(f"Enumeración desde caché: {len(results)} fichas "
+              f"(sitio: {total_site} en {pages} páginas)", flush=True)
+        return descargar(results, total_site, pages, prev)
     first = fetch(SEARCH)
     m = re.search(r"(\d+) sesiones en (\d+) páginas", first)
     total_site, pages = (int(m.group(1)), int(m.group(2))) if m else (None, 1)
@@ -143,11 +157,29 @@ def main():
         print(f"  página {p}: {len(results)} resultados acumulados", flush=True)
     if total_site is not None and len(results) != total_site:
         print(f"AVISO: recogidos {len(results)} != contador del sitio {total_site}", file=sys.stderr)
+    cache.write_text(json.dumps({"results": results, "total_site": total_site,
+                                 "pages": pages}, ensure_ascii=False), encoding="utf-8")
+    return descargar(results, total_site, pages, prev)
 
+
+def descargar(results, total_site, pages, prev):
     rows = []
     for i, it in enumerate(results, 1):
         row = {**it, "url_ficha": it["ficha"], "url_transcripcion": "",
                "archivo": "", "bytes": "", "sha256": "", "estado": ""}
+        prefijo = f"{it['fecha'] or 'sin-fecha'}_{slug(it['titulo'])}_"
+        ya = sorted(f for f in OUT.glob(prefijo + "*")
+                    if verify(f, f.suffix.lower())[0])
+        if ya:
+            row.update(archivo=";".join(f.name for f in ya),
+                       bytes=";".join(str(f.stat().st_size) for f in ya),
+                       sha256=";".join(sha256(f) for f in ya),
+                       estado="descargado")
+            rows.append(row)
+            print(f"[{i}/{len(results)}] {ya[0].name} ya existe, se conserva (sin red)", flush=True)
+            if len(rows) % 25 == 0:
+                write_outputs(rows, total_site, pages)
+            continue
         try:
             ficha_html = fetch(it["ficha"])
             docs = attachments(ficha_html)
@@ -176,8 +208,9 @@ def main():
                         if oldpath.exists() and sha256(oldpath) in old.get("sha256", "").split(";"):
                             oldpath.rename(dest)
                             break
-                if (dest.exists() and old.get("sha256")
-                        and sha256(dest) in old["sha256"].split(";")):
+                if dest.exists() and verify(dest, ext)[0] and (
+                        not old.get("sha256")
+                        or sha256(dest) in old["sha256"].split(";")):
                     print(f"[{i}/{len(results)}] {name} ya existe, se conserva", flush=True)
                 else:
                     try:
@@ -222,6 +255,8 @@ def main():
             row["estado"] = f"error: {type(e).__name__}: {e}"
             print(f"[{i}/{len(results)}] ERROR {e}", flush=True)
         rows.append(row)
+        if len(rows) % 25 == 0:  # manifiesto incremental: sobrevivir a una muerte del proceso
+            write_outputs(rows, total_site, pages)
 
     write_outputs(rows, total_site, pages)
     ok = sum(1 for r in rows if r["estado"].startswith("descargado"))

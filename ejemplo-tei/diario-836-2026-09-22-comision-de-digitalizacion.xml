@@ -1,0 +1,547 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-09-22-comision-de-digitalizacion-836" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 836, Comisión de Digitalización, 2026-09-22 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Digitalización</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Digitalización, 2026-09-22</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="92" xml:lang="es">92 intervenciones</measure>
+        <measure unit="words" quantity="12818" xml:lang="es">12818 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-29">2026-12-29</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 836</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2026-09-22">2026-09-22</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="9">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="9">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="88">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="141">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="92">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Digitalización</name>
+          <date when="2026-09-22">2026-09-22</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 36 minutos).</note>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días. Iniciamos este nuevo periodo de sesiones de la Comisión de Digitalización con la sesión del día de hoy. Para empezar, vamos a tener una cuestión preliminar: si ha habido alguna ausencia por parte de los grupos parlamentarios. ¿Por el Grupo Parlamentario Vox? (Pausa.) Ninguna ausencia. Gracias. ¿Por el Grupo Parlamentario Socialista? (Pausa.) Ninguna. Gracias. ¿Por el Grupo Parlamentario Más Madrid? (Pausa.) Gracias. ¿Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#navarro-morales" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Buenos días. Ninguna, pero la pregunta la sustanciará el diputado Jonatan Arroyo.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Perfecto. Sin más, pasamos al primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-3124/2025 RGEP.11646. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Mariana Paula Arce García, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué mecanismos de transparencia va a emplear el Gobierno para hacer pública información sobre el posible impacto que pueden tener en los derechos de la ciudadanía el uso de algoritmos de inteligencia artificial por parte de la administración pública de la Comunidad de Madrid? Pregunta de Contestación Oral en Comisión 3124/25, a iniciativa del Grupo Parlamentario Más Madrid, que rezaría de la manera siguiente: ¿qué mecanismos de transparencia va a emplear el Gobierno para hacer pública información sobre el posible impacto que pueden tener en los derechos de la ciudadanía el uso de algoritmos de inteligencia artificial por parte de la Administración pública de la Comunidad de Madrid? Para tal punto, la Consejería de Digitalización nos indicó que responderá el señor don Ignacio Azorín González, director general de Estrategia Digital, a quien invitamos a que se siente aquí, en la mesa. (Pausa.) Muchas gracias, señor Azorín. Para defender esta iniciativa tiene la palabra la señora Arce García por un tiempo de cinco minutos, repartido en tres tiempos; cuando quiera, por favor.</head>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Gracias, presidente. Bienvenido, señor Azorín. Empezamos el nuevo curso, y empezamos fuerte, porque hemos visto que tenemos un debate muy llamativo sobre inteligencia artificial estos últimos días, y creo que es importante que a esta comisión traigamos este tema y lo tengamos en cuenta. Hay investigadores y responsables del sector advirtiendo literalmente de escenarios de pérdida de control y, bueno, incluso algo apocalíptico, pero luego hay otras personas, otras eminencias, que dicen que, ¡cuidado!, que a lo mejor estamos exagerando mucho y que hay que tener en cuenta otras cosas, o son solo las grandes corporaciones las que están metiendo ese miedo y luego habrá que ver por qué.</seg>
+          <seg>La verdad es que lo que tenemos que tener en cuenta es que esta tecnología, la IA, por supuesto que tiene ciertos riesgos que todavía no comprenderemos del todo, y también puede ser que</seg>
+          <seg>este discurso del miedo acabe sirviendo para que dejemos de mirar problemas mucho más concretos que ya tenemos delante; por ejemplo, quién diseña estos sistemas, quién controla los datos, qué decisiones delegamos en ellos y, sobre todo, quién puede fiscalizarlos. Ese es para mí el debate más importante para una Administración pública. La inteligencia artificial puede abrir posibilidades enormes en sanidad, investigación o gestión de servicios públicos, pero una decisión no se vuelve neutral simplemente porque lo ejecute una máquina, y usted lo sabe perfectamente. Un algoritmo trabaja con datos, aplica unas reglas y, por supuesto, responde a unos objetivos que alguien ha definido antes, y ahí está la cuestión política de fondo: cuando una Administración introduce un algoritmo, es una decisión pública. La decisión política no desaparece, cambia el lugar en donde se toma; por eso, en Europa se ha optado, como bien usted sabe, por regular en función del riesgo, y se aplica específicas a la transparencia desde el 2 de agosto. Por eso le pregunto: ¿qué mecanismo de transparencia va a aplicar el Gobierno para que la ciudadanía pueda conocer el posible impacto de estos algoritmos? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u5">
+          <pb n="38436" />
+          <seg>Muchas gracias, señora Arce. Para responder a la pregunta tiene la palabra el señor director general de Estrategia Digital, el señor Azorín; cuando quiera.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u6">
+          <pb n="38436" />
+          <seg>Buenos días. Muchísimas gracias, y gracias también por esperar unos segunditos a que llegase. De vuelta a arrancar el curso, ciertamente la IA yo creo que domina todas las agendas y es un temazo. El gran reto, que lo compartía usted, es también hacer de la transparencia algorítmica algo transversal, no que sea algo puntual, cómo lo puedes hacer a escala. Entonces, en ese sentido, nosotros hemos aprobado una gobernanza de IA alineada, por un lado, con el RIA, con el RGPD y con el estándar ISO 42001. También hemos presentado -ya se ha remitido a la Asamblea- el proyecto de ley de Administración digital e inteligencia artificial, que también va a ser un debate superbonito y va a ser un gran proyectazo normativo para la Comunidad de Madrid.</seg>
+          <seg>A nivel del inventario de los sistemas de IA empleados en procedimientos administrativos, usted ya pudo ver un poco de primera mano -bueno, no sé si era antes del verano o en verano- cómo lo estamos haciendo a día de hoy. Entonces, un poco a nivel resumen, los mecanismos de transparencia que se están haciendo son, por un lado, inventario y registro de IA de la parte del sector público para todos los riesgos, es decir, el RIA, por ejemplo, solo nos impone hacerlo para riesgos altos, pero nosotros estamos yendo más allá, y todo uso corporativo de Gobierno que se haga de la IA, de los diferentes modelos, de los diferentes sistemas, se va a tener que registrar, con excepciones ligadas a la ciberseguridad y a la investigación previa a la comercialización, por cuestiones obvias, y luego tenemos también una herramienta propia de monitorización y control que garantiza toda la trazabilidad de esos sistemas durante todo el ciclo de vida.</seg>
+          <seg>Básicamente, ¿qué queremos? Que todo el mundo que acceda a los sistemas de inteligencia artificial que se usen en la Administración regional puedan ver el modelo y puedan ver el nivel de riesgo que tiene y el responsable de ese sistema, un poco siguiendo lo que ya se hace a nivel de tratamiento de datos, pero llevado al mundo de la inteligencia artificial; luego, bueno, todo va a ir con esas fichas</seg>
+          <seg>informadas, siguiendo esa documentación técnica explicativa que nos va a ayudar a prepararnos también a trabajar conforme a la ISO 42001, que espero que en no mucho tiempo nos podamos certificar, porque eso sería un hito espectacular. Entonces, ¿ahí qué vamos a tener? El nivel de detalle que se va a tener en estas fichas -estamos hablando de fichas de sistema- es cuál es el propósito de ese sistema, cuál es la arquitectura de los usos permitidos y los usos prohibidos de ese sistema, precisión esperada y medidas de supervisión humana que hay que poner en marcha. Luego, fichas del modelo, arquitectura del algoritmo, qué parámetros, qué limitaciones conocidas y qué métricas de rendimiento, y, luego, fichas de datos, con procedencia de datos de entrenamiento, representatividad, calidad y evaluación de sesgos. Con esto vamos a ser capaces de poner ahora a disposición de los ciudadanos ese registro para que puedan ver el censo de esos casos de uso y esos sistemas en el portal institucional; así que, bueno, es un debate superchulo y es el que hay que tener. Así que, nada, gracias, y aquí espero.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="38437" />
+          <seg>Muchas gracias, señor Azorín. Para la réplica tiene la señora Arce de nuevo la palabra; cuando quiera.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u8">
+          <pb n="38437" />
+          <seg>Gracias, señor Azorín. Imaginaba que me iba a hablar de su proyecto de ley de Administración digital e inteligencia artificial. Lo hemos leído y sí plantea garantías de transparencia, supervisión y control, que, por supuesto, claro que están bien. Y es verdad que yo estuve en la Consejería de Digitalización justo antes de agosto y estuve mirando justamente cómo auditaban la inteligencia artificial. Mi problema fue que lo podía hacer yo como diputada, pero no interesa que lo haga yo como diputada, lo que interesa es que los ciudadanos puedan ver cómo se toman esas decisiones; ese es el problema. De hecho, fueron unos técnicos los que me explicaron cómo se hacía ese desarrollo, y comenté que viniesen a presentarlo a la Asamblea, pero por aquí me dijeron que no se podía, que no era posible que viniesen a presentarlo, cosa que no entiendo por qué -lo dijo su asesor- , y lo digo porque a lo mejor habría que insistir para que todos los diputados sepamos cómo se hace ese seguimiento de esa inteligencia artificial, que al final está tomando decisiones de la ciudadanía.</seg>
+          <seg>Por otro lado, esta ley que ustedes presentan está muy bien para inteligencia artificial, pero a mí me preocupan también a veces cuando no hay IA aplicada, sino que hay un algoritmo que toma decisiones o que hace un árbol de decisión, como les encanta contar, como si no fuese un algoritmo, que al final toma decisiones. Me preocupa saber si vamos a tener información sobre este algoritmo o no, es decir, si considera usted que el sistema que gestiona la oferta de citas hospitalarias del Sermas desde Atención Primaria queda sometido a las garantías de transparencia y de auditoría de su futura ley, aunque técnicamente no sea inteligencia artificial.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="38437" />
+          <seg>Muchas gracias, señora Arce. Para la réplica tiene la palabra el señor Azorín; cuando quiera.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u10">
+          <pb n="38437" />
+          <seg>Sí, por supuesto. Bueno, muchísimas gracias. Ahora, efectivamente, lo que ha visto usted es todo el trabajo de tripas para dentro que estamos haciendo, y, ahora, el siguiente pasito, que es el actual, es publicarlo</seg>
+          <seg>en el Portal de Transparencia para que ya la gente pueda observar ese mismo nivel de detalle que usted ha podido ver, con el trabajazo que hacen los técnicos, y que lo pueda consumir el ciudadano. Luego, a nivel de los otros sistemas, la parte de salud no me la sé, pero la parte de educación, por ejemplo, en Raíces, tiene un árbol de decisión, efectivamente, que no es inteligencia artificial, y es auditable. En ese caso, por ejemplo, han venido a auditarlo y nos han sugerido correcciones. A priori, en el texto actual no está recogido -me parece- como tal, así que, por supuesto, sería parte del debate parlamentario y de las propuestas que puedan hacer ustedes al texto del proyecto. Nada, pues nuestro debe está ahí, en la publicación del mismo, y, si me falta alguna preguntilla más, yo encantado de contestar.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="38438" />
+          <seg>Muchas gracias, señor Azorín. Señora Arce, su turno de palabra; le recuerdo que le queda un minuto y medio, cuando quiera.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u12">
+          <pb n="38438" />
+          <seg>Gracias, señor Azorín. O sea, me está diciendo que el algoritmo EducaMadrid sí que ustedes lo hicieron público, es decir, para que fuese auditable, y me están diciendo que yo estoy pidiendo desde hace tiempo el algoritmo que toma la decisión de la aplicación de Madrid Salud, que te deriva desde el centro de salud hasta la hospitalaria, y ustedes no me están dando ese árbol de decisiones que sí que lo dan en EducaMadrid; lo digo para que conste en la Cámara, que ustedes no me lo están dando, y sabemos que el Tribunal Supremo ha dicho que me lo tienen que dar. Es decir, que en EducaMadrid sí, pero en Madrid Salud no.</seg>
+          <seg>Porque vamos a recordar que ha salido una noticia hace poco -se publicó en julio- de que una persona pidió cita y le dieron cita a través de su médico de cabecera. Como era cerca, se fue a su hospital, fue a ver si había cita, porque la aplicación le decía que no había cita disponible, que se fuese a cualquier hospital de gestión privada; en cambio, cuando llegó a su hospital de referencia, vio que sí que había cita y le dieron cita en un mes, aunque al principio le decían que no había cita. Es decir, que al final lo que tenemos es una aplicación que, según ustedes, siempre me manda a los hospitales de Quirón, o sea, desviamos 500 millones al año de ese dinero que debería ir a los hospitales públicos y se está yendo a Quirón; por eso pido explicaciones, y sobre todo quiero que en la Cámara, al igual que ustedes han dado el algoritmo de EducaMadrid para que se audite y hacer mejoras, diga si usted puede asegurarnos que nos van a dar el algoritmo que hace la aplicación de citas que sale desde Atención Primaria a Atención Hospitalaria, si lo vamos a poder auditar como se debería hacer con todos los algoritmos de la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="38438" />
+          <seg>Muchas gracias, señora Arce. Para concluir su turno de palabra tiene la palabra el señor Azorín.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u14">
+          <pb n="38438" />
+          <seg>Sí, desconozco la casuística en este aspecto. A nivel de la parte de Raíces, yo he de confesar que tuve mis fricciones a la hora de compartirlo. Hice un poco de pimpón de protestas, pero al final no me quedaron más bemoles que compartirlo, ¿no?; entonces, a partir de ahí, en Raíces sí que se ha hecho una auditoría de la parte del código fuente. Ahí lo que digo es que eso está fuera actualmente de lo que es el proyecto normativo</seg>
+          <seg>de inteligencia artificial y Administración digital, pero yo creo que es fácilmente un debate a tener en pleno y propuestas que puedan hacer al texto del proyecto.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="38439" />
+          <seg>Muchas gracias, señor Azorín...</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u16">
+          <pb n="38439" />
+          <seg>Y, por supuesto -discúlpeme-, si quiere que vengamos a explicar cómo funciona, yo encantado de hacerlo.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="38439" />
+          <seg>Ya ha concluido su tiempo; muchas gracias por su respuesta, y le invito a que se quede de nuevo en la mesa porque pasamos al segundo punto de orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-2800/2026 RGEP.11574. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Bernardo Llorente, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Dónde se almacenan los datos de las conversaciones que mantienen los ciudadanos madrileños, con SOL, el nuevo asistente virtual con inteligencia artificial? Pregunta de Contestación Oral en Comisión 2800/26, a iniciativa del Grupo Parlamentario Socialista, que rezaría de la manera siguiente: ¿dónde se almacenan los datos de las conversaciones que mantienen los ciudadanos madrileños con SOL, el nuevo asistente virtual con inteligencia artificial? Para ello, como se ha indicado, va a responder por parte del Gobierno el director general de Estrategia Digital. Por parte del Grupo Socialista va a defender la iniciativa la señora Bernardo Llorente, que tiene la palabra por tiempo máximo de cinco minutos, repartido en tres tiempos; cuando quiera.</head>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u18">
+          <pb n="38439" />
+          <seg>Gracias, presidente. Buenos días, director general. Me remito a la pregunta que ya ha hecho el presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="38439" />
+          <seg>Muchas gracias, señora Bernardo. Pues tiene la palabra el señor Azorín.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u20">
+          <pb n="38439" />
+          <seg>Muchísimas gracias. Buenos días. Hay dos mecanismos distintos a la hora de registrar las conversaciones mantenidas con el avatar: uno, se almacena en la base de datos el identificador de la conversación y el historial necesario para mantener el contexto conversacional. Esto es, por poner el ejemplo, como cuando hablas con ChatGPT, cuando haces dentro de dos frases alusión a lo que has hecho, lo que has hablado anteriormente, pues esa ventana de contexto la preserva. Eso es para que te ofrezca básicamente las respuestas coherentes. Por ejemplo, si un ciudadano pregunta por las becas disponibles y posteriormente escribe únicamente “bachillerato”, pues el sistema puede interpretar correctamente que se refiere a las becas de bachillerato, gracias a esa ventana de contexto de la conversación. Y en la base de datos solo se conservan las últimas veinte interacciones pregunta-respuesta de cada conversación. Luego están las conversaciones, que también quedan registradas, lo que se llaman logs de los sistemas de monitorización y operación del servicio. Básicamente eso es que retenemos esa información, esa conversación, durante noventa días para poder ver que el sistema funciona</seg>
+          <seg>correctamente, también para resolución de incidencias, el análisis de uso y la mejora de la calidad de las respuestas. Por ejemplo, cuando ve que anunciamos o comentamos en medios de comunicación que el cincuenta y tantos por ciento de las consultas son en materia de empleo o vivienda, pues viene del análisis de este tipo de datos. Son esas dos formas. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="38440" />
+          <seg>Muchas gracias, señor Azorín. Para la réplica tiene de nuevo la palabra la señora Bernardo; cuando quiera.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u22">
+          <pb n="38440" />
+          <seg>Sí, gracias, presidente. Le he preguntado dónde se almacenan, no cómo se almacenan. Hace unos meses mi compañera ya formuló una pregunta sobre el funcionamiento de SOL aquí en esta misma sala, y ustedes se comprometieron -usted como miembro del Gobierno- a la revisión. Hoy la pregunta es otra, pero está muy relacionada con la que hice hace unos meses, y lo hago además porque en el ejercicio de control hoy he detectado una debilidad muy adicional, que considero incluso más grave que la anterior, la falta de garantías claras sobre la protección de datos personales de la ciudadanía en las conversaciones con SOL. Antes de esta intervención he revisado la información pública que dispone SOL y las notas de prensa institucionales, el aviso legal y la sección privada del Portal de la Comunidad de Madrid, de “comunidad.madrid”, y el registro de actividades de tratamiento. El resultado de esta revisión me resulta bastante preocupante, salvo que usted me diga lo contrario. Ustedes repiten en cada comunicado que SOL cumple con la normativa vigente en materia de protección de datos y privacidad, pero no lo demuestran con la información accesible al ciudadano. El aviso legal del portal se limita, en materia de inteligencia artificial, a una cláusula de exención de responsabilidad por errores del sistema, no informa de dónde se almacenan las conversaciones, que es la pregunta que le he hecho yo y que no me ha contestado, sobre durante cuánto tiempo se conservan y si existen transferencias de datos fuera del espacio económico de la Unión Europea.</seg>
+          <seg>SOL se apoya en infraestructuras de Microsoft. Esto en sí mismo no es un problema, pero exige que el Gobierno regional, ustedes, expliquen con claridad en qué región se procesan y almacenan los datos y qué garantías existen frente a las normativas extranjeras de acceso de datos. El registro de actividades de tratamiento, que por ley debe recoger base jurídica, finalidad, plazo de conservación y medidas de seguridad de cada tratamiento, no ofrece una ficha identificable y accesible para SOL con ese nivel de detalle. En definitiva, se nos pide confiar en que los datos de más de 7 millones de madrileños, ciudadanos de la Comunidad de Madrid, estén protegidos, pero no se nos entrega la información que permite verificarlo. Eso no es protección de datos, es una afirmación de parte solamente.</seg>
+          <seg>A lo anterior se suma un problema de calidad del servicio que he podido comprobar personalmente, igual que lo hicimos hace unos meses. Ayer, a última hora de la noche -incluso esta mañana he vuelto a repetirlo-, SOL me ha proporcionado información incorrecta ante consultas legítimas de cualquiera de los ciudadanos que estamos aquí presentes. Le voy a poner tres ejemplos: pregunté a Sol -tengo todas las capturas, por si acaso no se fían ustedes- cómo se llama la portavoz del Grupo Parlamentario Socialista en la Asamblea de Madrid. SOL contesta que la portavoz del Grupo</seg>
+          <seg>Parlamentario de la Asamblea de Madrid se llama Hana Jalloul. Pregunté que en qué calle tiene la sede la empresa pública Planifica Madrid. Responde que la empresa pública Planifica Madrid tiene su sede en la calle Embajadores, 181. Pregunto cómo se llama el alcalde de San Martín de la Vega. Responde que no dispone de esa información actual. Dice “actual”, y este señor lleva de alcalde ocho años, creo, que no sé si son ocho o doce años. Bueno, estas son algunas de las contestaciones que le podría decir, porque hice como más de veinte preguntas y, en algún caso, sí acertó, pero en poquitos. Esto no son fallos menores achacables a margen de error propio de cualquier sistema de inteligencia artificial. Son cuatro meses después del compromiso, por su parte, de la revisión adquirida por usted mismo. Entonces, en esta misma comisión tenemos la prueba de que dicha revisión no se ha hecho o no ha sido suficiente.</seg>
+          <seg>Quiero separar con claridad las dos cuestiones, porque son de naturaleza diferente y no deberían confundirse en la respuesta que usted me tiene que dar: un problema es la calidad del servicio, que informa mal, como ya hemos comentado aquí; y otro, un problema de derechos y transparencia, porque no se ofrece a la ciudadanía información clara, accesible y verificable. El primero afecta a la eficacia de la Administración digital y el segundo afecta al derecho fundamental. Pido que ninguna respuesta de ustedes diluya el segundo problema, porque creo que son dos problemas que les estoy planteando aquí y que son bastante serios. Vuelvo a repetir otra vez, señor director general, la pregunta: ¿dónde se almacenan exactamente los datos de las conversaciones que mantienen los ciudadanos con Madrid SOL? ¿Cuál es el plazo de conservación de estos datos y bajo qué criterio se fija? Luego, aparte de todas las preguntas que haría con respecto a esto, les pido por segunda vez, no como una nueva promesa genérica de revisión, sino un compromiso verificable, la publicación en un plazo determinado de la ficha específica de SOL en el registro de actividades de tratamiento, con el detalle exigido por el artículo 30, y un informe sobre las medidas correctoras adoptadas tras el compromiso adquirido por ustedes hace unos meses.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="38441" />
+          <seg>Tiene que ir terminando.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="38441" />
+          <seg>Termino, presidente. Gracias y disculpe. Los ciudadanos madrileños tienen derecho a usar los servicios digitales de su Administración con la confianza de que funcionen bien y que sus datos estén protegidos. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="38441" />
+          <seg>Muchas gracias, señora Bernardo. Le informo que ha agotado su tiempo. Para concluir, señor Azorín, tiene la palabra por un tiempo máximo de dos minutos y medio; cuando quiera.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u26">
+          <pb n="38441" />
+          <seg>Muchas gracias, señoría. Bueno, había entendido mal la pregunta. Pues está desplegado en infraestructura cloud privada de la Comunidad Madrid, en Azure, en las regiones de la Unión Europea, pero, como decía, no hay ningún tipo de riesgo de protección de datos, porque no se almacena ningún tipo de identificador personal. Lo que se hace es, cuando yo inicio una conversación, por poner un ejemplo, será #3ee_4, y entonces me dice el tipo de pregunta que ha hecho. O sea, que, bueno, se almacena en infraestructura</seg>
+          <seg>cloud privada de la Comunidad de Madrid, en Azure, como bien indicaba, pero, vamos, sin ningún tipo de riesgo de protección de datos.</seg>
+          <seg>Luego, gracias a los centros de datos, puedo hacer la consulta en tiempo real a SOL. Entonces, he ido haciendo las mismas preguntas que ha ido haciendo: ¿quién es la portavoz del PSOE en la Asamblea? Recuerdo que la última vez que hablamos de este tema ya recordé que SOL no es Google. Entonces, ¿quién es la portavoz? Dice: “no dispongo de información actualizada sobre la persona que ocupa el cargo de portavoz del PSOE en la Asamblea de Madrid. Te recomiendo consultar la web oficial de la Asamblea de Madrid o del PSOE de Madrid para obtener el dato más reciente.” (Rumores.) Sobre dónde está la sede de Planifica Madrid, dice: “no tengo información sobre la ubicación de la sede de Planifica Madrid. Si puedes darme más detalles sobre el programa o el área concreta a la que te refieres, intentaré ayudarte mejor.” (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="38442" />
+          <seg>Señorías, silencio.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u28">
+          <pb n="38442" />
+          <seg>En cuanto a quién es el alcalde de San Martín de la Vega, dice: “no dispongo de información sobre la persona que ocupa actualmente la alcaldía de San Martín de la Vega. Te sugiero consultar la web oficial del Ayuntamiento de San Martín de la Vega o contactar directamente con ellos para obtener este dato actualizado.” Insisto, tampoco le voy a preguntar el temario de biología. O sea, al final, lo que tengo que hacer es preguntarle ahora “información becas bachiller”. Entonces, ahora, mientras hablamos, me va a dar la información de las becas de bachillerato, e insisto en que no es Google. ¡Perfecto!, la respuesta: “las becas para el estudio de bachillerato en la Comunidad de Madrid están dirigidas a estudiar...” Bueno, no lo voy a leer, pero, vamos, que me llevaría al link de la cuestión. Entonces, no es Google, la información se está depurando constantemente de las fuentes internas; bebe solo de las páginas de la Comunidad de Madrid. Luego, a nivel de protección de datos, lo que digo es que no se registra ningún tipo de identificador personal; así que hay que estar plenamente tranquilos. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="38442" />
+          <seg>Muchas gracias, señor Azorín. Con su respuesta hemos concluido este punto del orden del día.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="38442" />
+          <seg>Perdón, presidente. No sé si existe la posibilidad de aportar a la Mesa la documentación sobre las contestaciones exactas que me ha hecho a mí y que no tienen absolutamente nada que ver con lo que ha hecho el director general ahora, porque las tengo aquí.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="38442" />
+          <seg>Disculpe, señora Bernardo, ahora mismo hay una pregunta de contestación en comisión; sería irrelevante ahora mismo el pantallazo que usted nos quiere presentar, pero en otra ocasión puede usted formular otra pregunta adjuntando la información. Continuamos, y le ruego al señor Azorín que también se mantenga en la mesa para el siguiente punto del orden del día, que es el tercero.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-3541/2026 RGEP.16492. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo José Padilla Estrada, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué planificación en materia de implantación y desarrollo de centros de datos en la Comunidad de Madrid ha realizado en la actual legislatura? Como hemos indicado, el director general de Estrategia Digital da respuesta por parte del Gobierno, y por parte del Grupo Más Madrid tiene la palabra el señor Padilla; cuando quiera.</head>
+        <u who="#padilla-estrada" ana="#regular #turno.intervencion" xml:id="u32">
+          <pb n="38443" />
+          <seg>Gracias, presidente. Queríamos preguntarle qué planificación han hecho ustedes sobre la llegada, la implantación y el desarrollo de centros de datos en la Comunidad de Madrid. A día de hoy, hay 41 centros de datos operativos en la Comunidad de Madrid, según datos suyos, que tienen un consumo eléctrico equivalente a 416.000 hogares. ¿Cómo hemos llegado a esta situación y cómo han planificado que lleguemos al año 2030? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="38443" />
+          <seg>Muchas gracias, señor Padilla. Tiene la palabra el señor Azorín para la respuesta a la pregunta; cuando quiera.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u34">
+          <pb n="38443" />
+          <seg>Muchísimas gracias. Bueno, señoría, la planificación en realidad es bastante sencilla. Un centro de datos no se coloca desde un despacho pintándolo en el mapa; son inversiones privadas que necesitan fundamentalmente suelo compatible, conectividad y energía suficiente. En cuanto a los tres elementos, en primer lugar, la evolución real del sector, que, por cierto, hay 17 proyectos ahora en construcción, que acabamos de añadir dos más, así que hay que llenarse de orgullo. En segundo lugar, estamos trabajando sobre la capacidad territorial. Nosotros hemos incorporado estudios sobre la disponibilidad de suelo -suelo industrial, en este caso- para la utilización precisamente de los centros de datos, para disponer de mejor información sobre el planeamiento urbanístico, y luego acompañamos a los proyectos de centros de datos desde lo que es la oficina de impulso de los centros de datos, sobre todo en cuestiones de suelo, medio ambiente, industria, energía y tramitación administrativa. Tenemos la aceleradora de inversiones, que ayuda también a agilizar los expedientes, cuando se trata de una inversión relevante para la Comunidad de Madrid.</seg>
+          <seg>Luego, sí que es interesante recordar algo importante, lo que usted hablaba de planificación eléctrica, que, en ese sentido, es la planificación de la red de transporte; entonces, esa no corresponde a la Comunidad de Madrid. Yo, si soy un promotor de centros de datos, voy a buscar suelo con el uso correspondiente y voy a buscar donde haya energía; un poco van buscando en ese sentido. Nosotros lo que estamos ayudando ahí al ministerio es a dilucidar cuáles son proyectos reales que aportan valor añadido y cuáles no. Entonces, así podemos ayudar, en esa conversación bilateral, a la descongestión de la red eléctrica, para que haya disponibilidad energética para los mismos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="38443" />
+          <seg>Muchas gracias, señor Azorín. Para la réplica tiene el señor Padilla de nuevo la palabra; cuando quiera.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="38444" />
+          <seg>Agradezco que sus palabras sean un poquito más conciliadoras que las que dijo el consejero en el pasado pleno, en el que calificó de chapuza todo lo que viene por parte del Gobierno central. Pero me preocupa que usted plantee que su papel en la planificación es “que busquen las empresas y yo me lavo un poco las manos.” Es que, claro, si en el año 2026 hay 41 centros operativos que consumen la electricidad de 416.000 hogares y para el año 2030 ustedes han previsto que haya 55 centros más que consuman la energía de 1,5 millones de hogares, aquí alguien está haciendo cálculos un poco al aire, o aquí tenemos un problema. Afortunadamente, vivimos en un país y en un continente que no es Estados Unidos, y aquí hay una regulación y hay unas exigencias a los promotores privados a la hora de poner centros de datos. No vamos a tener, salvo que ustedes lleguen al Gobierno y quieran desregularizar todo, ruidos insoportables al lado de casas de vecinos, no vamos a ver ríos secos, pero sí que vamos a tener que analizar, planificar y ordenar el consumo eléctrico de los centros de datos. Yo sé que los centros de datos en España y en Madrid consumen mucho menos que en Estados Unidos, ¡muchísimo menos!, pero eso es gracias a la regulación, no por la buena fe de los promotores privados. Eso es porque aquí hay un Gobierno fuerte que les pone exigencias, que pone control. Yo me pregunto: qué medidas están ustedes adoptando para que Fuenlabrada en el año 2030 vaya a tener un consumo eléctrico de más de 624.000 hogares nuevos; o que Alcalá de Henares necesite energía como para 364.000 hogares nuevos; San Fernando y Meco, 28.0000 hogares; Alcobendas y Algete, 234.000 hogares; San Agustín de Guadalix, 208.000 hogares; Getafe y Pinto, 104.000 hogares. Esa planificación se la dejan solo al Gobierno central, y cuando el Gobierno central dice “oigan, vamos a poner exigencias; vamos a hacer que la energía sea renovable y vamos a poner unos mínimos de sostenibilidad", ustedes dicen que eso es una chapuza, que hay que dejar a la patronal y al sector de centros de datos hacer lo que quieran. ¡Pónganse de acuerdo con ustedes mismos! Pero a mí me preocupa que, cuando ustedes oyen la palabra planificación, poner orden, poner control, ustedes digan que eso es un ataque a la inversión, que eso es un ataque al empleo. ¡No! Poner orden en la inversión es lo que garantiza que pueda haber puestos de trabajo, es lo que garantiza que una región como Madrid pueda desarrollarse económicamente. Lo contrario, la ley de la selva, la ley del más fuerte, la ley de que el primero que llegue y tenga una declaración responsable pueda hacer lo que quiera en el territorio, es lo que pone en peligro a una región como Madrid.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="38444" />
+          <seg>Muchas gracias, señor Padilla. Tiene de nuevo la palabra el señor Azorín; cuando quiera.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u38">
+          <pb n="38444" />
+          <seg>Podemos estar más que tranquilos. Cuando se hace cualquier tipo de tramitación con la Administración regional, también pasa todos los checks y todas las ventanillas de medio ambiente, de impacto medioambiental, no solo el centro de datos como tal, también los generadores de respaldo; o sea, que no es la ley de la selva. Hay proyectos que se caen porque no cumplen con los estándares de la Comunidad de Madrid, ¿no?; bueno, en general, de la normativa europea. El problema, como lo plantea usted, si yo fuese usted, lo plantearía igual, pero usted lo plantea como la dicotomía entre “tengo que elegir vivienda, o tengo que elegir industria”, cuando realmente el problema que tiene España es que ha sobreinvertido... Bueno, no ha sobreinvertido, pero todas las planificaciones anteriores se han destinado y se han dedicado a la generación de energía renovable, pero no a la parte de demanda. Entonces, ¿qué está</seg>
+          <seg>pasando? Que arrastramos un déficit de inversión en la componente de demanda que lo que hace es que básicamente no haya ninguna posición libre. Entonces, no hay posición libre para industria, no hay posición libre para vivienda, no hay posición libre para centros de datos ni para más bombillas. ¡Entiéndame! Entonces, a lo que me refiero es a que ahora mismo España, también para que lo entendamos en el concepto, en la foto global, está tirando energía todos los días. Entonces, estamos hablando de una mejor planificación de red, porque estamos mezclando dos cosas en la conversación: la parte de planificación de red, que son las inversiones necesarias para que haya disponibilidad de enchufes, en ese sentido, versus el impacto ambiental. Tengo para dar en las dos, porque el impacto ambiental me parece que es certero. Obviamente, hay que controlarlo y hay que tener unos mínimos exigibles, pero también hay que ser conscientes de lo que se exige. Por ejemplo, ahora mismo estamos exigiendo, hora a hora, un 80 por ciento de energía renovable, en el proyecto del real decreto, para los PPA, es decir, los acuerdos de suministro de energía renovable de menos de dieciocho meses. Es decir, por poner un ejemplo, a AWS, que tiene cuatro gigavatios instalados de fotovoltaica, no le valdría; tendría que dejar su centro de datos a medias, porque esos cuatro gigavatios no valen para nada. ¿Por qué? Porque no son de menos de dieciocho meses de antigüedad. Es decir, además de la incertidumbre regulatoria, cuando estamos hablando de más de miles de millones de inversión, que yo no sé cuándo me van a dar las licencias, ni urbanísticas ni de medio ambiente, porque la Administración municipal, autonómica o general del Estado no somos los más rápidos y predecibles, me estás pidiendo que yo adivine cuándo me vas a dar la licencia para empezar también a construir en paralelo -me salgo de la mesa- un parque fotovoltaico que me suministre con menos de dieciocho meses de antelación, hora a hora. Es decir, que tampoco tengo la tecnología de baterías para almacenar. Eso es un disparate, desde el punto de vista de inversión; más allá de que luego lo flexibilizarán seguro, porque han recibido 800.000 alegaciones.</seg>
+          <seg>Luego, a nivel de planificación de red, que es lo importante, tenemos que cambiar toda la inversión retrasada de la modificación de aspectos puntuales...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="38445" />
+          <seg>Tiene que ir acabando, señor Azorín.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u40">
+          <pb n="38445" />
+          <seg>..., llevamos arrastrando más de cinco años de no inversión, porque vamos con retraso en ese sentido. Entonces, ahora tenemos que conseguir que, en vez de solo generación, que ahora mismo España tira energía, seamos capaces de canalizarla hacia puntos de enchufe, que son la parte de nueva demanda. Discúlpeme; encantado de tener esta conversación, pero es que esto es compatible en esta vida, no hay que elegir una cosa o la otra, simplemente hay que planificar bien.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="38445" />
+          <seg>Muchas gracias, señor Azorín; le recuerdo que ya ha agotado su tiempo. Para concluir este turno tiene el señor Padilla la palabra por un tiempo máximo de dos minutos; cuando quiera.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="38445" />
+          <seg>Gracias, presidente. Usted dice que no hay que elegir; dígaselo a su consejero. Es que su consejero la semana pasada dijo que el intento de regulación era chapucero,</seg>
+          <seg>irresponsable, sectario, que perseguía a la industria de los centros de datos, a la patronal y a la propia Comunidad de Madrid. Yo entiendo que pueda tener un poco de manía persecutoria, pero la realidad es que poner normas lo que hace es proteger; lo que da seguridad jurídica son las normas, es la regulación. ¿O qué pasa? Si Alemania obliga a que haya suelos preferentes, incentivos de aceptación social y reutilización de calor, está bien; pero si lo hacemos nosotros, no. Si Irlanda obliga a que los grandes consumidores generen y/o almacenen igual de capacidad máxima y un 80 por ciento de renovables, ahí está bien, pero aquí no. Explíquemelo, ¡es que no lo entiendo! Usted dice que no hay que elegir. ¡Claro que no hay que elegir! Yo lo que quiero es que haya regulación y que nos expliquen cómo puede ser que, si de repente un centro de datos en Fuenlabrada va a consumir el doble de energía de lo que consumen todos los hogares de Fuenlabrada, no le vayamos a exigir que aporte algo. Porque aquí solo hay dos opciones para quien venga a montar un centro de datos, que ustedes crean que lo hacen simplemente porque son hermanitas de la caridad y lo que buscan es el desarrollo tecnológico del sur de Europa, o porque buscan un beneficio económico. Si buscan un beneficio económico, tendrán altas tasas de rentabilidad y podrán aportar un poco, porque lo que no tiene mucho sentido es pensar que el desarrollo tecnológico y de los centros de datos van a venir aquí de manera gratuita, campando a sus anchas, arrasando con el territorio y obligando al Gobierno -a los diferentes Gobiernos- a poner una infraestructura eléctrica sin que ellos se hagan cargo. ¡Que a lo mejor es su plan!, porque ustedes no han dicho cuál es su propuesta. Su propuesta es que vengan centros de datos, que lo hagan sin ningún tipo de regulación, sin ningún tipo de control y sin ningún tipo de retorno en el territorio, y eso es lo que nosotros no queremos; ya se lo digo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="38446" />
+          <seg>Muchas gracias, señor Padilla. Agradecemos también al señor Azorín que haya estado el día de hoy en la sesión de la comisión, y gracias por las respuestas que nos ha proporcionado. Seguimos con el siguiente punto del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-3609/2026 RGEP.16778. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Bernardo Llorente, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué planes tiene el Gobierno regional para reforzar la ciberseguridad de las entidades locales de tamaño medio-grande, que hoy no están cubiertas por la ley de creación de la Agencia de Ciberseguridad? El Gobierno nos ha comunicado que será respondida la pregunta por el consejero delegado de la Agencia de Ciberseguridad, don Alejandro Las Heras Vázquez, a quien invitamos a que ocupe su lugar en la mesa. (Pausa.) Muchas gracias por su presencia y damos la palabra a la señora Bernardo Llorente, por el Grupo Parlamentario Socialista, que es el que va a sustanciar esta iniciativa; cuando quiera, por favor.</head>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u44">
+          <pb n="38446" />
+          <seg>Gracias, presidente. Gracias, consejero. Bueno, qué planes tiene el Gobierno regional para reforzar la ciberseguridad de las entidades locales de tamaño medio y grande que hoy no están cubiertas por la ley de creación de la Agencia de Ciberseguridad.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="38447" />
+          <seg>Muchas gracias, señora Bernardo. Para contestar tiene la palabra el señor Las Heras.</seg>
+        </u>
+        <u who="#consejero-delegado-de-la-agencia-de-ciberseguridad-de-la-comunidad-de-madrid-las-heras-vazquez" ana="#guest #turno.intervencion" xml:id="u46">
+          <pb n="38447" />
+          <seg>Gracias, señor presidente. Buenos días, señorías. Permítanme una precisión importante: los municipios de menos de 20.000 habitantes no están excluidos directamente de la ley de creación de la agencia, lo que establece la ley es un modelo diferenciado. Para las entidades locales de menos de 20.000 habitantes se prevé una prestación directa en el ámbito de la Administración electrónica; para el resto de entidades locales permite que la agencia preste servicios propios de sus funciones vinculados a la relación electrónica con la Comunidad de Madrid mediante convenio o contrato, según corresponda. Por tanto, nuestro plan no consiste en extender automáticamente a estos ayuntamientos el régimen previsto para los ayuntamientos pequeños, de menos de 20.000, sino construir con ellos, con los medianos y grandes, un marco estable de cooperación, pero que complemente a sus capacidades y respete, como no puede ser de otra manera, plenamente su autonomía y sus responsabilidades. Para ello, hemos elaborado un modelo específico de convenio para los ayuntamientos de población igual o superior a 20.000 habitantes.</seg>
+          <seg>En la actualidad, ya la agencia está tramitando la firma de estos convenios con algunos ayuntamientos que lo han solicitado. Estos convenios permiten desarrollar actuaciones concretas de coordinación y apoyo, identificación de riesgos, criterios comunes de gobernanza, coordinación ante incidentes, intercambio de información, formación, concienciación, ciberejercicio y actuaciones de evaluación o auditoría dentro del perímetro legalmente permitido. También el Decreto 1/2026 -de este año- ha reforzado además las capacidades de la agencia para realizar auditorías del sistema y medidas de seguridad, siempre dentro de los ámbitos definidos por la ley. Esta cooperación -la planificación está ya- es una realidad operativa. Los ayuntamientos, en concreto todos los de más de 20.000, participan en los grupos de trabajo del comité de seguridad de la información con actuaciones formativas, mecanismos de coordinación adaptados al tamaño y la madurez de cada entidad. Los servicios de vigilancia digital y el CSIC regional ya han prestado apoyo directo este mismo año -los anteriores también-, pero a ayuntamientos de todos los tamaños que han sufrido incidentes graves; entre otros, Valdemoro en mayo, Velilla de San Antonio en agosto, y Collado Villalba apenas hace unos días; en todos ellos el equipo de respuesta de la Comunidad de Madrid trabaja codo con codo con los servicios municipales en la contención, la recuperación de los servicios y la coordinación con el Centro Criptológico Nacional, la Agencia de Protección de Datos y las Fuerzas y Cuerpos de Seguridad del Estado.</seg>
+          <seg>Por eso, ningún ayuntamiento de la región gestiona sus incidentes solo, ni los más pequeños ni los más grandes. Ahora bien, debemos ser rigurosos; un convenio de colaboración no puede convertirse en una prestación general y permanente de servicio ni sustituir las obligaciones del propio ayuntamiento. La operación ordinaria en su sistema, la monitorización continua o la cobertura integral de sus necesidades seguirán siendo responsabilidad municipal y, cuando proceda una prestación de mercado, deberán utilizar la vía contractual correspondiente. En síntesis, tenemos una cooperación institucional, refuerzo especializado, respuesta coordinada, pero siempre con seguridad jurídica. Nuestro objetivo es que los municipios de mayor tamaño puedan aprovechar las capacidades regionales de</seg>
+          <seg>ciberseguridad allí donde aporten valor, sin invadir sus competencias y sin dejar ningún ayuntamiento solo ante una amenaza, que por hoy no entienden de ninguna frontera administrativa. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="38448" />
+          <seg>Muchas gracias, señor Las Heras. Para la réplica tiene la palabra la señora Bernardo; cuando quiera.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="38448" />
+          <seg>Gracias, presidente. Pues sí, estando de acuerdo con lo que acaba de decir usted, mi pregunta es muy sencilla: ¿ustedes han hecho un convenio con el Ayuntamiento de Valdemoro precisamente para el ciberataque que ocurrió en el mes de junio?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="38448" />
+          <seg>Muchas gracias, señora Bernardo. Tiene de nuevo la palabra el señor Las Heras.</seg>
+        </u>
+        <u who="#consejero-delegado-de-la-agencia-de-ciberseguridad-de-la-comunidad-de-madrid-las-heras-vazquez" ana="#guest #turno.duplica" xml:id="u50">
+          <pb n="38448" />
+          <seg>Tenemos un convenio estándar, como he comentado, que firmaremos con todos los ayuntamientos que lo deseen, y el Ayuntamiento de Valdemoro ha expresado que quiere firmar un convenio con la agencia, y lo firmaremos.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="38448" />
+          <seg>Muchas gracias, señor Las Heras. Para concluir su turno tiene de nuevo la palabra la señora Bernardo básicamente por el tiempo íntegro.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u52">
+          <pb n="38448" />
+          <seg>Gracias, presidente. Bueno, mire, no voy a repetir lo que ha dicho usted. Efectivamente, la Ley 14/2023, del 20 de diciembre, por la que se crea la Agencia de Ciberseguridad de la Comunidad de Madrid, limita las prestaciones obligatorias de sus servicios a las entidades locales de menos de 20.000 habitantes y, para el resto de municipios, los de tamaño medio y grande, la agencia únicamente podrá prestar servicios -tal cual, textual- mediante convenio o contrato, de forma discrecional y no garantizada. Esta limitación no es una cuestión teórica. El pasado mes de mayo, que he dicho antes junio -disculpe, era el mes de mayo-, el Ayuntamiento de Valdemoro, un municipio de más de 80.000 habitantes, muy por encima del umbral de la cobertura obligatoria, sufrió un gran ciberataque que paralizó los servicios municipales y comprometió información sensible de sus vecinos, incluidos datos policiales y personales, según ha reivindicado el propio grupo atacante. He preguntado por escrito al Gobierno sobre este caso y, señorías, yo creo que esto también merece una disculpa, porque textualmente le digo la pregunta que les hice: “¿qué actuaciones concretas ha realizado la Agencia de Ciberseguridad desde la detención del ciberataque en el Ayuntamiento de Valdemoro?” Contestación del Gobierno, contestación de ustedes: “la Mesa, de conformidad con lo dispuesto en el artículo 49.1 del Reglamento de la Asamblea, acuerda su no admisión a trámite por no referirse su objeto a un asunto del ámbito de la Comunidad de Madrid, sino a un ámbito municipal.” Mire, sin embargo, evidentemente y por las declaraciones que acaba de hacer usted, existen también declaraciones públicas del propio consejero de Digitalización y numerosas informaciones periodísticas contrastadas que afirman justamente todo lo contrario, que la Agencia de Ciberseguridad de la Comunidad de Madrid participó activamente en respuesta al incidente desde los primeros momentos. Quiero dejar aquí bien claro que no es que esté en contra, ¡ni muchísimo menos!, al revés, pero lo que no entiendo es esa opacidad que tienen ustedes con todo, ¡con todo!, que he puesto como ejemplo el</seg>
+          <seg>caso de esa pregunta, pero creo que registré como cinco o seis preguntas parecidas o iguales y a las cinco o seis preguntas me han contestado ustedes lo mismo, que la Comunidad de Madrid no tenía absolutamente nada que ver aquí.</seg>
+          <seg>El mismo 19 de junio, con una foto del consejero en el Ayuntamiento de Valdemoro, hacía estas declaraciones: el ayuntamiento ha contado desde el principio con la ayuda del Centro Criptológico Nacional y la Agencia de Ciberseguridad de la Comunidad de Madrid. Según el consejero de Digitalización, ya queda muy poco para volver a la normalidad. Es verdad que esto lo dijo el 19 de junio y a fecha de hoy, que estamos a 22 de septiembre, todavía hay más de un 20 por ciento -y ustedes entiendo que lo saben- de las aplicaciones de ese mismo ayuntamiento que no funcionan. De hecho, hace poco tuvieron que ralentizar uno de los pagos de un impuesto porque precisamente no podían hacerlo.</seg>
+          <seg>Bien, podemos hablar también del Ayuntamiento de Collado Villalba, que ya lo había dicho usted, igual que el de Velilla de San Antonio, que creo que la reacción fue magnífica, en el caso de Velilla, y sin ningún problema. A ver, esta pregunta no es -insisto- porque no estemos de acuerdo en que se participe; al revés, yo creo que la Agencia de Ciberseguridad está para algo en la Comunidad de Madrid. Hay ayuntamientos que, aunque tengan más de 20.000 habitantes -y ustedes lo saben-, no están preparados para cualquier tipo de ciberataque, y yo creo que la Comunidad de Madrid tiene la obligación de actuar con ellos, y ayudarles en lo máximo posible. Con lo cual, desde aquí mismo le invito a que haya una modificación de la ley, porque no entiendo en ningún caso por qué se puso lo de menos de 20.000 habitantes. Sabemos, por ejemplo, que el Ayuntamiento de Madrid seguramente no necesite la ayuda de la Agencia de Ciberseguridad, porque es un ayuntamiento que seguramente tenga todos los medios posibles; pero no todos los ayuntamientos son el Ayuntamiento de Madrid. Hay muchos ayuntamientos que, por muchos habitantes que tengan, más de 100.000 habitantes incluso, seguramente no estén preparados, porque a lo largo de estos años han visto como algo menor este tipo de actuaciones. Con lo cual, desde aquí les invito a que hagan una modificación de esa ley, porque creo que sería lo más correcto.</seg>
+          <seg>Ya para terminar, sobre todo les invito a que no mientan por escrito y que el Gobierno se tome estas cosas bastante más en serio, porque no es que me mientan a mí y no es que me contesten a mí, es que están contestando ustedes a los ciudadanos. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="38449" />
+          <seg>Muchas gracias, señora Bernardo. Para concluir la pregunta es el turno del señor Las Heras por un tiempo máximo de minuto y medio; cuando quiera.</seg>
+        </u>
+        <u who="#consejero-delegado-de-la-agencia-de-ciberseguridad-de-la-comunidad-de-madrid-las-heras-vazquez" ana="#guest #turno.duplica" xml:id="u54">
+          <pb n="38449" />
+          <seg>Un poco por comentar, respecto a los comentarios sobre Valdemoro, hay un tema que hay que tener en cuenta, y es que nosotros somos la comunidad y, como he comentado, nosotros tenemos nuestras responsabilidades, y por eso también respondemos de las actuaciones que hemos hecho dentro de nuestras competencias. Eso no implica que no se le pueda preguntar a Valdemoro o a quien corresponda, que es al que le corresponde dar los detalles de lo que</seg>
+          <seg>está pasando en su ayuntamiento. Luego, aparte, quiero enmarcar todo esto también dentro de que esto no pasa por casualidad. Aquí se produce un delito y hay una serie de cuerpos de seguridad del Estado que son los que también tienen que dar explicaciones. Por eso también nosotros -y no lo quiero llamar opacidad- tenemos que ser discretos en nuestra respuesta. Puede ser que ahí a lo mejor haya opiniones, pero nosotros respondemos en función de esa discreción que nos corresponde, porque no son activos de seguridad que correspondan a la Comunidad de Madrid, como ha pasado, por ejemplo, incluso en Velilla o ha pasado en Villalba, que son los propios responsables del Gobierno de los ayuntamientos los que dan las explicaciones. Bueno, esto ya es un tema de forma o fondo que podríamos debatir.</seg>
+          <seg>Sí que quiero dedicar un poco el tiempo a la parte más importante, y es que yo también comparto las dos cosas que ha dicho. Primero -muy importante-, muchos ayuntamientos de más de 20.000 habitantes no están preparados para los ciberataques como deberían de estar; es más, no creo que estemos casi nadie preparados para los ciberataques que nos están viniendo, porque no es lo que esté pasando ahora, es lo que nos está viniendo cada día. Bueno, entonces, yo creo que es muy importante que reflexionemos. Por eso recojo este punto y lo comparto cien por cien. Tenemos que hacer mucho más, porque los ataques cada vez son más rápidos, y lo que hacíamos antes no nos vale. Entonces, nadie está preparado. Tenemos que entrenar, tenemos que estar preparados para todo...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="38450" />
+          <seg>Tiene que ir concluyendo.</seg>
+        </u>
+        <u who="#consejero-delegado-de-la-agencia-de-ciberseguridad-de-la-comunidad-de-madrid-las-heras-vazquez" ana="#guest #turno.duplica" xml:id="u56">
+          <pb n="38450" />
+          <seg>Ahí yo creo que la única opción es ser conscientes los que estamos en este lado de la mesa de repeler los ataques; tenemos que intentar hacerlo de manera más coordinada y más efectiva. Por último...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="38450" />
+          <seg>Tiene que ir concluyendo, por favor.</seg>
+        </u>
+        <u who="#consejero-delegado-de-la-agencia-de-ciberseguridad-de-la-comunidad-de-madrid-las-heras-vazquez" ana="#guest #turno.duplica" xml:id="u58">
+          <pb n="38450" />
+          <seg>Termino. Sobre la ley de creación, también es algo que yo no tengo muy claro, porque no sé si es un tema legal, y lo estamos mirando, porque yo tampoco entiendo muy bien por qué nos hemos dejado a una parte, cuando nosotros queremos una agencia que dé servicio a todos; ciudadanos, ayuntamientos, entidades locales, empresas privadas... No lo sé muy bien, pero, bueno, estamos intentando ver cómo se puede ajustar eso en la ley, y ya saben ustedes que tenemos que estar en los marcos de la ley. Yo no lo tengo muy claro, pero el camino sería cambiar las leyes. Nada más. Disculpen, que no tengo más tiempo para poder seguir avanzando.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="38450" />
+          <seg>Gracias, señor Las Heras, por dar respuesta a la pregunta formulada. Agradecemos su presencia en la comisión del día de hoy al consejero delegado de la Agencia de Ciberseguridad y pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-956/2026 RGEP.3967. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Javier Pérez Gallardo, diputado del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Qué procedimientos administrativos han sido íntegramente digitalizados en esta legislatura? El Gobierno nos ha indicado que será respondida la pregunta por la consejera delegada de la Agencia para la Administración Digital, doña Elena Liria Fernández, a quien invito a que ocupe su lugar en la mesa. (Pausa.) Muchas gracias, consejera delegada. Tiene la palabra el señor Pérez Gallardo por un tiempo máximo de cinco minutos, repartido en tres tiempos; cuando quiera.</head>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u60">
+          <pb n="38451" />
+          <seg>Muchas gracias, señor presidente. Muchas gracias, consejera delegada, por venir hoy a la comisión. Hoy le pregunto por dos cuestiones, tanto en esta como en la siguiente pregunta, acerca de la digitalización de la Administración pública. Hemos visto en estos últimos meses todo el avance de la inteligencia artificial, todo el avance de lo que está pasando ahora en el mundo, y lo que nos viene a decir principalmente es que el gran cambio que vamos a sufrir o la gran alianza que nos trae toda la tecnología que hay detrás de la inteligencia artificial viene relacionado con esto, con todo lo que podemos digitalizar. O sea, es una herramienta más para ahorrar en los procedimientos; poder digitalizar aquellos procedimientos que igual tenemos obsoletos, que están de forma manual, y nos cambia el paradigma, ¿no? El propio CEO de Microsoft hablaba el otro día de que se acabó la era del software, que venía ahora una era diferente, porque, claro, qué sentido tiene contratar software cuando uno con una licencia de 20 euros se lo puede hacer, ¿no? Por lo tanto, todo este nuevo paradigma nos cambia los tiempos, los precios, los costes y también cómo digitalizamos.</seg>
+          <seg>Yo creo que la clave es eso: los procedimientos. Yo creo que ustedes avanzaron con Cuenta Digital, y es un gran proyecto que realmente puede ahorrar muchísimo, no solamente de tiempo a los ciudadanos y a la Administración pública, sino también de recursos económicos. El otro día, en el debate que tuvimos a inicios de septiembre, la presidenta también nos anunció nuevos planes y nuevas medidas en esta dirección. Yo por eso quería preguntarle, más que sobre las futuras promesas, si nos puede hacer un balance de lo que ha supuesto hasta ahora esos procedimientos que se han digitalizado ya íntegramente, si nos puede decir ya un poco ese balance de cuáles han sido los principales y qué balance hacen ustedes de cómo se ha hecho, porque las ventajas que tiene digitalizar son muchas, pero también tiene algún inconveniente. Si no diseñamos bien esos procedimientos, al final podemos estar dejando fuera a mucha gente. El otro día veíamos las noticias, por ejemplo, referidas a las becas de comedor, que algunos decían que estaba mal el formulario y otros decían que no, que es que lo habían rellenado mal, o que los usuarios estaban utilizando mal ese procedimiento; por lo tanto, no sé si nos puede hacer un pequeño balance sobre los procedimientos que ya tienen íntegramente digitalizados y qué datos están arrojando. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="38451" />
+          <seg>Muchas gracias, señor Pérez Gallardo. Para contestar tiene la palabra la señora Elena Liria; cuando quiera.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.intervencion" xml:id="u62">
+          <pb n="38452" />
+          <seg>Buenos días. Muchas gracias, señor presidente. Bueno, efectivamente, todos los procedimientos de la Comunidad de Madrid desde hace varios años, de cara al ciudadano y de cara a las empresas, están accesibles a través de la sede electrónica, y los solicitantes y la Administración se pueden relacionar de forma completamente digital desde hace tiempo. En esta legislatura hemos dado un impulso brutal a todo lo que ha sido la Administración digital, continuando con una estrategia digital de transformación de la Administración digital de la Comunidad de Madrid, gracias a la existencia de la Consejería de Digitalización, y nos apoyamos principalmente en tres principios: transformar la experiencia del ciudadano, haciendo más sencillo y accesible cualquier trámite para simplificar esos procedimientos, esos procesos, y llevar a cabo una digitalización efectiva, eficiente, extremo a extremo; para ello es necesario transformar no solamente el procedimiento o la legislación, sino también las soluciones y las plataformas sobre las que se gestionan después todos los procedimientos.</seg>
+          <seg>Como bien decías, en julio de 2024 lanzamos Cuenta Digital, que es un antes y un después en la interacción del ciudadano con la Administración. Cuenta Digital no solamente es una app a través de la que puedas lanzar procedimientos administrativos, sino también una plataforma de administración digital donde el ciudadano tiene acceso a todos los datos que la Administración tiene de él, e incluso podemos acceder a datos con interacción con otras Administraciones, si el ciudadano lo permite, como veremos en la segunda pregunta. Hemos conseguido integrar en Cuenta Digital, cien por cien, 403 trámites, que atienden a más del 85 por ciento de la volumetría de las solicitudes de ciudadanos y empresas. De esos 403 trámites hay 111 que los hemos simplificado al cien por cien. ¿Qué significa simplificar al cien por cien? Es lo que llamamos los servicios en un clic. Hemos eliminado pasos innecesarios de aportación de documentación o introducir borradores para complementar todo lo que es el procedimiento, recabando información, siempre y cuando el ciudadano nos dé la autorización, para ordenar los procedimientos, para agilizarlos y para reducir tiempos de tramitación y resolución. Hemos mejorado esa experiencia del ciudadano, como bien dices; por ejemplo, en Cuenta Digital tenemos la beca de comedor, tenemos la beca de Bachiller, tenemos la beca de Infantil. O sea, muchas de ellas las hemos simplificado, hemos cambiado la normativa, hemos trabajado con los gestores y también hemos trabajado en lo que llamamos el back office. Hemos lanzado también en esta legislatura iniciativas como Factoría de Robotización y Automatización para poder incorporar RPA, los IDP y herramientas de inteligencia artificial para automatizar todos los trámites en lo que es la parte de back office de todos esos procedimientos administrativos.</seg>
+          <seg>Como saben, Madrid Digital lleva 1.600 sistemas de información. También hemos aprovechado en esta legislatura para digitalizar todo el ámbito de justicia, con el proyecto Justicia Digital, todo el ámbito de servicios sociales, con el proyecto Historia Social Única, y también estamos trabajando en el sistema integral de empleo para poder hacer toda esa digitalización. En definitiva, podemos decir que hemos dado un gran impulso a todo lo que es la digitalización de los procedimientos administrativos en la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="38453" />
+          <seg>Muchas gracias, señora Liria Fernández. Tiene de nuevo la palabra el señor Pérez Gallardo para la réplica; cuando quiera, por favor.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.replica" xml:id="u64">
+          <pb n="38453" />
+          <seg>Muchas gracias. Como le decía, el pasado mes de septiembre... Quiero dejar claro que me parece que es la dirección correcta; o sea, que no todas las preguntas que hacemos desde aquí tienen que sonar a crítica. Le pregunto por ir avanzando más, porque de verdad que creo que este es el camino, que la Administración no te pida un dato que ya tiene, o incluso que generan ellos, y que puedas en un portal único acceder a todo. Yo creo que, efectivamente, es el camino. También creo que igual, cuando empezó este proyecto, hace unos años, la tecnología que estaba a disposición de la Administración pública era una, y se hizo con una, y la que está ahora es otra totalmente diferente; pero es que ya no hay que irse a cuatro años, es que esto avanza en cuestión de meses, ¿no? También cómo se podía diseñar una plataforma digital de procedimientos hace un año, que era automatización de procedimientos con agentes de inteligencia artificial, que ha cambiado también la metodología ahora. Entonces, aunque es verdad que excede un poco la pregunta, no sé si nos puede contar cómo están asumiendo esa transformación, es decir, este proceso de los procedimientos incluso ya cerrados, los que están funcionando bien, incluso los que más casos de éxito tienen, tanto en ahorro de tiempo como en agilización de los propios trámites, cómo van a adaptarlos a la nueva tecnología.</seg>
+          <seg>También a ver si nos puede contar algo -profundizar un poco más- con respecto a los anuncios que se hicieron en septiembre en esta materia, en esto de digitalizar los procesos, que se nos hablaba de esos nuevos agentes de IA que iban a operar en todo este trámite, para darnos un poco más de luz sobre el tema.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="38453" />
+          <seg>Muchas gracias, señor Pérez Gallardo. Tiene de nuevo la palabra la señora Liria Fernández; cuando quiera.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u66">
+          <pb n="38453" />
+          <seg>Bueno, efectivamente, es un éxito, y los datos lo avalan, también de todo lo que es el ámbito de Cuenta Digital. Tenemos más de 18 millones de accesos, más de 1.800.000 usuarios en Cuenta Digital. Comentaban los más de 403 procedimientos administrativos y, efectivamente, estamos transformando Cuenta Digital para adaptarla a la nueva tecnología, con la inclusión de agentes que ayuden a los ciudadanos en su tramitación. De hecho, estamos trabajando con la ayuda a la vivienda; hemos hecho en los meses anteriores un Citizen Lab, una experiencia con ciudadanos, para que vayan probando cómo hacer el procedimiento con agentes y, bueno, ahí también les sorprenderá que no todos los ciudadanos están familiarizados con ese tipo de interacción con la IA, que casi prefieren el formulario tradicional. Pero, bueno, trabajamos en aportar ese tipo de tecnología, de agentes dentro de los trámites, para hacerlo más fácil. Quizá en la parte del ciudadano tenemos que ver que al ciudadano realmente le facilite, que realmente la experiencia sea buena, pero donde sí o sí lo estamos incluyendo es en la parte de back office, en todo lo que es la parte de automatización y gestión más eficiente de la Administración. Por eso nuestra presidenta anunció el</seg>
+          <seg>programa eficiencIA, que para nosotros es mejorar la experiencia del ciudadano con la inteligencia artificial...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="38454" />
+          <seg>Tiene que ir acabando, por favor.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u68">
+          <pb n="38454" />
+          <seg>Es mejorar la eficiencia de la Administración pública con el uso de la nueva tecnología de inteligencia artificial. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="38454" />
+          <seg>Muchas gracias, señora Liria Fernández. Tiene ya la palabra el señor Pérez Gallardo para concluir el punto por un tiempo máximo de treinta segundos; cuando quiera.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.replica" xml:id="u70">
+          <pb n="38454" />
+          <seg>Sí, un único apunte sobre este último tema, que es una idea que siempre les he intentado decir: el tema de la eficiencia yo creo que no solamente lo tenemos que medir en productividad, que lo es, efectivamente, pero también en ahorro de recursos económicos para la propia Administración pública. Ojalá algún día lo seamos, y no solamente decir que con el mismo presupuesto somos capaces de hacer más cosas, sino que incluso con menos presupuesto seamos capaces de hacer más cosas y mejor.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="38454" />
+          <seg>Muchas gracias, señor Pérez Gallardo. Indicamos a la señora Liria Fernández que se mantenga en la mesa para la siguiente pregunta y pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>PCOC-958/2026 RGEP.3974. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Javier Pérez Gallardo, diputado del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Existe interoperabilidad real entre la Comunidad de Madrid y la Administración General del Estado? Para la respuesta tenemos a la señora Liria Fernández. Tiene la palabra el señor Pérez Gallardo para comenzar la iniciativa; cuando quiera.</head>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u72">
+          <pb n="38454" />
+          <seg>Muchas gracias, señor presidente. Bueno, esta pregunta yo creo que es el gran reto. Aunque la ley lo exige, que exige desde hace muchísimo tiempo que todas las Administraciones tienen que tener esta interoperabilidad, bueno, hace poco veíamos anuncios del Estado, de algún ministerio, anunciando inversiones para hacer interoperabilidad en algunas cosas. Vemos también cómo en muchos de los procedimientos que la Comunidad de Madrid tiene finalizados, que no dependen solamente de la Comunidad de Madrid, se nos exigen datos como el de la renta o de otras cuestiones que, claro, efectivamente, no son procesos o procedimientos propios de la Comunidad de Madrid, sino que dependen de otras Administraciones; entonces, le pregunto cómo está avanzando. Sé que también ha habido avances en los últimos meses sobre esto, y vamos mejorando. Porque, claro, si al final cada ciudadano tiene que tener su plataforma municipal, su plataforma provincial, en algún caso, su plataforma autonómica y luego estatal, pues entramos en un absurdo, ¿no? Entonces, a ver si</seg>
+          <seg>nos puede contar la relación que está teniendo con la Administración general del Estado, principalmente, que yo creo que es la más importante, y también incluso con los ayuntamientos; cómo valoran integrar también sus procedimientos con Cuenta Digital, si lo valoran. A ver si nos puede dar alguna alegría sobre este tema.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="38455" />
+          <seg>Muchas gracias, señor Pérez Gallardo. Para responder a la pregunta tiene la palabra la señora consejera delegada; cuando quiera, por favor.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.intervencion" xml:id="u74">
+          <pb n="38455" />
+          <seg>Muchas gracias, señor presidente. Bueno, pues la verdad es que me alegra la pregunta porque es verdad que existe una interoperabilidad entre la Comunidad de Madrid y la Administración general del Estado; diría que somos de las comunidades autónomas que mayor interoperabilidad tenemos con la Administración general del Estado desde hace muchos años. Al final trabajamos de forma continua para tener esa integración y nos basamos en un conjunto de plataformas y de servicios que compartimos, que permiten ese intercambio seguro de información e integral de los sistemas de información, siempre y cuando el ciudadano nos dé la autorización para hacerlo. Por eso siempre pedimos la autorización del ciudadano y, una vez que la tenemos, hacemos ese intercambio de los datos.</seg>
+          <seg>La Comunidad de Madrid, al igual que muchas Administraciones públicas, está integrada en la infraestructura de la red SARA, que permite ese intercambio seguro de información. Somos usuarios también del servicio DIR3, que proporciona el directorio común de unidades organizativas, oficinas y organismos. Trabajamos con la identificación de los ciudadanos y empresas de acceso a servicios digitales con las identificaciones del Estado, además de las de la Comunidad de Madrid; consumimos los servicios de Cl@ve, de DNI electrónico, de certificados electrónicos. También participamos en el sistema de interconexión de registros, que permite el intercambio electrónico de asientos registrales. Estamos integrados en el servicio de gestión de notificaciones de las Administraciones públicas, el servicio que se llama DEHú. Formamos también parte del servicio más relevante en la Plataforma de Intermediación de Datos -PID-. A su vez, la Comunidad de Madrid también dispone de una plataforma de intercambio de datos que actúa como pasarela para otros organismos y otras Administraciones. También aportamos información de los ciudadanos a la carpeta ciudadana de la AGE, no así la AGE, que hemos pedido que haya bidireccionalidad y no la hay. Nosotros damos información, pero no nos dan todavía información del Estado para incluir dentro de Cuenta Digital, por ejemplo, que sería bueno para los ciudadanos madrileños. También facilitamos el intercambio de expedientes administrativos, porque nos hemos integrado en Inside, que es la infraestructura y sistemas de documentación electrónica del Estado. Finalmente, la AGE también nos proporciona el punto general de entrada de facturas electrónicas de FACe dentro de la Comunidad de Madrid.</seg>
+          <seg>Sobre el tema de incluir en Cuenta Digital a los ayuntamientos, sí lo tenemos como una idea. A mí me parece que sería ideal para los ciudadanos madrileños tener todo unificado en Cuenta Digital, pero, bueno, primero estamos abordando los procedimientos de la Comunidad de Madrid y después ya veremos a los ayuntamientos que les pueda interesar incluirse en Cuenta Digital. Con el Ayuntamiento</seg>
+          <seg>de Madrid, por ejemplo, estamos incluyendo lo que es el padrón del Ayuntamiento de Madrid en Cuenta Digital.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="38456" />
+          <seg>Muchas gracias, señora Liria Fernández. Para réplica tiene la palabra el señor Pérez Gallardo; cuando quiera, por favor.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.replica" xml:id="u76">
+          <pb n="38456" />
+          <seg>Muchas gracias. Con respecto a la Administración general del Estado, cuál diría que es el principal reto, o lo que falta principalmente en esta interoperabilidad para realmente poder llegar ya no solamente al tener una vía única de acceso o una plataforma de acceso para el ciudadano que pueda ser la misma, incluso ahorrar esos procedimientos de la Comunidad de Madrid que dependan de datos de otras Administraciones, de la Administración general del Estado, sino incluso para reducir procesos, es decir, que los propios procesos que tengan que ver o que uno dependa del otro, ya sea que lo aplique uno o lo aplique otro, valgan para los dos.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="38456" />
+          <seg>Muchas gracias, señor Pérez Gallardo. Tiene de nuevo la palabra la señora Liria Fernández; cuando quiera.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u78">
+          <pb n="38456" />
+          <seg>Desde luego, lo que impulsaría más es que hubiese una interacción total, pero para eso tiene que haber también una disponibilidad de todos los datos del Estado, para poder intercambiar los datos con ellos; al final esto es un trabajo de dos partes. O sea, nosotros podemos hacer un intercambio; es decir, ofrecer los datos de la Comunidad de Madrid, pero son las otras Administraciones las que también nos tienen que proveer de esa información.</seg>
+          <seg>Sobre los datos que hay ahora mismo disponibles, trabajamos con el cien por cien de ellos; de hecho, en 2025 teníamos 500.000 apuntes registrales a través del sistema de interconexión de registros; en el 26 ya llevamos 369.000. En el 26 también, mediante el servicio compartido de gestión de notificaciones, se han enviado más de 1.800.000 notificaciones y se han recibido 8.700. A través de la plataforma de intermediación de datos se han realizado más de 6 millones de consultas a doce organismos de la AGE; consultas donde destacan la Dirección General de Policía, el INE, el catastro... También a través del sistema FACe se han presentado más de 8 millones de facturas. Con lo cual, yo creo que la interoperabilidad con la AGE existe en la medida en la que exista por el lado del Estado esa información para poder interoperar.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="38456" />
+          <seg>Muchas gracias, señora Liria. Para concluir, tiene de nuevo la palabra el señor Pérez Gallardo por un tiempo máximo de tres minutos; cuando quiera.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.replica" xml:id="u80">
+          <pb n="38456" />
+          <seg>¿Y hay voluntad para hacerlo o hay algún proyecto para hacerlo? Si no he entendido mal, por ejemplo, mirando algún procedimiento de los que tienen publicados en Cuenta Digital, viendo las bases o viendo la documentación que se pide, sí que he encontrado que en muchos se pide documentación que no es propia de la Comunidad de Madrid, más bien es propia de la Administración general, como puede ser, por ejemplo, el ingreso mínimo vital, o puede ser alguna declaración de la renta, o puede ser otro tipo de información que la generan ellos. Entonces, ustedes</seg>
+          <seg>dicen que nosotros pasamos los de la Comunidad de Madrid, pero ¿esos datos ya les están reportando a ustedes?, ¿ya pueden empezar a tener eso como automático?, porque veo que a día de hoy siguen pidiendo acreditación de esta documentación en muchos de los procedimientos. No sé si hay algún proyecto o algo para que realmente sea bidireccional, como bien decía. Y ya, bueno, pues si el presidente le cede el tiempo que me sobra, pues genial.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="38457" />
+          <seg>Muchas gracias, señor Pérez Gallardo. Ya para concluir el punto tiene de nuevo la palabra la señora Liria Fernández por un tiempo máximo de casi un minuto; cuando quiera.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u82">
+          <pb n="38457" />
+          <seg>Efectivamente, es una relación bidireccional; si hay interés por ambas partes, se dispone de ese dato. En principio, en Cuenta Digital solamente solicitamos, desde luego, para los 111 servicios que hemos simplificado, exclusivamente la documentación que no existe intercambio de información; si bien siempre se le pide a la AGE o al organismo o a la Administración correspondiente que disponga de ese ICDA para poder hacer ese intercambio de datos, pero, por nuestra parte, no será que no queramos tener ese intercambio de información.</seg>
+          <seg>Luego, también es verdad que técnicamente hay que actualizar esa consulta; o sea, por ejemplo, en todo lo que es referente a la Agencia Tributaria todos los años cambian lo que es la interacción, con lo cual todos los años tenemos que evolucionar ese intercambio de datos, pero generalmente los únicos datos que se piden son para los cuales todavía no existe un ICDA disponible por parte de la Administración tercera. Desde luego, en Comunidad de Madrid no se pedirá ningún dato que sea de Comunidad de Madrid.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="38457" />
+          <seg>Muchas gracias, señora Liria Fernández. Antes de pasar al siguiente punto de orden del día, le ruego que se mantenga en la mesa.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>PCOC-1943/2026 RGEP.7780. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Andrés Navarro Morales, diputado del Grupo Parlamentario Popular, al Gobierno, con el siguiente objeto: ¿Qué valoración realiza el Gobierno de la Comunidad de Madrid sobre el nivel de disponibilidad y continuidad de los servicios digitales que presta a la ciudadanía y a los empleados públicos? El Gobierno designó para responder a la pregunta a la consejera delegada de la Agencia para la Administración Digital. Tiene la palabra el señor Arroyo, que es el que la defenderá por parte del Grupo Popular; cuando quiera, por favor.</head>
+        <u who="#arroyo-perea" ana="#regular #turno.intervencion" xml:id="u84">
+          <pb n="38457" />
+          <seg>Muchas gracias, presidente. Señora Liria, bienvenida a la comisión de nuevo. Mire, a nosotros siempre nos gusta decir que la digitalización en una Administración pública no solo se mide por la cantidad de trámites que se incorporan a internet, sino que se mide realmente</seg>
+          <seg>por algo mucho más básico, y es que, cuando un ciudadano necesita un servicio digital, realmente esté disponible, que funcione, que se le preste con total normalidad y, sobre todo, si hay alguna incidencia, que exista la capacidad para mantener la continuidad y recuperar esa prestación con rapidez. Por eso le formulamos la pregunta que le ha dicho el presidente: ¿qué valoración realiza el Gobierno de la Comunidad de Madrid sobre el nivel de disponibilidad y continuidad de los servicios públicos digitales que presta a la ciudadanía y a nuestros empleados públicos? Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="38458" />
+          <seg>Muchas gracias, señor Arroyo. Tiene la palabra la señora Liria Fernández; cuando quiera, por favor.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.intervencion" xml:id="u86">
+          <pb n="38458" />
+          <seg>Muchas gracias, señor presidente. Como sabe, Madrid Digital es la entidad responsable de proporcionar y operar todos los servicios digitales dentro de la Comunidad de Madrid, tanto para ciudadanos como para empleados públicos. Nuestra actividad da soporte a más de 180.000 empleados públicos de la Comunidad de Madrid, contamos con más de 136.000 puestos de trabajo digitales, más de 4.700 sedes a las que proporcionamos comunicaciones y servicios digitales y alrededor de 1.600 sistemas de información que prestan los servicios digitales tanto para ciudadanos como para empresas. Todo este ecosistema se apoya en servicios de comunicaciones que conectan hospitales, centros de salud, distintos centros educativos, juzgados, oficinas administrativas, mediante redes de datos, telefonía, móvil, wifi; un sinfín de servicios de comunicaciones unificadas que garantizan toda esa conectividad y disponibilidad necesaria.</seg>
+          <seg>Los centros de procesos de datos de los que dispone la Comunidad de Madrid albergan todos los sistemas críticos de la Comunidad de Madrid, donde se ofrecen los servicios digitales tanto a ciudadanos como a empresas. También tenemos desplegado un modelo híbrido de nube híbrida que combina infraestructuras propias con servicios de cloud más avanzados. Nuestras infraestructuras críticas sirven para almacenar, procesar y proteger toda la información, y además proporcionamos, como decía, el puesto de trabajo para los empleados públicos. Todo esto está protegido en un entorno de ciberseguridad que incluye tareas de prevención, monitorización y respuesta ante incidentes, y después los servicios de la Administración digital, que destacan todos los sistemas de gestión que abarcan todos los ámbitos de las consejerías, como los 1.600 sistemas de gestión, sistemas como Cuenta Digital, Justicia Digital o Historia Social Única, que ya he ido comentando, y nuevos sistemas corporativos de recursos humanos para toda la Comunidad de Madrid.</seg>
+          <seg>Al final, Madrid Digital opera todos estos servicios apoyándose en la mejora de la experiencia de ciudadano, e impulsamos esa Administración digital más accesible, eficiente y centrada en las necesidades de los ciudadanos. La disponibilidad continua de estos servicios digitales la verdad es que es una prioridad para nosotros y estamos contentos de poder decir que, gracias a todos los esfuerzos que llevamos haciendo estos últimos años, tenemos una disponibilidad superior al 99 por ciento de todo lo que son los servicios que ofrecemos a ciudadanos y empleados públicos dentro de la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u87">
+          <pb n="38459" />
+          <seg>Muchas gracias, señora consejera delegada. Tiene de nuevo la palabra el señor Arroyo; cuando quiera.</seg>
+        </u>
+        <u who="#arroyo-perea" ana="#regular #turno.replica" xml:id="u88">
+          <pb n="38459" />
+          <seg>Muchas gracias, presidente. Gracias, consejera delegada, por su respuesta. Usted, la verdad, ha definido perfectamente todas esas infraestructuras que tiene la Comunidad de Madrid a disposición del ciudadano y que nos da una idea realmente de la magnitud. Cada vez los ciudadanos tienen más derechos digitales, más servicios públicos y procedimientos administrativos que dependen de esa infraestructura digital que el ciudadano muchas veces no ve físicamente, pero que, cuando falla, sí que está muy presente para ellos. Sobre Cuenta Digital hemos hablado doscientas mil veces en esta comisión de las cifras que ya supera, de los accesos, de los diferentes trámites que hay. La semana pasada se anunciaron nuevas inversiones por parte de la Comunidad de Madrid para aumentar esa capacidad de almacenamiento y procesamiento, para reforzar la seguridad, mejorando la conexión entre aplicaciones, y ustedes están dando más o menos soporte de manera interna a unos 200.000 empleados, si no me equivoco. Por tanto, hablar de disponibilidad y continuidad no es hablar de esa informática en abstracto, es hablar al final de becas, de sanidad, de dependencia, de educación, de la historia social única, de empleo; es hablar de un funcionario que pueda trabajar con total normalidad, o que un ciudadano pueda relacionarse con la Comunidad de Madrid a cualquier hora. Aquí aparece esa cuestión de fondo, que no es otra que la infraestructura física de esa economía -digamos- digital; la inteligencia artificial, la nube, la Administración electrónica, la ciberseguridad. La historia clínica digital no existe en el aire, como piensan sus señorías de la izquierda; se necesita una capacidad de computación, de almacenamiento, de conectividad y, sobre todo, de una cosa muy básica, los centros de datos. Por eso, claro que sí, hay que decirlo, el real decreto del Gobierno de España es una auténtica chapuza, porque crea una inseguridad jurídica absoluta a todas esas inversiones que ya están en marcha, poniendo nuevos requisitos que no existían, y parece ser que se va a aprobar en este mes de octubre. Claro, es muy fácil hacer la dicotomía entre que la gente tenga viviendas o que la gente tenga centros de datos. Claro, pero es que luego vemos un ejemplo muy claro, como en Fuenlabrada, como han dicho los señores de Más Madrid, que se les propone construir viviendas y apoyan que se construyan cero viviendas públicas, pero luego se van quejando de que se hagan centros de datos. Es totalmente absurda la manera de hacer esta dicotomía, porque a la hora de la verdad no saben los beneficios que tienen, porque quizá están más preocupados realmente por controlar el avance de la inteligencia artificial y otros muchos servicios, porque para su relato político o para su manera de ejercer la política les viene mal que la gente al final tenga ese poder democrático y de conocimiento que da la inteligencia artificial. Spain DC ya ha puesto una cifrada sobre la mesa, y son 9.000 millones de euros las inversiones que según sus asociados podrían estar en riesgo si la norma se aprueba en los términos en los que está redactada ahora mismo. Esperemos que con esas alegaciones que se han presentado se pueda reconducir la situación, porque no solo va a ser un problema para Madrid, va a ser un problema al final para otras comunidades, para toda España; Aragón tiene centros de datos muy potentes también instalados. Esto no va solo de la Comunidad de Madrid, al final va de España y de nuestro posicionamiento en Europa como nodo digital.</seg>
+          <seg>Nosotros, la Comunidad de Madrid, hemos defendido realmente que se solucione el problema de demanda, porque el Gobierno puede creer o puede querer hacer inversiones en energías renovables,</seg>
+          <seg>pero si no hay demanda para seguir construyendo vivienda, para seguir construyendo centros de datos, esas necesidades que tenemos que cubrir a largo plazo no van a ser posibles. Por eso nosotros defendemos que haya más planificación, que haya más capacidad, y que esa regulación sea capaz de combinar la sostenibilidad, la inversión y la competitividad.</seg>
+          <seg>A mí me gustaría acabar, señora consejera delegada, con dos preguntas muy rápidas, y me gustaría que me dijera qué riesgos puede generar para la evolución de la continuidad de los servicios digitales una insuficiente capacidad de infraestructura y de esa computación, y qué actuaciones considera que podrían ser básicas para que la Comunidad de Madrid o España puedan seguir creciendo como nodo digital europeo, garantizando al mismo tiempo la seguridad, la sostenibilidad y la calidad de los servicios públicos. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u89">
+          <pb n="38460" />
+          <seg>Muchas gracias, señor Arroyo; ha concluido su tiempo. Para concluir el punto tiene la palabra de nuevo la señora Liria Fernández; cuando quiera, por favor.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u90">
+          <pb n="38460" />
+          <seg>Muchas gracias. Las infraestructuras son la base de todo; al final son necesarias para absolutamente todos los servicios digitales. Son como las carreteras, como la electricidad. Cada vez que envías un mensaje, cada vez que consultas una nómina, utilizas un sistema o un servicio digital, estás utilizando una infraestructura tecnológica y, aunque no la veamos, está detrás de ella, y las infraestructuras tecnológicas se albergan dentro de los centros de proceso de datos; con lo cual, son francamente imprescindibles para poder hacer digitalización o cualquier tipo de servicio. Toda aplicación, desde un WhatsApp hasta un ERP corporativo, todo necesita capacidad de computación, de almacenamiento, que se alberga dentro de las infraestructuras. Con lo cual, cuando hablamos de inteligencia artificial, de servicios digitales, todo al final se basa en unas infraestructuras, tanto infraestructuras de servidores físicos como de comunicaciones, que están en centros de procesos de datos, y las empresas y las regiones que no inviertan en infraestructuras, tendrán que utilizar las infraestructuras de otros; con lo cual, eso conlleva un riesgo, sobre todo en el contexto geopolítico actual. Si las organizaciones no invierten en sus infraestructuras, tendrán que utilizar las de otras organizaciones; si las regiones no invierten en infraestructuras, tendrán que utilizar las de otras regiones, y si los países no invierten en infraestructuras, tendrán que utilizar las de otros países, con el riesgo que conlleva, y habrá que asumirlo.</seg>
+          <seg>¿Qué actuaciones? Pues yo creo que las actuaciones que está llevando la Comunidad de Madrid con la Oficina de Impulso de los Centros de Datos son buenas iniciativas, de promover esa colaboración público-privada, de dar seguridad a la región a la hora de invertir en infraestructuras, porque son necesarias, ¡no seamos naif! O sea, son imprescindibles para poder tener servicios digitales, de los cuales yo creo que la sociedad ni madrileña ni española están dispuesta a prescindir; con lo cual, es fundamental que impulsemos las infraestructuras. El real decreto es un despropósito desde el punto de vista de cumplimiento, es una quimera. Nosotros sí apoyamos centros de procesos que sean sostenibles, pero con unas condiciones que sean cumplibles y realmente factibles a fecha de hoy; con</seg>
+          <seg>lo cual, yo creo que desde la Comunidad de Madrid seguiremos apoyando el impulso de los centros de datos, el agilizar los expedientes para que se puedan crear dentro de la región. Bueno, seguiremos defendiendo que ese real decreto del Estado debería cambiarse, o por lo menos acordarse con todo lo que son las entidades privadas y públicas dentro de la región para poder seguir impulsándolos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u91">
+          <pb n="38461" />
+          <seg>Muchas gracias, señora consejera delegada, también por las respuestas que nos ha proporcionado. Y pasamos al último punto de orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-9">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u92">
+          <pb n="38461" />
+          <seg>¿Algún ruego o alguna pregunta a esta Mesa? (Pausa.) Pues damos por finalizada la sesión del día de hoy.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 57 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

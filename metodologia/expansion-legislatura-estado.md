@@ -193,3 +193,54 @@ denominador (1.056 fichas; descarga en curso, 191 ficheros al
 relanzar; 144 sesiones con Diario en la lista local de
 procesamiento). Bloqueo: ninguno; Diario 672 sigue declarado no
 descargable.
+
+## Tanda 6 y quinta interrupción (2026-12-29 ~18:57 CET, revisión programada)
+
+El bucle relanzado a las 17:28 CET murió de nuevo: el procesamiento se
+paró sobre las 17:38 CET en el Diario 849 (solo TEI/txt, a medias) y la
+descarga sobre las 18:30 CET en la ficha 71/1.056, todavía
+re-comprobando fichas ya descargadas (191 ficheros en
+`transcripciones/`, sin ficheros nuevos en esta pasada). Causa
+estructural: cada relanzamiento re-enumeraba las 71 páginas y
+re-descargaba la ficha de cada sesión ya conservada antes de llegar a
+las nuevas, y un timeout de lectura mataba el proceso. Parche de
+reanudación aplicado al script de descarga (sincronizado en
+`metodologia/scripts/descargar_diarios_legislatura.py`): caché de la
+enumeración (`enumeracion.json`), salto sin red de las fichas cuyo
+fichero ya existe y verifica, y reintentos ante errores transitorios
+(403/429 sigue parando sin rodear el bloqueo). Relanzado a las
+18:58 CET, sin traducción: descarga y procesamiento vivos, las
+sesiones completas se saltan (verificado en el log). Un segundo proceso
+de descarga lanzado en el mismo segundo fue detenido para evitar
+carreras sobre manifiesto y ficheros; queda uno solo.
+
+Integrada la tanda 6: 59 sesiones (Diarios 782–848 con Diario, sin
+traducción, más el Diario 909 pleno, completo en local desde la
+primera pasada y aún sin integrar), solo ligero (TEI, -meta, .registry;
+derivados pesados .ana/.conllu/.vert quedan en local para release por
+órgano). Por órgano: Pleno 6; Familia y Asuntos Sociales,
+Presidencia/Justicia/Administración Local, Educación/Ciencia/
+Universidades, Digitalización, Medio Ambiente/Agricultura/Interior y
+Presupuestos y Hacienda 5 cada una; Turismo y Deporte 4; Vivienda/
+Transportes/Infraestructuras y Cultura 3; Economía y Empleo,
+Vigilancia de las Contrataciones, Juventud, Radio Televisión Madrid,
+Políticas Integrales de la Discapacidad y Mujer 2; Participación 1.
+Raíz reconstruida con `--incluir-organos` (añade a listOrg los órganos
+que faltaban de tandas anteriores) y validada RNG: **148 sesiones**
+(49 Sanidad + 99 resto), 13.101 turnos, 389 personas, 0 @who sin
+registro. Base de datos partida regenerada: 148 sesiones, 22
+particiones.
+
+Hecho por órgano (integrado): Sanidad 49; Presupuestos y Hacienda 15;
+Digitalización 9; Presidencia/Justicia/Administración Local 8;
+Educación, Ciencia y Universidades 8; Medio Ambiente, Agricultura e
+Interior 8; Turismo y Deporte 8; Pleno 7; Familia y Asuntos Sociales
+6; Vivienda, Transportes e Infraestructuras 4; Cultura 4; Mujer 3;
+Economía y Empleo 3; Vigilancia de las Contrataciones 3; Juventud 3;
+Radio Televisión Madrid 3; Políticas Integrales de la Discapacidad 3;
+Estudio «ley de Nietos» 3; Participación 1. Pendiente: resto del
+denominador (1.056 fichas; descarga en curso, 191 ficheros al
+relanzar; 144 sesiones con Diario en la lista local de procesamiento,
+99 completas en `salida/` e integradas). Bloqueo: ninguno; Diario 672
+sigue declarado no descargable. Traducción al inglés: al final, tras
+descarga y etiquetado completos (decisión de Rojo de las 17:07 CET).

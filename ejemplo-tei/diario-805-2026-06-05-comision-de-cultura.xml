@@ -1,0 +1,458 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-06-05-comision-de-cultura-805" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 805, Comisión de Cultura, 2026-06-05 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Cultura</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Cultura, 2026-06-05</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="72" xml:lang="es">72 intervenciones</measure>
+        <measure unit="words" quantity="9546" xml:lang="es">9546 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-29">2026-12-29</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 805</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2026-06-05">2026-06-05</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="8">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="8">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="66">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="117">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="72">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Cultura</name>
+          <date when="2026-06-05">2026-06-05</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 3 minutos).</note>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, señorías. Se abre la sesión de la Comisión de Cultura. Ruego a los grupos que comuniquen, en primer lugar, las sustituciones si las hubiera. ¿Grupo Parlamentario Vox? (Pausa.) ¿Grupo Parlamentario Socialista? (Pausa.) ¿Grupo Parlamentario Más Madrid? (Pausa.) Y Grupo Parlamentario Popular, ¿hay alguna sustitución?</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>El señor Andrés Navarro sustituye a nuestra querida María José Martínez de la Fuente.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Pues vamos a empezar entonces con el primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-2602/2026 RGEP.10819. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Santiago José Rivero Cruz, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Cuál ha sido la gestión de la empresa Madrid Cultura y Turismo S. A. U. en el reciente viaje a México de la presidenta de la Comunidad de Madrid? Pido al señor viceconsejero de Cultura, Turismo y Deporte, Luis Martín Izquierdo, que pase a ocupar su lugar en la mesa. (Pausa.) Le paso la palabra a doña Marta Bernardo, del Grupo Socialista, para que plantee la pregunta.</head>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Gracias, presidente. Bueno, pues la pregunta es la que usted ya conoce: ¿cuál ha sido la gestión de la empresa Madrid Cultura y Turismo en el reciente viaje a México de la presidenta de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muchas gracias. Ustedes ven los dos relojes, que en uno está su tiempo y en el otro el del viceconsejero, a ver si conseguimos coordinarlos adecuadamente. Tiene usted la palabra, señor viceconsejero.</seg>
+        </u>
+        <u who="#viceconsejero-de-cultura-turismo-y-deporte-martin-izquierdo" ana="#guest #turno.intervencion" xml:id="u6">
+          <seg>Muchísimas gracias, señor presidente. Buenos días a todos, señorías. Para abordar con el debido rigor la cuestión planteada, conviene partir de una premisa básica, que es imprescindible fijar desde el inicio. El análisis de la actuación de Madrid Cultura y Turismo SA debe realizarse exclusivamente desde su encaje institucional, su objeto social y su marco competencial, y no desde otros planos ajenos a su actuación administrativa. Madrid Cultura y Turismo es una empresa pública, íntegramente participada por la Comunidad de Madrid, integrada en el sector público autonómico y configurada como un organismo de ejecución de políticas públicas en materia cultural y turística. Conviene recordar que su actuación se rige por sus estatutos, por la normativa general del sector público y por los principios de legalidad, eficacia, eficiencia y control del gasto, orientándose de manera exclusiva a fines de interés general. Desde esta premisa, conviene subrayar con claridad que no existe relación orgánica, funcional y presupuestaria alguna entre la actuación de Madrid Cultura y Turismo y los aspectos del viaje institucional al que usted se refiere. Los estatutos de Madrid Cultura y Turismo, señorías, le atribuyen</seg>
+          <seg>expresamente la promoción exterior de la cultura madrileña, así como la gestión de acciones de promoción de la Comunidad de Madrid como destino turístico en mercados nacionales e internacionales; por lo tanto, las actuaciones desarrolladas encajan de forma directa y plena en este objeto social, sin desviación alguna respecto a las funciones que le han sido encomendadas.</seg>
+          <seg>Como bien saben ustedes, es habitual el desarrollo de iniciativas encaminadas a la proyección de la cultura madrileña o a la promoción turística de nuestra región en otros países, con especial incidencia, de acuerdo con criterios de mercado, en países iberoamericanos, como ha sido el caso recientemente en Argentina, Colombia, Brasil y, previamente, también en México. En este sentido, y en relación con la pregunta planteada, Madrid Cultura y Turismo ha intervenido exclusivamente mediante la formalización de dos convenios de colaboración, ambos vinculados a la participación de la Comunidad de Madrid en la Feria Nacional de San Marcos, celebrada en la ciudad de Aguascalientes. El primer convenio, suscrito con el Instituto Cultural de Aguascalientes, tiene un objeto estrictamente cultural: la participación de compañías artísticas españolas en la programación cultural de la feria. En virtud de este instrumento, Madrid Cultura y Turismo aportó 116.704,50 euros destinados a los cachés de las compañías, mientras que el instituto asumió el resto del gasto vinculado a la actividad de los artistas en el marco de la feria; se trata, por tanto, de una distribución funcional de obligaciones, coherente con el ámbito competencial de cada parte. Y el segundo convenio, formalizado con el patronato de la Feria Nacional de San Marcos, tiene un objeto fundamentalmente turístico: la organización y ejecución de la participación de Madrid como región invitada; en este caso, la aportación de Madrid Cultura y Turismo fue de 138.837,25 euros destinados a la construcción y diseño del stand institucional, dinamización de actividades, material promocional y personal de atención, mientras que el patronato aportó 102.528 euros para la puesta a disposición del espacio y las acciones de promoción y difusión del mismo. Nos encontramos, por tanto, ante dos actuaciones diferenciadas y, evidentemente, complementarias, con reparto claro y documentado de obligaciones, cofinanciación entre las partes y una separación nítida entre el ámbito cultural y turístico. Quisiera poner en relieve que los elementos descritos convergen en la figura de convenio como el instrumento jurídico pertinente.</seg>
+          <seg>Desde la perspectiva de política pública, la financiación de estos proyectos responde a objetivos estratégicos expresamente identificados. En primer lugar, un objetivo turístico: México es uno de los mercados prioritarios para la Comunidad de Madrid, siendo nuestro segundo mercado por volumen de gasto y el cuarto por número de visitantes. En 2025 llegaron a la región cerca de 650.000 visitantes mexicanos, con un gasto agregado próximo a los 2.000 millones de euros. En segundo lugar, un objetivo cultural: la proyección internacional de la cultura madrileña y de sus profesionales, así como el fortalecimiento de los vínculos culturales en el ámbito hispanoamericano; la Feria Nacional de San Marcos, la más importante de México, con 9 millones de visitantes, permitió mostrar la oferta cultural y turística de Madrid con un stand que recibió decenas de miles de visitantes durante los días de apertura. Y, en tercer lugar, un objetivo de atracción, inversión y proyección internacional: México es uno de los principales socios inversores de la Comunidad de Madrid, concentrando el 98 por ciento de la inversión mexicana en España, con más de 4.600 millones de euros invertidos desde 2019, situándose como el quinto inversor extranjero en 2025.</seg>
+          <seg>En definitiva, señorías, la gestión de Madrid Cultura y Turismo ha sido plenamente ajustada a su objeto social, a sus competencias y al marco jurídico vigente, con una finalidad estrictamente cultural y turística y sin vinculación alguna con los planteamientos políticos que ustedes plantean, que son ajenos a la actuación de Madrid Cultura y Turismo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="36867" />
+          <seg>Muchas gracias. Tiene la palabra doña Marta Bernardo.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u8">
+          <pb n="36867" />
+          <seg>Gracias, presidente. Gracias, viceconsejero. Hombre, realmente nosotros todavía no hemos planteado nada, porque dice usted que nada tiene que ver con los planteamientos políticos que hemos hecho y todavía no hemos hablado. Yo creo que, si esta intervención que ha hecho usted aquí se hubiera hecho pública antes del viaje -que eso es la transparencia que hay que tener-, pues quizás nos habríamos ahorrado muchas cosas, nos habríamos ahorrado especular, y ya, si todo esto apareciera en el Portal de Transparencia, nos habríamos ahorrado todavía muchísima más discusión sobre este viaje, que realmente era un viaje más. Por nuestra parte, decir que nos parece que viajes internacionales tiene que haberlos, pero la verdad es que un viaje como este, que tenía que haber sido un viaje normal de una institución, se convirtió en un circo.</seg>
+          <seg>Mire, sabemos perfectamente que esta empresa, Madrid Cultura y Turismo, se dedica a esto; de hecho, en la memoria explicativa de los presupuestos así lo relacionan ustedes, dicen que está para fomentar la oferta cultural internacional en nuestra región, con especial atención a la cultura hispanoamericana, y para la promoción internacional de los creadores madrileños. Nosotros hasta ahí llegamos, y sabemos perfectamente que si alguien tiene que realizar este tipo de viajes puede ser a través de esta empresa, pero, claro, es que, a fecha de hoy, señor viceconsejero, no sabemos ni quién ha ido, y ya no hablo de la presidenta y de las personas que han rodeado a la presidenta en ese viaje, es que todavía, a estas horas, a esta fecha, después de haber pasado más de un mes, no sabemos quién ha ido a esa feria, no sabemos cuántas personas han viajado, no sabemos dónde se han hospedado, no sabemos dónde se han localizado ni cuántos días han estado, ¡no sabemos absolutamente nada! ¿Realmente cree usted, viceconsejero, que esto, en un momento como es ahora, en este año, en este siglo, es normal? O sea, ¿es normal que sea todo secreto, que nadie sepa nada? ¿Quién ha pagado los viajes? Lo normal es que haya sido la Consejería de Cultura, ¿no? ¿Por qué no lo ponen ustedes? ¿Por qué no lo ponen directamente en la página de Transparencia de los viajes? Igual que hay otros, ¿por qué no ponen estos? Como le digo, en estos momentos no sabemos absolutamente nada de los viajes.</seg>
+          <seg>También nos ha llamado mucho la atención que en el Capítulo IV, “Transferencias”, precisamente en la partida presupuestaria que suministra el dinero, en este caso a la empresa pública, haya habido una modificación presupuestaria desde enero hasta aquí, pero sobre todo en el último mes de abril, de 600.000 euros. Y hay otra modificación presupuestaria del mes de marzo de trescientos y pico mil euros. Hablo del mes de abril porque es hasta donde tenemos datos, porque no tenemos más; o sea, no tenemos todavía el estado de ejecución del mes de mayo. Pero que en el mes de abril ustedes ya hayan hecho una modificación presupuestaria de 913.000 euros creo que se debe a algo, y me gustaría que me contestara usted si se debe a este viaje, o se debe a otros viajes, o se debe a algún</seg>
+          <seg>movimiento que ustedes nos tienen que contar, porque, cuando se hace un presupuesto, se hace un presupuesto; todavía tienen muchas partidas presupuestarias sin gastar, y la modificación de casi 1 millón de euros yo creo que debe tener una explicación.</seg>
+          <seg>Nosotros empezamos a tener información porque los medios de comunicación empezaron a publicar lo de los dos convenios y empezaron a publicar lo de los viajes, porque no sabíamos absolutamente nada. Es más, nosotros nos enteramos de este viaje a México porque nos dijeron en la Comisión de Turismo y Deporte que la directora general de Turismo no iba a estar -lo dijeron quince días o un mes antes- porque se iba a una feria a México; así nos enteramos nosotros del viaje a México, señor viceconsejero. Si esto es transparente, si no hay ningún problema, ¿por qué ustedes siguen sin poner la información al servicio de los ciudadanos y de todos y cada uno de nosotros? Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="36868" />
+          <seg>Muchas gracias. Dispone usted, don Luis Izquierdo, de diez segundos, y le doy cinco más, por si quiere decir algo.</seg>
+        </u>
+        <u who="#viceconsejero-de-cultura-turismo-y-deporte-martin-izquierdo" ana="#guest #turno.duplica" xml:id="u10">
+          <pb n="36868" />
+          <seg>Muchas gracias, presidente. Simplemente, respecto a alguno de sus comentarios o cuestionamientos de carácter presupuestario, incidir en que la Comunidad de Madrid está actuando con pleno sometimiento al ordenamiento jurídico, garantizando en todo momento la transparencia y la adecuada fiscalización, y que si los medios de comunicación pueden identificar cierta información es porque está publicada donde corresponde.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="36868" />
+          <seg>Muchas gracias, señor Izquierdo. Pasamos entonces al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-1261/2025 RGEP.3931. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Diana Carol Paredes Choquehuanca, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué planes tiene para fortalecer el tejido cultural en la Comunidad de Madrid? Pido a don Manuel Lagos Gismero, director general de Cultura e Industrias Creativas, que pase a ocupar su lugar en la mesa. (Pausa.) Tiene la palabra doña Diana Paredes, de Más Madrid.</head>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u12">
+          <pb n="36868" />
+          <seg>Gracias. Señor director, bienvenido. Mire, hoy hablamos de cultura, pero no de esa cultura de photocall y macroeventos que tanto le gustan a la señora Ayuso, como la Fórmula 1, que en realidad deberíamos llamar macropelotazos, que terminan siendo macropufos y macroagujeros de dinero, con pérdidas de millones de dinero público de todos los madrileños y madrileñas. Hoy venimos a hablar de la cultura que sostiene a los barrios, de esa cultura local, cercana y de proximidad, de esa cultura que crea espacios de encuentro y comunidad, que es justamente esa cultura que no sale en los anuncios de la señora Ayuso; hablamos de las librerías de barrio, de las escuelas de música, de salas pequeñas de ensayo, hablamos de esas asociaciones</seg>
+          <seg>culturales que buscan un espacio donde poder reunirse o ensayar, de bandas musicales juveniles que no encuentran un local donde tocar..., y me refiero a todos aquellos grupos que quedan fuera y no aparecen en la política cultural del macroevento de la señora Ayuso y del señor Mariano de Paco, quien, por cierto, con su comentario de que el calor asfixiante en las clases es una fuente de inspiración para todos los niños y niñas ha pasado al nivel top de comentarios cuñados dichos en esta Asamblea.</seg>
+          <seg>Todos sabemos que la política de alfombra roja para los fondos buitre y para los macroeventos de la señora Ayuso considera a Madrid no como una ciudad para vivir, sino como un producto de marketing con el que especular y como un producto financiero, que la señora Ayuso pone al servicio de los grandes ricos y ultrarricos del mundo. Frente a eso, Más Madrid cree en un Madrid que sea para su gente, en un Madrid que genere otros circuitos y otro tipo de economía directa y local que repercuta directamente sobre esa cultura de proximidad en la que creemos y por la que apostamos. El Gobierno regional tiene otras prioridades, porque, mientras las librerías pelean contra alquileres imposibles, mientras los espacios culturales de barrio desaparecen, mientras las asociaciones culturales y vecinales no tienen espacio y mientras los jóvenes músicos no tienen locales de ensayo, el Gobierno regional está pensando en cómo dar seguridad jurídica a los conciertos del Bernabéu y al señor Florentino Pérez, y no en sus vecinos y en su descanso. Ya sabemos que a la señora Ayuso le importan un pepino las quejas vecinales por el ruido, porque, mientras les dice a los madrileños que ajo y agua porque vivimos en una ciudad de ruido y que cuando hace calor hace calor, ya se está encargando ella de hacer los cambios normativos para que el señor Florentino pueda seguir haciendo caja. ¡Qué curioso!, para una librería que cierra por el alquiler no hay normativa urgente, para una escuela de música que se queda sin local no hay escudo legal, para una asociación cultural que no encuentra espacio público no hay ningún plan de choque, pero, cuando el problema lo tiene el señor Florentino, entonces sí que aparece la creatividad legislativa del Partido Popular.</seg>
+          <seg>Las consecuencias de esta política cultural kamikaze están ahí: “Tipos infames”, una librería de referencia en Malasaña anunció su cierre a principios de año por la gentrificación tras quince años creando comunidad y cultura en el barrio. Lo mismo le pasó a la librería Romo, en el barrio de Prosperidad. Y no son casos aislados, son la consecuencia de un modelo de marketing urbano que expulsa la vida cultural y la sustituye por franquicias, pisos turísticos y primas de riesgo. También lo vimos con la Escuela Popular de Música y Danza de Chamberí, veintiocho años de historia, cerca de 400 alumnos, 20 empleos y un barrio entero movilizado porque una inmobiliaria ponía fin al contrato de alquiler y dejaba sin escuela a cientos de personas. “Cuando una escuela cierra, el barrio muere”, decían las vecinas de Chamberí, y no les faltaba razón. Pero para el Partido Popular la cultura es estratégica. Y estratégico es traer un macroevento, estratégico es convertir Madrid en un parque temático y estratégico es vender ruido como libertad, aunque los vecinos y las vecinas no puedan dormir.</seg>
+          <seg>Los negocios de emprendimiento local no pueden competir con la especulación si las instituciones miran para otro lado. La Comunidad de Madrid destinó 100.000 euros a la presencia de librerías en ferias y hubo 63 beneficiarios; vamos, que sale a poco más de 1.000 euros la ayuda. ¡Si hasta en Más Madrid damos más dinero para los proyectos de nuestras asambleas que la señora Ayuso! Esto no es una política pública, señorías, ¡es una tomadura de pelo! Frente a los 7 millones de euros</seg>
+          <seg>que se lleva una sola entidad privada, como es la Fundación Toro de Lidia, es dar calderilla. Lo mismo que el apoyo de la Comunidad de Madrid de poco más de 100.000 euros a la Feria del Libro, ¡que hasta el Ayuntamiento de Madrid da más dinero para la Feria del Libro que la propia comunidad! Pero una cosa que sí hace el Partido Popular cuando puede es convertir las ferias del libro en un campo de batalla ideológico, como han hecho con la Feria del Libro de Vallecas, que ha sido denunciado por librerías, editoriales y asociaciones por su pérdida de tirón, escasa difusión, lejanía con el barrio y polémicas vinculadas a perfiles negacionistas.</seg>
+          <seg>Miren, Madrid no necesita más cultura escaparate, Madrid necesita cultura de proximidad, ayudas estables y dignas a librerías, protección frente a alquileres abusivos y desorbitados, salas de ensayo, escuelas de música y que las asociaciones culturales y vecinales tengan garantizado un espacio. Lamentablemente, Ayuso y el Partido Popular han elegido el macroevento frente al tejido local, han elegido a Florentino frente a los vecinos y vecinas, han elegido el ruido frente a la vida cultural y comunitaria. Nosotras elegimos otra cosa: elegimos barrios con librerías, jóvenes con espacios para crear, vecinas con cultura cerca de casa y una Comunidad de Madrid que deje de vender Madrid a los ultrarricos y empiece a proteger los derechos culturales de todos los madrileños y madrileñas.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="36870" />
+          <seg>Muchas gracias. Tiene la palabra el señor Gismero.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.intervencion" xml:id="u14">
+          <pb n="36870" />
+          <seg>Muchas gracias, presidente. Señoría, le agradezco la antología de temas municipales que usted ha desarrollado porque me ha retrotraído a mi inolvidable época en el Ayuntamiento de Madrid, ¡doce años!, entre los cuales tuve la suerte de contar con Pedro Corral como concejal y con otros concejales como Alicia Moreno y Fernando Villalonga, y con los tres tuvimos un desarrollo impoluto sobre todos estos temas que usted ha mencionado. Mi actual consejero goza de muy buena temperatura, porque ayer por la tarde vi que no estaba morado en su ser, lo cual quiere decir que se encuentra muy bien de salud; se lo digo para que no se preocupe usted por él.</seg>
+          <seg>Dicho esto, lo que voy a hacer es contestarle a su verdadera pregunta, a la que a mí me ha llegado, no a esa antología de temas municipales, dado que nosotros trabajamos para la región y para los distintos municipios que hay en la región, no para los barrios de la ciudad de Madrid, que es lo que hace el ayuntamiento. ¿Qué planes tenemos para fortalecer el tejido cultural en la Comunidad de Madrid? La Comunidad de Madrid mantiene una apuesta decidida por fortalecer el tejido cultural de la región, entendiendo que esta tarea pasa por apoyar tanto al tejido empresarial y profesional del sector como al tejido asociativo y social, que hace posible una vida cultural, activa, diversa y extendida por todo el territorio; esto lo hacemos, primero, a través de un refuerzo presupuestario de nuestro plan estratégico de subvenciones, y también de la red de teatros de la Comunidad de Madrid. Esta última crece de los 2,1 millones de euros en 2025 a los 3,1 millones en 2026, y, respecto al plan estratégico de subvenciones, en 2026 hemos convocado 4 millones de euros para las ayudas bienales de estructura de teatro y 2 millones de euros para las bienales de estructura de danza. También hemos duplicado el importe de ayudas a videojuego, hemos incrementado las ayudas a municipios hasta los 400.000 euros, y las de música hasta los 350.000, y estamos a punto de convocar las ayudas de largometraje tras la</seg>
+          <seg>publicación de las nuevas bases reguladoras, que introducen las mejoras que pedía el sector, que pasarán a tener 3 millones de euros.</seg>
+          <seg>Segundo plan. A través de la puesta en marcha de proyectos para captar nuevos públicos, tenemos festivales como Ópera a Quemarropa, que acerca el formato de cámara a las ciudades patrimoniales, o Riesgo, un festival de circo en los Teatros del Canal, que es una clara apuesta por este sector escénico, Sesión Vermú, que fomenta la actividad musical de las bandas emergentes en los municipios, Radar Joven, de la mano de las salas de música alternativa, y Parque de Santander, un espacio que alberga una programación cultural durante el verano.</seg>
+          <seg>Tercer plan. La inversión en instituciones culturales, instalaciones y obras de mejora en el centro coreográfico de Canal, epicentro de la danza, con 30 residencias al año. Han sido 5,3 millones de euros los empleados en estas mejoras; de ellos, 3,6 procedentes de fondos MRR. Nueva sede del Museo Picasso, en Buitrago de Lozoya, que dotará al museo de un mejor espacio, conservación y capacidad de visitantes.</seg>
+          <seg>Cuarto plan. A través de una política de redistribución de la cultura, proyectos culturales en las ciudades Patrimonio: Escena Escorial, Clásicos en Alcalá, Festival de Música Antigua de Aranjuez, o Escenas de Verano, que llega ya a 158 municipios y cuenta con el compromiso de alcanzar los 179 al final de la legislatura. Programa de Compañías Residentes de Danza, que ha llegado ya a 10 municipios tras la incorporación de Ogmia, la compañía de Eduardo Vallejo, en San Fernando de Henares; apoyo a pequeños museos, como el Ulpiano Checa y el Etnográfico; apoyo al tejido cultural de base, como son los centros culturales Pilar Miró, Paco Rabal, La Cabrera, o el Real Coliseo de Carlos III, de San Lorenzo del Escorial. Y, por último, a través de una política pública de fomento de la accesibilidad y la inclusión.</seg>
+          <seg>En definitiva, señoría, nuestro Gobierno contribuye a crear las mejores condiciones posibles para que empresas, creadores, asociaciones y espacios culturales puedan desarrollar su actividad con estabilidad, llegar a nuevos públicos y extender la cultura a todo el territorio. Esa es precisamente la línea en la que estamos trabajando: más apoyo al sector, más vertebración territorial y más oportunidades para que la cultura siga creciendo como un bien público al servicio de todos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="36871" />
+          <seg>Muchas gracias. Simplemente recordarles la importancia que tiene que resalten la pregunta, porque nos está viendo gente y para que tengan claro de qué estamos hablando. Yo no recuerdo que la haya planteado, pero es bueno recordarlo. Tiene usted la palabra, señora Paredes, por un tiempo...</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u16">
+          <pb n="36871" />
+          <seg>Yo he planteado la pregunta también porque no me quedaba claro.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="36871" />
+          <seg>Bueno, pero le corresponde a la diputada. (Rumores.) ¡Ah!, ¿ha terminado? De acuerdo. Pues damos por finalizado este punto y pasamos al tercero.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-2536/2026 RGEP.10569. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Santiago José Rivero Cruz, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Considera que el reciente viaje de parte del gobierno regional a México ha servido para estrechar los lazos culturales entre México y la Comunidad de Madrid? Le corresponde al señor Rivero plantear la pregunta.</head>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u18">
+          <pb n="36872" />
+          <seg>Muchas gracias, presidente. Buenos días, señor director general; bienvenido y muchas gracias por comparecer. La pregunta es si consideran que el reciente viaje que han realizado desde la consejería a México, junto con la presidenta de la Comunidad de Madrid, ha servido para estrechar los lazos culturales de la región con el país hermano. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="36872" />
+          <seg>Tiene la palabra el señor Gismero.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.intervencion" xml:id="u20">
+          <pb n="36872" />
+          <seg>Muchas gracias, presidente. Señoría, efectivamente, el viaje ha contribuido a reforzar los vínculos culturales entre México y la Comunidad de Madrid al facilitar contactos institucionales, abrir nuevas vías de colaboración y proyectar en el exterior la riqueza cultural madrileña, todo ello desde una relación basada en una historia compartida, una lengua común y una voluntad de cooperación que beneficia a ambas partes. Como bien ha recordado mi consejero en el pleno, las relaciones entre México y España son absolutamente inmejorables. Nosotros, desde la comunidad, desde esta región, llevamos siete años trabajando en la hispanidad, en la concordia, en el mestizaje, en la unión. Nuestra Orquesta y Coro de la Comunidad de Madrid lo dirige una directora mexicana, nuestro Festival de Otoño lo dirige una directora mexicana, y vamos a ir en un futuro al Festival de Guanajuato, vamos a volver a Aguascalientes. Es decir, ¿dónde está el deterioro de las relaciones culturales entre España y México, entre la región de Madrid y México? ¡En ningún sitio! Lo que es un disparate en 2026 es seguir defendiendo una leyenda negra trasnochada que es un absoluto atentado a la cultura de la hispanidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="36872" />
+          <seg>Muchas gracias. Tiene la palabra el señor Rivero.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u22">
+          <pb n="36872" />
+          <seg>Muchas gracias, presidente. Señor director general, mire, yo no tenía planteado hablarle de la leyenda negra, pero, ya que ha entrado usted al tema, le voy a comentar. No se trata de defender ningún tipo de leyenda negra, se trata de reconocer los hechos que ocurrieron en el pasado, hechos que reconoció el propio rey de la época con Hernán Cortés; eso no quita que las personas que hoy vivimos en España tengamos que, no sé, pedir perdón a la gente de México, pero hay que reconocer que se cometieron abusos, que se cometieron atrocidades, y que ese señor no fue a hacer nada bueno a México. Partiendo de esa base, señor director general, eso no significa ni avergonzarse de la historia de nuestro país ni no estar orgullosos de nuestro país. Yo creo que los patriotas de verdad, no los de hojalata, son los que se sienten orgullosos de su país, pero saben reconocer cuándo su país ha metido la pata. Yo no creo que Alemania se sienta orgullosa ni hable de ninguna leyenda negra respecto al Holocausto. Por lo tanto, creo que el que España sea un gran país</seg>
+          <seg>y, además, sea referente en derechos y libertades y en otras muchas materias, y usted lo sabe, no significa que no podamos reconocer hechos que ocurrieron en el pasado como una leyenda negra.</seg>
+          <seg>Creo que en esa parte es donde ustedes quieren entrar, pero a mí me interesan otras partes del viaje a México. Miren, nosotros entendemos la cultura y las relaciones entre los diferentes Estados y entre las diferentes culturas como iguales. Evidentemente, hay una relación cultural de siglos y México es un país hermano, México acogió a muchos refugiados españoles cuando tuvieron que irse de España por una guerra y por una dictadura, como usted sabe también, y nos acogió con los brazos abiertos, y hay muchos españoles que están en México, mexicanos de origen español, que han formado una vida, que han formado negocios, como, por cierto, muchas personas de Latinoamérica vienen a hacer aquí, pero ustedes se oponen a que tengan derechos con la regularización -ya que entramos en otros temas, también se lo recuerdo-.</seg>
+          <seg>Señor director general, hablando de relaciones y lazos culturales, le digo con toda la tranquilidad del mundo que creo que, cuando uno va a casa de otra persona, o cuando un Estado, un Gobierno o una institución va a visitar otro territorio, lo primero es ir con respeto, con respeto a sus instituciones, elegidas democráticamente, porque le recuerdo que a la presidenta Sheinbaum le votaron más de 30 millones de personas y arrasó a sus opositores, así como con respeto a la cultura local, con respeto a sus tradiciones. Yo he tenido un reciente viaje a México -no tiene nada que ver con esto, estaba planificado hace mucho tiempo para visitar unos Orgullos-, y yo, señor director general, no puedo entender cómo ustedes volvieron de México diciendo lo que decían. México es un país que acoge, que te trata como uno más, ¡yo no he visto gente más amable en ningún otro sitio!, pero ustedes vinieron diciendo barbaridades; tuvieron que buscar un yacimiento arqueológico, que está en la calle Guatemala, 24, como si el Gobierno mexicano lo estuviera ocultando, cuando los que ocultaron parte de la información fueron ustedes, señor director general, porque dijeron que allí había un altar antiguo de los pueblos originarios, efectivamente, pero no dijeron que ese altar se está excavando y que en ese altar se está construyendo un museo, lo que pasa es que tiene un edificio encima, y, como ustedes comprenderán, lo que no pueden hacer es poner en peligro la estabilidad del edificio. Por cierto, si quieren ustedes ver lo que hay en los bajos de los edificios, incluso institucionales, la señora presidenta solo tiene que mirar hacia abajo en la sede que hoy preside y reconocer las atrocidades que allí se cometieron por la memoria y la dignidad de muchos madrileños y madrileñas que pasaron por ahí.</seg>
+          <seg>Señor director general, hay muchas incógnitas que no me ha dado tiempo a plantearle, pero me gustaría terminar preguntándole, ya que el señor viceconsejero se ha quedado sin tiempo, quién pagó ese viaje, creo que los madrileños y las madrileñas tienen derecho a saberlo, igual que tienen derecho a saber quién pagó los viajes de sus representantes públicos; si lo pagó la Comunidad de Madrid -termino ya, presidente-, ustedes deberían tenerlo publicado en el Portal de Transparencia, y si fue otra institución la que pagó ese viaje, porque ustedes también iban a los Premios Platino, aunque al final no les dejaron estar, deberían decirlo también, porque hay una normativa muy taxativa en cuanto a los viajes pagados por otras organizaciones. Creo que tienen la oportunidad de despejar -y termino, presidente- todas estas incógnitas que no solo tenemos los grupos de la oposición, sino incluso muchos votantes del Partido Popular, que también se lo plantean. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="36874" />
+          <seg>Tiene la palabra el señor Gismero.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-lagos-gismero" ana="#guest #turno.duplica" xml:id="u24">
+          <pb n="36874" />
+          <seg>Muchas gracias, señoría. Mire, tiene usted muchas dudas y yo no soy capaz, dados mis conocimientos, de resolverlas todas, pero, como he escuchado que tiene usted dudas acerca del criterio artístico y de lo que se ofreció en Aguascalientes, le voy a hablar de ello y, así, esa duda ya la despejamos, y ya avanzaremos en siguientes comisiones sobre el resto de sus dudas. La Feria Nacional de San Marcos ha sido una oportunidad para situar a nuestros creadores y producciones culturales en el circuito mexicano, es decir, no tenga usted dudas a este respecto, porque la feria, que cumplirá doscientos años, es un referente nacional e internacional. En ediciones anteriores hubo países invitados como Japón y Uruguay, incluso España lo fue en dos ocasiones, 2008 y 2023, pero esta ha sido la primera ocasión en la que una comunidad autónoma ha sido la invitada en un país. La selección de artistas, que ha sido realizada por el Área de Cultura del Gobierno de Aguascalientes teniendo en cuenta la calidad del espacio donde se presentan y el público al que van dirigidos, se la voy a detallar a continuación: Juan Valderrama y Clara Montes, el grupo La Paloma, que es un grupo emergente de música, LA REVOLUCIÓN... de las Flores, de Mariana Collado, un producto seleccionado de las propuestas de Canal Baila, y el Corral de la Morería, con una propuesta que incluía a María Moreno y a David Coria.</seg>
+          <seg>En definitiva, la Comunidad de Madrid ejerce una acción cultural exterior seria, coherente y al servicio del interés general, orientada a fortalecer su presencia internacional, a generar oportunidades para nuestros creadores e instituciones y a consolidar vínculos estables con aquellos territorios con los que compartimos una relación histórica, lingüística y cultural de primer orden; esa es la responsabilidad de una Administración pública comprometida con la proyección de su cultura y con la defensa de un espacio hispanoamericano de colaboración, intercambio y excelencia. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="36874" />
+          <seg>Muchas gracias, señor Gismero. Damos por finalizado este punto del orden del día y pasamos al siguiente.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-1560/2026 RGEP.5579. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª María Luisa Escalante Miragaya, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué criterios culturales han guiado al Gobierno de la Comunidad de Madrid en la proyección internacional del Festival de la Hispanidad en el marco de las relaciones institucionales mantenidas por la presidenta regional con Estados Unidos? Tiene usted la palabra, señora Escalante.</head>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u26">
+          <pb n="36874" />
+          <seg>Muchas gracias, presidente. Buenos días, señor director general. Le pregunto qué criterios culturales han guiado al Gobierno de la Comunidad de Madrid en la proyección internacional del Festival de la Hispanidad en esa relación tan entusiasta de la señora Ayuso con Estados Unidos. Pero, antes de que me conteste, me gustaría hacer mención de lo sucedido ayer</seg>
+          <seg>en el pleno. Esta mañana, el consejero de Cultura, Mariano de Paco, hasta ayer un perfecto desconocido para la inmensa mayoría de los mortales, se habrá despertado pensando qué ponerle a su hija, si manga corta o manga larga, y, mientras lo hacía tomando un café, habrá leído este artículo de El País, que dice: “Mariano de Paco, un gestor cultural que invierte en toros, elogia los superpoderes de Ayuso y ahora se ríe del calor que pasan los alumnos”, y es que ayer el gracejo que le caracteriza le jugó una mala pasada y dijo que el calor es fuente de inspiración.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="36875" />
+          <seg>Señora Escalante, le llamo a la cuestión; puede continuar.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u28">
+          <pb n="36875" />
+          <seg>Y lo dijo vestido de traje y corbata en un pleno climatizado a 20 grados, hablando de las aulas públicas de Madrid, donde niños, niñas y adolescentes están sufriendo ola de calor tras ola de calor. También dijo que él estudió EGB en Murcia, donde, cuando hace calor, hace calor, y que aquí estamos todos y que no pasa absolutamente nada; ¡me parece que a algunos el calor en las aulas sí que les ha afectado, que les ha pasado más factura que a otros! Me pregunto con qué cara habrá llegado hoy a la puerta del colegio de su hija y con qué cara le habrán mirado las familias del colegio.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="36875" />
+          <seg>Señora Escalante, ¿qué criterios culturales han guiado al Gobierno de la Comunidad de Madrid en la proyección internacional del Festival de la Hispanidad en el marco de las relaciones institucionales mantenidas por la presidenta regional con Estados Unidos? Esa es la pregunta, ¿de acuerdo? Entonces, como esa es la pregunta, le llamo a la cuestión por segunda vez; puede continuar, pero, si le llamo a la tercera, le retiraré la palabra, ¿de acuerdo? Adelante.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="36875" />
+          <seg>Señor presidente, usted ayer intervino en el pleno de la Asamblea de Madrid, yo estuve bastante atenta, y vi cómo usted y todos los diputados y diputadas de esta Asamblea se desviaban en el tema y nadie los llamó al orden, ¡nadie los llamó a la cuestión!</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="36875" />
+          <seg>Le llamo al orden por primera vez, ¿de acuerdo? ¡Está usted planteando una cuestión al presidente de la Mesa! Yo no puedo responderle lo que hice en el pleno de ayer, no puedo hacerlo en este momento; si quiere usted, cuando me toque debatir, debato, pero ahora soy presidente.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u32">
+          <pb n="36875" />
+          <seg>Señor Rumayor, ¿usted se da cuenta de lo que está haciendo? De verdad, ¡que no llevo ni un minuto hablando en mi intervención y me vuelve a hacer lo mismo que me hizo hace...!</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="36875" />
+          <seg>Vamos a ver, ¿quiere usted continuar con la pregunta? Si la quiere sustanciar, continúe.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u34">
+          <pb n="36875" />
+          <seg>¿Puede dejarme seguir el hilo argumental de mi pregunta sin dedicarse a llamarme a la cuestión y al orden continuamente?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="36876" />
+          <seg>Le he dejado tres minutos; tres minutos en los cuales usted ha estado hablando de algo que no tiene nada que ver, señora Escalante, y toda la comisión lo ha podido ver. Se lo he dicho, y le he dejado tiempo...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="36876" />
+          <seg>Estaba hablando del consejero.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="36876" />
+          <seg>¡No es un argumento!, está hablando de algo que no tiene que ver.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u38">
+          <pb n="36876" />
+          <seg>Ayer al consejero de Cultura le hicieron una pregunta sobre eventos deportivos y habló del calor de las aulas en los colegios, ¡nadie le llamó al orden!, ¡nadie le llamó a la cuestión!, ¡nadie le expulsó del pleno!, cosa que usted hace habitualmente conmigo.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="36876" />
+          <seg>Señora Escalante, no. Yo le he dejado durante tres minutos que hablase de cosas que no tienen nada que ver, y ahí está viéndolo usted, ¡tres minutos!; puede continuar.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u40">
+          <pb n="36876" />
+          <seg>¿Me puede dejar hacer mi intervención?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="36876" />
+          <seg>Le dejo que se acote al reglamento, y, si no conoce el reglamento, ¡léaselo!, porque no es mi problema, ¿de acuerdo? Yo soy el presidente de esta comisión; usted tiene que conocer el reglamento.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="36876" />
+          <seg>Su problema es la interpretación subjetiva que hace de mis intervenciones...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="36876" />
+          <seg>¡No es una interpretación subjetiva!</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u44">
+          <pb n="36876" />
+          <seg>..., la censura y el veto a mi libertad de expresión.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="36876" />
+          <seg>Señora Escalante, le he dejado tres minutos que hablara de cosas que no tienen nada que ver.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u46">
+          <pb n="36876" />
+          <seg>¡No, no me ha dejado ni tres minutos! ¡No me ha dejado!, ¡no me deja!</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="36876" />
+          <seg>¿Quiere usted continuar? Adelante.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="36876" />
+          <seg>Me pregunto con qué cara habrá llegado hoy a la puerta del colegio el consejero de Cultura y con qué cara le habrán mirado las familias del colegio después de que ayer se metiese él solito en un fregao que ni le va ni le viene...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="36876" />
+          <seg>Señora Escalante...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u50">
+          <pb n="36876" />
+          <seg>... nada más que para hacerle la pelota a la consejera de Educación.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="36877" />
+          <seg>Señora Escalante, le llamo por tercera vez y le retiro la palabra, ¿de acuerdo? Le retiro la palabra. Muchas gracias, señor Gismero, por venir aquí. Seguimos con el siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-1515/2026 RGEP.5458. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Velasco Vidal-Abarca, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Cuál es la situación actual respecto a la reconstrucción del Convento de las Damas Apostólicas? Tiene la palabra la señora Velasco Vidal-Abarca.</head>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u52">
+          <pb n="36877" />
+          <seg>Muchas gracias, señor presidente. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="36877" />
+          <seg>A ver, por favor, el resto, tranquilidad, y todos los diputados del Partido Popular también, ¿de acuerdo? Continuemos. (Rumores.) Por favor, silencio, y, señorías del Partido Popular, un poco de silencio también, ¿de acuerdo? Tiene usted la palabra.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u54">
+          <pb n="36877" />
+          <seg>Muchas gracias, señor presidente. La verdad es que siento tener que empezar mi intervención con este ambiente tan enrarecido que provoca siempre esta diputada de Más Madrid; es una pena.</seg>
+          <seg>Señor González, como usted sabe muy bien, el pasado 22 de mayo compareció en esta comisión don José Luis Lorente, presidente de la Asociación de Defensa del Patrimonio de Chamartín de la Rosa; fue una pena que no pudiera usted quedarse a escuchar su intervención porque la verdad es que fue bastante ilustrativa, y le voy a hacer un breve resumen de lo que nos dijo por si acaso usted no lo ha podido ver o escuchar. Él mostró su preocupación, que nosotros compartimos y creo que el resto de los grupos también, acerca de la aprobación por parte del ayuntamiento de la modificación del plan general urbano con la finalidad de definir y delimitar una nueva superficie edificable en la parcela del noviciado, que son ustedes quienes tienen que avalar. Ustedes, la Comunidad de Madrid, el Gobierno, en abril de 2018 hicieron la primera declaración BIP, que distinguía entre una zona protegida y otra que se quedaba fuera, en concreto 11.200 metros cuadrados -esto es lo que dijo el señor Lorente- , y solo se protegieron las edificaciones y una parte frontal del jardín del noviciado. La asociación recurrió esta calificación y ganó en el Tribunal Superior de Justicia de Madrid en 2019, y ,por esta razón, ustedes tuvieron que modificar el decreto BIP en marzo de 2021 para incluir las zonas norte y este de la parcela que no habían sido incluidas en la primera declaración.</seg>
+          <seg>A pesar de todo ello, en este momento nos encontramos con que está pendiente la aprobación definitiva por parte de la Comunidad de Madrid de una nueva modificación del plan general que prevé el levantamiento de hasta ocho pabellones en una parte de la parcela protegida, y para justificar la construcción de esos ocho bloques dicen que se conservan las trazas, los ejes y las huellas de las antiguas huertas, pero la realidad es que toda la parcela es BIP y cualquier otra cosa vacía de contenido</seg>
+          <seg>la sentencia del Tribunal Superior de Justicia de Madrid, que lo dejó muy claro. Lo que nos explicó el señor Lorente es que la modificación del plan general preparada y aprobada por el ayuntamiento hace una distinción entre zonas cuando la sentencia ya dictaminó que no se podía hacer, se trata de una cosa juzgada, y nos dijo -y usted sabe que tiene razón- que cualquier acto administrativo que vulnere la sentencia puede ser nulo de pleno derecho. Y otra cuestión importante es que en el propio expediente de modificación del plan general consta una certificación de una Comisión Local de Patrimonio, que se celebró el 30 de diciembre de 2022, en la que se discutió un informe de la Abogacía General de la Comunidad de Madrid que concluye que no es viable lo que ahora se plantea y advierte de una más que probable causa de nulidad de pleno derecho por el artículo 103.4 de la Ley de Contencioso- Administrativo; ese informe fue solicitado por la propia directora general, Paloma Sobrini, y dice textualmente: “La autorización de nuevas edificaciones sería frontalmente contraria a la vocación de protección”.</seg>
+          <seg>Señor González, este es el resumen de lo que nos explicó don José Luis Lorente. En su mano está, son ustedes los que tienen que dar o no la aprobación definitiva a ese plan general contrario a una sentencia judicial firme; así que mi pregunta es: ¿cuál es la situación actual respecto a la reconstrucción del Convento de las Damas Apostólicas? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="36878" />
+          <seg>Muchas gracias. Tiene la palabra el señor director general.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u56">
+          <pb n="36878" />
+          <seg>Muchas gracias, señor presidente. Señorías, muy buenos días. Señora Velasco, no pude estar el otro día, como ya le dije, pero han sido más de dos o tres ocasiones las que hemos tenido la oportunidad en la dirección general de reunirnos con los representantes de la asociación y concretamente con don Luis Lorente.</seg>
+          <seg>Ya ha explicado usted perfectamente cómo fue la declaración, y yo le voy a contar las actuaciones que se han llevado a cabo por parte de la dirección general, aparte de las que usted ha mencionado, empezando por el año 2023, cuando se realiza por primera vez una visita por parte de los servicios técnicos de la dirección general, en la cual se emiten informes que constatan que el inmueble presentaba un estado de conservación deficiente, con zonas demolidas en fechas recientes que afectaban a un porcentaje significativo de las fachadas, así como alteraciones en distintos elementos del edificio; asimismo se comprobó la existencia de patologías relevantes, como grietas, huecos sin protección, crecimiento de vegetación sobre los paramentos y deterioro derivado de la exposición a los agentes atmosféricos, lo que requería actuaciones inmediatas para evitar un mayor deterioro. De conformidad con lo establecido en la Ley de Patrimonio Cultural de la Comunidad de Madrid, los propietarios, como usted bien sabe, tienen la obligación de conservarlos, mantenerlos y custodiarlos debidamente, evitando su deterioro, pérdida o destrucción, y el incumplimiento de este deber habilita a la Administración competente para adoptar las medidas que procedan, incluida la ejecución subsidiaria. En ese contexto, la Dirección General de Patrimonio requirió expresamente a la propiedad el cumplimiento de su deber legal de conservación, estableciendo las siguientes obligaciones: se exigió la adopción inmediata de medidas de protección del inmueble, que incluyeron el sellado de huecos</seg>
+          <seg>abiertos en fachada, la reparación de los daños estructurales detectados y la eliminación de la vegetación invasora que pudiera comprometer la estabilidad de los paramentos; a la propiedad también se le requirió para ejecutar los trabajos de mantenimiento ordinario de los jardines declarados, incluyendo su limpieza, desbrozo y conservación adecuada, conforme a los criterios fijados en la resolución y en las instrucciones técnicas de la dirección general, y, en tercer lugar, se instó a la propiedad a presentar un proyecto técnico de recuperación y reconstrucción de las zonas del edificio principal afectadas por las demoliciones ejecutadas que debía ajustarse a los criterios de intervención establecidos en la Ley de Patrimonio.</seg>
+          <seg>En respuesta a los requerimientos formulados, en agosto de 2023 la propiedad presentó documentos relativos a dos actuaciones diferenciadas, cuya tramitación se encuentra en la siguiente fase: el proyecto de medidas de aseguramiento, destinado a evitar el deterioro del inmueble, fue informado favorablemente por la Comisión Local de Patrimonio autorizada por la dirección general, estando actualmente en fase de tramitación urbanística mediante la correspondiente declaración responsable. Sobre el proyecto de reconstrucción de las partes demolidas, los servicios técnicos presentan la documentación inicial y la propiedad aporta documentación complementaria, que, analizada por los servicios técnicos, ponen de manifiesto las persistentes y determinadas inconsistencias en la representación de la fachada hacia los huecos, por lo que, conforme a la normativa vigente, este proyecto deberá someterse especialmente al informe de la Comisión Local de Patrimonio, en el marco de la tramitación urbanística municipal, siendo este requisito condición indispensable para la autorización patrimonial definitiva. A fecha de hoy, a la fecha de referencia, y por la información que disponemos, no consta la presentación de proyectos de reconstrucción ante el Ayuntamiento de Madrid; sabe usted que lo tiene que tramitar el Ayuntamiento de Madrid y que el ayuntamiento tiene que llevarlo a la comisión, pero a la fecha no lo han hecho para la obtención del correspondiente título habilitante urbanístico.</seg>
+          <seg>Como conclusión, a la vista de lo expuesto, la situación actual podemos sintetizarla en los siguientes términos: la Comunidad de Madrid ha ejercido y continúa ejerciendo las potestades de tutela que le corresponden como Administración competente en materia de patrimonio cultural, exigiendo a la propiedad el cumplimiento de su deber legal de conservación; se ha autorizado y están en tramitación las actuaciones de aseguramiento dirigidas a frenar el deterioro del inmueble; el proyecto de reconstrucción de las zonas demolidas no ha completado la tramitación administrativa y urbanística necesaria, como le he dicho, ni reúne en el momento actual las condiciones técnicas exigidas para su autorización definitiva, y los instrumentos urbanísticos de protección del conjunto han sido reforzados mediante la modificación puntual del plan general informada favorablemente por la Comisión Local de Patrimonio. En definitiva, la actuación de la Comunidad de Madrid se está desarrollando con pleno respeto a la legalidad vigente y con un objetivo claro: garantizar la conservación, recuperación y adecuada protección de este bien patrimonial.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="36879" />
+          <seg>Tiene la palabra la señora Velasco.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="36880" />
+          <seg>Muchas gracias, señor González. Le voy a pedir que, por favor, me conteste usted ahora si van a aprobar el proyecto de construcción de los ocho bloques de edificios que ha presentado la propiedad al ayuntamiento y que el ayuntamiento ha aprobado ya, haciendo una modificación del plan general urbano. Ese dato para nosotros es fundamental porque es la clave de todo.</seg>
+          <seg>Y, respecto a la reconstrucción del edificio principal, ya que no les consta la presentación del proyecto de reconstrucción, yo no sé si ustedes tienen la potestad de reclamar que se presente lo antes posible y que se ejecute, porque es que han pasado nueve años desde la demolición y el edificio está en verdadero riesgo de ruina, como nos dijo en la pasada comisión el presidente de la Asociación de Chamartín de la Rosa.</seg>
+          <seg>Y también decirle que...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="36880" />
+          <seg>Tiene que finalizar, señora Velasco.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u60">
+          <pb n="36880" />
+          <seg>..., si se construye este proyecto, ellos lo van a volver a recurrir a los tribunales; ténganlo ustedes presente. Contésteme, por favor. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="36880" />
+          <seg>Adelante, señor González.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u62">
+          <pb n="36880" />
+          <seg>Gracias, señor presidente. Le contesto. En cuanto a la obligación, no han presentado ninguna documentación para la reconstrucción del edificio. Nosotros les instamos, y, como tiene que tramitarlo el ayuntamiento, tan pronto como lo presenten al ayuntamiento, igual que hicimos la otra vez, la comisión se pronunciará.</seg>
+          <seg>En cuanto a lo que es la tramitación del plan general para las actuaciones de tutela patrimonial descrita, la Comisión Local de Patrimonio ha emitido informe favorable, con prescripciones respecto a la modificación puntual del Plan General de Ordenación Urbana, y es Urbanismo quien tiene que tramitar la resolución o la no resolución; por tanto, el posicionamiento tiene que ser en esa Comisión de Urbanismo, no en la Comisión de Patrimonio. Y, por supuesto, cualquier implicado tiene la potestad de ir a los tribunales y nosotros de responderle en función de nuestro marco competencial, que es donde tenemos que actuar.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="36880" />
+          <seg>Muchas gracias, señor González. Pasamos al sexto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>PCOC-2320/2026 RGEP.9657. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Alicia Torija López, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: se pregunta por la situación actual de aprobación en la que se encuentran los catálogos de bienes y espacios protegidos de los Ayuntamientos de la región y cuya aprobación depende de un informe preceptivo y vinculante de la Consejería con competencia en materia de patrimonio cultural. Señora Torija, tiene usted la palabra.</head>
+        <u who="#torija-lopez" ana="#regular #turno.intervencion" xml:id="u64">
+          <pb n="36881" />
+          <seg>Gracias, presidente. Señor director general, le pregunto por la situación actual de los catálogos de bienes y espacios protegidos de los ayuntamientos de la región, y le pregunto por ellos porque estamos hablando probablemente del instrumento más importante de protección preventiva del patrimonio cultural de la Comunidad de Madrid; no estamos hablando de los grandes monumentos ya declarados bienes de interés cultural o patrimonial, estamos hablando de aquellos miles de bienes que solo pueden llegar a ser protegidos si previamente han sido identificados, estudiados e incorporados a un catálogo municipal. La propia Ley de Patrimonio de 2013 estableció la obligación de contar con esos instrumentos y tenerlos listos en dos años, después llegó la ley de 2023 y volvió a reconocerlos como piezas esenciales del sistema de protección patrimonial, y, como han pasado más de diez años desde aquella primera ley, quisiera saber cuántos municipios disponen actualmente de catálogos adaptados y plenamente operativos, cuántos expedientes se encuentran pendientes de informe de la Comunidad de Madrid y cuál es el tiempo medio de tramitación, porque los catálogos no son un trámite urbanístico más, son la diferencia entre que un bien pueda ser protegido o desaparezca antes de que la Administración llegue siquiera a conocerlo. Y los ejemplos son conocidos: en el propio Convento de las Damas Apostólicas, del que hemos estado hablando aquí, nos recordaron qué ocurre cuando la protección llega tarde; el debate reciente sobre el hotel cápsula que se va a construir en Lavapiés a costa del patrimonio madrileño nos habla de bienes cuyos valores culturales, sociales o identitarios no encajan fácilmente en las categorías patrimoniales tradicionales con las que ustedes siguen funcionando, incluso el Ayuntamiento de Madrid, que juega en otra liga respecto a lo que pasa en otros municipios de la región y que ha invertido más de 1 millón euros en la elaboración de su catálogo, sigue presentando importantes lagunas en ámbitos tan relevantes como el patrimonio arqueológico o las fortificaciones de la Guerra Civil, y por eso le pregunto si la Comunidad de Madrid dispone realmente de una estrategia para culminar, actualizar y fortalecer la red de catálogos de protección municipal, o si seguimos gestionando esa cuestión expediente a expediente, a salto de alerta por la prensa, por las redes sociales o por la denuncia de algún ciudadano o de la Fiscalía, sin una visión global del patrimonio que todavía queda en esta región por identificar y proteger. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="36881" />
+          <seg>Muchas gracias. Tiene la palabra el señor González.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u66">
+          <pb n="36881" />
+          <seg>Muchas gracias, señor presidente. Señora Torija, como usted bien sabe y como ya nos ha manifestado, los catálogos de bienes y espacios protegidos son el principal mecanismo del que disponen los ayuntamientos para garantizar la protección del patrimonio cultural en el planeamiento urbanístico local. Un catálogo actualizado es una herramienta de reconocimiento formal a través de la que se le otorga una protección jurídica real que abre la puerta a su conservación planificada, a su restauración con criterios técnicos y, al fin y al cabo, a su permanencia en el tiempo, y muchos de estos</seg>
+          <seg>bienes pueden acceder a líneas de ayuda de diferentes Administraciones públicas que, de otro modo, no estarían disponibles.</seg>
+          <seg>En cuanto al marco normativo y la aprobación de los catálogos, se encuentra directamente condicionada por lo dispuesto en la Ley 8/2003, de 30 de marzo, de Patrimonio Cultural de la Comunidad de Madrid, en particular por su disposición adicional sexta, que regula la actualización y adaptación al nuevo marco legal; esta disposición establece dos obligaciones fundamentales, como usted bien sabe, pero yo creo que es bueno recordarlas: la integración de los bienes culturales en el catálogo del patrimonio cultural de la Comunidad de Madrid en un plazo máximo de dos años desde la entrada en vigor de la ley, y la obligación de que los ayuntamientos que no hubieran adaptado sus catálogos desde 2013 procedan a su actualización o elaboración completa en este mismo plazo, sin que en ningún caso la inactividad pueda considerarse cumplimiento de esta obligación. Desde la dirección general se ha desarrollado una línea activa de apoyo a los municipios para facilitar el cumplimiento de estas obligaciones, y este apoyo se concreta, en primer lugar, en la aportación de toda la información que nosotros teníamos sobre bienes culturales extraída de los instrumentos de consulta de la propia dirección general; esta documentación, como usted bien sabe, incluye bienes de máxima protección, como los de interés cultural y patrimonial, yacimientos arqueológicos documentados y otros bienes de interés susceptibles de protección urbanística, y, con carácter previo a su remisión, esta información es objeto de una revisión técnica inicial para garantizar su correcta interpretación, especialmente en relación con determinados supuestos previstos en la normativa. Posteriormente, la información se remite a los ayuntamientos, que, con sus propios medios o mediante asistencia externa especializada, realizan el análisis y estudio detallado de los bienes susceptibles de inclusión en el catálogo. Y, finalmente, las propuestas elaboradas por los ayuntamientos son devueltas a la dirección general para su revisión, lo que supone el paso previo a la emisión del informe preceptivo y vinculante para su aprobación.</seg>
+          <seg>¿La situación en la que estamos? La respuesta es: muy pocos. Actualmente, conforme a la documentación que ha entrado en la casa, le puedo decir que en los últimos meses se ha producido un incremento de solicitudes por parte de los ayuntamientos para obtener información de base, lo que evidencia un mayor grado de implicación en el cumplimiento de la normativa; así, constan diversos municipios que ya han iniciado el proceso, con envío y recepción de listado de bienes, revisión técnica y elaboración de fichas de catálogo. Como ejemplo le puedo señalar que existen municipios con trabajos técnicos ya realizados y propuestas de renovación de catálogo, como Miraflores de la Sierra; otros, con listados elaborados y remitidos, como Puebla de la Sierra, Lozoyuela, Gascones o Leganés; otros municipios presentan expedientes en fase intermedia o pendientes de revisión, como Colmenar Viejo, Hoyo de Manzanares, Morata de Tajuña, Valverde de Alcalá o Torrelaguna, y, por último, hay municipios en fase incipiente o de futura solicitud, como es el caso del municipio de Algete. En todos los casos se aprecia una diversidad significativa en el número de fichas de catálogo y en el grado de avance de cada expediente, lo que pone de manifiesto la complejidad técnica del proceso.</seg>
+          <seg>No obstante lo anterior, la propia documentación pone de relieve que el plazo de tres años previsto por la ley ya se encuentra cumplido, existiendo un retraso generalizado en la elaboración y</seg>
+          <seg>aprobación de los catálogos municipales; este retraso responde fundamentalmente a una complejidad técnica, a la carga de trabajo que supone para los municipios, especialmente los más pequeños, y a la necesidad de realizar estudios detallados de los bienes para garantizar una correcta protección. Ante esta situación, la dirección general se encuentra en coordinación con la Subdirección General del Régimen Jurídico para analizar posibles soluciones dentro del marco normativo vigente, incluyendo la eventual adopción de medidas como la ampliación del plazo o el establecimiento de mecanismos de flexibilización.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="36883" />
+          <seg>Muchas gracias. Tiene la palabra la señora Torija.</seg>
+        </u>
+        <u who="#torija-lopez" ana="#regular #turno.replica" xml:id="u68">
+          <pb n="36883" />
+          <seg>Señor director general, he escuchado atentamente su respuesta y precisamente por eso todavía me preocupa más la situación, porque resulta difícil sostener que los catálogos son un instrumento estratégico de protección patrimonial y actuar después como si fueran una cuestión secundaria; y no lo digo yo, lo dice su propia dirección general en el informe emitido para la futura ley LIDER, esa nueva normativa urbanística estrella de Ayuso.</seg>
+          <seg>Su dirección general afirma expresamente la importancia del catálogo como elemento estratégico de protección patrimonial y urbanística y defiende mantener su papel dentro del sistema de planeamiento, que es lo que usted acaba de decir; sin embargo, ese mismo informe termina permitiendo que continúe la tramitación de una ley que transforma profundamente la naturaleza de los catálogos, una ley que los separa del planeamiento, una ley que cuestiona su carácter normativo, una ley que reduce progresivamente su papel dentro del sistema urbanístico, y ahí es donde está la contradicción, porque si los catálogos son tan importantes, como dice su propia dirección general, como usted acaba de decir, ¿por qué el Gobierno del que usted forma parte impulsa una reforma que los debilita? ¿En qué quedamos?, ¿son el papel fundamental de protección del patrimonio cultural o son un instrumento residual cuya función puede reducirse progresivamente sin consecuencias?, porque ambas cosas no pueden ser ciertas al mismo tiempo.</seg>
+          <seg>Y el problema de fondo es que esta discusión revela algo más profundo, revela una concepción del patrimonio extraordinariamente limitada, es decir, parece que estamos discutiendo el patrimonio en términos propios del siglo pasado, parece que solamente depende de la antigüedad, parece una vez más que el urbanismo o los intereses de otras consejerías están por encima de lo que tiene que formar parte del patrimonio cultural de las madrileñas y madrileños, parece una vez más que a la Convención de Faro y a lo que dice la ciudadanía no se le atribuye el valor suficiente..., ¡y ya no es solamente una cuestión de cuántos catálogos siguen pendientes!, la cuestión es si la Comunidad de Madrid sigue creyendo realmente en que los catálogos son un instrumento fundamental de protección o si ha decidido asumir silenciosamente que son una reliquia administrativa que hay que cargarse, porque si algo demuestra la experiencia de estos años es que, cuando falla un catálogo, no falla un documento, falla la protección del patrimonio, y no sirven ni las declaraciones irresponsables, que bastantes dolores nos han dado, ni su mantra de agilizar la burocracia, porque lo que hacen es robarnos nuestra identidad, nuestra memoria, nuestra cultura, e incumplir con el artículo 46 de la Constitución. Y les aviso: ¡no les</seg>
+          <seg>vamos a dejar! Hemos planteado numerosas enmiendas a este apartado de los catálogos de protección en la ley LIDER; por favor, revisen su punto de vista.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="36884" />
+          <seg>Muchas gracias. Tiene la palabra el señor González.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u70">
+          <pb n="36884" />
+          <seg>Muchas gracias, señor presidente. Usted lo ha dicho, y además ha hablado ya de lo que ha salido desde la dirección general a la consulta que se hace en la tramitación de la ley LIDER, se han enviado las consideraciones, lo que entendemos desde la dirección general, por lo que apostamos, y usted sabe que es por que se mantengan los catálogos como elemento estratégico de protección de patrimonio cultural dentro del departamento urbanístico; eso es lo que nosotros hemos alegado a la consulta que se nos ha hecho a la dirección general, manteniendo lo que hasta ahora he defendido. Y estas son las conclusiones, y se las voy a leer: “El borrador del anteproyecto de la ley LIDER introduce una desvinculación progresiva del catálogo respecto del planeamiento urbanístico y una municipalización de su tratamiento y contenido normativo, lo que puede suponer una merma del control sectorial en materia de patrimonio cultural.” Eso es lo que decimos desde la dirección general, ¡eso es lo que decimos!, que está en tramitación, y, a consulta a la dirección general, es lo que decimos. Además, frente a ello...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="36884" />
+          <seg>Señor González, me temo que ha agotado su tiempo, pero le he dejado unos segundos porque estaba leyendo un documento. Sustanciado este punto del orden del día, muchas gracias, señor Bartolomé, por su visita a esta comisión, y pasamos al séptimo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u72">
+          <pb n="36884" />
+          <seg>¿Algún ruego?, ¿alguna pregunta? (Pausa.) Se levanta la sesión. Muchas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 6 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

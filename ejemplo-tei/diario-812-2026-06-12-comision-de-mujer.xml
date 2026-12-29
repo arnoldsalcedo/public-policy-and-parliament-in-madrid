@@ -1,0 +1,889 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-06-12-comision-de-mujer-812" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 812, Comisión de Mujer, 2026-06-12 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Mujer</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Mujer, 2026-06-12</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="174" xml:lang="es">174 intervenciones</measure>
+        <measure unit="words" quantity="19231" xml:lang="es">19231 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-29">2026-12-29</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 812</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2026-06-12">2026-06-12</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="7">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="7">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="166">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="247">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="174">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Mujer</name>
+          <date when="2026-06-12">2026-06-12</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 30 minutos).</note>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, señorías. Se abre la sesión de la Comisión de Mujer del día de hoy. Antes de cumplimentar el orden del día previsto, ruego, por favor, a los portavoces de los grupos parlamentarios que, de conformidad con lo dispuesto en el artículo 64.2 del Reglamento de la Asamblea, comuniquen, en su caso, las sustituciones existentes. ¿En el Grupo Parlamentario Vox?</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Buenos días. No hay ninguna.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Gracias. ¿Grupo Parlamentario Socialista? (Pausa.) Gracias. ¿Grupo Parlamentario Más Madrid?</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>No hay ninguna.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Gracias. ¿Y Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#gomez-rodriguez" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Sí, Alicia Sánchez-Camacho es sustituida por Lorenzo Pérez Rojo y David Parry por Gema Covadonga Fernández Revuelta.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Muchas gracias. Bien, pues ahora, como cuestión previa, quería proponer la alteración del orden del día. La cuarta pregunta, la 5014/25, iría en primer lugar, y después, sucesivamente, las tres posteriores. ¿Se acepta por la comisión? (Pausa.) Bien, pues procedemos a cumplimentar el orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-5014/2025 RGEP.21679. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Mariana Paula Arce García, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: valoración que hace el Gobierno de la Comunidad de Madrid en relación a la apertura del nuevo Centro de Atención Integral Especializada para Hombres Víctimas de Violencia Sexual. Comparece para dar contestación a la pregunta en representación del Gobierno el señor director general de Servicios Sociales e Integración de la Comunidad de Madrid, don Ignacio Ayres, a quien le doy la bienvenida a la comisión y le ruego se siente en la tribuna. Para formular la pregunta tiene la palabra doña Mariana Paula Arce García, diputada del Grupo Más Madrid, que tiene cinco minutos, así como otros cinco el Gobierno, para dar cumplimiento a esta pregunta; tiene la palabra, doña Mariana.</head>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Muchas gracias, presidenta. Bueno, voy a empezar por algo que yo creo que sería obvio, aunque a ustedes les encante retorcer la realidad, y es que para Más Madrid cualquier persona que sufre una agresión sexual merece una atención psicológica, integral y de máxima calidad, sin importar su género, su edad o su orientación sexual. La protección de las víctimas es una obligación institucional y por eso nos genera una gran indignación ver como este Gobierno ha utilizado</seg>
+          <seg>la creación de este centro exclusivamente para confrontar con el feminismo; han intentado montar un falso relato para sugerir que el movimiento feminista desatendía a los hombres. Es una estrategia discursiva burda y bastante irresponsable; levantar este recurso como un arma arrojadiza contra las mujeres no solo demuestra que no entienden nada de lo que defendemos, sino que instrumentaliza el sufrimiento de los hombres víctimas para arañar cuatro titulares en su guerra cultural. Nosotras, en Más Madrid, hemos sido pioneras al exigir este tipo de recursos; mientras ustedes buscaban el tuit fácil, nosotras presentábamos el programa Albatros, una propuesta integral y multisectorial para abordar de forma innovadora el chemsex y las adicciones emergentes, un programa transversal alejado del tabú y el estigma, centrado en la salud pública y en proteger al colectivo LGTBIQ+, especialmente a los hombres gays y bisexuales, que son quienes sufren de manera mayoritaria estas violencias sexuales en centros específicos. Pero es que además, como siempre, ustedes lo están gestionando mal. Sabemos que -es ahí donde va a ir mi pregunta- no hay un anuncio que no vaya acompañado de una chapuza; nos vendieron a bombo y platillo que este centro abriría en octubre -recordemos-, pero en octubre del año pasado, señor Ayres, y hoy en día el centro sigue cerrado, es decir, lo que le estoy preguntando ahora mismo es cómo está funcionando el centro contra las violencias sexuales contra las mujeres. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="37183" />
+          <seg>Muchas gracias, señoría. Tiene la palabra el señor director general, don Ignacio Ayres.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.intervencion" xml:id="u10">
+          <pb n="37183" />
+          <seg>Muchas gracias, presidenta. Señoría, el centro está abierto; ha dicho que está cerrado. (La Sra. ARCE GARCÍA: Bueno, perdón, quería decir abierto, por supuesto.) La valoración de su funcionamiento, que esté abierto, es positiva. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="37183" />
+          <seg>Muchas gracias, señor director general. Tiene la palabra, en turno de réplica, doña Mariana.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u12">
+          <pb n="37183" />
+          <seg>Perfecto, la valoración es positiva. No me va a dar ningún dato; bueno, pues voy a insistir porque usted sabe que el contrato que sacaron al principio fue una auténtica basura. Como ya les ha trasladado mi compañera Raquel Huerta en la Comisión de Vigilancia de las Contrataciones, han diseñado unos pliegos que han permitido adjudicar el contrato a una entidad que ofrecía tan solo el 44 por ciento de la oferta económica inicial, al borde de la baja temeraria. Díganme de verdad -me gustaría que me lo dijese porque precisamente ustedes no se caracterizan por hacer unas valoraciones económicas muy solventes, más bien tienen fama de ser poco tacaños en lo que se refiere a valoraciones económicas por la prestación de este tipo de servicios- cómo pretenden que alguien pueda prestarlo invirtiendo tan solo el 44 por ciento de la oferta inicial. Esta es la decisión política de su Gobierno, precarizar al máximo los servicios públicos que cumplen una función social; por eso, le vuelvo a preguntar: dígame su valoración del centro que está abierto y cómo está funcionando. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="37184" />
+          <seg>Muchas gracias, señoría; le quedan, doña Mariana, unos dos minutos para el último turno. Para turno de dúplica, el señor director general.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u14">
+          <pb n="37184" />
+          <seg>Gracias, presidenta. Señoría, la adjudicación ha cumplido la ley de contratos, no es ninguna chapuza. No se adjudicó en el mes de octubre porque ha habido ocho meses de contratación porque el primer adjudicatario inicial no cumplía luego con la documentación administrativa, el segundo adjudicatario presentó la garantía fuera de plazo y fue el tercer adjudicatario el que lo recibió; con lo cual, no fue la oferta más baja, tampoco fue la segunda más baja, sino que finalmente fue la tercera, es decir, el adjudicatario ni siquiera fue la oferta más económica de todas las que se recibieron. Por lo tanto, todo lo que ha dicho no se corresponde con la realidad, y, reitero, estamos satisfechos con el funcionamiento del centro. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="37184" />
+          <seg>Gracias, señor director general. Para su último turno tiene la palabra doña Mariana Paula.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="37184" />
+          <seg>Me dice que su contrato no es chapuza, pero lo que tienen ustedes son unos criterios cualitativos de valoración que son absurdos para un servicio tan sensible; puntúan más los metros cuadrados del local -20 puntos- o el protocolo de emergencias -10 puntos- en la metodología, que la experiencia o la capacitación de los profesionales. Estamos hablando de dar atención psicológica, jurídica y sexológica a hombres que han sufrido traumas gravísimos; eso es lo que ustedes van a dar. ¿Cuál es el problema con este modelo de pliegos? Que abre la puerta, como siempre, a empresas sin ninguna experiencia en lo social. Menos mal que en este caso se han terminado descartando -recordemos lo que usted ha dicho- la startup de coaching emocional, que casi se queda con el servicio; una empresa de coaching para atender a víctimas de violencia sexual.</seg>
+          <seg>Para terminar, hablemos de números, porque las prioridades de su Gobierno se ven en los presupuestos. Es flagrante la infrafinanciación estructural que sufren las mujeres víctimas de violencia sexual de esta comunidad respecto a este nuevo centro -a lo mejor usted no me puede responder, pero estaría bien que me lo hubiese respondido Patricia Reyes-. Hagamos matemáticas básicas con sus propios datos: en el Cimascam, el centro de atención de mujeres, el año pasado atendieron 850 mujeres; con el importe de la licitación toca unos 830 euros por mujer, que, tras la adjudicación, quedó en 714 euros por mujer. En el Serpaicam, es decir, el nuevo centro de hombres, la previsión es atender a 100 hombres -dicho por su propia presidenta en un tuit-; el importe de la licitación salía a 4.642 euros por usuario y, tras la adjudicación, se queda en un número que no está nada mal de 2.052 euros por hombre, casi el triple de inversión por usuario hombre que por mujer. Y realmente no es que nos parezca mal, a lo mejor el problema es que lo que nos parece mal es la poca inversión que se hace en las víctimas mujeres. Ese es el problema, no es que nos parezca mal que se invierta 2.000 en hombres víctimas de violencia sexual. Entonces, a mí lo que me preocupa es que siempre están haciendo lo mismo, están utilizando el centro para atacar algo ideológico, que para ustedes es el feminismo, y dejan de redactar pliegos como un regalo para las empresas piratas, porque conocemos, y por suerte vamos a tener más preguntas en esta...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="37185" />
+          <seg>Señoría, debe ir terminando.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="37185" />
+          <seg>Bueno, y dejen, por favor, de redactar pliegos que son un regalo, como decía, para empresas piratas y póngase a trabajar para que, de una vez por todas, este centro tenga los profesionales formados, criterios públicos dignos y no deje atrás a ninguna de las mujeres.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="37185" />
+          <seg>Muchas gracias, señoría. Para el cierre del debate tiene la palabra el señor director general.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="37185" />
+          <seg>Gracias, presidenta. Me alegra que se felicite porque el centro está abierto. Funciona perfectamente, el pliego funcionó como tenía que ser en materia de contratación y la empresa adjudicataria fue la que debía ser empresa adjudicataria. Es que el sistema funciona; no existe, no hay, ni suerte ni casualidades. Matemáticas básicas -no sé, por decirle algo, matemáticas básicas-: España sigue a la cabeza de la pobreza infantil. Me dirá: ¿y qué tiene que ver? Bueno, de esa pobreza infantil, que son 3 millones de niños, 1,5 aproximadamente son niñas, y ustedes repiten todos los días que van a gobernar hasta el 2027 y más allá. Más allá es más allá de un millón de niñas pobres cada año, condenadas -según ustedes- porque la pobreza se hereda, ¿verdad? Pues ustedes están haciendo niñas pobres cada año, un millón y medio de niñas; eso son matemáticas básicas.</seg>
+          <seg>Matemáticas básicas: la semana pasada conocimos que el Gobierno se gastó 170 millones de euros en asesores en Moncloa, más de 400 en Presidencia del Gobierno. ¡Oiga, igual pueden reducir alguno y destinar ese dinero a la violencia contra las mujeres! Es una sugerencia de matemáticas básicas, pero vamos, que, por lo demás, podría decirlo usted. (Rumores.) Por suerte, igual por suerte, eso se soluciona dentro de unos meses si convocan elecciones.</seg>
+          <seg>En cuanto al resto de cuestiones, el centro funciona perfectamente. No son 100 personas el objetivo, sino que 100 personas son las que cada año se detectan que entran a través de sanidad con esas dificultades, no es que se vaya a atender a 100 personas; con lo cual, los números que ha hecho usted son falsos, o sea, es una simulación que usted se ha inventado de que se va a atender nada más que a 100 personas. Cada año por sanidad entran 100 persona; eso son matemáticas básicas también. Muchas gracias, señoría.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="37185" />
+          <seg>Muchas gracias. Pues, finalizado el primer punto, pasamos al segundo punto del orden del día. Y muchísimas gracias, señor director general; puede retirarse.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-1871/2026 RGEP.7369. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Aitana Garrido Ali, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué planes tiene el gobierno para luchar contra la violencia de género en la Comunidad de Madrid? Comparece para dar contestación a la pregunta en representación del Gobierno la señora directora general de la Mujer de la Comunidad de Madrid, doña Patricia Reyes, a la que le doy la bienvenida a esta comisión y le ruego, por favor, que tome asiento. (Pausa.) Bien, para formular la pregunta tiene la palabra doña Mariana Arce, diputada del Grupo Parlamentario Más Madrid.</head>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u22">
+          <pb n="37186" />
+          <seg>Buenos días, señora Reyes. ¿Qué tal? Había puesto en mi intervención que este era el primer punto del orden del día y que me parecía correcto en esta última comisión de este periodo legislativo que hablásemos de violencia machista. Me van a preguntar que por qué hago esta pregunta si la hice hace poco en el pleno; pues justamente la vuelvo a hacer porque en el pleno la consejera me echó balones fuera, y yo creo que usted, que sí que está metida en este tema, es la directora general, me va a poder contestar justamente qué planes tienen para luchar contra la violencia machista. Voy a hacer una cosa, y es que me voy a anticipar, ¿vale, señora Reyes? Le voy a pedir, por favor, que no instrumentalice el feminismo como suele hacer el Partido Popular y que hablemos de lo que podemos hacer y de en qué estamos fallando desde aquí en la Comunidad de Madrid. Le pediría que no me hable de Sánchez, como ha hecho el anterior compareciente, que nada tiene que ver con esta comisión; le pediría que no externalizase toda la culpa a los fallos de las pulseras antimaltrato, al sistema VioGén o a la falta de efectivos de Policía Nacional o Guardia Civil, que es lo que me dijo su consejera. Hablamos de las competencias directas, que para eso estamos en esta comisión, que es autonómica.</seg>
+          <seg>La situación de Madrid usted la conoce perfectamente; han aumentado más de un 5 por ciento las denuncias el último año, superando las 33.500, y casi 4.000 mujeres renunciaron a declarar por miedo a su agresor o por falta del escudo institucional real, un 20 por ciento más que el año pasado. Y, al final, ustedes están congelando la inversión. Sabe que los ayuntamientos de su mismo color político tienen una complicidad con su dirección general y desvían el foco y vacían de contenido la lucha institucional; por ejemplo, miren en Galapagar su programación para el Día de la Mujer: en lugar de brindar los recursos locales, organizan torneos de parchís, partidas de mus y campeonatos de chinchón. O miren en Móstoles, que para conmemorar el 8 de Marzo se organizó un taller coloquio taurino sobre la mujer y el toro. Señoría, ¿su estrategia para combatir el machismo es a golpe de timbas de cartas y capote? No lo creo. Usted sabe que eso no es gestionar igualdad, es frivolizar de forma sangrienta la seguridad de las madrileñas; por eso le pregunto: ¿qué planes del Gobierno existen para luchar contra la violencia de género en la Comunidad de Madrid? Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="37186" />
+          <seg>Gracias, señoría. Para contestar a la pregunta tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u24">
+          <pb n="37186" />
+          <seg>Muchas gracias, presidenta. Gracias, señoría. Por supuesto que voy a hablar de las pulseras antimaltrato cuando tenga que hablar, porque en la Comunidad de Madrid afecta a muchas mujeres madrileñas que tienen órdenes de alejamiento y que están sufriendo las consecuencias de que esas pulseras no funcionen bien, y así lo tenemos acreditado y documentado; incluso la ministra de Igualdad nos pidió que enviáramos la información -parece ser que ella no la tiene, que claro que la tiene-. La hemos enviado y no nos ha</seg>
+          <seg>hecho ni caso, ni contesta a las cartas. Y lo vamos a seguir denunciando, téngalo usted claro. Yo entiendo que usted y su grupo están en ese gobierno y no le interesa, pero vamos a seguir hablando de ello; como también vamos a seguir hablando de lo que está pasando con VioGén.</seg>
+          <seg>En VioGén algo está pasando que no funciona. Las últimas mujeres asesinadas en la Comunidad de Madrid estaban valoradas con riesgo bajo, y eso no puede ser, o habían desaparecido: estaban en VioGén y se habían dado de baja; eso es algo que mejorar -digo yo, ¿no?-; mejorar no, hay que cambiarlo porque les decimos a las mujeres que denuncien, denuncian, ¿y encima son asesinadas porque no se les hace bien la valoración del riesgo? Vamos a seguir denunciándolo sin hacer lo mismo que hacen ustedes, que es muchas veces echarnos las víctimas en cara. No, no vamos a hacer eso, vamos a ser responsables y simplemente vamos a colaborar, como hacemos yendo a los comités de crisis, etcétera. Y lo siento, he tenido que decir esto porque claro que vamos a seguir hablando de lo que afecta a las víctimas de violencia de género de la Comunidad de Madrid.</seg>
+          <seg>En cualquier caso, me pregunta usted los planes que tiene el Gobierno para luchar contra la violencia de género; vengo aquí, comisión tras comisión, y lo explico. Usted bien sabe que para la Comunidad de Madrid y la Dirección General de la Mujer es una prioridad la lucha contra la violencia de género y tenemos la red más extensa y más especializada de todas, aunque usted se empeña en repetir lo contrario; así que lo que vamos a hacer -luego le daré más detalles- es continuar trabajando como hasta ahora, teniendo en cuenta las necesidades detectadas, que vamos a seguir evaluando con servicios innovadores, muchos de ellos pioneros, como los que tenemos ahora, que no existen en otras comunidades autónomas. Y vamos a seguir trabajando por los resultados, por obtener mejores resultados. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="37187" />
+          <seg>Muchas gracias, señora directora general. Tiene la palabra, para el turno de réplica, doña Mariana.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u26">
+          <pb n="37187" />
+          <seg>A ver, señora Reyes, no saque tanto pecho. Por ejemplo, en el caso de Petro, de Petronila, de Hortaleza, ella estaba en el sistema VioGén, se supone que tenía que estar protegida, le tenían que haber dado una solución habitacional, y aquí lo que hizo Telemadrid, la televisión de todos, fue que la acusó de inquiokupa. Ustedes no le dieron una solución habitacional y así estamos con muchas mujeres en la Comunidad de Madrid. Tenemos un problema de soluciones habitacionales para las víctimas que denuncian, que van a los centros y que, de repente, tienen que salir de los centros; por suerte vamos a tener una comparecencia para mirarlo a fondo, pero usted sabe que faltan recursos. Luego, hablaremos y espero que se quede a escuchar esa comparecencia.</seg>
+          <seg>Me encanta cómo saca pecho de la red. ¡Claro que la red está bien! Estaba bien hace veinte años, ustedes van mejorando; igual que la ley del 2005 estuvo muy bien, pero el problema es que no se puede mantener usted diciendo: hicimos una ley en el 2005. ¡No, por supuesto!, tienen que adaptarla y no han hecho nada. Seguimos sin estrategia contra la violencia de género, sin plan de igualdad, ¡les da igual! Y el presupuesto -usted lo sabe- ha empezado a caer cada vez más.</seg>
+          <seg>Luego, mi compañera se lo va a comentar, pero usted sabe que el dinero para los convenios de los ayuntamientos prácticamente viene del Pacto del Estado; prácticamente todo, solo hay un tanto por ciento muy pequeño que tiene que poner la comunidad junto con los ayuntamientos, es decir, de ese dinero que hay que poner, el 60 por ciento lo tiene que poner la comunidad, de una fracción muy pequeña, es decir, que se mantienen gracias al Pacto de Estado. Entonces, no me diga que ustedes están haciendo una gran inversión porque no la están haciendo, ¡están dejando a las mujeres!</seg>
+          <seg>Hablaremos más en conciencia, pero también sabe que en los centros de acogida al año estas mujeres tienen que irse. Sabemos que los tienen que arreglar, que hay algunos que tienen graves problemas. Hablaremos del centro Trama, del que ustedes nunca nos han querido informar porque estaba judicializado; ya no lo está, le pusieron una multa ridícula de 3.000 euros, 1.500 por maltratar a mujeres y a niños, ¡1.500!, y, luego, otros 1.500 porque administrativamente no tenían la titulación requerida. ¿Usted cree en serio que 3.000 euros de multa es suficiente para esta ocasión? Vale, han cambiado la contrata, pero no la han cambiado porque hayan dicho no queremos que sea Trama. No, no, es que Trama directamente no se ha presentado. Por eso necesito que me diga si están impulsando algo. ¿Van a hacer algo? ¿Van a invertir más en los presupuestos del año que viene? ¿Vamos a conseguir invertir más justamente cuando estamos viendo que los datos indican que esté aumentando las violencias machistas?</seg>
+          <seg>También tenemos la violencia digital, y no me vale esa campaña que hicieron en su momento; necesitamos políticas y acciones claras. ¿Me puede responder, por favor?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="37188" />
+          <seg>Muchas gracias, señora Mariana; le quedan unos once segundos para el último turno. Tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u28">
+          <pb n="37188" />
+          <seg>Gracias. Es muy complicado responder porque usted ha hecho aquí un totum revolutum de cosas; en cualquier caso, le voy a hablar de lo que tengo que hablar. Hemos creado en los últimos años un nuevo centro de crisis con fondos MRR, eso sí, para el acondicionamiento del inmueble, las obras del inmueble, pero lo seguimos manteniendo desde la Comunidad de Madrid.</seg>
+          <seg>El dinero del Pacto de Estado parece que lo sacan ustedes de su bolsillo; quien se comprometió a financiar el Pacto de Estado fue el Gobierno del Partido Popular de Mariano Rajoy, fue el Gobierno del Partido Popular el que promovió el Pacto de Estado. Y gracias a eso no solo la Comunidad de Madrid está muy bien, gracias a eso se financian muchos recursos de todas las comunidades autónomas de España, y está muy bien. Y espero que se siga manteniendo porque en el Ministerio de Igualdad están haciendo cosas que no entendemos; como no dan cuenta de los presupuestos, ustedes con los presupuestos de 2023 están quitando dinero de determinadas partidas, como del programa Corresponsables, y no sabemos a dónde han ido; están quitando dinero de igualdad que no sabemos a dónde va. En cualquier caso, tenemos ese nuevo centro de crisis que se une a otro 24 horas que ya teníamos. El año pasado, en 2025, se inauguró el Ceinpro, algo que no existe en otras comunidades autónomas, un centro para mujeres que por necesidad se encuentran ejerciendo la prostitución sin</seg>
+          <seg>necesariamente ser víctimas de explotación o de trata; tenemos un centro para estas mujeres con unidad móvil. En 2025 también se creó un nuevo centro específico para mujeres jóvenes con discapacidad víctimas de violencia de género. Se han incrementado también los puntos municipales del Observatorio de Violencia de Género, uno en la mancomunidad de Las Vegas y dos puntos municipales más en Madrid. Este año 2026 también está previsto que se abra un nuevo punto en Madrid. Ya hablaré después de los convenios, porque tengo una pregunta sobre ello y me detendré en eso.</seg>
+          <seg>También le digo que, con el fin de buscar la excelencia en la prestación de estos servicios, se han iniciado diversas actuaciones en los últimos meses que finalizarán en un conjunto de propuestas de mejora para los servicios de la red de atención a víctimas de violencia de género.</seg>
+          <seg>En cuanto a los puntos municipales, se está realizando un análisis y nos reunimos con todos. No miramos el color político; usted lo sabe bien y me lo decía el otro día, aparte de que sabe que me reúno con todos los representantes de los puntos municipales, da igual el color político que tengan, ¡faltaría más!, porque lo que nos importa son las mujeres víctimas de violencia de género, estén en el ayuntamiento o en el municipio en el que estén. Para ello se está llevando a cabo un análisis que permita reconocer y documentar buenas prácticas en estos contextos para...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="37189" />
+          <seg>Señora directora, ha consumido su tiempo, lo siento.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u30">
+          <pb n="37189" />
+          <seg>Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="37189" />
+          <seg>Gracias. Señora Arce, ¿quiere usar los once segundos?</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u32">
+          <pb n="37189" />
+          <seg>Lo único que le digo es que el dinero del Pacto de Estado estaba a cero cuando llegó este Gobierno progresista, es decir, que mucho hablar del dinero, pero estaba a cero para poder dar el dinero a los ayuntamientos. Y, luego, le recuerdo Casarrubuelos; es decir, usted no habla, pero sí que está pasando. El problema es el color político.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="37189" />
+          <seg>Señoría, ha consumido su tiempo.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u34">
+          <pb n="37189" />
+          <seg>Y también le pido que hable con todos sus municipios que son del PP y que no están adheridos al sistema VioGén.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="37189" />
+          <seg>Doña Mariana, muchísimas gracias.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="37189" />
+          <seg>Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="37189" />
+          <seg>Bien, terminado este punto, pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-1872/2026 RGEP.7370. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Aitana Garrido Ali, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué planes tiene el gobierno para mejorar los convenios de colaboración con las entidades locales firmados por la dirección general de mujer? Comparece para dar contestación a la pregunta igualmente la directora general, doña Patricia Reyes. Y para formular la pregunta tiene la palabra doña Aitana Garrido Ali, diputada del Grupo Parlamentario Más Madrid.</head>
+        <u who="#garrido-ali" ana="#regular #turno.intervencion" xml:id="u38">
+          <pb n="37190" />
+          <seg>Gracias, presidenta. Buenos días, señora Reyes. Los convenios de colaboración con las entidades locales son la principal herramienta con la que cuenta la Comunidad de Madrid para garantizar la atención a las mujeres en nuestra región, pero cuando hablamos con los ayuntamientos, con las técnicas de igualdad y con las trabajadoras que sostienen estos servicios, el mensaje que se repite una y otra vez es que faltan recursos, manos, y se sienten impotentes al no tener capacidad para responder a la demanda que, por desgracia, no deja de crecer. Por eso le pregunto: ¿qué planes tiene el Gobierno para mejorar los convenios de colaboración con las entidades locales firmados por la Dirección General de Mujer? Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="37190" />
+          <seg>Para contestar a la pregunta tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u40">
+          <pb n="37190" />
+          <seg>Muchas gracias. Antes de responder, quería hacer una puntualización; como sabe, el Real Decreto Ley 9/2018, para el desarrollo del Pacto de Estado contra la Violencia de Género, devolvió las competencias en materia de violencia de género a las Administraciones locales; ahora mismo son competencia de la Administración local.</seg>
+          <seg>En la Comunidad de Madrid respetamos los marcos institucionales y no nos cabe la menor duda de que las corporaciones locales tienen mucho que decir en este sentido, si bien, como decía antes, para el Gobierno del Partido Popular es una prioridad la lucha frente a la violencia contra la mujer. Por ello, para asegurar la proximidad de los recursos a las víctimas en todo el territorio y a sus hijos, que también son víctimas, el Gobierno de la Comunidad de Madrid sigue y seguirá manteniendo los convenios que aseguran la financiación de los puntos municipales. Estos convenios con las entidades locales se vienen suscribiendo desde el año 2004. Antes de la ley se hizo un pequeño proyecto piloto, y los que actualmente están en vigor se firmaron en el año 2023; en alguno se ha hecho alguna modificación, alguna adenda. De cara al año 2024 -creo que es importante porque se han ido mejorando a medida que vencían-, se modificó y actualizó el contenido de los convenios con el fin de mejorar los servicios proporcionados a las víctimas de violencia y también para fomentar el empleo de calidad de las profesionales que trabajan en los puntos; de esta forma, se aumentaron las plantillas existentes en los puntos, eliminando esta precariedad laboral de las trabajadoras, que muchas estaban a jornada parcial. Con estos objetivos se fijaron esas jornadas completas, estableciendo unos tramos de población. En los municipios de más de 180.000 hay tres psicólogos -psicólogas, porque son casi todas mujeres- de atención a las mujeres, dos trabajadoras sociales, una asesora jurídica y una psicóloga de atención a menores; antes no había psicólogos infantojuveniles con jornada completa, ahora sí que están. En</seg>
+          <seg>municipios de 90.000 a 180.000 tenemos dos psicólogas, dos trabajadoras sociales, una asesora jurídica y una psicóloga de atención a menores, y en los de menos, uno de cada especialidad. Yo quiero destacar que estos nuevos convenios supusieron un esfuerzo económico considerable para la Comunidad de Madrid -bien empleado, por supuesto-, y el presupuesto total se incrementó en 3 millones de euros. El presupuesto del año 2026 para estos convenios es de 11.635.804,36 euros, y la mayoría de los convenios finalizan el 31 de diciembre de 2027, por lo que en breve plazo -de hecho, ya hemos empezado conversaciones- iniciaremos las negociaciones, porque lleva mucho tiempo de negociación, para los siguientes convenios. En cualquier caso, en la siguiente respuesta, después de escucharla a usted, le voy a decir medidas en las que estamos trabajando antes de que finalicen estos convenios para intentar dar un apoyo extra desde la Comunidad de Madrid. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="37191" />
+          <seg>Muchas gracias, señora directora. Tiene la palabra en turno de réplica doña Aitana.</seg>
+        </u>
+        <u who="#garrido-ali" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="37191" />
+          <seg>Gracias. Nos comenta que no son competencias autonómicas, pero yo creo que cuando ustedes firman convenios se dan porque algo al respecto tienen el deber de hacer, que creo que es para lo que estamos aquí. Cuando hablamos con los consistorios hay una palabra que aparece constantemente y es agotamiento; un agotamiento de las psicólogas, trabajadoras sociales, asesoras jurídicas, de las técnicas de igualdad, que son las que sostienen estos servicios. Hablo de las profesionales que atienden cada vez más casos con lo que siguen siendo plantillas insuficientes y recursos que no crecen al ritmo que las necesidades que tenemos. Por eso es absolutamente imprescindible y urgente que se sigan reforzando los servicios de atención y, muy especialmente, como usted comentaba, el servicio de psicología. Pero en este servicio necesitamos unos profesionales más estables, que sigan con unos contratos dignos y no con plazas itinerantes, porque detrás de esa itinerancia hay una realidad que es muy dura, y es que una mujer que ha conseguido reunir el valor para pedir ayuda puede encontrarse con que la psicóloga que la estaba acompañando ya no está, y esto significa romper un vínculo de confianza que se construye durante meses en situaciones muy muy complicadas.</seg>
+          <seg>También reclaman recursos específicos para la prevención y la sensibilización, porque es imposible que los equipos técnicos, que están saturados con la atención directa, puedan asumir además las tareas de prevenir las violencias machistas en toda una localidad. Además, la prevención no puede ser el pariente pobre de estos convenios ni podemos agarrarnos a ese mínimo obligatorio, un 10 por ciento, que se exige que se imparta el personal de los puntos, porque cuando analizamos estos convenios descubrimos que una parte muy importante de la financiación procede de los fondos, como le decíamos, estatales y europeos. Valga poner un ejemplo, en San Fernando de Henares el 86 por ciento del presupuesto está destinado a actuaciones contra la violencia de género financiadas a través de los fondos del pacto de Estado y del 14 por ciento restante destinado a igualdad, una de las partes, también sigue dependiendo de fondos europeos. Le preguntábamos -es una pregunta sencilla-, porque lo queríamos saber, dónde está el esfuerzo de la Comunidad de Madrid para reforzar esos servicios que el municipalismo lleva años advirtiendo que son insuficientes. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="37192" />
+          <seg>Muchas gracias, señoría. Tiene la palabra ahora en turno de dúplica la señora directora general; un minuto cuarenta.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u44">
+          <pb n="37192" />
+          <seg>Muchas gracias, señoría. Mire, si se firman esos convenios no es porque exista una obligación específica, sino porque es una prioridad para el Gobierno de la Comunidad de Madrid acercarnos a las víctimas, que las víctimas sean atendidas en su lugar de domicilio, y porque queremos atender a todas las víctimas, llegar a todas las víctimas de la Comunidad de Madrid. Y somos conscientes, ¡claro que somos conscientes!, porque hablamos con los municipios, de que existe una gran demanda en atención psicológica, cada vez más en todos los municipios; además, los casos son cada vez más complicados, se extienden en el tiempo y por eso estamos ya barajando, como le decía, antes de que finalicen los convenios, antes de negociar los nuevos -ahí ya se verá qué se hace-, la posibilidad de dar un apoyo extra, además del que ya existe, con ese servicio itinerante, que suena un poco extraño, pero las psicólogas se desplazan a los puntos y las usuarias -en este caso el servicio que tenemos hasta ahora es para menores -, los menores, son atendidos por la misma psicóloga o el mismo psicólogo durante todo ese tiempo; se genera un vínculo también. Lo que estamos haciendo es trabajar, primero, en un diseño de un modelo concreto de intervención que podrá facilitar el trabajo de las profesionales y también un modelo que evalúe la satisfacción de las usuarias.</seg>
+          <seg>Al margen de todo esto -que veo que me queda poco tiempo-, sí que le diré que también estamos trabajando en la firma de -no sabemos el modelo jurídico que será- probablemente un convenio para hacer algo parecido a lo que se hace ya con ese servicio itinerante, pero para psicólogos de adultos, que haya un servicio -no sabemos si será con el Colegio de Psicología de la Comunidad de Madrid- para reforzar el apoyo psicológico de las víctimas. Y le decía, hemos aumentado las jornadas. Yo entiendo que es un trabajo complicado, pero, además, en este contrato o convenio sí que queremos incluir también el apoyo a las profesionales que están trabajando en estos puntos, porque sabemos que pasan por situaciones muy complicadas, muy críticas, y ellas también necesitan aquello de cuidar al que cuida, también necesitan un apoyo extra, y estamos trabajando en ello. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="37192" />
+          <seg>Muchas gracias, señora directora general. Para el último turno tiene la palabra doña Aitana; le queda un minuto.</seg>
+        </u>
+        <u who="#garrido-ali" ana="#regular #turno.replica" xml:id="u46">
+          <pb n="37192" />
+          <seg>Bueno, pues veo que realmente usted es consciente de las carencias que tenemos en este servicio y me alegro de que comente el convenio y de que vayan a ampliar ese servicio también para adultos, como ya se está haciendo en municipios como Rivas-Vaciamadrid. Sigue habiendo algo que no me encaja, porque las entidades locales siguen reclamando personal, siguen pidiendo ampliar plantillas, están desbordadas y los equipos técnicos siguen trasladando exactamente esos problemas año tras año; creo que ahí es necesario dar un impulso.</seg>
+          <seg>Han reducido en 1,5 millones de euros el presupuesto de la Dirección General de Mujer respecto al año pasado y, además, tienen veintiséis partidas presupuestarias con una ejecución inferior al 1 por ciento, señora Reyes; entre ellas encontramos unas partidas tan importantes como promoción</seg>
+          <seg>de la mujer, con un cero por ciento de ejecución, y hay acciones de prevención y sensibilización con un 0,06 por ciento. Por cierto, coménteselo a su compañera, la directora general de Juventud, porque hace apenas unos días le decía nuestro compañero Samuel Escudero que era falso y que ustedes no invertían en prevención.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="37193" />
+          <seg>Tiene que ir terminando, señoría.</seg>
+        </u>
+        <u who="#garrido-ali" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="37193" />
+          <seg>Discúlpeme. Antes de terminar, le quería hacer una pregunta concreta que ya trajimos y es la situación de Casarrubuelos con respecto al desplazamiento que tiene que hacer...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="37193" />
+          <seg>Vamos a ver, señoría, ha concluido su tiempo y la señora directora general tampoco tiene ya tiempo para contestar.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u50">
+          <pb n="37193" />
+          <seg>Yo, por responder a lo de Casarrubuelos, si quiere respondo brevemente. (Pausa.) Estamos en conversaciones con Casarrubuelos y Casarrubuelos está hablando con la mancomunidad. Estamos dando todas las facilidades posibles; de todas maneras, Casarrubuelos también es un ayuntamiento, tiene un alcalde y un gobierno de su partido, también pueden invertir ellos, utilizar dinero para invertir en la lucha contra la violencia de género, porque es una competencia local; aun así, estamos trabajando para colaborar. (Rumores.) De verdad, es que es muy complicado responder así, pero es una competencia municipal, repito, pueden invertir dinero en la lucha contra la violencia de género...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="37193" />
+          <seg>Señora directora, ya ha contestado; ya hemos concluido el tiempo. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-1986/2026 RGEP.7887. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª María Belén González Moreno, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Existe algún plan para evitar que la presión sobre los servicios de atención a mujeres afecte negativamente a las españolas que los necesitan? Comparece igualmente para dar contestación la señora directora general, doña Patricia Reyes. Y para formular la pregunta tiene la palabra doña Belén González.</head>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u52">
+          <pb n="37193" />
+          <seg>Muchas gracias, señora directora general. Como bien dice la pregunta, hoy le queremos preguntar si existe algún plan por parte de la comunidad para evitar que la creciente presión sobre los servicios de atención a las mujeres termine perjudicando a las españolas que realmente los necesitan.</seg>
+          <seg>Aquí se habla mucho de recursos, de protocolos, de perspectiva de género, de redes de atención, pero casi nunca se habla de algo que consideramos que es fundamental y es quién accede a esos recursos, qué demanda soportan los servicios y si existe capacidad suficiente para atender a todas</seg>
+          <seg>las mujeres que solicitan ayudas, es decir, queremos saber si hay listas de espera. Y esta cuestión es importante porque los recursos públicos no son ilimitados en ningún lugar, y supongo que tampoco lo son en la Dirección General de la Mujer; entendemos que las plazas de acogida son limitadas, que los servicios de atención psicológica son limitados -lo son los programas de acompañamiento, el asesoramiento jurídico, las ayudas económicas, en fin, todo-, y no sabemos si la demanda es creciente, pero, si lo es, ¿qué pasa? Cuando aumenta la demanda sin que aumente la capacidad del sistema, lo normal es que alguien acabe quedándose fuera o viendo retrasada la atención que necesita, ¿o es que aumentan los servicios según lo hace la demanda? Eso es muy difícil, pero si es así...</seg>
+          <seg>Nosotros llevamos tiempo denunciando que las Administraciones se niegan a analizar este problema, y lo hacemos desde una posición muy clara, que seguro que usted conoce, que es la defensa de la prioridad nacional. Una prioridad nacional que, por cierto, ya hemos incorporado en distintos acuerdos de gobierno con el Partido Popular, porque creemos que los recursos públicos deben servir, en primer lugar, para proteger a los españoles que han sostenido durante generaciones con su trabajo y con sus impuestos el sistema; son acuerdos, como le digo, con el Partido Popular, por lo que no le puede resultar a usted algo ajeno. Se lo preguntamos porque ya ocurre en la Comunidad de Madrid, por ejemplo, con las ayudas a la maternidad, que como van destinadas a mujeres de hasta 30 años y como la media de la maternidad en España es superior, las españolas se quedan fuera de toda ayuda; pero se quedan fuera de toda ayuda en el transporte también, en las ayudas a la vivienda; se quedan fuera del acceso a los centros de educación infantil, y es que -usted ya lo sabe- para los españoles cada vez llegan menos ayudas. Creemos que esta reflexión también debe hacerse cuando hablamos de los recursos destinados a la atención a las mujeres, porque establecer prioridades cuando los recursos son limitados no es discriminar a nadie. Creemos que es legítimo preguntarse quién está accediendo a estos recursos y cuál es la presión real que soportan. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="37194" />
+          <seg>Muchas gracias, señoría. Para contestar a la pregunta tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u54">
+          <pb n="37194" />
+          <seg>Muchas gracias, señoría. Al formular su pregunta parece que da por hecho dos cuestiones: una, que existe presión en los centros que atienden específicamente a mujeres de la Comunidad de Madrid, y otra, que supuestamente esa presión afecta a las mujeres que lo necesitan, especialmente mujeres españolas. Y debo decir que aunque lo de la presión que alegan es más que discutible -en mi siguiente intervención lo explicaré con más detalle porque quiero seguir escuchándola-, me sorprende gratamente su pregunta, y me sorprende porque viene a decir que esos servicios son necesarios, son necesarios para las mujeres de la Comunidad de Madrid, sobre todo cuando su partido ha pedido que se elimine absolutamente todo el presupuesto de la Dirección General de la Mujer, de la que precisamente dependen todos y cada uno de esos servicios. Lo han pedido año tras año desde que negocian presupuestos, así que no me queda otra que darle la bienvenida a la realidad. Esos servicios son necesarios, por lo tanto, es necesario el presupuesto y por ello la Dirección General de la Mujer considero que no debe desaparecer; es más, si fuera cierto lo que dice de que la presión deja sin atender a mujeres españolas, necesitaríamos mucho más presupuesto, así que yo creo que deberían actuar en consecuencia la siguiente vez que haya que</seg>
+          <seg>negociar los presupuestos. En fin, en cualquier caso, le diré que si bien hay mucha demanda en estos servicios, como exponía antes, no se deja a ninguna mujer que acude o es derivada a ellos sin atender. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="37195" />
+          <seg>Muchas gracias, señora directora. Tiene la palabra, en turno de réplica, doña Belén González.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.replica" xml:id="u56">
+          <pb n="37195" />
+          <seg>Gracias, señora directora general. Nosotros no es que creamos que sean necesarios, creemos que toda esta estructura de la violencia de género debería de reconsiderarse, pero, dado que existe, lo que no queremos es que las mujeres españolas se queden fuera de estas ayudas, como pasa con otras tantas ayudas de la Comunidad de Madrid y del resto de España.</seg>
+          <seg>Durante años se nos ha dicho que cualquier reflexión sobre el impacto de la inmigración en los servicios públicos era poco menos que un tabú; sin embargo, la realidad es la que es. Y cuando una comunidad recibe un volumen creciente de población y mucha más que se espera, aumenta también la demanda sobre la sanidad, la educación. Usted nos dice que no existe ninguna presión sobre los recursos de su dirección general. Bueno, nosotros creemos, fíjese, con todo este tema de la inmigración, que resulta importante estudiar algunos datos oficiales relacionados con la violencia que sufren las mujeres. En el último informe anual sobre violencia de género. elaborado por el Consejo General del Poder Judicial, se recoge que más de un tercio de los hombres condenados por violencia de género son extranjeros; en consecuencia, las mujeres extranjeras víctimas representan el 38,4 por ciento del total, que es una población muy superior a su peso demográfico. La misma tendencia, lógicamente, observamos en las órdenes de protección que se conceden; es algo que no nos sorprende, porque ya sabemos que hay otros delitos que afectan directamente a la seguridad de las mujeres, como son las agresiones sexuales, en donde volvemos a encontrar una sobrerrepresentación muy significativa de extranjeros entre los autores. La izquierda no va a decir nada sobre esto porque ellos incentivan la llegada de ilegales de países donde en su cultura a las mujeres se les puede hacer de todo y culturas donde empujan en muchos casos a agredir a las mujeres, pero la realidad es que, según el informe sobre delitos contra la libertad sexual del Ministerio del Interior, en 2024, casi el 40 por ciento de las personas detenidas o investigadas por delitos contra la libertad sexual eran extranjeros, cuando la población extranjera en España representa en torno al 14 por ciento. Esto, nos guste o no, son los datos oficiales.</seg>
+          <seg>Señora Reyes, nos dice que no existe presión de ningún tipo, pero la cuestión, en cualquier caso, no es si hay que atender a una mujer vulnerable, ¡claro que hay que atenderla! Otra cosa es que no estemos muy de acuerdo con esta estructura, pero claro que pensamos que hay que atender a las mujeres vulnerables; bueno, a las mujeres y a los hombres. La cuestión es si la Comunidad de Madrid sabe quién utiliza estos recursos, qué presión soportan los servicios -usted nos dice que ninguna- y si se puede garantizar que ninguna española queda desplazada por la creciente demanda asistencial. Hablamos mucho de igualdad, pero igualdad también significa que una mujer española que necesita ayuda no se encuentre con una lista de espera o con una prestación agotada.</seg>
+          <seg>Se me acaba el tiempo, pero yo quería hacerle una serie de preguntas, así que para resumir simplemente quiero preguntarle si tiene previsto el Gobierno adoptar alguna medida para garantizar que las españolas tengan prioridad en el acceso a unos recursos públicos que ellas y sus familias han contribuido a sostener durante generaciones. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="37196" />
+          <seg>Muchas gracias, señoría. Tiene la palabra, en turno de dúplica, la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u58">
+          <pb n="37196" />
+          <seg>De nuevo, me alegra que diga que hay que atender a todas esas mujeres; a las víctimas de violencia de género hay que atenderlas, por supuesto, y a sus hijos también, porque son víctimas directas de esta violencia.</seg>
+          <seg>Yo le hablo de lo que me preguntaba. En este momento, le explico, los centros residenciales de la red presentan una ocupación que garantiza esa atención a las mujeres españolas y extranjeras. Y le doy datos concretos: los centros de emergencia -ahora le explicaré lo que supone un centro de emergencia- presentan una ocupación actual de un 70,77 por ciento; los centros de acogida, un 77,2, algo más elevada que en los centros de emergencia, pero con margen aún para garantizar la disponibilidad de plazas en caso necesario; por último, en lo que se refiere a los pisos tutelados, la ocupación actual es de un 76,6 por ciento. Estos porcentajes muestran que disponemos de recursos que permiten cubrir la demanda existente en cuanto a los centros residenciales; no obstante, le adelanto que en previsión de nuevas necesidades, porque cada vez hay mayor demanda, eso es cierto, se están iniciando actuaciones para la creación de un nuevo centro de acogida para mujeres víctimas de violencia, que contará además con programas muy específicos centrados en la formación para el empleo, para que con ello puedan recuperar su autonomía plena.</seg>
+          <seg>Estos centros de emergencia y acogida residenciales, y creo que es importante para que usted vea lo necesarios que son, proporcionan un alojamiento seguro a mujeres y a niños que corren peligro en muchas ocasiones -bueno, en la mayoría, en los centros de emergencia siempre- y, como comprenderá, no se les deja en la calle. Además, en ese alojamiento seguro se proporciona la manutención, tratamiento integral de recuperación que, desde los ámbitos psicológico, educativo, sociolaboral y jurídico, favorece la normalización de la unidad familiar. Una intervención que, como decía, les permite recuperarse de manera integral. Dicho esto, en lo relativo a los puntos residenciales sí le diré que los puntos municipales -lo he explicado antes- se ha detectado un importante incremento de la demanda en el área de atención psicológica, y ya he explicado un poco cómo vamos a intentar reforzarla antes de que se negocien los nuevos convenios; además vamos a hacer una supervisión externa, que consiste en la atención y acompañamiento psicológico también a las profesionales, que, para que usted vea la necesidad, intervienen en momentos muy duros y muy complicados, como puede ser el asesinato de una mujer por violencia de género; intervienen con sus hijos, con sus familiares, les acompañan al tanatorio. Se puede imaginar lo complicado y lo duro que es eso; a pesar de que son profesionales especializadas, también necesitan de un apoyo extra.</seg>
+          <seg>Y quiero aprovechar también para destacar que, además de toda la red de recursos de atención a víctimas de violencia contra la mujer y todos los programas en materia de igualdad con los que contamos, este año se ha puesto en marcha el programa Mujer desde el 15 de abril de 2026, con servicios especiales dirigidos a mujeres víctimas de discriminación -entre ellas, mujeres españolas, por supuesto-, con apoyo psicológico, terapéutico y servicios específicos también para mujeres que están en situación de desempleo en la Comunidad de Madrid, porque el objetivo es lograr la inserción laboral y social de las mujeres que tienen más dificultades para acceder al empleo, entre las que hay, por supuesto, muchísimas españolas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="37197" />
+          <seg>Muchas gracias, señora directora general. Pues damos por concluido este punto del orden del día, y, puesto que ha terminado ya sus intervenciones, queremos agradecerle, señora directora, esta Mesa y esta comisión, su asistencia y toda la información que nos ha facilitado. Gracias. Bien, pues pasamos al quinto punto del orden del día,.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>C-694/2026 RGEP.10448. Comparecencia del Sr. Representante de la Asociación Casa de las Mujeres de Vallecas, a petición del Grupo Parlamentario Socialista, con el siguiente objeto: informar sobre las medidas necesarias destinadas a mejorar los centros residenciales de la red de atención integral para la violencia de género (por vía del artículo 211 del Reglamento de la Asamblea). Comparecen doña Carmen Díaz Bermejo y doña Mónica Calzado Prieto, presidenta y miembro, respectivamente, de la asociación, que pueden pasar a tomar asiento y prepararse para la intervención. Bien, doña Carmen y doña Mónica, van a disponer de un tiempo de quince minutos, que podrán repartirse como ustedes lo consideren; si quieren, les aviso cuando pasen siete u ocho minutos.</head>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u60">
+          <pb n="37197" />
+          <seg>Cinco minutos.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="37197" />
+          <seg>Cuando queden cinco minutos, muy bien. ¿Quién va a comenzar la intervención?</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u62">
+          <pb n="37197" />
+          <seg>Yo por edad.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="37197" />
+          <seg>Usted ¿cómo se llama?</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u64">
+          <pb n="37197" />
+          <seg>Carmen Díaz.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="37197" />
+          <seg>Doña Carmen Díaz, muy bien. Pues tiene la palabra, doña Carmen; dispone de diez minutos y cinco, después, Mónica Calzado.</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u66">
+          <pb n="37198" />
+          <seg>Lo primero, dar las gracias a las personas que han hecho posible que estemos aquí, por lo menos para que nos escuchéis, porque la situación que nos trae aquí es grave y, además, peligrosa y con pinta de que no se va a arreglar. Como os decía, yo soy miembro de la Casa de las Mujeres. La abrimos antes de la pandemia y en la Casa de las Mujeres atendemos a mujeres que no cogen en ninguna parte, que no tienen recursos de ningún tipo. Atendemos a mujeres, no importa el color ni la raza, simplemente son mujeres que sufren maltrato familiar, institucional o cualquier tipo de maltrato. Entonces, nos llegaron a la casa unas mujeres que estaban en un recurso que lo tenía Trama en Rivas. Entonces, llegan, nos cuentan las cosas y nosotros lo que hacemos es juntarnos con todas ellas; efectivamente, todas tenían la misma queja que dar y lo que hicimos fue elevar la protesta a la Fiscalía. Por eso os agradezco estar hoy aquí para decir que qué pena que solamente el castigo, si es que ha habido algún castigo a la Asociación Trama, sea el económico al valor de 3.000 euros -1.500 y 1.500-. A las mujeres les quitaban o les retiraban 1.000 euros cuando dejaban el servicio porque no podían aguantar más dentro de la situación; o sea, que les ha salido barato a los de Trama pagar el dinero ese.</seg>
+          <seg>Y como no quiero que se me olvide nada ni me quiero pasar, quiero resaltar que lo más grave es que el daño no terminó al abandonar el recurso. Muchas mujeres continúan hoy soportando sus efectos: mayor vulnerabilidad, pérdida de confianza, precariedad y, en algunos casos, el regreso a situaciones de las que intentaban escapar por falta de apoyos reales. Este caso no es solo una cuestión individual, refleja una preocupante falta de escucha, de reacción y de responsabilidad ante denuncias sostenidas durante años. Y cuando las instituciones no responden con la firmeza necesaria se debilita la confianza en los propios recursos destinados a proteger a las mujeres víctimas de violencia. Por respeto a quienes tuvieron el valor de denunciar y por quienes necesitarán estos recursos en el futuro, exigimos que estas voces sean escuchadas, que se reconozca el daño causado y que se adopten medidas reales para garantizar que ninguna mujer vuelva a vivir esta situación. Perdonadme los nervios, yo no estoy acostumbrada a esto, soy ama de casa y... en fin. Le voy a dar paso, porque ella es una trabajadora de allí que ha ayudado a estas mujeres, y quiero agradeceros que me escuchéis. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="37198" />
+          <seg>Bien, muchas gracias, doña Carmen. Pasamos a doña Mónica; tiene ocho minutos... (Rumores.) Doce minutos más o menos. (Rumores.) Vamos a ver, les voy a explicar un momento. (Rumores.) Vamos a ver, vamos a cumplir con el protocolo de la comisión; entonces, ustedes hablan quince minutos, luego hablan los representantes de cada grupo durante diez minutos y ustedes cierran la comparecencia con un turno de diez minutos. Ahora tiene unos diez minutos.</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u68">
+          <pb n="37198" />
+          <seg>Muchas gracias. A lo mejor me repito un poco, pero, bueno, sobre todo quiero que quede claro y bien expuesto qué es lo que ha acontecido y por qué estamos aquí, y añadir lo que nos pueda faltar.</seg>
+          <seg>Es evidente que ir a un recurso de estas características para las mujeres no es algo sencillo. Dejan toda la red, vienen con un daño muy grande y muchas alargado, prolongado en el tiempo. Y llegan a un recurso donde realmente el patrón que se les ha aplicado es el mismo que el maltratador.</seg>
+          <seg>Estos centros, lo curioso es que hablamos de seis años, no es algo puntual, y lo escandaloso de esto es que realmente decían que no se sabía nada, pero de manera individual, cada una, mujeres y trabajadoras, intentaron informar a cargos superiores o de alguna manera cambiar esto. No se hizo nada, y esto es lo que asusta; el porqué no se sabe, pero perpetúa este tipo de actuación y las mujeres acaban desconfiando a las instituciones, abandonando los centros y, al final, acaban en un círculo precario porque muchas pueden trabajar, pero, evidentemente, más con el problema que hay habitacional, quedan totalmente expuestas a una situación insostenible porque es evidente que no pueden; con los menores, muchas veces no las quieren alquilar; aunque tengan el dinero ahorrado no les van a alquilar un piso porque no tienen contratos indefinidos, porque no tienen antigüedad de dos años y acaban alquilando lugares que son precarios, habitaciones con todos los menores metidos dentro, y, al final, esa autonomía que se les ofrece cuando se les dice que vayan a estas instituciones no es real; el programa hay que mejorarlo. Al final estás trabajando la autonomía y cuando llega el momento de salida, es muy difícil que las mujeres, aunque tengan muchas habilidades y tengan trabajo, puedan sostenerlo en estas condiciones.</seg>
+          <seg>A ver, cuando hablamos de vejaciones -que quería retomarlo- estamos hablando de un recurso donde a una mujer porque le han echado ácido le han llamado cara quemada, una por tener rasgos africanos es King Kong, la pena mora, hablamos de meterse en temas de maternidad, de la lactancia, de no dejar ir a hacer un uso de los centros médicos, o sea, hablamos de cuestiones graves. Entonces, quería dejar claro que proteger no es controlar, que acompañar no es imponer, que educar no es infantilizar y que ayudar no es generar dependencia. La persistencia de estos testimonios debería haber sido una señal de alarma suficiente para provocar una respuesta contundente por parte de las instituciones que no ha habido. Y, en fin, la respuesta que han dado desde las instituciones se ha centrado en aspectos administrativos, económicos, sin reconocer adecuadamente el daño humano, moral y psicológico que han sufrido estas mujeres; entonces, las respuestas nos han parecido insuficientes. Como esto va por un tema de artículos, aunque Fiscalía haya dicho que no es algo penal, no deja de estar el daño, y pedíamos que por lo menos para la empresa, como puede ser en este caso Trama, haya una consecuencia real, porque esta empresa al final no continúa porque no se ha presentado y esta empresa acaba haciendo lo mismo con otros recursos que, además, se puede extender a jóvenes, se puede extender a discapacidad. Entonces, es increíble que cuando una gestión no ha sido realizada adecuadamente, no tenga consecuencias reales. Como ha dicho la compañera, la multa es irrisoria porque las mujeres tienen derecho a un...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="37199" />
+          <seg>A ver, doña Mónica.</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u70">
+          <pb n="37199" />
+          <seg>Perdón. ¿Me estoy saltando mucho o qué?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="37199" />
+          <seg>No, es que la cuestión, la comparecencia, el objeto es informar sobre medidas necesarias destinadas a mejorar los centros residenciales.</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u72">
+          <pb n="37200" />
+          <seg>Vale.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="37200" />
+          <seg>Ustedes están hablando de un hecho que ocurrió, que ya se juzgó, y de una... (Rumores.) Perdón, no tiene la palabra, doña Lorena. Entonces, no pueden estar hablando sobre este tema, que está ya juzgado, que ha sido un hecho puntual.</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u74">
+          <pb n="37200" />
+          <seg>Vale, yo le explico.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="37200" />
+          <seg>Qué medidas, eso es a lo que han venido ustedes aquí como miembros de una asociación. Usted no ha venido como trabajadora de un centro, sino como miembro de la Asociación de Mujeres de Vallekas... (Rumores.) Vamos a ver, no tiene la palabra. Entonces, hablen de qué medidas nos proponen, porque vienen a una comisión legislativa... (Rumores.) Vamos a ver, doña Lorena, no tiene la palabra, ¡no tiene la palabra! A ver, puede continuar, doña Mónica.</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u76">
+          <pb n="37200" />
+          <seg>Vale. Explicar esta cuestión es también para poner medidas; o sea, cuando yo expongo esto que se ha denunciado, esto que ha pasado, es porque a lo mejor cómo se ha aplicado no ha funcionado o no está funcionando. Cuando expongo algo es con este fin, para ver cómo se puede abordar o dónde no se está llegando, porque es algo que se reproduce, que se repite. Entonces, soluciones: evidentemente, estructuralmente habría que buscar un recorrido donde se dé un soporte más adecuado y que vaya hasta la línea final; es decir, estas mujeres necesitan un lugar o algo que las ayude a impulsar su economía. Son personas solas, muchas veces con niños, y también se les tiene que apoyar con los menores para la conciliación, para poder sostener esto. Pero lo que más asusta es que no haya una vigilancia, que no se mejore esta vigilancia y que este maltrato se haya podido prolongar y se haya extendido seis años, y no solo se haya dado en un recurso, que era conocido en la red como Guantánamo, sino que no se haya hecho nada. Y lo más escandaloso es que gente que ha estado ejerciendo esto está de baja y se va a volver a incorporar sin ninguna consecuencia, porque en el fondo no ha sido sancionado como tal. Tú, por omisión, por no hacer nada, acabas actuando y permitiendo que ciertas cosas se sigan perpetuando; entonces, estas personas, si siguen trabajando o van a volver a tener los mismos cargos, hay un alto riesgo de que vuelvan a seguir esa línea de intervención, ya que no se les ha dicho que esa línea de intervención no es adecuada. Esto, por ejemplo, a mí también me parece preocupante... (Rumores.) ¿Qué? (La Sra. PRESIDENTA DE LA ASOCIACIÓN CASA DE LAS MUJERES DE VALLEKAS: El mismo perro con distinto collar.).</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="37200" />
+          <seg>Vamos a ver, no puede intervenir, doña Carmen; no puede intervenir mientras no se le dé la palabra.</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u78">
+          <pb n="37200" />
+          <seg>Vale. Hay que hacer una depuración del daño que se ha causado, una reparación integral de estas víctimas y el control y supervisión de estos profesionales. Hay que tener un conocimiento de cómo funciona el recurso y me gustaría que sobre todo las empresas que tienen una</seg>
+          <seg>línea de actuación más carcelaria, sí, evidentemente, tengan una supervisión mayor. Hay otros recursos y otras empresas que no funcionan de esta manera y, de hecho, los resultados suelen ser bastante más positivos.</seg>
+          <seg>La idea de esto es intentar mejorar. Y esto no va de partidos y esto no va de... O sea, las cosas se pueden hacer mal y se puede reconocer y se puede poner remedio, y se puede ver y reflexionar entre todos en qué se ha fallado, ¡y ya está! Esto no va más que de mejorarlo y de poner más profesionales.</seg>
+          <seg>Me ha hecho gracia porque antes estaba oyendo el problema de la atención psicológica. La atención psicológica una mujer puede tardar meses en recibirla, puede tener una cita al mes y como tratamiento suele ser para el daño que traen insuficiente. Ahora en los recursos se está poniendo un tratamiento, hay un psicólogo, pero, claro, hay ciertas intervenciones que no se pueden hacer desde el centro porque se considera que tiene que ser de una manera individual, y están estos lugares que están especializados en violencia de género, pero evidentemente una psicóloga para todo Madrid, con todo lo que implica, es insuficiente, esto sí que hay que ampliarlo. Y yo entiendo las dificultades que pueda tener una institución, pero estas cosas hay que recogerlas e intentar ver cómo se puede mejorar. Puede ser a través de esos centros, pero la realidad es que no llega, o sea, no se puede atender. Y podríamos seguir con los trabajadores, por cómo cubrimos bajas de profesionales y se permite, y se hacen jornadas que no son muy adecuadas. Y, bueno, estas serían las mejoras que se me ocurren ahora mismo. Hablar de todo lo acontecido es también para contextualizar, porque yo entiendo que no todo el mundo sabe qué es una casa ni cómo funciona, para entender cómo se ha podido dar y cómo se puede intentar evitar que no vuelva a pasar esto.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="37201" />
+          <seg>Muchas gracias, doña Mónica, por su intervención. Ahora pasamos al turno de los representantes de los grupos parlamentarios. Tiene la palabra la representante del Grupo Parlamentario Vox por un tiempo máximo de diez minutos.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u80">
+          <pb n="37201" />
+          <seg>Gracias. Les agradezco a los comparecientes su presencia hoy aquí. La verdad es que esperaba que ustedes nos contaran un poco más a qué se dedica su asociación. Yo sé muy poco de lo que hacen, los he buscado en redes y, por lo que yo he visto, a no ser que me haya equivocado, les puedo decir que, a pesar de que les agradezco mucho que estén aquí, no podemos estar en general más alejados ideológicamente hablando, como se pueden imaginar. De verdad que les quiero reconocer la labor que hacen acompañando a las mujeres que se sienten solas, que sienten miedo, supongo, y que encontrarán en su asociación apoyo y compañía, que encontrarán refugio junto a otras mujeres, pero les repito que no nos han contado muy bien a qué se dedican ustedes. Yo supongo que se trata de esto, cosa que nos parece muy bien, que se dedican a aliviar el sufrimiento que tienen, porque, aunque algunos se empeñen en mentir de manera deliberada, a nosotros nos parece que es una necesidad proteger a las mujeres. Lo que pasa es que nos parece que es una necesidad proteger a las mujeres, a los hombres y a los niños y a todos, y que hay que atender a todas las víctimas y que hay que garantizar que ninguna persona quede abandonada ante ninguna situación de violencia, del tipo de violencia que sea, es decir, cualquier persona y ante cualquier tipo de violencia. Que ustedes se</seg>
+          <seg>dedican a las mujeres por un tipo de violencia y que hacen una labor estupenda con ellas no lo dudo; ahora bien, lo que hemos visto en las redes es que una cosa es ayudar a mujeres concretas y otra muy distinta es... No quisiera decir utilizar el dolor real de muchas mujeres, pero sí convertir problemas reales de mujeres concretas en una explicación ideológica de toda la sociedad.</seg>
+          <seg>Nosotros creemos que existen hombres que maltratan, que abusan y que cometen delitos contra mujeres, y esos delitos creemos que deben perseguirse con toda la dureza del Estado, pero, vamos, los cometa quien los cometa, exactamente igual que si los cometen las mujeres. Como les digo, no voy a poner en duda lo que les motiva a estar hoy aquí y estoy segura de la buena voluntad de ustedes, pero sí que quiero hacer una reflexión acerca de las asociaciones como las suyas, que a través de las publicaciones en redes vemos que se declaran muy feministas, muy antifascistas, muy contra el patriarcado hegemónico. No me equivoco, ¿no?, yo creo que esto es lo que hemos visto. Ustedes mencionan muchas veces las estructuras patriarcales y vinculan la violencia contra las mujeres a esa supuesta estructura patriarcal. Lo que no creemos nosotros es que España sea una sociedad organizada como una gran estructura de opresión masculina contra las mujeres. No creemos que los hombres, por ser hombres, participen de una dominación colectiva hacia las mujeres. Y no creemos que las mujeres, por ser mujeres, deban de ser tratadas siempre como un colectivo a tutelar, o como un colectivo vulnerable, o como un colectivo subordinado. Por eso yo les pregunto, a raíz no de lo que nos han contado, sino de lo que he podido leer, qué instituciones de la Comunidad de Madrid, por ejemplo, consideran ustedes que son patriarcales hoy. No sé si la Policía, los jueces, los centros educativos, los servicios sociales o si estamos hablando de un concepto abstracto, imposible de medir y que sirve para explicar cualquier cosa. ¿No será en las universidades, donde estudian más mujeres que hombres? ¿En las oposiciones, donde las mujeres acceden en igualdad de condiciones? ¿Quizás en unos servicios públicos, atendidos mayoritariamente por mujeres? ¿En unas leyes que han creado juzgados específicos, políticas específicas y tratamientos jurídicos diferenciados en función del sexo de las personas implicadas? Porque una cosa es proteger a las víctimas, y en eso estamos todos de acuerdo, y otra muy distinta es construir una visión de la sociedad en la que el sexo de una persona determina su posición moral, su posición social, incluso su posición jurídica.</seg>
+          <seg>Nosotros creemos que detrás de estos debates ideológicos hay personas concretas, creemos que hay mujeres que sufren y que deben ser protegidas, también creemos que hay hombres que cada año son detenidos, esposados, apartados de sus hijos o sometidos a procedimientos judiciales muy duros, que algunos son condenados, pero que muchísimos son absueltos, otros ven archivadas sus causas...; por eso la pregunta que les quisiera hacer es si creen ustedes que la igualdad ante la ley es un principio irrenunciable o si consideran legítimo que existan diferencias jurídicas basadas en el sexo de los ciudadanos. Nosotros lo tenemos muy claro, creemos que hay que perseguir los delitos, proteger a las víctimas y castigar al culpable, pero nosotros no aceptamos una teoría que convierte a los hombres en sospechosos colectivos y a las mujeres en víctimas colectivas, porque es que eso no tiene nada que ver ni con la justicia ni con la igualdad. Tiene que ver con la colectivización, que es donde está la izquierda de este país y la izquierda de otros sitios, porque el problema no es solo que ustedes hablen de una estructura patriarcal que nunca terminan de concretar, el problema es que a partir de ahí se convierta a las mujeres en un bloque político homogéneo, como si todas pensaran igual, sufrieran igual,</seg>
+          <seg>votaran igual, y nosotros no creemos que las mujeres sean un bloque homogéneo, ni una clase política, ni un sujeto ideológico único, es decir, no creemos que exista la mujer como categoría colectiva a la que una asociación, un partido o una corriente ideológica pueda representar en exclusiva. Es que no es así, es que existen mujeres concretas, mujeres con nombres y apellidos, mujeres madres, hijas, abuelas, trabajadoras, estudiantes, empresarias, cuidadoras, mujeres creyentes y no creyentes, mujeres de izquierdas y mujeres de derechas, mujeres que comparten su visión del feminismo y muchísimas mujeres que no la compartimos en absoluto. Y precisamente yo creo que, por respeto a todas ellas, nos parece muy injusto que se hable en nombre de las mujeres como si todas pensáramos igual, como si todas sufriésemos igual o como si todas necesitásemos las mismas respuestas.</seg>
+          <seg>Una cosa es acompañar a una mujer que está sola, ayudar a una víctima -que no dudo que ustedes lo hacen-, orientar a una madre con dificultades o sostener a una persona en un momento vulnerable, que eso puede ser una labor muy valiosa, pero otra, repito, es convertir a todas las mujeres en un colectivo político tutelado y definido siempre por la opresión, por la sospecha hacia los hombres y por una determinada lectura ideológica de la realidad. Como le digo, creemos que la política debe dirigirse a personas concretas y no a identidades colectivas. Y, además, esa colectivización que hace la izquierda tiene otro efecto muy negativo, y es que invisibiliza a las mujeres que no encajan en su relato, porque ¿dónde quedan las mujeres que no se consideran feministas? ¿Dónde quedan las mujeres que defienden la familia, la maternidad, la libertad educativa, la igualdad ante la ley o la complementariedad entre hombres y mujeres rechazando el feminismo actual? Yo me pregunto si asociaciones como las suyas también hablan en nombre de ellas, porque muchas mujeres no queremos ser representadas por un discurso que nos presenta permanentemente como víctimas y no queremos que se nos mire como un colectivo vulnerable por el hecho de ser mujeres, queremos ser tratadas como ciudadanas libres, responsables, capaces y, además, distintas entre nosotras. Ayudar a mujeres concretas, sí; escuchar a quien sufre, sí; proteger a las víctimas, por supuesto, pero no aceptar que el dolor de algunas mujeres sirva para imponer una identidad política obligatoria sobre todas las mujeres.</seg>
+          <seg>Hay otro punto importante. Ustedes tienen todo el derecho a definirse como una asociación feminista, a utilizar ese lenguaje, a organizar sus talleres y a defender su visión de la sociedad, porque eso forma parte de la libertad asociativa, y nosotros no lo vamos a discutir, pero una cosa es que una asociación tenga una ideología concreta y otra muy distinta es que esa ideología pretenda convertirse en el marco obligatorio desde el que las instituciones deben interpretar todos los problemas de las mujeres; por eso, el debate no es si ustedes pueden tener su visión feminista de la sociedad, ¡claro que la pueden tener!, el debate es si las políticas públicas deben asumir esa visión como si fuera la única forma legítima de ayudar a las mujeres.</seg>
+          <seg>En materia de violencia, nuestro planteamiento, ya lo saben, es muy claro, es que hay que proteger a toda víctima y perseguir a todo agresor. Ustedes también en sus redes hablan mucho de visibilizar a las mujeres invisibilizadas, y nosotros decimos que visibilicemos a todas las víctimas invisibilizadas. Creemos que el sufrimiento no tiene ideología y una víctima no debería valer más o menos según sirva o no sirva para confirmar una teoría política. Nada más. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="37204" />
+          <seg>Muchas gracias, señoría. Tiene ahora la palabra la representante del Grupo Parlamentario Socialista por un tiempo máximo de diez minutos.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u82">
+          <pb n="37204" />
+          <seg>Gracias, presidenta. Quiero comenzar agradeciendo la comparecencia de la Asociación Casa de las Mujeres de Vallekas y de la trabajadora, que además es miembro de la asociación, que nos acompaña. Gracias por estar aquí, por sostener a las mujeres cuando la sociedad y las instituciones fallan y gracias especialmente -para que se lo podáis trasladar- a las mujeres que se han atrevido a denunciar, que no es fácil, porque hay que tener mucho valor para volver a contar el dolor por el que se ha pasado y señalar a quienes debían protegerte y no ha sido así. Creo que hoy estamos hablando de algo gravísimo y que no es un caso aislado, no es un caso concreto, es la consecuencia de un modelo que se lleva implantando muchos años, que es un modelo de externalización de los centros, de privatización, con unos pliegos que son al peor postor, que no inciden en la mejora de la calidad, sino en la mejora económica, y que han permitido la entrada de empresas que han visto el negocio en la vida de las mujeres y de sus criaturas. Y lo que hubiera sido deseable, ya que se ha puesto en manos de empresas, era que al menos se hubiera hecho una supervisión -que era lo que decía Mónica, creo que con buen criterio-, que se hubiera hecho una supervisión y un control férreo sobre lo que estaba ocurriendo, puesto que hablamos de personas, las más vulnerables, junto con sus criaturas. Sin embargo, hemos visto que no ha sido así porque los datos están ahí: no hay sanciones en los centros de la red de violencia de género desde hace años, los informes que tendrían que estar en papel respecto a las visitas que las técnicas de la Comunidad de Madrid tenían que estar haciendo a estos centros hasta hace muy poco no estaban, no aparecían por ninguna parte, y la única penalidad que se ha puesto a estas empresas, porque al ser empresas se puede imponer una penalidad por incumplimiento del contrato, ha sido, arrastrando los pies y después de que saltara en toda la prensa y las mujeres se atrevieran a llevar a la Fiscalía lo que estaba pasando, a un único centro al que se ha impuesto una penalidad y la penalidad ha sido irrisoria. ¿Y por qué ha sido irrisoria? Pues porque el baremo que tiene la Comunidad de Madrid para los centros de la red de atención de violencia de género está muy por debajo del que se puede imponer a las empresas que llevan residencias o centros de menores o centros de discapacidad y, desde luego, muy por debajo del que permite la Ley de Contratos del Sector Público. Con lo cual, al final la conclusión es que en la Comunidad de Madrid a las empresas les sale muy barato hacer lo que han hecho; como a Trama, que simplemente lo que ha hecho ha sido no presentarse porque no ha querido, porque no ha habido reproche más que 3.000 euros a una empresa que gestiona muchísimas cosas como Trama. Y el mensaje para las empresas en general, para la sociedad, pero muy especialmente para las mujeres víctimas de violencia de género y sus criaturas, es demoledor, por no hablar de las propias afectadas que se han visto tremendamente solas en todo este procedimiento. Entonces, yo quisiera no creer que esto está ocurriendo en más centros, pero con la falta de control que estamos viendo y con empresas tipo Padre Garralda; por cierto, que Padre Garralda se fue también de rositas, a pesar de que se trajo a un concejal que había sido condenado por abuso sexual, saltándose la ley, porque no puedes estar condenado por abuso sexual para trabajar en estos centros. Y volvió a abusar en uno de los centros de la Comunidad de Madrid y se ha ido de rositas y sigue gestionando centros; entre otros, de violencia vinculados a la red de violencia de género. Entonces, ¿qué está pasando en la Comunidad de Madrid? ¿Por qué la Dirección General de la Mujer y</seg>
+          <seg>la propia consejería, ante unos testimonios gravísimos...? ¡Gravísimos los testimonios que se llevaron a la Fiscalía!, que yo me he reunido con estas mujeres y es que te parte el alma cómo lloran contando lo que pasó... (Rumores.) Sí, porque responde a la cuestión.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="37205" />
+          <seg>Vamos a ver, un momento.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u84">
+          <pb n="37205" />
+          <seg>Vamos a ver, aquí acabamos de hablar del patriarcado y de lo que les ha dado la gana.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="37205" />
+          <seg>Un momento, doña Lorena, un momento; no tiene ahora la palabra. No vamos a juzgar algo que ya está juzgado y que no es cuestión aquí, ni es la cuestión...</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u86">
+          <pb n="37205" />
+          <seg>Y hablar del patriarcado ¿sí lo era?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u87">
+          <pb n="37205" />
+          <seg>Oiga, doña Lorena, no tiene la palabra. Y no es objeto de la comparecencia...</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u88">
+          <pb n="37205" />
+          <seg>¡Cómo que no!</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u89">
+          <pb n="37205" />
+          <seg>El objeto es cómo mejorar la asistencia en estos centros...</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u90">
+          <pb n="37205" />
+          <seg>¡Claro, mejorando la supervisión!</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u91">
+          <pb n="37205" />
+          <seg>No de lo que ya ha pasado y está juzgado...</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u92">
+          <pb n="37205" />
+          <seg>¡Mejorando la supervisión!</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u93">
+          <pb n="37205" />
+          <seg>Le llamo a la cuestión.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u94">
+          <pb n="37205" />
+          <seg>No...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u95">
+          <pb n="37205" />
+          <seg>Le llamo a la cuestión.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u96">
+          <pb n="37205" />
+          <seg>Y la intervención de la diputada de Vox ¿sí ha sido ateniéndose a la cuestión de cómo mejorar la red de centros de violencia de género?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u97">
+          <pb n="37205" />
+          <seg>No, tampoco ha ido al objeto.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u98">
+          <pb n="37205" />
+          <seg>¡Ah!, ¿y por qué no le ha llamado a la cuestión?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u99">
+          <pb n="37205" />
+          <seg>Bueno, pero es que...</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u100">
+          <pb n="37205" />
+          <seg>¡No le ha llamado a la cuestión! Claro, no les interesa lo que yo estoy diciendo porque les pone frente al espejo de lo que ha ocurrido.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u101">
+          <pb n="37206" />
+          <seg>Yo le estoy diciendo, doña Lorena, que no vamos a hablar de cosas juzgadas y de hechos particulares.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u102">
+          <pb n="37206" />
+          <seg>¡Es que sigue pasando!, sigue pasando porque esas trabajadoras siguen en ese centro.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u103">
+          <pb n="37206" />
+          <seg>Pues diga usted las medidas a tomar para mejorar la asistencia en estos centros.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u104">
+          <pb n="37206" />
+          <seg>Las medidas a tomar son que, desde luego, se deje de subastar los centros residenciales de la Comunidad de Madrid al peor postor, que haya unas inspecciones interdisciplinares y que se hagan públicas esas inspecciones, que se empiecen a imponer sanciones, que se hagan públicas las visitas y los informes de las técnicas de la Comunidad de Madrid, que las sanciones se adecuen a la Ley de Contratos del Sector Público, que dejen de ser irrisorias y que las haya, porque es que directamente no las hay, y que la Comunidad de Madrid escuche, ¡escuche!, cuando las mujeres se dirigen desesperadas, porque ha ocurrido durante seis años, a pedir ayuda y, sin embargo, se encuentran con que no las han acompañado, y que cuando esto ocurra, cuando esto ocurra porque han fallado todos los mecanismos, la Comunidad de Madrid acompañe y se persone, y se persone en todo el procedimiento, y que las trabajadoras que han obrado mal sean apartadas, que no sea que porque la empresa no se quiere presentar -y no ocurre solo en este centro, ocurre en más- se prorrogue a las trabajadoras haya pasado lo que haya pasado, porque van a seguir repitiendo el mismo patrón. Entonces, no es que haya ocurrido y haya pasado, es que las trabajadoras siguen ahí y la directora está de baja y se puede reincorporar en cualquier momento. Y aquí las que han salido perdiendo han sido las mujeres que se han tenido que ir de allí, en muchos casos con una mano delante y otra detrás.</seg>
+          <seg>Me gustaría que abundaran en cómo se presiona a las mujeres para que abandonen el recurso lo antes posible y cómo se les imponen unos itinerarios formativos que son imposibles de cumplir, y luego, cuando es imposible de cumplir, les deniegan la ayuda a la que tienen derecho a la salida del centro. Y eso es una manera de mejorarlo, que no se presione a las mujeres para salir del centro y que se les pongan itinerarios formativos, además de un acompañamiento psicológico digno, como ya han dicho, que sea posible cumplirlos para que al menos tengan la ayuda a la salida. Porque lo que nos dijo oficialmente la Comunidad de Madrid es que todas las mujeres tenían garantizado el recurso habitacional cuando salen, ¡y es mentira! Y no solo es mentira esto, hablen ustedes, por ejemplo, con la alcaldesa de Alcorcón, que tuvo que buscarse la vida para que una mujer del centro de acogida que tiene Alcorcón, que encima tenía una discapacidad, no se quedara en la calle con una mano delante y otra detrás, y fue el ayuntamiento el que tuvo que moverse.</seg>
+          <seg>Y me hacía mucha gracia también -otra manera de mejorarlo- lo que acaba de decir la señora Reyes, que solo tiene una ocupación del 77 por ciento en los centros de acogida -es un dato que nos acaba de dar la señora Reyes- y resulta que está obligando en los centros de acogida a que las mujeres compartan habitación, con lo que eso supone, que alguna ya ha salido del centro porque no podía soportar la situación que estaba viviendo. Hablamos de mujeres en situación de vulnerabilidad.</seg>
+          <seg>Entonces, no se ha reaccionado, no se está verificando qué está pasando en los centros, tenemos un modelo que está fallando, el de privatizar lo más esencial y después mirar para otro lado, y lo que queremos son responsabilidades políticas y que se cambie el modelo, el sistema. No se puede hacer caja con todo. No todo vale, y la colaboración público-privada está muy bien para algunas cosas y para otras no, y menos con esos pliegos y como está ocurriendo. Una manera de mejorar es que se reúna con estas mujeres; escuchar es mejorar, porque si no se escucha y no sabe una lo que está pasando y prefiere mirar hacia otro lado porque nos quitamos el problema como si no fuera nuestro, se generan estas situaciones. Y que haya responsabilidades políticas, porque ellas fueron a hablar, fueron a hablar. ¿Por qué no había nadie de la Comunidad de Madrid ya que estaban declarando en Fiscalía? ¿Por qué no se ha personado a la Comunidad de Madrid en este y en otros procedimientos que ha habido como el de Padre Garralda, cuando se acusó a este exconcejal que volvió a abusar y que ha sido ratificada la sentencia? ¿Por qué? Entonces, necesitamos una Comunidad de Madrid que responda, que deje de privatizar los servicios, que los haga públicos y dignos, que apoye a las profesionales, pero que también esté encima. Agradezco a las profesionales que se han jugado su pan, ¡su pan!, para poder apoyar a esas mujeres, y sobre todo que se verifique, que se supervise, que se acompañe y que se responda, porque aquí no ha respondido nadie y las únicas que se han ido, muchas de ellas a habitaciones a mal vivir, son las mujeres, y, si miento, que la señora Reyes se reúna con ellas y que se lo digan ellas, las de ese centro y las de otros muchos de la Comunidad de Madrid, no solo de ese centro. Así que basta ya de echar balones fuera, ¡basta ya!, y pónganse las pilas porque las denuncias están subiendo muchísimo en la Comunidad de Madrid. Dicen ustedes que tienen una red, la mejor y la más maravillosa del mundo, pero luego resulta que cuando rascas un poco salta toda la miseria que hay en esta red. Y, sobre todo, que haya responsabilidades políticas sobre lo que pasó y que se revise lo que está pasando con Trama y lo que pueda estar ocurriendo con todas las empresas, porque la vida de las mujeres merece la pena y el mensaje que les estamos mandando es demoledor. Luego, sí, mucho: denuncia, denuncia, escapa, huye..., ¡pero las estamos mandando muchas veces al matadero! Así que muchas gracias, y, si alguien quiere leer los testimonios, seguro que los pueden conseguir; si tienen dudas, vayan ustedes a la casa y reúnanse con estas mujeres, y, si no, los testimonios de la Fiscalía, que seguro que los pueden conseguir fácilmente, ¡son espeluznantes! Así que todo mi apoyo, todo mi reconocimiento y, desde luego, este sistema tiene que cambiar porque es el reflejo de las peores políticas del Partido Popular. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u105">
+          <pb n="37207" />
+          <seg>Muchas gracias, señoría. Tiene ahora la palabra la representante del Grupo Parlamentario Más Madrid.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u106">
+          <pb n="37207" />
+          <seg>Gracias, presidenta. Buenos días. Lo primero es agradeceros que estéis aquí, creo que es muy importante que le deis voz a estas mujeres, y, lo segundo -y voy a hablar con usted, presidenta- me parece increíble su actuación en la comisión de hoy, primero, cortando a las comparecientes...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u107">
+          <pb n="37207" />
+          <seg>Mariana, dejamos eso para ruegos y preguntas.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u108">
+          <pb n="37207" />
+          <seg>No.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u109">
+          <pb n="37208" />
+          <seg>¡Sí, sí!</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u110">
+          <pb n="37208" />
+          <seg>Bueno, yo voy a hacer mi intervención.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u111">
+          <pb n="37208" />
+          <seg>Continúe.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u112">
+          <pb n="37208" />
+          <seg>Y me parece increíble que no se le llame a la cuestión al señor Ayres cuando me estaba contestando, que no me ha contestado absolutamente nada, y se esté llamando a la cuestión tanto a mi compañera del PSOE como a las comparecientes, y no se haya dicho nada de la comparecencia de Vox. Lo siento, pero estoy indignada, ¡estoy indignada con que usted nos esté cortando cada dos por tres nuestras intervenciones! (Rumores.) Bueno, voy a continuar con mi tema, no puede ser que el Partido Popular cada vez que intentamos hablar de algún tema nos diga que está judicializado o que no se está hablando... Ya preguntamos por este tema varias veces y nunca nos quisieron contestar porque decían que estaba judicializado. De hecho, yo no tengo ninguna noticia de la Dirección General de Mujer sobre esto; siempre me contestan lo mismo cuando ya está incluso juzgado y tenemos la multa de 3.000 euros, que es irrisoria. Estamos hablando de una multa de 3.000 euros ¿de qué? ¡Que ni siquiera son 3.000 euros, que es peor aún, que son 1.500 por maltrato a mujeres y a niños!, ¡1.500 euros! Que lo comparan con una multa administrativa por tener a profesionales con una titulación que no corresponde. Pero ¿se dan cuenta de lo que es esto? ¡Que son 3.000 euros!, ¡es ridículo! Eso no impide a ninguna empresa... Cualquier empresa va a decir: ¡puedo hacer lo que quiero, si con 3.000 euros ya está! Este es el gran problema, que la Dirección General de Mujer no está controlando los centros de acogida, no los está controlando.</seg>
+          <seg>Y yo la verdad que les agradezco muchísimo que hayan venido. ¡Y claro que había que explicar el caso Trama!, porque tenemos una experiencia, porque ustedes... No es porque esté Mónica, que podía haber sido trabajadora o no, sino porque tienen la experiencia de todas las usuarias de ese centro. Y ellas lo que querían contar era un ejemplo, que ojalá solo fuese en este espacio, pero vamos a poner más ejemplos de otros centros, porque también hablamos con otras trabajadoras que nos cuentan las condiciones, podríamos decir carcelarias, de los centros de acogida de la Comunidad de Madrid.</seg>
+          <seg>Ahora voy a hablar un poco más en detalle de lo que dicen otras trabajadoras, para que vean que esto no es un caso puntual, como ha dicho la presidenta, sino que es algo generalizado. Ese es el problema cuando se externalizan trabajos que son realmente de emergencias, que necesitaríamos tener una red mucho más estable. Está claro que la señora Reyes saca pecho, que tenemos una red estupenda, pero no es cierto, porque estamos externalizando absolutamente todos los contratos y al final se va con unos pliegos que al final lo que estamos valorando es que económicamente se pague menos. Ahora sí que están revisando, va a la casa de acogida cada dos por tres la dirección general para revisar un poco, pero hasta entonces no estaban revisando. Llegaron las denuncias y nadie ha tomado responsabilidades por este caso, ninguna responsabilidad política de lo que les ha pasado a las mujeres, ¡y claro que las están echando!, lo saben ustedes. En todos los centros de acogida hay un tiempo máximo, como mucho pueden estar un año; se les empieza a buscar trabajo muy tarde, a lo mejor tienen que empezar a buscar trabajo solo tres meses antes. ¿Y qué ocurre? Que estamos</seg>
+          <seg>trabajando para que esa mujer -que recuerdo es víctima de violencia machista, que no puede ser que tenga un espacio que no sea seguro- sea independiente, pero cuando sale de este centro es imposible que tenga su independencia si al final tiene que vivir en una habitación con su hijo menor compartiendo el salón con no sé cuántas personas. Es imposible seguir trabajando con esta mujer. Si tenemos una psicóloga para los centros de acogida, que es una vez al mes, no hay manera de hacer terapia con esas mujeres. Es que lo que está pasando es que estas mujeres están volviendo con sus maltratadores porque prefieren casi ese espacio, que para ellas es el peor espacio donde podrían estar, porque se sienten muy inseguras en estos centros. Estamos trabajando fatal con estas mujeres, es un peligro y cada vez está pasando más; entonces, a mí me preocupa porque es como que no escuchasen a las mujeres. A la dirección general habían llegado estas quejas, pero ha tenido que ser la Casa de las Mujeres de Vallekas la que ha tenido que acompañar, lo cual os agradezco; es la única manera que está funcionando y no puede ser. ¡No puede ser que las asociaciones sean las que están ayudando a las mujeres! Tiene que ser una respuesta institucional que no se está dando; no se está dando y ustedes me lo han dicho claramente.</seg>
+          <seg>Me voy a centrar un poco en lo que ocurre con los centros de acogida, porque lo que realmente está pasando ahora mismo -lo ha comentado Lorena, no quiero repetirme mucho porque creo que ha hecho una buena interpretación de lo que está pasando- es que se prioriza el ahorro económico sobre la calidad asistencial y la dignidad de las trabajadoras; ese es otro tema, podemos hablar de lo que están cobrando las trabajadoras de los centros y cómo se les está tratando, cómo se les cambian los turnos y demás. Lo que tenemos es un modelo mercantilista, como suele ser marca del PP, y al final hay un archipiélago de centros totalmente externalizado en el que cada uno funciona de manera diferente. Los centros funcionan todos de manera diferente, claro, como cada uno es para una empresa, pues ni siquiera tenemos una diligencia.</seg>
+          <seg>El problema de Trama 4 -aunque esté judicializado me da igual, vamos a hablar de ello porque estamos en la Comisión de Mujer y tenemos que hablar del centro de acogida número 4, que lo estaba llevando Trama- es que es el síntoma realmente de una enfermedad crónica. Se ha visto un poco, pero eso está pasando en muchos centros: la convicción del Gobierno de que la vulnerabilidad extrema se puede dejar al libre albedrío del mercado, podríamos decir, ¿no?, dependiendo de qué empresa te toque. Entonces, vamos a ver, porque frente al discurso que está haciendo esta consejería, esta Dirección General de Mujer, la voz de las profesionales que sostienen los centros nos dibuja un panorama desolador. Las declaraciones de las trabajadoras de los distintos recursos coinciden en lo mismo: un deterioro estructural que dinamita la recuperación de las usuarias. Las trabajadoras denuncian que los criterios de acceso que manda la dirección general son, en algunos casos, porque esto no es en todos los centros, más laxos. Entonces, tras los últimos cambios en las direcciones de los centros, se ha pasado de filtros estrictos a otros más laxos, por ejemplo, para detectar patologías de salud mental; entonces, hay a veces una política de manga ancha, que antes no había, en el que se separaban estas mujeres que podían tener algún problema de drogadicción o alcoholismo, porque estamos en el centro con otros menores e intentaban separarlas para que pudiese tener un tratamiento adecuado. ¿Y qué ocurre ahora? Que están todas mezcladas, y encima solo tenemos a lo mejor una trabajadora para controlar a los niños y a las mujeres. Es imposible hacer ningún trabajo terapéutico.</seg>
+          <seg>Y, claro, ¿cómo va a haber soporte especializado si están desmantelando la salud mental pública en toda la Comunidad de Madrid, ya no solo para las mujeres víctimas de violencia machista, sino la salud mental? ¿Cómo pretenden sostener un protocolo específico y digno para las mujeres víctimas de violencia machista y sus hijos? Sin presupuesto real, esto, señorías, es materialmente imposible, no se pueden hacer milagros en los centros de acogida mientras se recortan los recursos terapéuticos fuera de ellos. Las profesionales relatan situaciones extremas de descontrol, hablan de casos flagrantes de convivencia con perfiles -lo que les estaba comentando- de drogodependencia activa severa en centros donde viven menores de edad, y esto genera conflictos diarios que las trabajadoras no pueden gestionar porque faltan manos, nos faltan trabajadoras en los centros. Describe una pérdida absoluta de control, llegando a denunciar situaciones donde el propio personal del centro necesitaba gestionar estas crisis de convivencia.</seg>
+          <seg>A nivel de infraestructuras, la situación, señorías, por mucho que saquen pecho, es lamentable, no se han tocado, es decir, centros obsoletos, antiguos y sin mantenimiento mínimo, baños atascados constantemente, calefacciones que fallan en pleno invierno y espacios degradados..., y esto es lo peor: hacinamiento por falta de plazas. No sé por qué ha dicho que está a un 77 por ciento cuando tenemos un problema, que esto no me lo estoy inventando yo, lo cuentan las trabajadoras y las usuarias: en muchas ocasiones se obliga a distintas familias a compartir una sola habitación individual. Se destruye el único espacio de intimidad y seguridad que les queda a estas mujeres y a sus hijos. Pensemos que salen de una relación de violencia machista, se supone que les tenemos que dar el espacio seguro -bueno, a usted no le puedo contar nada, Mónica, que no sepa- ¡y encima le hacen compartir su sitio, que era su espacio seguro! Esto es imposible, se destruye, se cargan todo el proceso terapéutico que podíamos estar haciendo desde la base.</seg>
+          <seg>Las profesionales critican que el sistema no fomenta la autonomía, como bien han comentado, sino que ejerce un control punitivo y una presión asfixiante. Hay una arbitrariedad absoluta: mientras en algunos centros hay apartamentos con cierta flexibilidad, en otros aplican regímenes casi carcelarios, podríamos decir: horarios de regreso draconianos a las once de la noche en pleno verano. ¡Dígame qué mujer puede intentar hacer vida afuera si a las once tiene que estar metida en el centro! Esto le impide hacer amistades o reiniciar una vida normal, que es lo que estamos intentando. Normas de intendencia tan rígidas que se penaliza avisar tarde si no se va a cenar o se ponen traba si un niño tiene hambre fuera del horario estricto de comedor, es decir, que esas mujeres no le pueden dar un yogur a su hijo por la noche. Estamos hablando de esas medidas de control. Las mujeres no se sienten protegidas, se sienten juzgadas bajo la amenaza constante de la expulsión si no se amoldan al mito de la víctima perfecta: sumisa, dócil y callada. Y, mientras tanto, la falta de personal es alarmante. Una sola educadora por turno por las tardes y las noches es materialmente imposible; no se pueden hacer tutorías, supervisar tareas, mediar en conflictos y vigilar a los menores a la vez. La atención a la infancia es residual; la educadora infantil solo va en algunos centros dos días a la semana; en otros centros los niños están desatendidos el resto del tiempo. Al final con los plazos de estancia, ¿qué ocurre? Pues, claro, que se agotan, porque no da tiempo a cuidar, porque hay mujeres que están cuidando también sus hijos. Se cumple el año, las trabajadoras sociales están saturadas y las mujeres no han conseguido</seg>
+          <seg>ni empleo ni vivienda y, a veces, como decía Carmen o Mónica, pueden tener incluso el dinero, pero no les alquilan la casa porque no es un contrato seguro.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u113">
+          <pb n="37211" />
+          <seg>Señoría, tiene que ir terminando, ya ha consumido el tiempo.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u114">
+          <pb n="37211" />
+          <seg>Me gustaría que hubiesen activado el Observatorio Regional de Violencia de Género cuando debían, justamente por el caso Trama, y que hubiesen visto que está pasando en todos los centros de acogida. La Comunidad de Madrid solo lo activa cuando le interesa, en vez de activarlo en una cosa tan grave como fue esto. Y mis preguntas para ustedes, que conocen a las mujeres, son: ¿qué información directa tienen ustedes sobre la situación actual de las mujeres y sus hijos que se han tenido que ir de estos centros de acogida? ¿Tienen constancia si en los traslados forzosos a otros centros se ha garantizado su estabilidad o han agravado su vulnerabilidad?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u115">
+          <pb n="37211" />
+          <seg>Doña mariana, tiene que concluir, ya ha pasado con creces su tiempo.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u116">
+          <pb n="37211" />
+          <seg>Ya termino. Y si se les ha escuchado a la hora de diseñar su nuevo itinerario de protección. Muchas gracias por venir y darnos toda esta información.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u117">
+          <pb n="37211" />
+          <seg>Muchas gracias, señoría. Ahora tiene la palabra la representante del Grupo Parlamentario Popular por un tiempo máximo de diez minutos.</seg>
+        </u>
+        <u who="#de-villota-chocano" ana="#regular #turno.intervencion" xml:id="u118">
+          <pb n="37211" />
+          <seg>Muchas gracias, presidenta. Quiero comenzar agradeciendo la presencia de las representantes de la Casa de Mujeres de Vallekas, Carmen y Mónica, y la labor que realizan acompañando a mujeres que atraviesan situaciones especialmente difíciles, pero me gustaría hacer extensivo ese reconocimiento a otras entidades que, de manera privada y silenciosa, o de otra manera, hacen lo mismo en ese distrito. Me refiero a los hogares de María de Villota, cinco hogares nacidos al amparo de la parroquia de San Ramón Nonato, gestionados por Cáritas Parroquial, que desde 2017 ofrecen acogida, alojamiento y acompañamiento a madres en situación de extrema dificultad; o al espacio Mujer Madrid, de la Fundación José María de Llanos, referente de atención integral a mujeres vulnerables en Puente de Vallecas. A todos ellos, a ustedes, a sus voluntarios y a las personas que los sostienen cada día, gracias, porque son la mejor prueba de que la protección a las mujeres no es solo una obligación de la Administración, es también una vocación de la sociedad civil.</seg>
+          <seg>Señorías, cuando hablamos de violencia contra la mujer hablamos de miedo, hablamos de mujeres que han tenido que abandonar su hogar, hablamos de madres que llegan con sus hijos después de haber vivido situaciones muy duras, mujeres que necesitan recuperar algo tan básico como la seguridad, la confianza y la libertad. Y, ante esa realidad, las Administraciones públicas tenemos una obligación clara: proteger, acompañar y ofrecer oportunidades para volver a empezar. No basta con hacer declaraciones, no basta con aprobar resoluciones, no basta con lanzar campañas, hay que poner recursos reales a disposición de las víctimas y hay que hacerlo todos los días del año, y eso es exactamente lo que viene haciendo la Comunidad de Madrid. Por eso quiero poner el foco hoy en una realidad que a veces queda eclipsada por el ruido del debate político, la Comunidad de Madrid cuenta con una de las redes de atención integral a mujeres víctimas de violencia más amplia, especializada y</seg>
+          <seg>completa de España; una red construida durante años, reforzada año tras año y sostenida por profesionales altamente cualificados. Disponemos de cinco centros de acogida con 118 plazas, cuatro centros de emergencia con 65 plazas, cinco pisos tutelados con 35 plazas, dos centros especializados para mujeres con discapacidad intelectual con 12 plazas, cuatro centros residenciales para mujeres jóvenes en situación de vulnerabilidad, un centro para mujeres reclusas y otro para exreclusas, un centro de atención integral para mujeres víctimas de violencia sexual, un centro de atención psicosocial, dos centros de día con especial atención a mujeres magrebíes e iberoamericanas, una unidad de adolescentes, un centro para atender a mujeres que desean abandonar la prostitución y dos centros de crisis disponibles las 24 horas para víctimas de violencia sexual. Pero detrás de estas cifras hay algo mucho más importante, hay mujeres que encuentran protección, hay menores que recuperan estabilidad y hay familias que vuelven a empezar, porque esta red no proporciona únicamente alojamiento, la comunidad ofrece atención psicológica especializada, orientación social, asesoramiento jurídico gratuito, apoyo para la inserción laboral, atención específica a menores expuestos a la violencia y programas de recuperación emocional. Y la atención llega a todos los rincones de nuestra región gracias a una red de 58 puntos municipales distribuidos por toda la comunidad, porque la violencia no entiende de códigos postales y la protección tampoco debe entenderlos. Esta red atiende cada año a cerca de 20.000 mujeres y más de 2.000 menores; conviene dimensionar lo que eso significa antes de hablar con ligereza de lo que funciona y de lo que no.</seg>
+          <seg>La Comunidad de Madrid no se conforma con mantener esta red, la sigue mejorando, la sigue ampliando, porque sabemos que proteger es fundamental, pero la verdadera recuperación exige autonomía, por eso trabajamos juntamente con los servicios públicos de empleo para facilitar la inserción laboral de las mujeres en acogida, porque la independencia económica es una de las herramientas más poderosas para romper definitivamente con la violencia, y por eso también se está impulsando un nuevo centro de acogida que incorporará programas específicos de formación y capacitación profesional.</seg>
+          <seg>Señora Morales Porro y señora Arce, cuando el tono de este debate se vuelve ácido e irrespetuoso y se dicen continuas falacias, quien pierde no es el Partido Popular, quien pierde son ustedes, quien pierde son las mujeres cuya realidad se está instrumentalizando, y eso en esta comisión no debería tener cabida. Miren, puedo entender la discrepancia política, lo que no puedo entender ni voy a aceptar en silencio es que se utilice el sufrimiento de las mujeres víctimas de violencia como munición electoral; eso no es hacer política, es exactamente lo que las mujeres víctimas de violencia no se merecen. Las mujeres que acuden a estos centros merecen algo mejor que este espectáculo, y esta comisión también. Si quieren les recuerdo su ley de “solo sí es sí”, su ley trans, o no hablemos de las pulseras. Ese es el contraste entre el Gobierno de la Comunidad de Madrid y el Gobierno sanchista.</seg>
+          <seg>Estaba convencida de que durante este debate se iba a hacer referencia al centro de acogida número 4, y quiero decir con absoluta claridad que lo que han dicho es totalmente falso. La Comunidad de Madrid tiene tolerancia cero ante cualquier actuación que pueda comprometer el bienestar, la dignidad o la seguridad de las mujeres atendidas en nuestra red, y precisamente por eso, cuando se trasladaron las posibles irregularidades, la Dirección General de la Mujer actuó de manera inmediata,</seg>
+          <seg>se recibió a la entidad denunciante, se realizaron actuaciones urgentes, se recabó información, se realizaron inspecciones, se contactó con usuarias y exusuarias del recurso... Usted misma sigue trabajando en el centro y ha manifestado que está mucho mejor. Fruto de este trabajo se adoptaron medidas y se impusieron penalidades por incumplimientos graves y muy graves a la entidad gestora, cuando así correspondió y como establece la ley de contratos. La diferencia entre una Administración comprometida y una Administración indiferente no es que nunca aparezcan incidencias, la diferencia está en cómo se responde cuando aparecen, y la Comunidad de Madrid respondió escuchando, investigando y actuando. Una red sólida no es la que presume de no tener nunca problemas, una red sólida es la que escucha, supervisa, corrige y mejora, y eso es exactamente lo que ha hecho la Comunidad de Madrid, porque nuestra obligación no es proteger estructuras ni entidades, nuestra obligación es proteger a las mujeres. Y precisamente porque creemos en la mejora continua me gustaría trasladar a la compareciente dos preguntas que me parecen relevantes para contextualizar bien sus aportaciones: su entidad desarrolla una labor valiosa desde la sociedad civil, me gustaría entender mejor desde qué experiencia directa nos trasladan hoy sus valoraciones sobre el funcionamiento de la red pública. ¿Han tenido la ocasión de conocer de primera mano los protocolos o memorias de gestión de los centros de la red o sus impresiones llegan principalmente a través de los testimonios de mujeres que han pasado por ellos? Lo pregunto con todo el respeto, porque la respuesta determina el alcance y el peso de lo que hoy nos trasladan.</seg>
+          <seg>Permítanme terminar con algo que creo que merece ser dicho en esta sala. Hoy estamos aquí porque una mujer, en algún lugar de Madrid, está pasando miedo, porque hay una madre que esta noche no sabe si va a estar segura, porque hay una mujer que aún no ha llamado pidiendo ayuda y porque, cuando lo haga, necesita encontrar una puerta abierta. Esta puerta existe en la Comunidad de Madrid, y existe porque durante años se ha construido con recursos, con profesionales y con voluntad política real, no con discursos. Hoy no venimos a esta comisión a defendernos, venimos a defender a esas mujeres y a decirles a ellas y a todos que, mientras el Partido Popular gobierne la Comunidad de Madrid, esa puerta no va a cerrarse nunca, va a seguir abriéndose, más ancha, más cerca y más rápido. Hay políticas que llenan informes y la nuestra llena vidas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u119">
+          <pb n="37213" />
+          <seg>Muchas gracias, señoría. Ahora le va a tocar el turno de nuevo a las comparecientes. Sí que quería decir y advertir que la comparecencia la han solicitado en calidad de presidenta, que creo que es María del Carmen, ¿verdad?</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u120">
+          <pb n="37213" />
+          <seg>Díaz Bermejo.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u121">
+          <pb n="37213" />
+          <seg>Y miembro de esta asociación. Entonces, usted, Mónica, entienda que comparece en calidad de miembro de la Asociación de Mujeres de Vallekas, no como trabajadora de una de las residencias, porque no es así como se ha solicitado la comparecencia. Entonces, en estos diez minutos que tienen, ¿quién va a contestar?, ¿la presidenta? A mí me gustaría que contestara la presidenta, puesto que viene...</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u122">
+          <pb n="37214" />
+          <seg>Yo quiero comentar una cosa de forma introductoria y...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u123">
+          <pb n="37214" />
+          <seg>Bien, usted va a introducirlo.</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u124">
+          <pb n="37214" />
+          <seg>Claro, y ella como presidenta de la asociación...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u125">
+          <pb n="37214" />
+          <seg>Porque no sabemos nada de la asociación prácticamente que ha pedido comparecer aquí ni qué actividad tienen ustedes. (Rumores.) Vamos a ver, espere un momentito. No hablen las dos a la vez; cuando le dé la palabra, contesta. Entonces, sí que me gustaría que hablara en calidad de lo que comparece, doña Mónica, o sea, no como trabajadora... (Rumores.) Doña Lorena, le llamo la atención. (Rumores.) Doña Lorena, ¡no tiene la palabra! (La Sra. MORALES PORRO: ¡Que yo no he registrado la comparecencia!) Doña Lorena, ¡no tiene la palabra! (Rumores.) Doña Lorena, ¡no tiene la palabra! Le llamo al orden por primera vez. (Rumores.) Doña Mariana, no tiene la palabra. (La Sra. ARCE GARCÍA: Llámeme al orden, pero la comparecencia....) Doña Mariana, ¡no tiene la palabra!; le llamo al orden por primera vez. (Rumores.) Bien, pues doña Mónica, yo le quiero decir que comparezca como miembro de la asociación para la que ha comparecido. Tiene la palabra; introduzca cuánto tiempo quiere hablar.</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u126">
+          <pb n="37214" />
+          <seg>¿Tenemos diez minutos?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u127">
+          <pb n="37214" />
+          <seg>Sí, para las dos.</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u128">
+          <pb n="37214" />
+          <seg>Es que, por un lado, me han preguntado y también querría decirle...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u129">
+          <pb n="37214" />
+          <seg>Sí, conteste a las representantes de los grupos. Bien, pues hable el tiempo que necesite y yo complementaré con doña Carmen los diez minutos. Venga, tiene la palabra.</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u130">
+          <pb n="37214" />
+          <seg>Gracias. Pero, vamos, que mi calidad de trabajador es un plus, pero vamos a hablar de la Casa de Vallekas, que son los que se han movido y han apoyado todo esto.</seg>
+          <seg>A la representante de Vox quiero decirle que no vamos a hablar de ideologías porque, sí, evidentemente tenemos distinto entendimiento, pero me ha hecho gracia porque presupone un montón de cosas y podíamos hablar del feminismo. Para mí, el feminismo no es algo contra los hombres, es una cosa de igualdad y es un marco también obligatorio. Pero, vamos, me hace gracia los sesgos que hace y lo que se presupone. Y estas asociaciones están para acoger a las mujeres del barrio, que ahora se lo va a explicar mejor Carmen, pero cuando usted acoge a un colectivo no es que discrimine al otro, es como si usted atiende a niños, pues no atiende a los adolescentes, pero no es porque no quiera atender a los adolescentes, es que cada uno se centra en su ámbito; entonces, no es que sea excluyente lo que aborde o lo que ampare, es simplemente que ampara a lo que llega, y normalmente se centra en</seg>
+          <seg>cuestiones concretas, no es que sea excluyente en este sentido. Y me gustaría que esto lo entendiera; cuando hay asociaciones que abordan o trabajan con un colectivo es con ese fin, porque a lo mejor este colectivo ha demandado algo y, al final, se ha acabado generando una atención y se especializa en la demanda mayor de lo que haya, dependiendo de donde viva, igual que puede tener drogodependencia, sinhogarismo y otras muchas cosas, porque muchas veces los colectivos también pueden tener un flujo de movimiento. Y yo quiero que ahora conteste la compañera, ya que le ha preguntado expresamente sobre la Casa de Mujeres como presidenta, porque creo que se lo va a explicar bastante mejor que yo.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u131">
+          <pb n="37215" />
+          <seg>Muchas gracias. Va a contestar ahora usted; tiene la palabra.</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u132">
+          <pb n="37215" />
+          <seg>Vale. Vamos a ver, yo tengo 75 años, llevo en lo social desde que tenía trece años denunciando -nunca he pertenecido a un partido político, pero sé dónde tengo que estar- la falta de vivienda, la falta de sanidad, la falta pública. Eso no es política. Si usted me dice que es hacer política, pues la hago, pero no pertenezco a ningún partido político y me da igual los de izquierdas que los de derechas, el derecho de las personas es el que voy a defender siempre.</seg>
+          <seg>Yo vengo de una Asociación de Madres Unidas contra la Droga, que surgió en el año 79 para denunciar el genocidio que pasó con la juventud. A día de hoy abrimos la Casa de las Mujeres porque las mujeres siempre hemos sido más machacadas en todo tipo, en cualquier historia, en la droga, en el trabajo, en cualquier forma. Entonces, ante la necesidad de que en Vallecas hubiera un sitio donde la mujer pudiese llegar -porque hay sitios de igualdad, pero esto es distinto- tenemos esto que es una casa donde la mujer puede llegar, llamar, nos cuenta, la abrazamos y caminamos juntas. No hay ideas políticas, sí hay denuncia que hacer. Entonces, las acogemos y las llevamos. De momento, ¡qué curioso!, que estamos en un local -se lo explico porque es importante que lo sepan- del ayuntamiento, nos hicieron el contrato para cinco años, ¡qué casualidad que desde que estamos denunciando ya nos lo ha restringido a un año!, con idea de que a lo mejor nos lo quitan. ¡Qué casualidad! Si eso es hacer política, pues sí, la estoy haciendo, porque estoy diciendo las dificultades que tenemos las mujeres.</seg>
+          <seg>Y al no encontrar un sitio así acogedor para poder hacer y abrazar, ¡fijaros qué casualidad!, la Policía nos manda a una menor porque no tuvo tutela efectiva en la Fiscalía. Nos llega una mujer de trata de blancas, que viene de Honduras a México, de México a París y de París a aquí, a Madrid, sin un sello en el pasaporte. ¡Catorce años prostituyéndola en un piso de acogida! Nos llega a nosotros, y nosotros, que no tenemos recursos de ningún tipo, nos ponemos a caminar y buscamos para que esa mujer encuentre el apoyo. ¡Eso es la casa de las mujeres! Igual que el caso de una menor o la mamá de unas niñas que fueron asesinadas por su padre el día del cumpleaños de la menor, ¿vale? Eso es violencia vicaria. Vale, de acuerdo, si usted llama política a eso, pues sí, hacemos política, ¿vale?, pero no pertenecemos a ningún partido político, que es distinto. Y se lo digo así, en este tono, porque siempre que queremos pedir algo nos meten con la izquierda, la derecha, esto y tal. ¡A mí qué me importa!, si cuando la mujer tiene un problema, como esta mujer de la trata de blancas, yo tengo que ayudarla y tengo que posicionarme; también mi obligación es enseñarle cuáles son sus derechos y dónde están las ayudas y acompañarla, de eso se trata.</seg>
+          <seg>No sé si quiere que le explique algo más de la Casa de las Mujeres. No tenemos recursos de ningún tipo, nos financiamos con las socias, que ya somos 200 socias; no hace falta que paguen ningún precio, lo ajustamos nosotros, o sea, nosotros corremos con los gastos que queremos. Aportamos lo que podemos. Y, bueno, si quieres que te cuente más, después tomando un café te cuento cómo Salud Pública, Salud Madrid o qué sé yo, nos mandan a las mujeres a la Casa de las Mujeres. Cuando queráis, estáis invitadas a ir allí. Hay un grupo de mujeres; tenemos el tema cultural, se hace informática, se hace club de lectura, se hacen juegos con las palabras, se hace yoga, hay un grupo que hacen ganchillo que se llama Tejiendo Historias, ¿vale? Eso es la Casa de las Mujeres; por eso, a la Casa de las Mujeres nos llegaron... Ella es de la Casa de las Mujeres y estaba comiéndose los puños de todo lo que estaba pasando, y tuvimos que dar un paso y decir: "No, como casa vamos a estar ahí", ¿vale? Apoyando no solamente a las mujeres, a las usuarias, sino a las trabajadoras, porque trabajadoras como ellas, ojalá hubiese en muchos sitios. Porque, desgraciadamente, han cambiado el tema y yo digo: han cambiado, ¿en qué han cambiado? ¡Si es el mismo perro con distinto collar! Porque han dejado a las mismas trabajadoras allí. De verdad, Patricia, no vamos en contra de nadie, vamos en contra de la situación, de lo establecido, que hay que mejorarlo. Y, aquí, ni la derecha ni la izquierda, ¡coño!, perdón, sino caminar juntas. ¿Y cuál es el objetivo? Las mujeres maltratadas. Vamos a dejarnos de historias y vamos a ver cómo lo podemos arreglar. No sé si te queda claro, pero vamos...</seg>
+          <seg>Y, luego, con respecto a las mujeres, todavía tenemos que remangarnos, y decimos: vamos a ver cómo podemos ayudar a estas mujeres. Pidiéndoles ayudas, viviendas, pidiéndote esto, acompañándolas, porque todavía en algunos casos no tienen al marido todavía donde le debían tener o a la pareja. Así que nos tenemos que remangar y decir: vamos a ver cómo lo hacemos. Y claro que utilizamos la Cruz Roja y utilizamos todos los servicios, pero yo utilicé con el tema de la trata de Blanca a Emma, y lo primero que me decían era que tenía que denunciar el tema. Y esa mujer tenía cinco hijos en Honduras y la hermana estaba aquí metida también en el tema de la trata de blancas; peligraba su vida, no podíamos denunciarlo. A día de hoy la mujer ya está legal, pero no tiene ni médico, no puede ni siquiera, por el pánico que tiene, denunciar. Eso es lo que hacemos en la Casa de las Mujeres. (Rumores.) ¿Cómo?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u133">
+          <pb n="37216" />
+          <seg>Vamos a ver, doña Carmen, muchísimas gracias. ¿Usted ha terminado ya de contestar?</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u134">
+          <pb n="37216" />
+          <seg>Sí, si queréis que os diga algo más... Si no os ha quedado claro, yo...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u135">
+          <pb n="37216" />
+          <seg>Vamos a ver, lo que usted quiera manifestar. ¿Ya ha terminado?</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u136">
+          <pb n="37216" />
+          <seg>Sí.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u137">
+          <pb n="37216" />
+          <seg>Bueno, pues muchísimas gracias.</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u138">
+          <pb n="37217" />
+          <seg>Pero sí decir, por favor, que la voluntad de todas, que no vamos a meternos ahora en rollos, sino en cuál es el objetivo, ¿las mujeres maltratadas? ¡Pues vamos todas a por ellas! Nada más. ¡Y el abrazo!</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u139">
+          <pb n="37217" />
+          <seg>Bueno, pues muchísimas gracias.</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u140">
+          <pb n="37217" />
+          <seg>Perdón, me he puesto así, pero...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u141">
+          <pb n="37217" />
+          <seg>Ha concluido su tiempo.</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u142">
+          <pb n="37217" />
+          <seg>Sí, gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u143">
+          <pb n="37217" />
+          <seg>Muchísimas gracias por su comparecencia, por venir aquí, a la casa de todos.</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u144">
+          <pb n="37217" />
+          <seg>Yo querría decir una cosa a la señora del PSOE.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u145">
+          <pb n="37217" />
+          <seg>Es que ha concluido el tiempo ya de la comparecencia.</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u146">
+          <pb n="37217" />
+          <seg>Es que me había preguntado, por eso le he dicho a mi compañera que cortara...</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u147">
+          <pb n="37217" />
+          <seg>Es que no me ha oído.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u148">
+          <pb n="37217" />
+          <seg>Ya, pero hemos concluido el tiempo. Ya hemos terminado los puntos del orden del día.</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u149">
+          <pb n="37217" />
+          <seg>Pues, de verdad, aunque fuese un segundo...</seg>
+        </u>
+        <u who="#representante-de-la-asociacion-casa-de-las-mujeres-de-vallekas-calzado-prieto" ana="#regular #turno.intervencion" xml:id="u150">
+          <pb n="37217" />
+          <seg>¿Puedo decir una cosa un segundo?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u151">
+          <pb n="37217" />
+          <seg>Luego, fuera, si quieren, pueden hablar. Muchísimas gracias; hemos terminado, es que hay que mantener un mínimo del orden en las comparecencias.</seg>
+        </u>
+        <u who="#presidenta-de-la-asociacion-casa-de-las-mujeres-de-vallekas-diaz-bermejo" ana="#chair #turno.intervencion" xml:id="u152">
+          <pb n="37217" />
+          <seg>Vale. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u153">
+          <pb n="37217" />
+          <seg>Bien, pues pasamos al último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u154">
+          <pb n="37218" />
+          <seg>¿Hay algún ruego o alguna pregunta? (Pausa.) Adelante.</seg>
+        </u>
+        <u who="#cadorniga-varela" ana="#regular #turno.intervencion" xml:id="u155">
+          <pb n="37218" />
+          <seg>Con todo el respeto se lo digo, presidenta, hoy se ha vulnerado el principio de igualdad con respecto a los comparecientes; han tenido que aclarar si pertenecían o no pertenecían a algún partido político y creo que usted hoy no ha estado a la altura. No es su manera de actuar general, pero, de verdad, las ha llevado a una situación límite y nos sentimos tremendamente dolidos. Todos los que estamos aquí entendemos que tenemos la máxima empatía hacia cualquier organización, hacia cualquier trabajadora y, por supuesto, con las víctimas de violencia de género. Creo que hoy no ha estado a la altura. Es muy duro que tengan que explicar las comparecientes si pertenecen o no pertenecen a un partido político. Y me gustaría saber también si por parte de la Dirección General de la Mujer se ha visitado la casa, porque nosotras sí que la hemos visitado, sí que hemos estado con ellas. ¿Por qué no se han personado en los juicios?, ¿por qué?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u156">
+          <pb n="37218" />
+          <seg>Bueno, señora Cadórniga, esto ya no...</seg>
+        </u>
+        <u who="#cadorniga-varela" ana="#regular #turno.intervencion" xml:id="u157">
+          <pb n="37218" />
+          <seg>¿Por qué? No, es que, de verdad...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u158">
+          <pb n="37218" />
+          <seg>No, vamos a ver. En cuanto a mi comportamiento, creo que nadie les ha preguntado a qué partido pertenecen, por lo menos que yo me haya enterado. (Rumores).</seg>
+        </u>
+        <u who="#cadorniga-varela" ana="#regular #turno.intervencion" xml:id="u159">
+          <pb n="37218" />
+          <seg>¡Lo ha permitido, lo ha permitido!</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u160">
+          <pb n="37218" />
+          <seg>¡No, no, es que nadie ha preguntado! No entiendo que..., pero ,vamos, se me ha podido pasar a mí. (Rumores).</seg>
+        </u>
+        <u who="#cadorniga-varela" ana="#regular #turno.intervencion" xml:id="u161">
+          <pb n="37218" />
+          <seg>Y han hecho una valoración muy grave, que es decirle a un compareciente que está mintiendo.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u162">
+          <pb n="37218" />
+          <seg>Vale.</seg>
+        </u>
+        <u who="#cadorniga-varela" ana="#regular #turno.intervencion" xml:id="u163">
+          <pb n="37218" />
+          <seg>¡Eso se ha dicho!, y esa valoración es muy grave.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u164">
+          <pb n="37218" />
+          <seg>Señora Gadórniga, se queda recogido y se queda anotado. (Pausa.) A ver, doña Mariana.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u165">
+          <pb n="37218" />
+          <seg>A ver, sí, yo es que estoy preocupada porque, si se dan cuenta, el título de la comparecencia es informar sobre medidas necesarias destinadas a mejorar los centros residenciales de la red de atención integral por la violencia de género, y usted ahora mismo, en la respuesta, le ha pedido justificar qué hacían en la Casa de las Mujeres. No tenían que justificar lo que hacían en su asociación, ellas solo tenían que venir a hablar del tema, y el tema...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u166">
+          <pb n="37219" />
+          <seg>Bien.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u167">
+          <pb n="37219" />
+          <seg>No, no he terminado. Luego, en la intervención, nos ha llamado al orden a varias, y a las comparecientes, que eso lo he visto pocas veces, cuando antes le he comentado que el señor Ayres me ha contestado lo que le daba la gana sin llamarle al orden en ningún momento. No le ha llamado al orden a la diputada del PP, que ha empezado hablando de una asociación que nada tenía que ver con violencia de género. Últimamente esta comisión me está empezando a dar vergüenza. ¿Cómo que no podemos hablar de un caso judicializado?, ¿desde cuándo? ¿Desde cuándo no podemos hablar cuando tenemos a personas que han trabajado con esas trabajadoras? ¿Desde cuándo nos llama al orden?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u168">
+          <pb n="37219" />
+          <seg>Muy bien, doña Mariana, ¡es que no va a estar media hora!; ya lo ha dicho, se toma nota. (Pausa.) Señora Gómez, adelante.</seg>
+        </u>
+        <u who="#gomez-rodriguez" ana="#regular #turno.intervencion" xml:id="u169">
+          <pb n="37219" />
+          <seg>En primer lugar, quiero agradecer a la presidenta su comportamiento hoy en la comisión; creo que ha sido ejemplar para ver lo que estábamos observando. En primer lugar, se está manipulando de una manera obscena el artículo 211 del Reglamento de la Asamblea, trayendo a comparecer a una asociación y, luego, aprovecharlo para que venga un trabajador de una casa de acogida a comparecer aquí. Entonces, entiendo que la presidenta le pregunte en calidad de qué vienen a hablar una asociación de una casa de mujeres para hablar de los recursos de la Comunidad de Madrid; entiendo que ellas les pregunte, ya que no nos lo han explicado, por qué se está pidiendo, ¡claro que sí!, porque vienen a hablarnos de los recursos residenciales de la Comunidad de Madrid y tendremos que saber qué relación tiene esa casa con los recursos residenciales de la Comunidad de Madrid. Es obvio, porque si no, ¿cómo pueden hablar? Entonces, presidenta, le reitero y le agradezco su comportamiento; creo que ha sido ejemplar. Me parece que debería esta comisión en otra sesión, quizás en Mesa y Portavoces, profundizar sobre el uso espurio que se está haciendo del artículo 211 por parte de la oposición. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u170">
+          <pb n="37219" />
+          <seg>Muchas gracias, señora Gómez. Queda todo recogido y anotado. (Pausa.) ¿Usted también, señora Morales?</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u171">
+          <pb n="37219" />
+          <seg>No, perdona, yo creo que en el Reglamento no pone que solo tenga un turno; estos no son los artículos del pleno.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u172">
+          <pb n="37219" />
+          <seg>A ver, señora Morales, diga lo que tenga que decir.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u173">
+          <pb n="37219" />
+          <seg>Sí, bueno, yo quiero rogarle que no vuelva a poner en entredicho a quien viene a comparecer, porque ellas venían con un objeto muy claro y nunca a nadie se le ha preguntado qué nivel de experto, qué vinculación tenía. Me ha parecido lamentable, cuando aquí hemos tenido comparecencias muy duras y hemos sido siempre respetuosas con esas comparecencias, que a una asociación de mujeres que está registrada, que tiene entidad jurídica, que además tiene experiencia, años de experiencia, y que está en el barrio de al lado, se la ponga en entredicho porque una de sus miembros, además tiene ese plus, que nos puede informar todavía mejor, de ser trabajadora de un</seg>
+          <seg>centro, cuando la comparecencia era precisamente sobre eso. Entonces, rogaría que no se repitiera lo que hemos vivido hoy. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u174">
+          <pb n="37220" />
+          <seg>Muy bien, queda anotado, queda dicho. Esta presidencia reitera su independencia total y su respeto a cada compareciente y a cada intervención. Y, puesto que ya es la última comparecencia que tenemos, la última sesión de la comisión, les deseo un descanso merecido y trabajar en otros campos. Se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 12 horas y 30 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,340 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-06-08-comision-de-juventud-807" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 807, Comisión de Juventud, 2026-06-08 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Juventud</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Juventud, 2026-06-08</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="48" xml:lang="es">48 intervenciones</measure>
+        <measure unit="words" quantity="6268" xml:lang="es">6268 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-29">2026-12-29</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 807</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2026-06-08">2026-06-08</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="5">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="5">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="37">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="85">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="48">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Juventud</name>
+          <date when="2026-06-08">2026-06-08</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 15 horas y 35 minutos).</note>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenas tardes, señorías. Se abre la sesión. Antes de comenzar con los puntos del orden del día, y de acuerdo con lo dispuesto en el artículo 64.2 del Reglamento de la Cámara, ruego a los portavoces de los grupos parlamentarios que tengan a bien comunicar a esta Mesa las sustituciones. ¿Por el Grupo Vox? (Pausa.) Gracias. ¿Por el Grupo Socialista?</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Tampoco, presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Muchas gracias. ¿Por el Grupo Más Madrid?</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Ninguna. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muchas gracias. ¿Por el Grupo Popular?</seg>
+        </u>
+        <u who="#eustache-soteldo" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Sí, presidente. Buenas tardes. Gema Covadonga sustituye a Ignacio Catalá.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Vale. Y antes de pasar al siguiente punto del orden del día, al primero, invitamos a la directora general a que tome asiento en la mesa para poder contestar así a las preguntas que le hacen los diputados. (Pausa.) Bienvenida. Ha cumplido hasta el último momento trabajando, así que le agradecemos que haya venido tan embarazadísima. Y pasamos al primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-4939/2024 RGEP.19903. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Beatriz Borrás Vergel, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué valoración hace el Gobierno regional de los Convenios de colaboración con los Ayuntamientos de la Comunidad de Madrid en materia de políticas de juventud?</head>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Gracias...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Un momentito, que nos indique... (Pausa.) ¿Sí? (Pausa.) Pues tome la palabra.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u10">
+          <seg>Gracias, presidente. Buenas tardes, directora general. Quería preguntarle por la valoración que hace el Gobierno regional de los convenios de colaboración con los ayuntamientos de la Comunidad de Madrid en materia de políticas de juventud. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u11">
+          <seg>Muchas gracias, señora Borrás. Señora Castilla, por favor, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u12">
+          <pb n="36908" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Me gustaría hacer una aclaración respecto de la pregunta, ya que conviene no confundir los términos jurídicos que afectan a la realidad misma, ya que la Ley 40/2015, vigente en la actualidad, no recoge los convenios de colaboración propios de la extinta Ley 30/1992. Los convenios por los que usted pregunta jurídicamente están obsoletos. Imaginamos que esta pregunta se refiere a los convenios interadministrativos firmados entre la Administración de la Comunidad de Madrid y los ayuntamientos de la región, pero, aun así, la relación y los proyectos con los ayuntamientos no tienen por qué estar articulados a través de convenios, y así ocurre desde la dirección general. La colaboración con los municipios en materia de juventud es una práctica diaria y constante a través no solo de convenios, como ya le digo, sino de subvenciones y proyectos comunes. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="36908" />
+          <seg>Muchas gracias, directora general. Tome la palabra, señora Borrás.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="36908" />
+          <seg>Gracias, presidente. Sí, efectivamente, como sabemos que la colaboración con los municipios en materia de juventud va más allá de esos convenios, por eso le traíamos esta pregunta; de hecho -yo supongo que usted ya lo sabrá-, nosotros intentamos traer a comparecer a esta comisión a la concejala de Juventud de Getafe y nos gustaría traer también a otros concejales -no solo a ella- para que nos contasen un poco cómo era esa colaboración, para ver en qué se les podía ayudar no solo desde la Dirección General de Juventud, que por supuesto, sino también desde otras consejerías en materia de juventud, porque, como usted sabe, tanto su rol, como directora general de Juventud, como el de los concejales es incidir en que las políticas que tienen un impacto en la juventud, sean o no sean de la dirección general o competencia de la dirección general, tengan el mayor impacto o el mejor impacto posible en la vida de los jóvenes, pero, bueno, como no la hemos podido traer, porque la Mesa de la comisión no nos lo permitió, vamos a aprovechar para trasladarle a usted algunas de las realidades que se viven en algunos municipios de nuestra región. (Rumores.) Pediría, por favor, a los compañeros del Partido Popular, que se silencien, si puede ser.</seg>
+          <seg>Directora general, los jóvenes de Móstoles, de Alcalá de Henares, Fuenlabrada, Getafe, Alcorcón, Parla o Valdemoro comparten generalmente los mismos problemas: no pueden acceder a una vivienda asequible, y eso es competencia directa de la Comunidad de Madrid, también dedican horas y horas cada día al transporte, les es casi imposible estudiar una FP y encuentran enormes dificultades para acceder a un empleo estable; de hecho, en muchos de estos casos, la tasa de desempleo duplica la tasa que tienen en municipios del norte.</seg>
+          <seg>Mire, en Móstoles, una de las ciudades con menor renta per cápita, los jóvenes llevan años esperando la llegada de la línea 10 de metro. Desde Más Madrid llevamos años reclamándola porque no es un capricho, sino que significa menos tiempo perdido en desplazamientos y más oportunidades de acceso al empleo, también sufren la saturación de los recursos públicos en materia de salud mental ya que antes tenían tres profesionales y ahora solo tienen uno en toda la ciudad de Móstoles, no tienen las plazas de FP que necesitan, lo que provoca que se tengan que ir a la privada o a dos horas de su casa, y, bueno, nosotros llevamos años reclamando un centro de Formación Profesional vinculado al</seg>
+          <seg>empleo verde y ustedes no solo no han hecho ni caso, sino que uno de los institutos de FP de Móstoles está en el punto de mira en la trama de corrupción de la FP madrileña.</seg>
+          <seg>En Alcalá de Henares, el Gobierno del PP y Vox ha vendido suelo público donde podrían haberse construido 198 viviendas asequibles para jóvenes y, en lugar de hacer casas accesibles para estos jóvenes de Alcalá, lo que tienen son viviendas a precios que nunca van a poder pagar, y esto ha ocurrido en suelo público. Los jóvenes de Alcalá llevan años denunciando el abandono del instituto Isidra de Guzmán, y además el epicentro de la trama de corrupción de la FP está en el instituto Antonio Machado, de Alcalá de Henares también.</seg>
+          <seg>En Fuenlabrada llevan veinte años para construir el colegio Yvonne Blake, tampoco hay plazas de FP, y encima el autobús tiene tan poca frecuencia que los jóvenes de Fuenlabrada nos dicen que tardan menos en ir andando a Móstoles que en esperar a que llegue el autobús.</seg>
+          <seg>Getafe es una de las ciudades más demandadas en materia de alquiler de toda Europa porque todo el mundo es expulsado fuera de la M-30 y, aun así, el Gobierno de Ayuso sigue sin querer regular el precio del alquiler, expulsando así a miles de jóvenes de la ciudad en la que se han criado. Pero es que además han abandonado totalmente la industria; en vez de aprovechar el tejido industrial de Getafe y los empleos que genera la industria aeroespacial en la ciudad, su Gobierno ha decidido crear un distrito para la industria aeroespacial en el norte de Madrid, de tal manera que se termine de desmantelar la industria, la poca industria que quedaba ya en el sur de Madrid, en concreto en Getafe. Por supuesto también faltan plazas de FP, y en el barrio de Los Molinos siguen teniendo a los niños estudiando en barracones.</seg>
+          <seg>En Alcorcón, en Parla, en Valdemoro o en Arroyomolinos vemos lo mismo todo el rato: jóvenes que encadenan contratos temporales, con el doble de desempleo juvenil que en el norte de Madrid, que siguen sin encontrar una vivienda a precios razonables, que dependen de redes de transporte público saturadísimas, que tardan horas en llegar a sus centros de estudio o a sus trabajos.</seg>
+          <seg>Y esto es una constante, directora general, en todo el sur y el este de nuestra región. El Gobierno de Ayuso ha dado básicamente la espalda a los jóvenes, ha abandonado por completo a los jóvenes del sur y el este de nuestra región, de Móstoles, de Fuenlabrada, de Getafe, de Leganés, de Alcalá de Henares..., y no es porque no sean capaces, sino porque no quieren, ¡porque ustedes capaces son!, lo que pasa es que no quieren, no tienen voluntad, porque, mire, cuantos más colegios públicos hay sin construir más niños y más jóvenes se tienen que ir a colegios privados, cuantos más centros de salud hay sin construir más niños y más jóvenes se tienen que ir a centros de salud privados, o cuanta menos vivienda pública hay más jóvenes tienen que pagar un precio completamente inasequible...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="36909" />
+          <seg>Vaya terminando.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="36909" />
+          <seg>..., el precio que le dé la gana poner a los fondos buitre.</seg>
+          <seg>Directora general, yo creo que esto es una vergüenza, ¡es una vergüenza que tengan así a los jóvenes madrileños! Somos la región de España con mayor desigualdad, y esa es una decisión política que lastra el futuro, la calidad y el proyecto de vida de cientos de miles de jóvenes en nuestra región; por eso queremos saber cuál es exactamente el papel de la dirección general, es decir, ¿se limitan a firmar esos convenios con ayuntamientos?</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="36910" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="36910" />
+          <seg>¿Están evaluando cómo mejorar realmente la vida de los jóvenes? ¿Existe algún mecanismo para medir cuántos jóvenes acceden a una vivienda gracias a sus políticas, cuántos encuentran empleo, cuántos acceden a la Formación Profesional, cuánto reducen sus tiempos de desplazamiento...? Mire, esta responsabilidad es de la Comunidad de Madrid, es de su dirección general, y nosotros le instamos a que, por favor, hagan algo urgentemente. Nada más. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="36910" />
+          <seg>Gracias, señoría. Por favor, recuerden ajustarse a los tiempos. Tome la palabra, por favor, directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="36910" />
+          <seg>Gracias, presidente. Señoría, la verdad es que, por un lado, insisto en que conviene no confundir los términos jurídicos que afectan a la realidad de cómo llegan las políticas, en este caso de juventud, a los municipios; por otro lado, utiliza esa pregunta para cambiar totalmente el objeto de la misma, a través de convenios de colaboración que no tienen por qué articularse a través de convenios de colaboración, y usted me habla de políticas como la sanidad, la vivienda, el transporte, que son políticas juveniles que no se articulan a través de convenios ni son de la competencia únicamente de la Dirección General de Juventud.</seg>
+          <seg>Ahora le voy a explicar el objeto de la pregunta y la relación que tenemos desde esta dirección general con los municipios, que es la respuesta a su pregunta. Creo que usted se confunde cuando dibuja una situación totalmente fuera de la realidad de estos municipios, cuando hay planes específicos en cada uno de estos campos, cuando tenemos el mejor transporte público de este país, cuando tenemos planes específicos de vivienda asequible tanto de alquiler como de compra, que son pioneros también para el resto de las regiones, cuando el 70 por ciento de los jóvenes quieren venir a vivir a esta región respecto a otras comunidades autónomas y cuando tenemos una educación y una FP de absoluta calidad, pero, insisto, la relación que tenemos nosotros como dirección general es a través de la financiación de proyectos, de la mejora de los equipamientos, de la formación de los equipos municipales y también ampliando los servicios y oportunidades reales a los jóvenes de toda la Comunidad de Madrid, como puede ser a través de los 117 municipios que han sido beneficiados de las ayudas destinadas al equipamiento, a obras y mejoras de locales juveniles de titularidad municipal, que estos son el 65 por ciento de los municipios de la Comunidad de Madrid.</seg>
+          <seg>También han sido 116 municipios los que han resultado beneficiarios de las ayudas para llevar a cabo proyectos para jóvenes en el marco de la animación sociocultural y la educación no formal en actividades de ocio y tiempo libre y proyectos de formación y de sensibilización, ayudas que se han visto incrementadas de 1.000.000 a 1.100.000 para poder llegar cada vez a más municipios.</seg>
+          <seg>También tenemos la colaboración con los ayuntamientos, que no solo se demuestra a través de las subvenciones sino construyendo una estructura y acompañando a los municipios en el día a día, y eso es lo que hacemos a través de la red de servicios de información juvenil de la Comunidad de Madrid, que está formada por 399 dispositivos, 32 centros, 171 oficinas y 196 puntos de información juvenil, y de esa red forman parte actualmente 132 municipios.</seg>
+          <seg>Si hablamos de convenios en el sentido estricto, que es lo que recoge la legislación vigente y lo que entendíamos que era el objeto de su pregunta, está el programa de Carné Joven de la Comunidad de Madrid, con 66 convenios activos con ayuntamientos, que próximamente serán 68 con la incorporación de ayuntamientos como Navalagamella o Villalbilla.</seg>
+          <seg>Desde la Dirección General de Juventud también estamos impulsando la formación de los equipos municipales a través de la Escuela Pública de Animación, con 16 cursos, de hasta 250 horas de formación, diseñados específicamente para técnicos, monitores, educadores que trabajan con jóvenes en el ámbito local..., y también mejoramos el servicio público que reciben los jóvenes madrileños en estos municipios y apoyamos a programas como son los campos de voluntariado...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="36911" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u22">
+          <pb n="36911" />
+          <seg>..., que cuentan con la financiación para proyectos concretos en diferentes municipios, como, por ejemplo, Soto del Real, que hará un campo de voluntariado de acondicionamiento del Jardín Botánico, por lo que la colaboración del Gobierno regional con los ayuntamientos en materia de juventud de la dirección general es amplia, estable, eficaz y creciente. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="36911" />
+          <seg>Gracias, directora general. Finalizado este punto del orden del día, pasamos al punto segundo del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-3150/2025 RGEP.11714. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Samuel Escudero León, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué acciones concretas ha llevado a cabo el Gobierno de la Comunidad de Madrid para prevenir la violencia entre la juventud de la Comunidad de Madrid? Es a iniciativa del señor don Samuel Escudero León, diputado del Grupo Parlamentario Más Madrid, al equipo de gobierno; cuando quiera, tome la palabra.</head>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u24">
+          <pb n="36911" />
+          <seg>Gracias, presidente. Buenas, señora Castilla. Venimos a hablar de prevención de violencia. Dejando claro que hay muchos tipos de violencia -y entiendo que ambos condenamos cualquier tipo de violencia-, quiero hablarle de cuatro en específico, sin desmerecer ninguno. Quiero empezar hablando de la violencia de género, haciendo una pregunta muy simple sobre un dato que ustedes mismos nos han facilitado: en 2019 hicieron 4.740 acciones de prevención contra</seg>
+          <seg>la violencia de género en los colegios de Madrid, que es algo bastante decente; quiero preguntarle si tiene el dato, si sabe cuál es el dato de las acciones realizadas en 2026, porque la respuesta que nos han dado a nosotros es que es cero. Así, el Gobierno de la Comunidad de Madrid ha pasado de 4.740 acciones de prevención contra la violencia de género a cero, han apagado la luz de la prevención de forma deliberada, y, no contentos con ello, también han desmantelado de golpe los talleres de educación afectivo-sexual en las aulas, con lo que, mientras miran para otro lado para no incomodar a sus socios ultras, el machismo avanza sin frenos en los pupitres.</seg>
+          <seg>Mire, los datos del barómetro de juventud no son estadísticas, son un grito de auxilio desde el salón de casa: solo el 12,9 por ciento de los jóvenes afirma no haber presenciado nunca situaciones de violencia machista en su entorno cercano, o sea, el 87 por ciento ha vivido violencia machista en su entorno cercano; además, 1 de cada 5 chicas en España afirma haber sido forzada a mantener relaciones sexuales cuando no quería, ¡el 20,3 por ciento de las jóvenes de Madrid! Esto pasa aquí, en Madrid, bajo el mandato y el silencio del Partido Popular, y el impacto psicológico de esto es devastador: el 44 por ciento de las chavalas que sufren violencia de pareja arrastran problemas graves de salud mental. Ante esta catástrofe social crece el negacionismo, es decir, quienes afirman que la violencia de género es un invento ideológico ya son el 20,3 por ciento de la población y quienes creen que ha existido y es inevitable suben al 36.5.</seg>
+          <seg>Ustedes quitan los talleres de los institutos ¡y el machismo gana la batalla cultural en las pantallas!, el apagón en las aulas salta a las pantallas, porque las redes sociales no son un juego, son autopistas sin ley que amplifican el abuso analógico de siempre. El informe de Unicef sobre infancia y adolescencia digital es demoledor: cuando los menores usan las redes sociales, lo que se encuentran allí es el desamparo absoluto de las instituciones, y es que el 59 por ciento de las niñas ha sufrido acoso online, el 72 por ciento termina con estrés emocional crónico, el 96 por ciento de los ciberdelincuentes sexuales investigados son hombres, mientras que el 99 por ciento de las víctimas de pornografía de deepfakes son mujeres, o sea, hablamos de niñas desnudadas por inteligencias artificiales. El documento de Unicef alerta de que 1 de cada 3 adolescentes con pareja sufre violencia digital frecuente: controles de amistades, geolocalización obligatoria, revisión del móvil sin permiso..., y la respuesta institucional de la Comunidad de Madrid ante esto es decirles que bloqueen al agresor de esa red social. ¡Creo que esto es de una ignorancia absoluta!, porque el 89 por ciento de los agresores esquiva el bloqueo creando perfiles falsos en menos de dos minutos para seguir machacándolas. ¡El control parental no basta!, urge coeducación y alfabetización digital crítica, y su Administración debe ser un escudo y no un espectador pasivo.</seg>
+          <seg>Esto lleva muchas veces a la que para mí es una de las peores violencias que existen: la violencia autoinfligida. La impunidad digital quiebra la salud mental de una generación, el dolor no se queda en la nube sino que baja al barrio, a las casas, rompe familias... Los datos de Unicef son una bofetada a la inacción porque hablan de crisis de salud pública, es decir, el 14,2 por ciento de los adolescentes presenta malestar emocional crónico, el 13,7 sufre ansiedad manifiesta, el 13,1 por ciento padece depresión, y la consecuencia más brutal y más desgarradora es que un 7,4 por ciento del alumnado presenta riesgo suicida elevado, cifra que en las chicas se dispara, de forma trágica, hasta el</seg>
+          <seg>10,1 por ciento; hablamos de chavales y chavalas de 14 años que no quieren vivir. Este dolor, que conecta con usos problemáticos de internet, de adicciones, de sustancias..., crece sin control en nuestros barrios, como, por ejemplo, pasa con el juego y las apuestas, que devoran el futuro de la juventud, que, a pesar de ser ilegal, el 11,1 por ciento de los menores reconocieron en este informe haber apostado su dinero.</seg>
+          <seg>Su desatención sistemática es cómplice, y es con esto último con lo que quiero terminar, porque es en lo que ustedes tienen más competencias. Dicen, con desparpajo, que la violencia institucional no existe, y la Mesa de la Asamblea, controlada por el Partido Popular, ha censurado sistemáticamente nuestras preguntas si llevan el término escrito. ¡Qué hipocresía, cuando el Partido Popular firmó este concepto en el pacto estatal! Violencia institucional como, por ejemplo, lo que ejecutaron los juzgados de Madrid mientras ustedes han callado de forma cómplice, y es que, en febrero de 2026, el Juzgado 76 retiró la custodia de una niña de 6 años a su madre usando el síndrome falso de alienación parental. ¡Es una aberración judicial flagrante!, porque pisotearon la LOPIVI, que prohíbe taxativamente esta seudociencia misógina.</seg>
+          <seg>Ahora, en la réplica, seguramente usted me dirá que tienen mil programas de prevención, aunque me hayan dicho que han pasado de 4.740 programas de prevención en las aulas sobre violencia de género a cero, tendrán el cuajo de hablarme de lo mal que lo hacen otras instituciones y el Gobierno de Sánchez para justificar su inacción y su pasividad ante la prevención de la violencia de género, o, ¡no sé si peor!, de hablarme de lo bien que lo está haciendo su Gobierno, pero le recuerdo que todo esto está sucediendo en Madrid, donde ustedes gobiernan y tienen las competencias. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="36913" />
+          <seg>Muchas gracias, señor Escudero; le recuerdo que la primera intervención tendría que ser una intervención escueta para formular la pregunta, pero en los cinco minutos no ha formulado la pregunta. Señora directora general, la pregunta es: ¿qué acciones concretas ha llevado a cabo el Gobierno de la Comunidad de Madrid para prevenir la violencia entre la juventud de la Comunidad de Madrid? Y así consta en el acta. Muchas gracias. Directora general, tome la palabra; tiene cinco minutos por delante.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u26">
+          <pb n="36913" />
+          <seg>Muchas gracias, presidente. Señoría, vuelven a retorcer de nuevo el objeto de la pregunta utilizando una pregunta genérica para hablar de algo mucho más concreto; parece que ustedes lo que quieren es que no se les dé una respuesta y no se responda a lo que usted viene a plantear en vez de hacer una pregunta bien formulada, como se debería hacer, porque, además, desde la Comunidad de Madrid lo que sí que tenemos claro y defendemos es que el Estado de derecho y el cumplimiento de nuestra Constitución es la verdadera base contra cualquier delito que pueda amenazar la libertad de los ciudadanos, y esto es esencial cuando desde el Gobierno central se están articulando leyes que van en contra del Estado de derecho, en contra de nuestra Constitución y de los pilares más básicos, como una ley que permite que personas que han violado a mujeres estén ahora mismo en la calle.</seg>
+          <seg>Dentro de nuestras competencias, evidentemente actuamos donde podemos ser más eficaces, que es en la prevención, en la educación y en la protección de nuestros jóvenes a través de medidas muy concretas: coordinación permanente con la Policía Nacional y la Guardia Civil, con quienes hemos impulsado un protocolo específico para menores fugados con graves trastornos de conducta; un servicio pionero para menores inimputables, que permite intervenir antes de que la violencia se consolide; el modelo ARRMI para jóvenes infractores, con resultados claros, y es que 9 de cada 10 abandonan su vínculo con grupos violentos, y además llevamos a cabo una red preventiva sólida no solo a través de los talleres que se llevan a cabo en los centros educativos..., que, por cierto, los talleres de prevención y de sexualidad se continúan haciendo en los centros educativos, por lo que me gustaría que ustedes no mintieran. Además de eso tenemos 52 recursos donde más de 1.000 menores y sus familias trabajan en prevención, un plan de centros educativos que ya alcanza a 15.000 alumnos y equipos directivos en resolución de conflictos, 8 centros de integración con 1.500 jóvenes trabajando en inserción laboral y prevención de drogadicción, y 28 proyectos sociales que han llegado a más de 37.000 jóvenes en riesgo.</seg>
+          <seg>Pero la prevención de la violencia exige una actuación amplia y coordinada en todos los ámbitos en los que puede intervenir la Administración, no solo en la violencia contra las mujeres. En el marco, por ejemplo, de las competencias de esta Dirección General de Juventud, esta labor se lleva a cabo también mediante la formación de los profesionales que trabajan con jóvenes en la educación no formal, donde hemos sido pioneros en la formación de monitores de ocio y tiempo libre que acompañan a los adolescentes en estas actividades, y además, en colaboración con la Universidad Pontificia de Comillas y su cátedra de los Derechos del Niño, ofrecemos formación permanente online sobre entornos seguros y buen trato para la infancia y la adolescencia en el ámbito de la educación no formal, como así marca la LOPIVI. Asimismo, desde la Escuela de Animación se imparten también cursos presenciales y gratuitos del delegado de protección para la infancia y la adolescencia; la existencia de protocolos para detectar la violencia hacia uno mismo o hacia los demás de las actividades de ocio y tiempo libre también es esencial para que los monitores sepan cómo prevenirlo y cómo actuar en caso de que ocurriese para que se activen los mecanismos justos de derivación y esté todo coordinado.</seg>
+          <seg>Pero prevenir la violencia no se hace solo a través de una formación específica, sino dando oportunidades y alternativas a los jóvenes de la región para que puedan elegir y para que se les enseñen otros caminos y otras formas de vida alejados de la violencia; por eso, los campamentos de verano, las actividades gratuitas, la prevención en los centros educativos, el deporte, los campos de voluntariado o la cultura son una manera también de proteger a los niños y adolescentes de esta región.</seg>
+          <seg>Pero, por supuesto, no podemos ignorar la realidad, y es que la seguridad ciudadana es competencia del Gobierno central, y los datos son preocupantes: la criminalidad convencional ha experimentado un incremento del 3 por ciento en la región en el primer trimestre del año respecto a 2025, aumentan los homicidios, las agresiones y el tráfico de drogas, los episodios de violencia urbana, las agresiones con arma blanca y la actividad de grupos violentos en distintos puntos de la región; la mayoría de estos delitos se cometen en la vía pública, y ahí está el problema: faltan efectivos de Policía Nacional y Guardia Civil, y por eso llevamos años reclamando agentes para la Comunidad de Madrid. Esta región continuará actuando a la altura, como se viene haciendo, en prevención, integración y</seg>
+          <seg>reinserción, pero quienes deben garantizar la seguridad en las calles son el Ministerio de Interior y la Delegación del Gobierno; por eso vamos a seguir protegiendo a nuestros jóvenes y trabajando con las familias para evitar que caigan en la violencia, dando alternativas y formando a los profesionales que trabajan con ellos, pero también vamos a exigir que cada Administración cumpla con su responsabilidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="36915" />
+          <seg>Gracias, directora general. Terminado este punto, pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-4970/2025 RGEP.21376. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué valoración hace la Dirección General de Juventud de la gestión de los albergues juveniles de la Comunidad de Madrid? Es a iniciativa de la señora Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno; cuando quiera, tome la palabra.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u28">
+          <pb n="36915" />
+          <seg>Gracias, presidente. Buenas tardes, señora Castilla. Volvemos a encontrarnos en esta comisión, como en octubre de 2025, para hablar del futuro de la red de albergues juveniles de la Comunidad de Madrid. En su intervención anterior, usted presumió de una profunda modernización y de importantes inversiones en estos centros, incluso casi se vislumbraba, ¡casi!, cierto orgullo de gestión; sin embargo, la realidad que nos llega es un poco tozuda: mientras ustedes invertían, ¿lo hacían realmente para poner a punto estas instalaciones o para posteriormente privatizarlas? Es decir, ¿hemos pagado todos los madrileños diferentes reformas y mejoras para que luego entre una empresa privada a explotar el negocio sin haber arriesgado un solo euro en su mantenimiento? Y, ya que hablamos de dinero público, permítame una segunda pregunta: si la gestión acaba en manos privadas, ¿su dirección general va a seguir asumiendo estas inversiones o no? ¿Acaso el contrato que están diseñando recoge una cláusula para que la Comunidad de Madrid ponga el dinero y la empresa privada se lleve los beneficios, o lo van a establecer de otra manera?</seg>
+          <seg>También señalaba en su intervención anterior que llevaban sin incrementar la tasa de los precios de los albergues juveniles muchísimos años, y me gustaría saber si se va a mantener el precio, así como los descuentos para los y las jóvenes de la región y las entidades sin ánimo de lucro en esta circunstancia. Y, en este sentido, también nos gustaría que nos pudiera aclarar algunas cuestiones que nos preocupan; por ejemplo... Bueno, veo que no apunta ninguna de mis preguntas, así que entiendo que las tiene todas en mente... (Pausa.) ¡Perfecto! Por ejemplo, nos gustaría saber si estas empresas que se van a encargar a partir de ahora de la gestión van a hacerlo asociado a la ocupación, es decir, al número de jóvenes que se alojen, o si, por el contrario, van a licitar bajo un precio único y uniforme fijo, con independencia de los resultados obtenidos, eliminando así el riesgo operacional de las entidades adjudicatarias, o, dicho de otra manera, ¿quién asumirá el riesgo empresarial?, ¿la empresa o la Comunidad de Madrid?</seg>
+          <seg>Y, finalmente, en esta primera ronda de preguntas me gustaría que también nos contestara a qué van a hacer con el personal que estaba adscrito a estos centros juveniles; específicamente queremos que nos diga qué van a hacer con todo el grupo de interinos que existe, teniendo en cuenta que algunos de estos trabajadores y algunas de estas trabajadoras llevan veinte años en el mismo puesto. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="36916" />
+          <seg>Gracias, señora Bonmati. De nuevo recuerdo la pregunta: ¿qué valoración hace la Dirección General de Juventud de la gestión de los albergues juveniles de la Comunidad de Madrid? Tome la palabra, directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u30">
+          <pb n="36916" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Efectivamente, la Dirección General de Juventud mantiene su firme apuesta por modernizar y mejorar los albergues juveniles, como hemos venido haciendo. Efectivamente se han invertido más de 3 millones de euros en los últimos cuatro años para mejorar y conservar los albergues, como ya le expliqué en su última pregunta en esta comisión, y la finalidad de estas inversiones y de esta mejora siempre es la de dar un mejor servicio a los jóvenes, pero nuestro afán es seguir mejorando el servicio que también se ofrece no solo a jóvenes sino a entidades y familias, y encontrar mejores y más eficaces fórmulas de gestión para garantizar su viabilidad futura y mejorar el servicio; es por eso por lo que esta misma mañana hemos convocado al comité de empresa y a la junta de personal de la consejería con el fin de informar sobre la próxima publicación del contrato, consistente en la concesión del servicio de explotación y gestión de los cuatro albergues y el refugio juvenil de titularidad autonómica, dependientes de la Dirección General de Juventud, y trabajar de la mano para poder llevar a cabo la mejor transición posible entre ambos modelos y así dar las mayores alternativas al personal, tanto al personal fijo como al personal interino, que actualmente, como usted sabrá, a los tres años se finaliza el contrato, por lo que ya no existen esos interinos de veinte años de los que ustedes hablan, pero insisto en que queremos hacer, de la mano de los sindicatos, esta transición lo mejor posible, fijando de mutuo acuerdo los criterios para este traslado. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="36916" />
+          <seg>Gracias, directora general. Tome la palabra, señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u32">
+          <pb n="36916" />
+          <seg>Gracias, presidente. Hace tan solo unos meses usted defendió la gestión que estaba realizando, destacó las inversiones, la modernización, y expresó su satisfacción por el servicio. ¿Qué ha cambiado, señora directora general, para que usted en tan solo unos meses haya pasado de sacar pecho a privatizarlo por la puerta de atrás? ¿Existe algún estudio que demuestre que este cambio de modelo va a ser más favorable hacia los jóvenes de la Comunidad de Madrid? Si es así, por favor, le animo a que lo comparta.</seg>
+          <seg>Otro aspecto preocupante es que, hasta este momento, en los albergues se concentraban una serie de actividades que iban desde el programa de educación ambiental, los campamentos, los campos de voluntariado, las actividades formativas, los encuentros de la Escuela de Animación o los programas europeos y los intercambios juveniles. En relación con ello, ¿van a privatizar también los programas de educación ambiental?, y se lo pregunto porque, en lo que respecta a las actividades formativas, por</seg>
+          <seg>ejemplo de la Escuela de Animación, está calentito todavía el contrato de privatización, que también han externalizado; ya se sabe que ustedes lo resuelven todo de esta misma manera.</seg>
+          <seg>Y, pese a que me ha dicho que retenía mis preguntas, no me ha dado una respuesta: ¿qué van a hacer con los trabajadores? ¡Dígalo aquí! ¿Los van a echar a la calle o los van a reubicar? ¡A todos!, ¡a los fijos y a los interinos! ¿Qué van a hacer con ellos? Y no me ha contestado tampoco: ¿han hecho las inversiones para dejarlo todo a puntito para la privatización? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="36917" />
+          <seg>Gracias, señora Bonmati. Tome la palabra, directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u34">
+          <pb n="36917" />
+          <seg>Muchas gracias, presidente. Le he respondido a su pregunta: se realizará el traslado tanto a los fijos como a los interinos de los albergues juveniles de la Comunidad de Madrid, como así se ha trasladado esta mañana en la comisión, con todos los sindicatos delante, pero insisto en que se trasladará tanto a los fijos como a los interinos y se tendrán que fijar en las próximas reuniones los criterios de elección de esas plazas, de este listado de plazas que se está recabando desde Función Pública.</seg>
+          <seg>En cuanto a las actividades, las actividades que se llevan a cabo en los albergues se van a mantener, tanto las que dependen de la Dirección General de Juventud como de los campos de voluntariado, los campamentos de verano, las actividades de la escuela..., todas las actividades que se llevan a cabo allí están previstas para que se continúen haciendo en los albergues juveniles. Y, por supuesto, de lo que se trata es de que este nuevo modelo permita una gestión más profesionalizada, flexible, con un refuerzo de las actividades y adaptada a las necesidades reales de los jóvenes de la región. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="36917" />
+          <seg>Muchas gracias, directora general. Y, a continuación, último turno de palabra, señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="36917" />
+          <seg>Gracias, presidente. Bueno, no tengo yo la misma información sobre determinadas trabajadoras de Rascafría; espero que simplemente sea que me haya llegado una información equivocada, no sea que estén ya reubicadas pero en el paro..., lo digo por poner la situación, ¿no?</seg>
+          <seg>Mire, en las últimas dos décadas, el Partido Popular ha ido desmantelando progresivamente, a través del cierre o de la privatización, todos los centros juveniles de la Comunidad de Madrid; estamos hablando de un total de 17 centros, que constituyen una red compuesta por residencias, minialbergues, campamentos, refugios, centros juveniles..., y ahora, por último, los albergues. Estos recursos contribuyen a generar oportunidades de encuentro, intercambio y aprendizaje, promoviendo valores como la cooperación, el respeto mutuo y el compromiso con la comunidad; asimismo facilitan que la juventud pueda acceder a experiencias formativas, culturales y de ocio educativo que fortalecen su desarrollo al margen del mercado. En cambio, nos llama la atención cuando vemos a una Administración que invierte dinero público para mejorar unas infraestructuras y, acto seguido, plantea externalizarlas, y, claro, lo lógico sería pensar: ¿qué están haciendo ustedes?, ¿facilitar el negocio? Suena a lo de</seg>
+          <seg>siempre, a socializar los costes y privatizar los beneficios, y a su habitual falta de transparencia. Los sindicatos ya han denunciado públicamente al Gobierno de la señora Ayuso, que tendría ya ultimada esta licitación; entonces, la siguiente pregunta sería cuándo van a concluir.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="36918" />
+          <seg>Vaya terminando.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u38">
+          <pb n="36918" />
+          <seg>Y, bueno, señora Castilla, por último, ya sabe que se lo digo habitualmente, que usted será recordada como la directora general que cerró el Consejo de la Juventud y que además ahora también va a ser la que externaliza los albergues juveniles; la verdad es que todo lo que lleve la palabra “juvenil” a su lado ¡es un peligro! Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="36918" />
+          <seg>Gracias, señora Bonmati. Y, a continuación, directora general, un minuto cinco.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u40">
+          <pb n="36918" />
+          <seg>Muchas gracias. Quiero dejar varios puntos claros al respecto. Me gustaría que ustedes no manipularan y que esto no afectara al personal de los albergues cuando se les está poniendo en el centro de todo esto y cuando en ningún momento se ha dado una información contraria a que no se va a hacer el traslado de interinos y fijos, por lo que tenga respeto frente a eso, porque no quiero que se traslade a los trabajadores una información errónea por un uso político; eso de verdad que quiero que quede bastante claro.</seg>
+          <seg>El cambio de modelo, por otro lado, no supone la privatización de los albergues juveniles ni en ningún caso el incremento del gasto público, las instalaciones seguirán siendo públicas y la Administración mantendrá plenamente las funciones de control, supervisión y planificación del servicio; como he dicho, se trata de un contrato de concesión que, por lo que sé -no sé si ustedes lo tienen claro- , consiste en que en este contrato la Administración no paga al concesionario, sino que estos prestan el servicio asumiendo el riesgo operacional y además abonando un canon a la Administración. Además, la Dirección General de Juventud continuará fijando las condiciones esenciales del servicio, incluyendo tarifas máximas, descuentos, reservas institucionales y estándares de calidad. Y, por supuesto, la finalidad educativa y social en los albergues permanecerá intacta; los centros seguirán orientados prioritariamente a llevar a cabo actividades educativas, culturales, deportivas y ambientales y de ocio educativo.</seg>
+          <seg>También cabe decir que este cambio de gestión se lleva a cabo en otras comunidades autónomas, como, por ejemplo, en Castilla y León y en Galicia, con muy buenos resultados, o en Asturias y en Castilla-La Mancha, donde les recuerdo que ustedes todavía gobiernan. Y debemos tener muy en cuenta el tipo de servicio que prestan estos albergues, con ritmos variables, picos de ocupación y necesidades inmediatas de reorganización de recursos, como es el personal o el suministro de alimentos.</seg>
+          <seg>Y, de verdad, insisto en que no implicará en ningún caso la pérdida de empleo público...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="36918" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u42">
+          <pb n="36919" />
+          <seg>..., por lo que este nuevo modelo -y ya termino- permitirá una gestión más profesionalizada, flexible y adaptada a las necesidades reales de los albergues juveniles, pensada para entidades, jóvenes y familias. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="36919" />
+          <seg>Gracias, directora general; eran dos minutos diez lo que quedaba, no un minuto cinco, perdonad. Pues ya hemos terminado, y pasamos al cuarto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u44">
+          <pb n="36919" />
+          <seg>(Pausa.) Señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u45">
+          <pb n="36919" />
+          <seg>Bueno, en este caso no sé si es un ruego o es buen deseo. Esta es la última sesión que tenemos..., bueno, la última comisión que tenemos antes de que termine este periodo de sesiones, y me gustaría desearles a todos ustedes unas felices vacaciones y que desconecten, y especialmente me gustaría deseárselo a Laura, no como directora general sino como Laura, que no pases mucho calor, que estés tranquila, y desearte lo mejor en esta última etapa, que disfrutes mucho de la baja, que disfrutes esta nueva etapa y que vuelvas pronto, cuando toque, porque, evidentemente, queremos seguir fiscalizando y dándote toda la caña que se pueda; así que, nada, ¡chao!</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u46">
+          <pb n="36919" />
+          <seg>Muchas gracias, señora Bonmati. (Pausa.) Señor Eustache.</seg>
+        </u>
+        <u who="#eustache-soteldo" ana="#regular #turno.intervencion" xml:id="u47">
+          <pb n="36919" />
+          <seg>Sí, yo igual, presidente, desearle todo lo mejor a la directora general y decirle que aquí estaremos esperándola para poder tenerla nuevamente, y, bueno, que vaya todo muy bien, que todo sea para bien y que lo disfrute la familia.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u48">
+          <pb n="36919" />
+          <seg>Muchas gracias, señor Eustache. Y, por parte de la Mesa, indudablemente agradecerle su dedicación, porque hasta el último momento está aquí dando el callo, y en nombre de toda la comisión le deseamos que todo salga muy bien y que sean muy felices, en nombre de Más Madrid también y en nombre del Grupo Vox también, y a ustedes, señorías, nos vemos en otras comisiones, y, nada, levantamos la sesión. Muchas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 16 horas y 13 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
