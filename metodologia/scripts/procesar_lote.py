@@ -109,12 +109,13 @@ def valido(cfg, xml, rng=None):
 
 
 def completa(cfg, out):
+    sufijos = [x for x in SUFIJOS if not (cfg.get("sin_traduccion") and x == "-en.xml")]
     if any(not Path(f"{out}{s}").is_file() or Path(f"{out}{s}").stat().st_size == 0
-           for s in SUFIJOS):
+           for s in sufijos):
         return False
     return (valido(cfg, Path(f"{out}.xml"))
             and valido(cfg, Path(f"{out}.ana.xml"), "ParlaMint-TEI.ana.rng")
-            and valido(cfg, Path(f"{out}-en.xml")))
+            and (cfg.get("sin_traduccion") or valido(cfg, Path(f"{out}-en.xml"))))
 
 
 def procesar(fila, cfg):
@@ -207,8 +208,14 @@ def procesar(fila, cfg):
             estado["tiempos_s"]["derivados"] = 0.0
             log.append("# derivados completos: se saltan")
 
-        # 7-8. Traducción EN (beam 1) -> validar
-        if cfg["force"] or not valido(cfg, en):
+        # 7-8. Traducción EN (beam 1) -> validar.
+        # Decisión 2026-12-29: traducción al final, tras descarga y
+        # etiquetado completos; con --sin-traduccion se omite aquí y las
+        # sesiones ya traducidas quedan como están.
+        if cfg.get("sin_traduccion"):
+            estado["tiempos_s"]["traducir_en"] = 0.0
+            log.append("# traducción omitida (--sin-traduccion): al final")
+        elif cfg["force"] or not valido(cfg, en):
             tmp_en = Path(f"{out}-en.xml.tmp")
             paso("traducir_en", [cfg["python_mt"],
                                  str(scripts / "traducir_diario_tei_en.py"),
@@ -218,8 +225,9 @@ def procesar(fila, cfg):
         else:
             estado["tiempos_s"]["traducir_en"] = 0.0
             log.append("# -en ya válido: se salta la traducción")
-        paso("validar_en", [cfg["python"], str(scripts / "validar_tei.py"),
-                            str(en)])
+        if not cfg.get("sin_traduccion"):
+            paso("validar_en", [cfg["python"], str(scripts / "validar_tei.py"),
+                                str(en)])
         estado["estado"] = "ok"
     except Exception as e:  # un fallo no detiene el lote
         estado["etapa_fallo"] = etapa
@@ -250,6 +258,9 @@ def main():
                     help="directorio de salida (fuera del repo)")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--beam", type=int, default=1)
+    ap.add_argument("--sin-traduccion", action="store_true",
+                    help="omite la traducción EN (se hará al final, tras "
+                         "descarga y etiquetado completos); completa = 6 archivos")
     ap.add_argument("--legislatura", default="XIII")
     ap.add_argument("--limite", type=int, default=None,
                     help="procesa como mucho N sesiones (pruebas)")
@@ -274,17 +285,21 @@ def main():
         sys.exit(f"ERROR: salida dentro del repo ({salida}); no se toca el repo")
     scripts = Path(a.scripts_dir).expanduser()
     raiz = Path(a.raiz).expanduser() if a.raiz else scripts / "ParlaMint-ES-MAD.xml"
-    for p in [scripts / n for n in (
-            "convertir_diario_tei.py", "anotar_linguistico_ana.py",
-            "convertir_tei_derivados.py", "traducir_diario_tei_en.py",
-            "validar_tei.py", "ParlaMint-TEI.rng", "ParlaMint-TEI.ana.rng")] + [raiz]:
+    necesarios = ["convertir_diario_tei.py", "anotar_linguistico_ana.py",
+                  "convertir_tei_derivados.py", "validar_tei.py",
+                  "ParlaMint-TEI.rng", "ParlaMint-TEI.ana.rng"]
+    if not a.sin_traduccion:
+        necesarios.append("traducir_diario_tei_en.py")
+    for p in [scripts / n for n in necesarios] + [raiz]:
         if not p.is_file():
             sys.exit(f"ERROR: no existe {p}")
-    for nombre, py in (("--python", a.python), ("--python-ana", a.python_ana),
-                       ("--python-mt", a.python_mt)):
+    interpretes = [("--python", a.python), ("--python-ana", a.python_ana)]
+    if not a.sin_traduccion:
+        interpretes.append(("--python-mt", a.python_mt))
+    for nombre, py in interpretes:
         if not Path(py).exists() and shutil.which(py) is None:
             sys.exit(f"ERROR: {nombre}={py} no existe")
-    if not Path(a.model_dir).is_dir():
+    if not a.sin_traduccion and not Path(a.model_dir).is_dir():
         sys.exit(f"ERROR: modelo MT no encontrado en {a.model_dir}")
     if shutil.which("pdftotext") is None:
         sys.exit("ERROR: pdftotext no está en PATH (poppler-utils)")
@@ -306,7 +321,7 @@ def main():
     cfg = {"salida": str(salida), "scripts": str(scripts), "raiz": str(raiz),
            "python": a.python, "python_ana": a.python_ana,
            "python_mt": a.python_mt, "model_dir": a.model_dir,
-           "beam": a.beam, "legislatura": a.legislatura, "force": a.force,
+           "beam": a.beam, "sin_traduccion": a.sin_traduccion, "legislatura": a.legislatura, "force": a.force,
            "csv_dir": str(csv_path.parent)}
 
     if a.dry_run:

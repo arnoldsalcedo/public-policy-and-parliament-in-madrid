@@ -138,3 +138,19 @@ Pleno 1. Pendiente: resto del denominador (1.056 fichas; descarga en
 curso, 191 ficheros al relanzar; 144 sesiones con Diario en la lista
 local de procesamiento). Bloqueo: ninguno; Diario 672 sigue declarado
 no descargable.
+
+## Traducción al inglés al final (decisión de Rojo, 2026-12-29 17:07 CET)
+
+La traducción al inglés se deja para el final, después de tener todo
+descargado y etiquetado. Desde esta decisión las sesiones nuevas se
+procesan sin traducción (`procesar_lote.py --sin-traduccion`: TEI +
+`.ana` + derivados + `-meta.tsv` + `.registry`, 6 archivos; sin
+`-en.xml`), de forma reanudable. Las sesiones ya traducidas (72
+integradas, commit `987a232`, y las completas en local) quedan como
+están. Al cerrar descarga y etiquetado se lanzará la pasada de
+traducción sobre las sesiones sin `-en.xml` y se integrarán los
+`-en.xml` resultantes. Estimación sin traducción: la traducción era
+~76 % del proceso (benchmark 448 palabras/s con ella), así que el
+etiquetado restante es ~3-4 h de proceso puro, más interrupciones;
+la traducción final añadirá después su propio tiempo (~11 h puras
+para el volumen estimado total).
