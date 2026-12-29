@@ -1,0 +1,353 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-05-11-comision-de-juventud-778" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 778, Comisión de Juventud, 2026-05-11 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Juventud</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Juventud, 2026-05-11</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="50" xml:lang="es">50 intervenciones</measure>
+        <measure unit="words" quantity="7525" xml:lang="es">7525 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-29">2026-12-29</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 778</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2026-05-11">2026-05-11</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="6">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="6">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="42">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="86">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="50">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Juventud</name>
+          <date when="2026-05-11">2026-05-11</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 15 horas y 34 minutos).</note>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenas tardes, señorías. Vamos a dar comienzo a la sesión de la Comisión de Juventud del 11 de mayo de 2026. Antes de comenzar con los puntos del orden del día y de acuerdo con lo dispuesto en el artículo 64.2 del Reglamento de la Cámara, rogaría a los portavoces de los grupos parlamentarios que tengan a bien comunicar a la Mesa las sustituciones. ¿Por parte del Grupo Vox? (Pausa.) Ninguna. ¿Por parte del Grupo Socialista, señora Bonmati?</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Ninguna.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Por parte del Grupo Más Madrid, ¿señora Borrás?</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Ninguna, gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Por parte del Grupo Popular, ¿señor Eustache?</seg>
+        </u>
+        <u who="#eustache-soteldo" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Ninguna, presidente. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Muchas gracias, señorías. Para pasar a los siguientes puntos del orden del día, pido a la directora general, doña Laura Castilla, que tome asiento, ya que va a responder ella a las cuatro preguntas que sus señorías le realizan. (Pausa.) Pasamos al primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-3153/2025 RGEP.11720. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Samuel Escudero León, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo valora el Gobierno de la Comunidad de Madrid sus servicios de campamentos de verano de 2025? Cuando quiera, señor Escudero.</head>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Gracias, presidente. Buenas, señora Castilla. Vamos a hablar de lo que ocurrió el pasado 8 de abril, el día en que su dirección general decidió que la conciliación de los madrileños dependía de una conexión a internet y una buena paciencia infinita. Para ustedes lo que ocurrió fue probablemente una incidencia técnica, algo entendible, pero para los jóvenes y para muchos padres y madres que los acompañaban en el proceso, tal y como me lo han relatado, fue una humillación digital. El proceso de inscripción para los campus de voluntariado no fue un trámite administrativo, fue una carretera de obstáculos donde la meta se movía a capricho de un servidor que parece que funciona a pedales. El sistema no se cayó una ni dos, sino tres veces. Tuvieron que habilitar hasta tres intentos distintos, en tres días distintos, porque su plataforma era incapaz de soportar una demanda de una región que, les recuerdo, tiene más de 6,5 millones de habitantes.</seg>
+          <seg>Lo más sangrante, señora Castilla, fue la comunicación. Los nuevos intentos de apertura solo se comunicaron a través de la propia web. ¿Usted sabe lo que significa esto para una familia trabajadora? Significa obligar a alguien a estar pegado a una pantalla refrescando el navegador de</seg>
+          <seg>forma compulsiva, como si estuvieran intentando conseguir entradas para un concierto de Bad Bunny. ¿Cuál es la cifra que define esta gestión? Esa cifra es quince minutos, porque a las 12 se abre el proceso y a las 12:15 ya me han puesto el cartel de: todo agotado. Quince minutos para liquidar las expectativas de miles de jóvenes en una eficiencia admirable para el descarte, pero un fracaso absoluto para la prestación de un servicio público. Ante el caos le lanzo la siguiente pregunta ya que le he preguntado al señor Azorín -con el que espero que usted entiendo que se ha coordinado para solucionar el problema, al menos con la consejería del señor Azorín- qué parte le corresponden, pero en el fondo la persona responsable de estos campamentos es usted y su dirección general. Le pregunto cuatro cuestiones. ¿Cuáles han sido los fallos técnicos concretos que se produjeron el 8 de abril para que el sistema colapsara hasta en tres ocasiones? Entiendo que usted también tiene que tener esta información. ¿Por qué se optó por una comunicación exclusivamente reactiva en la web, obligando a las familias a una vigilancia extrema en lugar de usar canales de notificación proactivos? La tercera es quién es el responsable político de que año tras año la infraestructura digital de la Comunidad de Madrid sea el primer muro que se encuentran estos ciudadanos. La cuarta es qué medidas de refuerzo de servidores y ancho de banda se han previsto sabiendo que la demanda siempre supera con creces en la oferta. Creo que hay una muy simple, que es cómo se va a solucionar esto. Usted entiendo que se ha coordinado con la Consejería de Digitalización y habrán investigado este tema para ver que esto no vuelve a suceder y que las familias tengan y puedan inscribirse con seguridad. Muchas gracias. Espero que pueda responderme.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="35597" />
+          <seg>Muchas gracias, señor Escudero. Disculpe, antes de nada, el primer turno de intervención, señor Escudero, debería utilizarse también para formular la pregunta. (Pausa.) Sí, pero usted ha registrado cómo valora el Gobierno de la Comunidad de Madrid sus servicios de campamentos de verano del 2025, ¿vale? Entonces, ahora tome la palabra, directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u10">
+          <pb n="35597" />
+          <seg>Muchas gracias, presidente. Señoría, así es. El objeto de la pregunta iba encaminada a valorar los servicios de campamentos de verano del año pasado, y usted me está hablando de lo ocurrido con las inscripciones de los campos de voluntariado de este año 2026 para la campaña de este año, objetos totalmente diferentes al que usted había planteado. Dicho esto, y queriendo responder a parte de sus preguntas, evidentemente hemos sido conscientes del fallo técnico que ha habido en la plataforma de inscripción online en los campos de voluntariado de este año y de la manera más rápida que hemos podido, se han solucionado los problemas y al final las inscripciones se han hecho de manera correcta. También hemos trasladado a todos los padres que se han puesto en contacto con nosotros y a los jóvenes disculpas por los problemas técnicos que esta aplicación ha sufrido en el proceso de inscripción y en la plataforma de pago. Han sido problemas técnicos digitales puramente. Hemos recabado toda la información, se ha devuelto toda la información a los padres y todas las quejas que hemos obtenido se han respondido. No obstante, en los campos de voluntariado las inscripciones se han llevado a cabo, se han realizado finalmente con éxito. Ojalá no hubiera habido esos problemas técnicos durante esos días y se hubiera hecho bien desde el inicio de la inscripción. Somos también conscientes de que para muchos padres, que son los que inscriben a los jóvenes, es una pérdida de tiempo que la inscripción no funcione en el momento, porque, aunque en esta ocasión haya dado fallos a los quince minutos, es verdad que las</seg>
+          <seg>plazas se agotan muy rápido, y, bueno, evidentemente estamos poniendo ya soluciones técnicas elevadas a la Consejería de Digitalización para que esto no vuelva a suceder.</seg>
+          <seg>Y ahora le voy a responder a la pregunta que usted me ha formulado, que trata sobre los propios campamentos de verano y los campos de voluntariado, sobre todo los campamentos de verano, porque, a pesar de que en este año la inscripción haya tenido fallos técnicos, creo que lo importante es cómo los jóvenes y las familias valoran estos campamentos de verano, estos campos de voluntariado, que creo que tienen muy buen nivel.</seg>
+          <seg>Usted me hablaba de la campaña del año pasado del 2025. Es una campaña de campamentos de verano muy variada en la que se ofrecen 35 campamentos de verano, 5 más que en la edición anterior, con un total de 1.135 plazas a precios muy asequibles de 120 euros. También por la buena valoración que tienen estos campamentos y por este precio asequible, las plazas se agotan muy rápido. Muchos padres quieren inscribir a sus hijos y los propios jóvenes también se inscriben en estos campamentos. Las temáticas también son muy variadas, no solo se hacen en la Comunidad de Madrid, sino que también hay unos campamentos, 17 en concreto, que se hacen fuera, en otras comunidades autónomas, gracias al intercambio de plazas que hacemos con otras comunidades y que también enriquece un poco la vivencia de los jóvenes. Y, como decía, después de los campamentos de verano hacemos un cuestionario valorando cómo han vivido estos campamentos y las puntuaciones medias son superiores a 4 sobre 5, con alto grado de satisfacción; todos quieren repetir la experiencia y recomendársela a otros jóvenes. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="35598" />
+          <seg>Muchas gracias, directora general. Señor Escudero, tome la palabra.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u12">
+          <pb n="35598" />
+          <seg>Gracias, presidente. Yo reconozco positivamente el trabajo de los profesionales de los campamentos de verano, de verdad, el problema es que el modelo creo que es profundamente injusto. Creo que se utiliza la misma lógica que en los campamentos ordinarios. Ustedes han decidido que la conciliación de la Comunidad de Madrid sea un juego al azar, un sorteo puro. Hay familias que llevan cuatro años consecutivos, cuatro años consecutivos solicitando plaza sin éxito. ¿Cómo le explica a una madre trabajadora que el verano de su hijo depende de un número de un bombo y que sea lo correcto? Confiar en una política de juventud al azar no creo que sea gestionar, creo que es abdicar sus responsabilidades. Ustedes aspiran a que las familias se las apañen, pero yo les pregunto: ¿cómo se garantiza una pareja que vive al día, sin red familiar, sin los 500 o 600 euros que le cuesta el campamento privado al mes? ¿Cómo se organiza una madre sola que trabaja de 8 a 6 con un niño de 5 años en casa todo el mes de julio? En Madrid es más fácil encontrar una entrada de Bad Bunny que conseguir una entrada pública en un campamento. Eso no es una anécdota, es una tragedia logística para miles de hogares que están deseando ir a esos campamentos.</seg>
+          <seg>Detrás de la falta de previsión, lo que hay es angustia, una angustia real que sienten las familias a mirar el calendario y ver dos meses y medio vacío, porque para muchos niños el campamento no es un lujo, es una garantía de una atención especializada y en demasiados casos, por desgracia, de una alimentación completa. ¿Qué pasa con los niños que tienen beca comedor cuando llega el verano?</seg>
+          <seg>Con su sistema, miles de esos niños que podrían ir a estos campamentos se quedan sin su plato de comida caliente. Sabemos que los referentes nutricionales de la Comunidad de Madrid son más o menos los menús de Telepizza, pero los derechos de la infancia no se pueden poner en pausa durante las vacaciones. Y, si hablamos de inclusión, la situación es aún más oscura para una familia con un hijo con discapacidad, con necesidades especiales. Su sistema de sorteo y sus fallos de web no son inconvenientes, son una barrera de exclusión sistémica. Estas familias necesitan certezas, no sorteos, necesitan plazas garantizadas.</seg>
+          <seg>Señora Castilla, los campamentos de verano no son un “aparcaniños”, son espacios de socialización, de aprendizaje y un derecho al juego. No pueden seguir siendo una pesadilla logística ni una fuente de culpa para los padres. Es inaceptable, mientras unos niños disfrutan del verano, que otros pasen encerrados en casa por no pagar la cuota de mercado privada. Los derechos de la infancia no se van de vacaciones, no se pueden caducar a los quince minutos de abrirse una web. Dejen de pedirle suerte a las familias y empiecen a dar soluciones.</seg>
+          <seg>Y, por último, quiero preguntarle -aunque sé que no está en el objeto de la pregunta-, porque me ha reconocido que esas plazas se acaban muy rápido, si van a ampliar esas plazas o tienen pensado ampliarlas. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="35599" />
+          <seg>Muchas gracias, señor Escudero; ha acabado su tiempo, y gracias por ajustarse a los cinco minutos. Y ahora es el turno de la directora general; un minuto diecisiete.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u14">
+          <pb n="35599" />
+          <seg>Muchas gracias, presidente. Señoría, sinceramente creo que sus palabras son realmente injustas porque no conoce la realidad que hay detrás de los campamentos. Comparar las comidas de los campamentos de verano con las de Telepizza la verdad es que me parece bastante desacertado. Las plazas que hay actualmente en los campamentos de verano están ligadas a las plazas que hay en las instalaciones públicas de la Comunidad de Madrid, que son los albergues juveniles; aun así, año tras año se van incrementando ese número de plazas. Por ejemplo, el año pasado -que es el objeto que usted me preguntaba- se incrementaron las plazas con el nuevo campamento “Modo Avión”, que se hizo en El Encín, que es una instalación dependiente del Imidra y que este año se han incrementado de nuevo las plazas y se van a hacer allí dos campamentos de verano, por lo que las plazas están condicionadas a las plazas de los albergues juveniles. Por otro lado, no vamos a copar tampoco el mercado haciendo que este precio público, que es realmente bajo, sea para todos los jóvenes de la Comunidad de Madrid. No hablamos de niños, habla usted de 5 años; los campamentos que nosotros realizamos van de los 12 a los 17 años. Por otro lado, también tiene que tener usted en cuenta que contamos con las subvenciones de actividades de ocio y tiempo libre para entidades y municipios donde se pueden subvencionar también campamentos de verano, y así lo hacen muchas de ellas. Así que, bueno, muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="35599" />
+          <seg>Muchas gracias, señora Castilla. Gracias, señor Escudero. Pasamos al punto número dos del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-4211/2025 RGEP.18397. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué acciones de coordinación está llevando a cabo la Dirección General de Juventud junto al resto de Consejerías competentes para fomentar la Formación Profesional entre los y las jóvenes de la región? La va a desarrollar el señor Álvarez; tome la palabra, por favor.</head>
+        <u who="#alvarez-leon" ana="#regular #turno.intervencion" xml:id="u16">
+          <pb n="35600" />
+          <seg>Gracias, presidente. Señora Castilla, hoy le queremos preguntar sobre el fomento, las acciones que realiza su dirección general en coordinación -entiendo- con el resto de las consejerías, en especial Educación, para el fomento de la Formación Profesional entre la gente joven de esta comunidad. Estamos en la Comisión de Educación, no voy a entrar en la supuesta o en la complejidad del modelo tal como está, ni en la distribución entre redes ni en cuestiones que competen más a Educación, pero sí en algo que yo creo que le afecta directamente a su dirección general y es qué hacer para que la Formación Profesional sea concebida realmente como una alternativa y valorada como tal por la juventud y, por tanto, adoptada no como plan B sino como plan A. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="35600" />
+          <seg>Gracias, señor Álvarez. Directora general, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u18">
+          <pb n="35600" />
+          <seg>Gracias, presidente. Gracias, señoría, por su pregunta. La Dirección General de Juventud trata, dentro de sus competencias, de, efectivamente, acercar la FP a los jóvenes de la Comunidad de Madrid. Estas actuaciones se concentran fundamentalmente en reforzar la orientación juvenil por un lado, en colaborar sobre todo con la Consejería de Educación, Ciencia y Universidades, y en facilitar entornos reales de aprendizaje, especialmente en el ámbito del sector público autonómico, contribuyendo así a mejorar la empleabilidad y las oportunidades formativas de los jóvenes que tienen gracias a la Formación Profesional. También hay que tener en cuenta que la Comunidad de Madrid cuenta con una de las mejores ofertas de Formación Profesional de nuestro país, y por eso cada vez son más los jóvenes que optan por la Formación Profesional para formarse, encontrar su vocación y tener oportunidades laborales y que sea realmente esa opción A de la que usted habla y que, como hemos podido ver, está siendo una primera opción en las generaciones actuales si comparamos con otras generaciones pasadas. Esto también es gracias a la excelencia y la calidad a la que se ha llegado en esta región, y por eso son cada vez más los jóvenes que la eligen. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="35600" />
+          <seg>Gracias, directora general. Señor Álvarez, cuando quiera.</seg>
+        </u>
+        <u who="#alvarez-leon" ana="#regular #turno.replica" xml:id="u20">
+          <pb n="35600" />
+          <seg>Yo entiendo que normalmente todo aquel que ocupa una responsabilidad tiende a exponer los grandes rasgos, las líneas de su política, pero permítame que yo le hable ahora desde otro punto de vista, desde el punto de vista de las aulas. Es decir, ¿qué se puede hacer o qué creo que se puede hacer -que creemos que se puede hacer desde nuestro grupo- desde su dirección general para conseguir esos objetivos que usted comparte con nosotros y nosotros con usted?</seg>
+          <seg>Yo le quiero proponer algo porque, como siempre, esto del debate parlamentario es a veces el “y tú más” o “yo digo una cosa y tú la contraria”; por lo tanto, le quiero proponer algo y que su dirección general valore a ver si con eso conseguimos los objetivos que realmente perseguimos, que es crear un plan de impulso y formación de la Formación Profesional, pero desde su dirección general, uniendo todos los recursos que el Gobierno de la Comunidad de Madrid tiene a su disposición. En primer lugar, ¿qué le parecería una campaña pública dirigida a jóvenes de 14 años en adelante con un mensaje bien sencillo? El mensaje es que la FP no solo es una oportunidad de vida, sino que es una oportunidad de autonomía. Creo que ahora el deseo de autonomía de cualquier joven en la Comunidad de Madrid y en cualquier lugar de España es evidente y cada vez está más dificultado por el acceso al mercado de trabajo. ¿Cómo podría hacerse eso? Pues desde institutos, desde centros de información juvenil, desde redes sociales, incluso con anuncios en transporte público, por ejemplo. De lo que se trata es de explicar que la FP no es una opción académica más, sino que es también una opción de vida más.</seg>
+          <seg>En segundo lugar, ¿qué le parece que en algunos centros -esto se lo digo porque he tenido la ocasión de realizarlo y creo que ha dado buen resultado y, si se extendiera a la Comunidad de Madrid, sería interesante- hubiera una red de lo que llamamos embajadores? Siguiendo el modelo que hay, por ejemplo, de embajadores europeos en programas que vienen de la Unión Europea que tienen muy buen resultado, pues se trataría de hacer que una persona, por ejemplo, de 22 años que ha estudiado FP de Grado Superior pudiera ir de forma voluntaria -y le aseguro que están bastante dispuestos- a centros donde chavales y chavalas de 3º o 4º de la ESO, incluso de grado medio -que a veces tenemos un serio problema en su continuidad a grado superior-, a explicarles exactamente qué opciones tiene cada familia profesional, qué salidas hay, y que ellos lo vean en primera persona; mi experiencia en este sentido es bastante interesante.</seg>
+          <seg>En tercer lugar, una orientación temprana, ¡pero una orientación temprana! ¿Sabes el problema que ocurre? Que se hace en los centros de forma académica, y, bueno, todos hemos pasado por esas edades en que un profe llega a contarte lo bueno o malo que es la Formación Profesional y normalmente los chavales tienden a desconectar. ¿Qué tal si lo hacemos como una actividad más lúdica?, por ejemplo llevando una feria con pequeños carteles, pequeñas muestras, por los institutos, que podría ser itinerante. ¿Explicando el qué? Explicando que la FP ahora mismo no es solo una opción académica, sino una opción técnica interesantísima. Hay ramas de FP que no tienen una correspondencia directa con estudios de grado pero que tienen una incidencia -por ejemplo, conductor de ambulancias- directa en la actividad laboral y además bastante interesante; le puedo asegurar que esto da muy buen resultado. Lo que necesitaría este proceso sería que fuera algo orquestado y liderado por ustedes.</seg>
+          <seg>En cuarto lugar, una plataforma digital sencilla. Usted sabrá que ahora mismo hay una plataforma educativa que está muy bien pero que utilizan sobre todo los docentes. Una plataforma digital donde los alumnos, los adolescentes, pudieran acceder directamente, donde se les explicara, por ejemplo, cuánto cuesta los estudios de FP de Grado Superior, cómo llegar en transporte público a aquel lugar..., en fin, cuestiones de ese tipo.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="35602" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#alvarez-leon" ana="#regular #turno.replica" xml:id="u22">
+          <pb n="35602" />
+          <seg>Y, en quinto lugar, un plan específico para aquellos jóvenes que disponen de menos recursos, porque muchas veces es el gran cuello de botella que tenemos.</seg>
+          <seg>En fin, me encantaría poder hablar más despacio con usted, pero seguro que por aquí se podría hacer algo interesante. Muchas gracias, y perdone, presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="35602" />
+          <seg>Gracias, señor Álvarez. Señora directora general, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u24">
+          <pb n="35602" />
+          <seg>Muchas gracias, presidente. Gracias, señoría, por todas estas propuestas. Varias de ellas ya se están llevando a cabo o se han llevado a cabo de una manera o de otra, como, por ejemplo, la campaña de publicidad de FP. Se hizo una campaña muy grande en el curso anterior y fue una campaña bastante contundente en cuanto al dinero. Cuando se hacen campañas de publicidad se necesita mucho presupuesto por detrás para que realmente pueda llegar a todos los jóvenes, y esta fue una campaña en la que se apostó mucho por ello y por conocer las diferentes opciones de FP. No obstante, en cuanto a campañas de publicidad, sobre todo en las redes sociales, nosotros trabajamos muy de la mano con la Dirección General de Secundaria y FP, y a través de nuestras redes sociales siempre intentamos hablar de todas las becas, de las formaciones. Próximamente, cuando se abran las siguientes aperturas de plaza, vamos a hacer algo muy específico sobre Formación Profesional porque creemos que es una manera también muy ágil de poder llegar a todos los jóvenes y de manera temprana.</seg>
+          <seg>De la misma manera, también llevamos a cabo esta información no solo a través de los centros educativos, sino que lo sacamos un poco de los colegios e institutos, y lo hacemos a través de las casas de la juventud de los municipios, a través de la red de información juvenil de la Comunidad de Madrid; de hecho, junto con los técnicos del programa Mentores de FP, se ha hecho una formación a los técnicos de juventud de los municipios para explicarles bien las oportunidades que tienen los itinerarios, cómo llegar a las diferentes FP, para dar una formación y una orientación que esté más coordinada y especializada para los jóvenes de los municipios. A través de esta red de información juvenil llegamos a gran parte de la Comunidad de Madrid y es un buen vehículo para llegar aquí.</seg>
+          <seg>También, por supuesto, contamos con el programa Mentores de FP, que, como usted sabrá, es un programa que se ha ido incrementando año a año, que ha tenido muy buenos resultados y que hace ese trazado y ese asesoramiento y orientación profesional tan necesario en la Formación Profesional y que muchos institutos y centros de Formación Profesional valoran tan bien este programa.</seg>
+          <seg>Por otro lado, también es la propia Dirección General de Formación Profesional la que hace encuentros para formar y dar a conocer todas las bondades que tiene la FP en general; de hecho, mañana es el segundo encuentro de Formación Profesional de la Comunidad de Madrid y yo estaré en la mesa de emprendimiento en FP para hablar de los nuevos premios de emprendimiento que vamos a hacer dentro de la dirección general y que tienen un cambio significativo, porque, como usted sabrá,</seg>
+          <seg>hay una asignatura específica de emprendimiento y creemos que debemos potenciar el emprendimiento también en los oficios y en la Formación Profesional; en ese sentido, también cuenta con nuestro apoyo.</seg>
+          <seg>Y, en cuanto a jóvenes de especial vulnerabilidad, también se están haciendo acciones informativas y formando a entidades como la red FEPA para favorecer esos itinerarios más ajustados a esos jóvenes. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="35603" />
+          <seg>Gracias, directora general. A continuación pasamos al punto número tres.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-4212/2025 RGEP.18398. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué acciones de coordinación está llevando a cabo la Dirección General de Juventud junto al resto de Consejerías competentes para fomentar la formación universitaria entre los y las jóvenes de la región? La va a realizar el señor Díez; así que, señor Díez, cuando quiera, empezamos.</head>
+        <u who="#diez-contreras" ana="#regular #turno.intervencion" xml:id="u26">
+          <pb n="35603" />
+          <seg>Muy bien. Gracias, presidente. Gracias, señora Castilla, por comparecer de nuevo en esta comisión. La pregunta es qué acciones está llevando a cabo, es decir, qué coordinación existe entre su dirección general y el resto de consejerías competentes para fomentar la formación universitaria entre la juventud. La formación universitaria tiene que ver también con vivienda, con transporte, con empleo, con salud mental, con políticas sociales..., y todas ellas tienen direcciones generales y consejerías. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="35603" />
+          <seg>Muchas gracias, señor Díez. Señora directora general, cuando quiera.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u28">
+          <pb n="35603" />
+          <seg>Gracias, señoría. La Comunidad de Madrid cuenta con las mejores universidades públicas y privadas donde la calidad y la excelencia está garantizada y, en respuesta a eso, es la llegada de muchos jóvenes también de otras regiones y de otras partes del mundo, sobre todo de Hispanoamérica, que vienen aquí, a nuestra región, a estudiar su carrera universitaria. La Dirección General de Juventud coordina con otras consejerías el diseño de políticas juveniles de carácter transversal. Aunque nuestro ámbito principal es la formación no reglada, también coordinamos, apoyamos y, sobre todo, difundimos información en torno a la formación superior. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="35603" />
+          <seg>Gracias, señora Castilla. Señor Díez, tome la palabra, por favor.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="35603" />
+          <seg>Gracias, presidente. Señora Castilla, yo esperaba un poco más. Le he hablado de unas cuantas consejerías con las que se puede trabajar este tema desde distintos ángulos, y me habla de información. Me habla de la excelencia, que está fenomenal la excelencia, pero se trata también saber de quién accede a la universidad y cómo accede a la universidad, porque una</seg>
+          <seg>cosa es la realidad de los jóvenes y otra cosa es la propaganda del Gobierno regional; estamos siempre así: realidad y propaganda, realidad y propaganda. Hoy estudiar una carrera es cada vez más difícil para muchos jóvenes. Ustedes hablan de libertad, de excelencia..., pero los jóvenes tienen precariedad y desigualdad.</seg>
+          <seg>Mire, alrededor de la universidad hay un perímetro, hay toda una serie de barreras que dificultan el acceso en Madrid. Una habitación en las zonas universitarias sabe que está cerca de los 550 o 600 euros al mes de media; no hablamos de sitios de lujo, hablamos de zulos. La edad de emancipación juvenil de Madrid está por encima de la media en España, que son 30,3 años de media. Las notas de corte de Madrid son de las más altas de España para acceder a la universidad. Las tasas universitarias, desde luego, las más altas de España; aquí sé que hay campeones de España. Muchos jóvenes pasan horas todos los días en transporte público de ida y de vuelta para poder ir a clase y en Madrid casi un tercio de los universitarios trabajan y estudian a la vez; entonces, ya me dirán qué rendimiento académico o qué calidad de vida se puede esperar con todo este cúmulo de problemas pendientes de arreglar. Y a esto se suma la falta de ayudas o la falta de políticas integrales de juventud desde el Gobierno de la Comunidad de Madrid. Esto desde luego también lo saben, no afecta a todo el mundo igual, no afecta igual a un joven de una familia con recursos que a una familia sin recursos; por eso nos preocupa que en la Comunidad de Madrid -eso le preguntaba yo, y espero que en el segundo turno me pueda responder- haya una verdadera estrategia integral de juventud universitaria. Se puede coordinar con vivienda, con transportes, con universidades, para facilitar alojamiento asequible a estudiantes para reducir desigualdades territoriales -la venganza de la geografía se corrige con infraestructuras, se corrige con transportes-, coordinarse con universidades para prevenir el abandono universitario o, por ejemplo, saber cómo van a coordinar políticas sociales y sanitarias para atender a jóvenes vulnerables o con problemas de salud mental. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="35604" />
+          <seg>Gracias, señor Díez. Tome la palabra, señora directora.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="35604" />
+          <seg>Gracias, presidente. Señoría, usted viene aquí con una pregunta muy concreta y termina haciendo una mezcla compleja de varios temas. Habla usted de salud mental, de vivienda, de transporte..., pretendiendo que sea la Dirección General de Juventud quien coordine todas esas cosas de las que usted habla muy por encima, pero todo al final termina en una única cosa, que es victimizar a los jóvenes; esa es la finalidad de su discurso, hacer que los jóvenes sean víctimas del sistema y de la propaganda del Gobierno de la Comunidad de Madrid cuando la realidad es totalmente diferente. Es verdad que tenemos unas notas de corte muy altas porque, evidentemente, las notas de corte crecen cuando hay más gente excelente que quiere venir a estudiar a esta región; por lo tanto, bienvenidas sean esas notas altas, bienvenida sea también la excelencia, que los mejores quieran venir a estudiar a las mejores universidades públicas y privadas, y bienvenido todo el mundo que quiera estudiar en la Comunidad de Madrid y pueda hacerlo.</seg>
+          <seg>Pero no se queda nadie atrás. Tenemos un sistema de becas universitarias que cubre a todas esas personas que lo necesitan y que hagan que puedan ir a estudiar a una universidad. Bien es cierto que hay zonas del norte que para llegar a la universidad tienen que pasar tiempo en el transporte</seg>
+          <seg>público, pero tenemos un transporte público también excepcional, con una red de autobuses maravilloso, con un metro maravilloso..., ¡ojalá el Cercanías también estuviera a la altura de Metro para que puedan llegar mejor algunas universidades!, pero es asignatura pendiente y no del Gobierno regional; por lo tanto, creo que no cabe el victimismo en su discurso.</seg>
+          <seg>Mientras tanto, en la parte que a nosotros nos toca, continuaremos coordinando estas políticas de juventud a través de la Mesa de Políticas de Juventud, que va a incluir también entidades juveniles, continuaremos informando y orientando en los diferentes sitios que tenemos para hacerlos, en las ferias de educación, como es en el caso de Aula, coordinados con la asesoría de universidad para poder informar de manera rigurosa a través de nuestra asesoría de estudios que tenemos dentro de la Dirección General de Juventud para que todos los jóvenes sepan todas las alternativas con las que cuentan. Ese es el trabajo que continuaremos haciendo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="35605" />
+          <seg>Gracias, directora general. Último turno de palabra, señor Díez; dos minutos veintiocho.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u34">
+          <pb n="35605" />
+          <seg>Gracias, presidente. Señora Castilla, me dice que hago una mezcla en la pregunta, pero esa es la pregunta: acciones junto al resto de consejerías. Yo esperaba que me dijera qué acciones, que es hablar de políticas de juventud y coordinarse con otras, ¡no es ni convoluto ni nada! Las notas de corte de las universidades suben porque no hay plazas, y no hay plazas porque la universidad no crece, porque está dentro de una faja presupuestaria que ha decidido el Gobierno de la Comunidad de Madrid desde hace más de treinta años.</seg>
+          <seg>Luego, me habla de redes de metro y de autobuses maravillosos. Bueno, realidad y propaganda, lo que le he dicho desde el principio. No vale con firmar convenios, no vale con hacer reuniones y difundir, hacen falta resultados concretos, hace falta KPI, indicadores que permitan comprobar si realmente está mejorando la vida de los jóvenes madrileños. ¿Sabe quién le hacía informes? ¿Sabe quién le decía si mejoraba la vida? El Consejo de Juventud, ese que se cargaron; si estuviera, le darían muchos más datos. (Rumores.) Pues, sí, desde luego.</seg>
+          <seg>Mire, Bourdieu, que era a la sociología lo que Newton a la física, ya explicó que, cuando el origen social condiciona el acceso a la educación, las desigualdades se reproducen de generación en generación, y eso es exactamente lo que está ocurriendo en la Comunidad de Madrid; no existe igualdad real cuando el acceso a la universidad depende cada vez más de la renta familiar, depende cada vez más del código postal en el que vives o en el que naces, y ahí es donde falla su modelo. (Rumores.) Su Gobierno entiende y así lo ha dicho varias veces... Presidente, yo no puedo hablar si está el PP todo el rato de diálogo; yo creo que podrían registrar más preguntas, activarlas, y entonces tendrían tiempo de hablar. Yo le ruego que me dé otros veinte segundos ¡porque es que es un murmullo permanente! Le decía que es ahí donde falla su modelo. Si el Gobierno entiende la universidad como un mercado competitivo -ya me lo ha dicho un par de veces en los dos turnos que tiene-..., pero, bueno, igual, la desigualdad no empieza solo en la universidad, empieza mucho antes. Aquí la etapa de 0 a 6 años es fundamental para reducir las desigualdades y ahí tenemos a las educadoras de infantil saliendo a la</seg>
+          <seg>calle para denunciar salarios precarios, ratios elevadas, condiciones laborales insuficientes..., y después llega el desprecio a sistemas educativos que funcionaban, las ocurrencias improvisadas con la extensión de Secundaria a centros de Primaria, los llamados Ceipso, y finalmente un sistema de acceso a la universidad donde las notas de corte y la insuficiencia de plazas públicas generan una presión enorme sobre los jóvenes. No es victimismo, ¡son datos! Y así es como se perpetúa la desigualdad en Madrid. Ustedes no intervienen la vivienda pero sí intervienen la educación, no intervienen la vivienda pero sí intervienen la sanidad.</seg>
+          <seg>Le traía cuatro propuestas, pero creo que se me acaba el tiempo: ayudas al alquiler de estudiantes, refuerzo del transporte universitario -eso es urgente-, planes de salud mental y, desde luego, que tengan en cuenta en las becas las circunstancias socioeconómicas, que no sean premios para el que saca buenas notas.</seg>
+          <seg>Y termino con una pequeña reflexión: no nos podemos conformar con ser solo una región que atrae a alumnos, que atrae a empresas, como usted ha dicho. Madrid tiene que garantizar que cualquier joven, independientemente de su barrio, de su municipio o de la renta, pueda acceder y pueda permanecer en la universidad en condiciones dignas; eso sí sería una verdadera política de juventud. Gracias, presidente. Gracias, señora Castilla.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="35606" />
+          <seg>Gracias, señor Díez. Señora Castilla, un minuto veinticuatro; cuando quiera.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u36">
+          <pb n="35606" />
+          <seg>gracias, presidente. Bueno, queda claro en su discurso que intenta igualar a los estudiantes por debajo en vez de premiar la excelencia y el buen hacer; entonces, de ahí estamos muy lejos. Continuaremos dando becas a aquel que se esfuerza, que no necesariamente tiene que tener un nivel socioeconómico alto o bajo, sino que se premia la excelencia académica, que es lo que debe primar en una universidad pública como es la de la capital de un país. Por supuesto se continúan dando becas para que nadie se quede atrás, pero, evidentemente, las notas no suben por una falta de plazas, que podríamos hablar más de eso, sino por la gran cantidad de jóvenes que quieren venir aquí, a la Comunidad de Madrid, y lo he dicho en más ocasiones: el 70 por ciento de los jóvenes que se mueven entre comunidades autónomas deciden venirse a la Comunidad de Madrid frente a hace muchos años que se iban a Cataluña; si ahora deciden venir aquí, por algo será, ¿no? Se van a poner en marcha también programas de residencias para estudiantes, y se va a hacer por que cada vez más jóvenes puedan ir a la universidad de manera garantizada, evidentemente. Nosotros continuaremos coordinando, informando sobre las becas, los estudios, las ayudas públicas, los programas europeos, como Erasmus+, y todas las posibilidades de voluntariado que hay dentro de la universidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="35606" />
+          <seg>Gracias, directora general. Gracias, señor Díez. Pasamos al punto cuarto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-5518/2025 RGEP.24618. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué valoración hace la Dirección General de Juventud de las iniciativas de carácter fiscal orientadas a los y las jóvenes de la Comunidad de Madrid? A iniciativa de la señora doña Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, que esta vez la va a realizar ella; tome la palabra.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u38">
+          <pb n="35607" />
+          <seg>Muchas gracias, presidente. Buenas tardes, señora Castilla. Una cuestión previa. Decía en la anterior pregunta que le pedíamos información sobre diferentes ámbitos, y creo que es precisamente el artículo 47 de la Ley 1/1983, del 13 de diciembre, la que establece que su dirección general es competente para el impulso, coordinación y seguimiento de las acciones dirigidas a la juventud desde los distintos ámbitos de la Administración autonómica, así como la coordinación de las políticas juveniles de la Comunidad de Madrid, así que entiendo que efectivamente usted debería ser competente para salud mental, transporte, vivienda, educación..., otra cosa es que a usted no le den bola, que entonces ahí entramos en otras circunstancias, ¿no? En cualquier caso, en esta ocasión me gustaría preguntarle, efectivamente, sobre la política fiscal de la Comunidad de Madrid y preguntarle sobre cuáles son las iniciativas de carácter fiscal que ha puesto en marcha su Gobierno, cuál es su valoración, y si considera que la política fiscal del Gobierno de Ayuso guarda algún tipo de proporción en la presión fiscal. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="35607" />
+          <seg>Gracias, señora Bonmati. Directora general, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u40">
+          <pb n="35607" />
+          <seg>Muchas gracias, presidente. Señorías, no me estaba refiriendo a que yo no tuviera competencias en todos los ámbitos de lo que ha hablado su señoría, sino a que está mezclando universidades con 0-3 Ceipso y salud mental; entonces, lo que estoy diciendo es que mezclar diferentes competencias para hablar de las universidades me parece un poco desafortunado, pero bueno.</seg>
+          <seg>Respondiendo a la pregunta que nos ocupa ahora mismo, desde la Dirección General de Juventud realizamos una valoración positiva de las iniciativas fiscales impulsadas por la Comunidad de Madrid en la medida en que inciden de forma directa en las condiciones de vida y en las oportunidades de los jóvenes. Las políticas fiscales aprobadas en los últimos años configuran un marco estable, previsible y favorable para quienes se incorporan al mercado laboral, inician proyectos profesionales o afrontan decisiones vitales relevantes. La reducción de la presión fiscal autonómica, la deflación del IRPF y la ampliación de deducciones han permitido mejorar la renta disponible, algo especialmente relevante en las primeras etapas de la vida laboral, como son las de una persona joven. Desde que Isabel Díaz Ayuso es presidenta se han aprobado 36 rebajas fiscales que solo en 2024 han supuesto un ahorro superior a 7.200 millones de euros, alcanzando un ahorro acumulado cercano a los 40.000 millones, lo que equivale a más de 10.500 euros por contribuyente, lo que significa más capacidad de ahorro, más margen para afrontar un alquiler, una matrícula, un préstamo o los gastos asociados al</seg>
+          <seg>inicio de un proyecto vital. Además, estas medidas no tratan a los jóvenes de una manera asistencial, todos subvencionados, todos con paga, sino como un ciudadano más integrado en un modelo fiscal general que premia el esfuerzo, la iniciativa y el formar una familia joven; por lo tanto, la política fiscal también es una política de oportunidades, y por eso valoramos que muchas de estas medidas incorporen criterios de edad o de inicio de proyecto vital. En definitiva, desde esta dirección general consideramos que estas rebajas fiscales complementan eficazmente las políticas específicas de juventud. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="35608" />
+          <seg>Muchas gracias, directora general. Tome la palabra, señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="35608" />
+          <seg>Muchas gracias, presidente. Bueno, en su primera intervención ha hecho una valoración un poco genérica de la política fiscal, pero en este segundo turno me gustaría que pudiera concretar más y que pudiera decirme cuál es el número de jóvenes que se han beneficiado de las diferentes medidas adoptadas en las diferentes rebajas fiscales que ustedes han puesto en marcha y conocer en qué términos de evaluación se ha realizado este impacto presupuestario; quería preguntarle cuántos jóvenes y sobre qué cuantías. Y reitero otra vez la pregunta: si usted cree que, efectivamente, se guarda una proporcionalidad en la presión fiscal. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="35608" />
+          <seg>Gracias, señora Bonmati. Directora general, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u44">
+          <pb n="35608" />
+          <seg>Gracias, señoría. Pues, si analizamos con mayor detalle estas iniciativas, desde una óptica estrictamente juvenil, no todas están pensadas para los jóvenes; por lo tanto, sacar un número concreto de a cuántos afecta es diferente a hablar de los impactos relevantes que tienen muchas de esas deducciones en vivienda, formación, autonomía económica y familia. La Comunidad de Madrid ha llevado a cabo, por una parte, un amplio conjunto de deducciones y bonificaciones fiscales que inciden directamente en el acceso a la vivienda con la mejora de las deducciones por arrendamiento de vivienda habitual, las deducciones por intereses de préstamos para la compra de vivienda dirigidas a menores de 30 años y las medidas fiscales para favorecer el traslado de residencia y la adquisición de vivienda en municipios rurales para menores de 35 años; esto lo que hace es reducir los costes reales y facilitar las decisiones que a lo mejor, sin este respaldo fiscal, muchos jóvenes no podrían asumir.</seg>
+          <seg>En segundo lugar, tenemos la formación, que resulta especialmente relevante la introducción de deducciones por intereses de préstamos para estudios universitarios, de máster o doctorado, así como las medidas recientes dirigidas a jóvenes que compatibilizan estudio y trabajo, permitiendo reducir parte del coste de las matrículas, medida que además reconoce el esfuerzo del que estudia y trabaja.</seg>
+          <seg>En tercer lugar, tenemos las deducciones dirigidas a la actividad económica y el emprendimiento por inversión en empresas de nueva creación, la reducción de impuestos que gravan la actividad económica y la supresión de figuras impositivas que penalizan determinados sectores, contribuyendo a crear un entorno con mayor creación de empleo y más oportunidades profesionales para los jóvenes madrileños.</seg>
+          <seg>Y no podemos olvidar tampoco las medidas fiscales orientadas a la maternidad y el apoyo a las familias jóvenes, como las deducciones por nacimiento o adopción, por cuidado de menores o por adquisición de vivienda habitual ligada a la llegada de hijos. Todas ellas inciden en momentos vitales clave que suelen producirse precisamente en esta etapa vital. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="35609" />
+          <seg>Muchas gracias, directora general. Señora Bonmati, último turno de palabra; tres minutos treinta y tres.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u46">
+          <pb n="35609" />
+          <seg>Muchas gracias, presidente. Ya veo que, entendiendo incluso la dificultad técnica, es incapaz de darme datos muy concretos sobre cómo se benefician, en qué cuantía y en qué número, los jóvenes de la Comunidad de Madrid de estas rebajas fiscales. Bueno, yo creo que es importante que empecemos desmontando un poco el relato del Partido Popular que lleva años intentando imponer, el de que bajar impuestos siempre beneficia a todos por igual, porque, señorías, no es cierto, no todas las rebajas fiscales son justas, no todas benefician a quien más lo necesita, y, desde luego, las políticas fiscales del Gobierno del Partido Popular no están pensadas para aliviar la vida de la mayoría social, sino para blindar de privilegios a unos pocos, a los que ya de por sí son unos privilegiados. Según los propios datos de la Comunidad de Madrid, las sucesivas rebajas fiscales aplicadas por ustedes en los diferentes impuestos autonómicos han supuesto una pérdida recaudatoria, como usted misma ha indicado en su primer turno, de cerca de 7.000 millones de euros, ¿y quién se beneficia principalmente de ello?, ¿los estudiantes que no llegan a fin de mes?, ¿los jóvenes trabajadores, esos que la consejera Albert pide y solicita que no lleguen a cobrar el salario mínimo interprofesional? ¡Pues no! Lo cierto es que, por poner un poco en contexto, solo en el impuesto sobre el patrimonio, que está altamente bonificado en esta comunidad autónoma, ustedes perdonan 1.200 millones al año apenas a 20.000 personas en la Comunidad de Madrid. Ustedes se jactan constantemente de que sus políticas fiscales favorecen al conjunto de la población, también a los jóvenes, lo anuncian a bombo y platillo: deducciones fiscales, incentivos, ayudas a la vivienda..., pero cuando uno rasca un poquito es básicamente propaganda institucional, porque la realidad es bien distinta. La mayoría de los jóvenes madrileños ni siquiera pueden beneficiarse de muchas de estas deducciones porque ¿sabe qué?, que la mayoría de sus ingresos son tan bajos que ni siquiera tiene la obligación de presentar la declaración de la renta. Esta es la realidad de la juventud madrileña que ustedes ignoran sistemáticamente: salarios precarios, altas tasas universitarias -como se ha indicado anteriormente-, emancipación tardía y enormes dificultades para acceder a una vivienda digna.</seg>
+          <seg>¿De qué sirve una deducción fiscal para quien no tiene ingresos suficientes para aplicársela? ¿A quién están ayudando ustedes realmente? Porque, claro, ha hecho una serie de..., no sé, enumeraciones, por ejemplo, con las ayudas a la maternidad, pero, claro, establecen unos baremos en términos de edades... ¡que quién es madre actualmente con menos de 30 años! (Rumores.) Bueno, no vamos a entrar en personalismos porque entiendo que las direcciones generales, las personas que ocupan direcciones generales, no están en un salario medio de esta comunidad desgraciadamente porque sería estupendo que todos los jóvenes de esta comunidad fueran retribuidos con esa cuantía, pero estamos hablando de la ciudadanía.</seg>
+          <seg>Sus medidas fiscales no están diseñadas para ayudar a la juventud vulnerable ni para la juventud media de esta región, están pensadas para beneficiar a quienes ya parten de una situación socioeconómica mucho más favorable, son regalos fiscales selectivos para las capas más acomodadas de la sociedad. Esta cuestión debe analizarse desde una doble perspectiva: primero, a quién benefician las rebajas fiscales y, en segundo término, a quién perjudican, porque, claro, estas políticas tienen personas que están perjudicadas. Cada euro que ustedes dejan de recaudar es un euro menos para financiar servicios públicos y quienes más sufren este deterioro también son específicamente el colectivo de los jóvenes de esta comunidad. Defendemos una fiscalidad progresiva donde contribuya más quien más tiene y, desde luego, entendemos que el Partido Popular está muy lejos de estas políticas; así que nada, simplemente lo único que les pedimos es que realmente reconsideren esta política fiscal y que no lloren tanto, porque muchas de las políticas que ustedes desarrollan lo hacen precisamente a base del dinero que viene desde el Gobierno de España y de los fondos europeos, pero cuando esto hay que verlo a compromiso de su presupuesto la cosita se pone un poquito más complicada. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="35610" />
+          <seg>Gracias, señora Bonmati. Directora general, treinta segundos; breve contestación, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u48">
+          <pb n="35610" />
+          <seg>Cuando los fondos europeos se utilizan para lo que deberían estar destinados, ¿no, señoría? Pero, si hablamos de presión fiscal, en España ha alcanzado un récord histórico situándose en torno al 37 por ciento del PIB en 2024 tras el incremento acumulado desde 2018, que es cuando inició el Gobierno el señor Pedro Sánchez, impulsando nuevas figuras impositivas, el aumento de las cotizaciones sociales y, de manera muy relevante, la no deflación del IRPF en un momento de tanta inflación como el que vivimos, por lo que, evidentemente, esta carga fiscal efectiva que se está haciendo desde el Gobierno central, con una recaudación récord, está haciendo y afectando especialmente a rentas medias y a jóvenes, y además no se están deflactando tipos en situaciones concretas que pueden afectar a los jóvenes, como puede ser la vivienda o los estudios, así que, a lo mejor, el Gobierno central podría aprender de nuestra política fiscal, que ayuda a muchos jóvenes. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="35610" />
+          <seg>Muchas gracias, directora general; le agradezco enormemente que haya asistido a la comisión y que haya respondido a las cuatro preguntas que le han realizado. Y, sin más, pasamos al quinto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u50">
+          <pb n="35610" />
+          <seg>(Pausa.) Pues agradezco a sus señorías su profesionalidad y levantamos sesión. Gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 16 horas y 24 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
