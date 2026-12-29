@@ -37,3 +37,9 @@ metodología propia del proyecto, no de CLARIN/ParlaMint; su codificación
 auditable está en los CSV de `../ejemplo-tei/`. Texto oficial del Diario
 de Sesiones de la Asamblea de Madrid; codificación CC BY 4.0 con
 atribución.
+
+## Consulta por agentes (repo ligero)
+
+La base está partida por órgano y año en `base-datos/<organo>/turnos-<año>.tsv`, con índice maestro en `base-datos/indice.tsv` (órgano, año, ruta, sesiones, turnos, palabras) y una fila por sesión en `base-datos/sesiones.tsv`. Clave compuesta de turno: `<diario>-<turno_id>`, con campo `organo`. Para contar o filtrar, lee primero el índice y abre solo las particiones necesarias; no hace falta descargar todo el corpus.
+
+En git viven el TEI, la traducción al inglés, los metadatos (`-meta.tsv`, `.registry`), los scripts, los informes y esta base partida. Los derivados lingüísticos pesados (`.ana.xml`, `.conllu`, `.vert`) de las tandas de expansión viven como assets de release por órgano: https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid/releases/tag/derivados-v1 (Sanidad se conserva también en git para no romper enlaces existentes). Criterio para tandas futuras: mismo reparto, release nueva por lote de órganos y particiones regeneradas con `metodologia/scripts/particionar_base_datos.py`.

@@ -62,3 +62,7 @@ con conteos hecho/pendiente/bloqueo por órgano en cada tanda.
 4. Base de datos etiquetada regenerada con campo órgano y claves
    compuestas sesión/turno (temática solo donde aplica: Sanidad).
 5. Sesiones sin Diario o no descargables: declaradas, sin codificar.
+
+## Criterio de integración (decisión de Rojo, 29-12-2026)
+
+Repo público ligero y consultable por otro agente: base de turnos partida por órgano/año en git con índice maestro, TEI/traducción/metadatos/scripts/informes en git, derivados pesados (.ana/.conllu/.vert) como assets de release por órgano (primera: derivados-v1). Sanidad conserva derivados en git para no romper enlaces.
