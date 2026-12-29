@@ -1,0 +1,391 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-12-01-comision-de-digitalizacion-904" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 904, Comisión de Digitalización, 2026-12-01 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Digitalización</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Digitalización, 2026-12-01</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="46" xml:lang="es">46 intervenciones</measure>
+        <measure unit="words" quantity="5620" xml:lang="es">5620 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-29">2026-12-29</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 904</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2026-12-01">2026-12-01</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="2">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="2">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="44">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="142">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="46">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Digitalización</name>
+          <date when="2026-12-01">2026-12-01</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 37 minutos).</note>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, señorías. Damos comienzo a la sesión de la Comisión de Digitalización y, como cuestión preliminar, voy a pedir a los grupos parlamentarios que nos indiquen si hay algún tipo de sustitución en su grupo. ¿Partido Vox? (Pausa.) No. ¿Grupo Parlamentario Socialista? (Pausa.) Tampoco. ¿Más Madrid? (Pausa.) Tampoco. ¿Grupo Popular? (Pausa.) Perfecto. Y cumplido este trámite y antes de pasar al primer punto del orden del día, ya que estamos tratando las enmiendas, vamos a dar un pequeño receso de diez minutos.</seg>
+          <seg>(Se suspende la sesión a las 10 horas y 37 minutos).</seg>
+          <seg>(Se reanuda la sesión a las 11 horas y 12 minutos).</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u2">
+          <seg>Señorías, dar los buenos días de nuevo. Retomamos la sesión con el primer punto del orden del día.</seg>
+          <seg>Deliberación y aprobación del Dictamen al Proyecto de Ley PL-11/2026 RGEP.18280 de la Administración Digital e Inteligencia Artificial de la Comunidad de Madrid.</seg>
+          <seg>Les recuerdo a los miembros de la comisión que, oídos los portavoces, los grupos parlamentarios dispondrán de tres minutos cada uno para defender su postura y sus enmiendas. Y concluido este debate, pues tendrán lugar las votaciones. Al respecto informo que se han formalizado ante esta Mesa las siguientes enmiendas transaccionales. La primera enmienda transaccional entre el proyecto de ley y las enmiendas 29, 30, por el Grupo del Partido Popular y del Grupo Vox, que ha sido admitida y calificada como tal por la Mesa de la Comisión, de conformidad con el artículo 145 del Reglamento.</seg>
+          <seg>La siguiente enmienda sería la transaccional entre el proyecto de ley y el artículo 37.2, y la enmienda 52 también del Grupo Vox, que ha sido firmada por el Partido Popular y el Grupo Vox. Repito, la 52 del artículo 37.2.</seg>
+          <seg>Siguiente transaccional del artículo 41, que es la enmienda número 17 del Grupo Parlamentario Más Madrid, firmada por el Partido Popular y el Grupo Más Madrid.</seg>
+          <seg>La cuarta propuesta de modificación sería del artículo 3.h) y también del apartado i, del anexo relativa a la transaccional entre el texto y la enmienda número 9 del Grupo Parlamentario Socialista, aprobada en ponencia y formalizada por todos los grupos parlamentarios, que ha sido admitida y calificada por la Mesa.</seg>
+          <seg>A continuación sería la corrección técnica por redundancia en el texto resultante del apartado 2, del artículo 24 del texto, en el sentido de suprimir el texto siguiente: "en ningún caso podrá aprobarse la implantación del sistema mientras no se emita el informe favorable". Se suprime, por tanto, la reserva</seg>
+          <seg>realizada por el informe jurídico de la letrada y se mantendría inalterado el resto del precepto redactado con la transaccional entre el texto del proyecto de ley y las enmiendas número 35, 37 y 38 del Grupo Parlamentario Vox, aprobada por la ponencia. La propuesta ha sido formalizada por el Grupo Parlamentario Vox y por el Partido Popular, previa aprobación por la Mesa como error.</seg>
+          <seg>La siguiente, una incorrección técnica observada por incoherencia entre la rúbrica del artículo 46 del proyecto de ley y el 48 del anexo y el texto de la exposición de motivos 7, tras la transaccional aprobada entre el proyecto de ley y la enmienda número 39 del Grupo Parlamentario Socialista.</seg>
+          <seg>Seguidamente, las correcciones formales al texto, informado por la ponencia como resultado de las transaccionales que se aprobaron en la última reunión de la ponencia, que son las siguientes formalizadas y previa aprobación por la Mesa como corrección formal. Primera, el artículo 6.e), del proyecto de ley, que va a ser el artículo 6.e) del anexo, que donde dice: “emitir el informe previsto”; debe decir: “emitir los informes previstos”. La segunda, que sería el artículo 10.2, donde dice: "Comunidad de Madrid se limitarán propuesta"; por "Comunidad de Madrid; se limitarán". ¿Entendida la corrección?</seg>
+          <seg>Tercera, en el artículo 15.4, donde dice: "conjuntos de datos, e incorporarán"; debe decir: "conjuntos de datos e incorporarán"; sin la coma.</seg>
+          <seg>Cuarta, el artículo 19.d), donde dice: "protección de datos, e implementar"; debe decir: "protección de datos e implementar"; sin coma.</seg>
+          <seg>Quinta. En el artículo 19.e), donde dice: "tanto en las fases de entrenamiento como de funcionamiento"; debe decir: "tanto en las fases de entrenamiento como en las de funcionamiento".</seg>
+          <seg>Sexta, en el artículo 19.n), donde dice: "tanto las decisiones tomadas por el sistema, así como la totalidad del proceso"; debe decir "tanto las decisiones tomadas por el sistema como la totalidad del proceso"; sin la coma.</seg>
+          <seg>Séptima. Se ha observado la falta de homogeneidad en el texto del proyecto de ley informado en la referencia a la inteligencia artificial, que deberá figurar, salvo cuando corresponda ortográficamente con ambas iniciales y en minúscula; Administración digital, que deberá figurar, salvo cuando corresponda ortográficamente de otra manera, Administración con mayúscula inicial, y digital con minúscula inicial; Administración pública, que se escribirá con mayúsculas iniciales cuando se corresponda con la organización; y las menciones del término ley, que se harán constar con mayúscula inicial cuando se refieran a una ley singular.</seg>
+          <seg>Expuesto lo anterior, sin mayor dilación, vamos a dar comienzo al debate. Y, en primer lugar, tendrá la palabra el representante del Grupo Parlamentario Vox, y recuerde que tendrá un tiempo máximo de tres minutos. Pues, cuando quiera, tiene la palabra.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u3">
+          <pb n="41791" />
+          <seg>Sí, muchas gracias, señor presidente. Muchas gracias a todos los portavoces. Ha sido una negociación, yo creo que de todas las que recuerdo de los siete años que llevo</seg>
+          <seg>en la Asamblea por lo menos la más productiva, la más colaborativa, y donde realmente hemos intentado entre todos llegar a un acuerdo por el bien de la Administración pública, que es un poco de lo que estamos hablando. Al final, cómo va a afectar una nueva tecnología a la Administración pública que va a tener un gran impacto sobre la ciudadanía.</seg>
+          <seg>La ley de por sí a nosotros nos parece una ley necesaria y buena, pero había muchos matices, muchos matices que mejorar, que profundizar, para realmente poder garantizar -que es un poco las dos claves en las que por lo menos desde el Grupo Parlamentario Vox nos hemos centrado- cómo y cuándo -o cuándo y cómo-, y sobre todo con qué garantías se va a implantar y va a utilizar la Administración la inteligencia artificial. Al respecto, las enmiendas que hemos conseguido transaccionar, ya sea con el resto de grupos parlamentarios o sobre todo con el Partido Popular, y que al final se han incorporarán al texto definitivo de la ley, lo que para nosotros es primordial es que ningún sistema de inteligencia artificial pueda ponerse en marcha sin un proyecto que justifique su necesidad y con un informe favorable, para que no se haga simplemente porque sí, sino que todo sea para simplificar la Administración. Yo creo que esto ha sido una aportación positiva. También hemos mejorado algo sobre el registro público con los niveles de riesgo, con supervisión humana efectiva, auditorías que garanticen bien la transparencia, que los proveedores no puedan usar datos de madrileños, aunque es verdad que este tema igual no ha quedado tan cerrado como nos hubiese gustado -hemos avanzado-, que la responsabilidad sea siempre de un órgano administrativo, nunca de la máquina. Del mismo modo, igual no ha quedado como nos habría gustado, pero sí creemos que ha mejorado.</seg>
+          <seg>También ha habido algo muy importante en lo que creo que hemos trabajado todos los grupos parlamentarios y que hemos mejorado un poco, que es que nadie se quede atrás, que la ley refuerce la atención y se garantice de verdad una asistencia presencial en las oficinas de la Administración pública cuando el ciudadano no sepa, no pueda o no quiera acceder a estos sistemas de inteligencia artificial.</seg>
+          <seg>En definitiva, aunque hay muchas cosas de las que nosotros hemos planteado que han quedado fuera como, por ejemplo, la estructura de cómo se va a hacer esto, que para nosotros era importante que quedase dentro de Madrid Digital, toda la parte de la justicia que no se ha quedado en la ley, y sobre todo una cosa que para nosotros era muy importante y que no se ha querido valorar que son las prohibiciones, que en la ley quedase clara algunas prohibiciones de lo que no se puede utilizar con inteligencia artificial. Aun así, seguimos considerando que es una ley buena, una ley que puede hacer a la Administración de la Comunidad de Madrid mucho más ágil y que va a poder tener muy buenos frutos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u4">
+          <pb n="41792" />
+          <seg>Muchas gracias, señoría. A continuación tendría la palabra del Grupo Parlamentario Socialista, su portavoz. Cuando quiera.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u5">
+          <pb n="41792" />
+          <seg>Gracias, presidente. Bueno, en principio, en estos tres minutos, lo único que quiero es agradecer a todo el resto de grupos parlamentarios, al presidente y a la letrada cómo hemos podido trabajar. Creo que sí, que efectivamente, como ha dicho el diputado anterior, yo creo que ha sido una ley donde hemos trabajado todos, cada uno ha expuesto sus ideas,</seg>
+          <seg>es una ley necesaria. Nosotros desde nuestro grupo lo que necesitábamos y queríamos es que este texto se enriqueciera. Creo que lo hemos intentado y algo hemos podido hacer. Creo que todavía queda mucho, pero lo que necesitábamos y queríamos conseguir, sobre todo, es que este texto fuera sobre todo garantista y transparente. Con lo cual, bueno, pues, nuevamente gracias. Nos dejamos el debate para el pleno, y poco más que decir. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u6">
+          <pb n="41793" />
+          <seg>Muchas gracias, señoría. Y a continuación tendría la palabra el representante del Grupo Parlamentario Más Madrid. Cuando quiera.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u7">
+          <pb n="41793" />
+          <seg>Gracias, presidente. Volver a reiterar el agradecimiento a los grupos parlamentarios por el buen hacer, por la predisposición, a las horas que hemos echado a esta ley. A Javi por la aplicación, que nos facilitó muchísimo el trabajo, de verdad. Sí está claro que creo que para ninguno de nosotros sería nuestra ley perfecta. Creemos que hemos intentado aportar el máximo para que esta ley fuera lo mejor posible y fuera lo más garantista. Entiendo y agradezco las enmiendas que se van a votar y de las que ya hemos transaccionado todos los grupos, incluso intentando descafeinar alguna de nuestras propuestas, aunque sí tengo que dejar claro tres líneas rojas. Primero, en referencia a nuestra enmienda 16, que no cubría ninguna de las otras enmiendas, que son las auditorías públicas contra las puertas traseras en el software privado, al no revisar accesos encubiertos, lo que puede provocar a exponer las infraestructuras críticas y los expedientes de millones de madrileños; la soberanía digital de nuestro artículo, refiriendo al artículo 18, que evita una declaración formal y evita garantizar centros de procesamiento públicos bajo la jurisdicción europea, cosa que he intentado con ímpetu. Y el tercero es quién paga los errores. Creemos que es un fallo rechazar nuestra enmienda número 12. Si un algoritmo falla y arruina a una familia, la indemnización saldrá de los impuestos públicos y no de la empresa responsable.</seg>
+          <seg>Además, en esta negociación se han dejado fuera, entiendo, a sindicatos. Hablábamos también de cómo era procedimentalmente esta ley, de lo beneficioso que habían sido las comparecencias para esta ley y de lo beneficio que hubiera sido tener las comparecencias antes de las enmiendas, que hubiera sido algo increíble. Por eso, dejamos muchas enmiendas vivas, que defenderemos también en el pleno frente a un modelo distinto. Reiterar que creo que muchos de nosotros estamos de acuerdo en que la pantalla no es un servicio público. El dinero público, el código abierto modernizar Madrid, no es regalar nuestros datos a unas pocas corporaciones, sino poner la tecnología al servicio de la ciudadanía.</seg>
+          <seg>Por último, volver a reiterar el buen tono que hemos tenido y dar las gracias a toda la comisión, a la Mesa y sobre todo al trabajo que ha hecho Almudena, de verdad que incansable. Y muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u8">
+          <pb n="41793" />
+          <seg>Muchísimas gracias, señor Escudero León. Y a continuación tendría la palabra el representante del Partido Popular. Cuando quiera, señor Navarro.</seg>
+        </u>
+        <u who="#navarro-morales" ana="#regular #turno.intervencion" xml:id="u9">
+          <pb n="41793" />
+          <seg>Gracias, presidente. Bueno, voy a ser breve. Es verdad que el debate se hará en el pleno, así que es día de agradecer. Y casi que me salto el protocolo, y voy a</seg>
+          <seg>empezar dando las gracias a Almudena Marazuela, nuestra letrada. Los que hemos estado en la ponencia sabemos lo que ha sido esto, que ha sido un sufrimiento. Y bueno, siempre se habla de funcionarios, y para mí el ejemplo ideal de un funcionario con servicio público ejemplar es nuestra letrada, y vaya por delante nuestro agradecimiento. Porque ha habido días de ser las 11 de la noche, los distintos portavoces discutiendo y la letrada mandando informes a las 4 de la mañana. Así que bueno, quería aprovechar esa oportunidad para que quede en acta que es de alabar ese carácter público que tiene nuestra letrada. Así que gracias.</seg>
+          <seg>Gracias también a la consejería, a todo el equipo que seguro que nos están escuchando. Al consejero de manera muy especial, que sé que una de sus premisas era que intentáramos llegar al mayor consenso posible, y todo ese trabajo que se ha hecho es buscando esa premisa del consejero; lo hemos intentado y esperemos que así sea. Ha estado siempre al otro lado cuando había que hacer alguna propuesta o hacer algún cambio, y bueno, es de agradecer.</seg>
+          <seg>Dar las gracias a la Mesa, que tampoco lo hemos puesto fácil, a los diputados de mi grupo por su trabajo incansable, y ahora quiero dar también las gracias al resto de portavoces de los otros grupos, hay que decirlo. Hemos debatido en un momento muy complicado donde las agendas de todos estaban hasta arriba, se nos juntaban campañas, se nos juntaban presupuestos, no era fácil. Y bueno, le hemos echado muchas horas, hemos discutido, por supuesto, seguimos sin estar de acuerdo en muchas cosas, pero nos hemos puesto de acuerdo en muchas otras; de las 146 enmiendas que se presentaron, el 30 por ciento ya forma parte del texto, y creo que, al final, lo que hoy nace de aquí es un poquito de todos nosotros, y eso es positivo.</seg>
+          <seg>Creo que, al final, lo más importante es que los madrileños van a tener una Administración digital de verdad, donde van a poder tener su cuenta digital, donde van a ver su expediente, donde van a recibir los avisos, las notificaciones, donde podrán hacer los trámites sin ir de ventanilla a ventanilla, aunque esa ventanilla estará disponible para aquellas personas que no tienen la formación o que no quieren directamente utilizar los servicios digitales.</seg>
+          <seg>Hemos hablado de la IA, que habrá un registro público donde cualquiera podrá ver los sistemas que usa la comunidad, para quién, quién es el responsable, qué control humano tiene cada uno de ellos. Y muy importante -y aquí era un tema de debate-, si la inteligencia artificial interviene en tu expediente, en la resolución constará quién lo propuso y con qué datos. Y también un tema que para nosotros era vital: que habrá auditorías contra los sesgos y un comité de ética con expertos independientes y la responsabilidad será siempre de la Administración. Y a esto se suma también más ciberseguridad, apoyo a las empresas, apoyo a los ayuntamientos y a los investigadores que quieren innovar aquí en la Comunidad de Madrid. Así que, de nuevo, gracias a todos. Sin duda, lo que hoy tenemos es mucho mejor que lo que nació, y eso es trabajo de todos. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u10">
+          <pb n="41794" />
+          <seg>Muchas gracias, señoría. Pues, a continuación vamos a realizar las votaciones. Hago el llamamiento a votación, pero constatamos ya que están todos los miembros presentes de la comisión en la sesión, y por tanto seguiríamos. Sin perjuicio de que en un momento de</seg>
+          <seg>la votación algún grupo solicite la votación separada de alguna de las enmiendas, como así se convino en la última reunión de la Mesa y Portavoces, por unanimidad. Y se procederá conforme a lo dispuesto en el artículo 124.1 del Reglamento, alzando la mano, en primer lugar, los votos a favor, seguidamente los votos en contra y finalmente los que se abstengan.</seg>
+          <seg>Considerando todo lo anterior, pasamos a votación la primera transaccional, que recuerdo a sus señorías que es del artículo 22 y de las enmiendas 29, 30, 31, 32, 33 y 34, del Grupo Parlamentario Vox, con el proyecto de ley. (Pausa.) El resultado de la votación ha sido: 11 votos a favor, 3 votos en contra, 3 abstenciones. Por tanto, en consecuencia, queda aprobada esta transaccional.</seg>
+          <seg>A continuación pasamos a la siguiente transaccional del Grupo Parlamentario Vox, la enmienda número 52, enmienda transaccionada con el proyecto de ley y el artículo 37. (Pausa.) El resultado de la votación ha sido de: 11 votos a favor, 6 en contra. En consecuencia, queda aprobada la transaccional.</seg>
+          <seg>A continuación vamos a la enmienda transaccional entre el proyecto de ley y el artículo 41, que corresponde a la enmienda número 17 del Grupo Parlamentario Más Madrid. (Pausa.) El resultado de la votación ha sido: 16 votos a favor, 1 abstención. En consecuencia, queda aprobada.</seg>
+          <seg>Votamos seguidamente la transaccional al texto entre la número 9 del Grupo Parlamentario Socialista, un texto ya transaccionado del proyecto de ley y la enmienda número 9 del Grupo Parlamentario Socialista en la ponencia de modificación del artículo 3.h) e) i), que no afecta a una que estaría al artículo del PSOE. (Pausa.) El resultado ha sido: 16 votos a favor, 1 abstención. En consecuencia, queda aprobada.</seg>
+          <seg>Y seguidamente votamos las enmiendas del Grupo Parlamentario Más Madrid mantenidas para su debate, defensa y votación en comisión. En este caso, ¿alguno quería votar por separado? (Pausa.) ¿Cuál sería?</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u11">
+          <pb n="41795" />
+          <seg>Sí. Yo quiero votar por separado la 4, la 10, la 13 y la 17.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u12">
+          <pb n="41795" />
+          <seg>¿Algún otro partido quisiera solicitar la votación por separado? (Pausa.) La 4, 10 y 13. ¿Algún otro grupo quería presentar voto por separado? ¿Otra enmienda? (Pausa.) Tiene la palabra.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u13">
+          <pb n="41795" />
+          <seg>Yo quiero votar por separado la 1, 2, 3, 4.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u14">
+          <pb n="41795" />
+          <seg>¿La 1? No, estamos con las de Más Madrid, perdón.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u15">
+          <pb n="41795" />
+          <seg>¡Ah!, Más Madrid. ¿Mas Madrid por separado?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u16">
+          <pb n="41795" />
+          <seg>No. Si alguna de las enmiendas de Más Madrid las quieren ustedes votar por separado. Ahora mismo se van a votar por separado la 4, la 10 y la 13, a petición del Grupo Parlamentario Vox, y el resto se votarían en bloque. Si algún otro grupo quisiera votar alguna en concreto por separado, es el momento de decirlo.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u17">
+          <pb n="41796" />
+          <seg>Perdón, presidente, porque es que me he perdido ahora mismo. A ver, de las Más Madrid, de las votaciones de Más Madrid, de las que ellos tenían para votar por separado...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u18">
+          <pb n="41796" />
+          <seg>Las que ha dicho Vox ha sido la 4, la 10 y la 13.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u19">
+          <pb n="41796" />
+          <seg>4, 10 y 13.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u20">
+          <pb n="41796" />
+          <seg>Porque la 17 ha decaído al aprobar la transaccional.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u21">
+          <pb n="41796" />
+          <seg>Vale. Entonces votamos por separado las que ellos hayan puesto para votar por separado, ¿no?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u22">
+          <pb n="41796" />
+          <seg>Sí. Pero si su grupo quiere alguna otra más votar por separado, lo puede decir. Una vez votadas por separado las que ha pedido el Grupo Parlamentario Vox, se votarán en conjunto. Digo si alguna, en concreto, ustedes quieren votar por separado.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u23">
+          <pb n="41796" />
+          <seg>Claro, se mantienen vivas, pero es por si tú quieres votar algunas sí o no, o abstención.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u24">
+          <pb n="41796" />
+          <seg>Vale, las que yo quiera votar, sí.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="41796" />
+          <seg>Repito otra vez el procedimiento. Vamos a votar, en principio, todas en bloque, como se habló en la Junta de Portavoces, salvo que algún grupo, algunas en concreto, las quiera votar por separado. Cualquier grupo puede solicitar la votación por separado de las enmiendas de ese grupo. En el caso del Partido Vox ha presentado tres peticiones para votar por separado. Y entonces pregunto al Grupo Parlamentario Popular o al Grupo Parlamentario Socialista si quieren alguna de las enmiendas presentadas por el Grupo Parlamentario Más Madrid las quisieran votar por separado, aparte de las que ya se van a votar pedidas por el Grupo Parlamentario Vox. No es obligatorio. (Pausa).</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u26">
+          <pb n="41796" />
+          <seg>Vale. Perdón, perdón.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="41796" />
+          <seg>Vamos a empezar la votación.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u28">
+          <pb n="41796" />
+          <seg>Del Grupo Parlamentario Más Madrid quiero votar por separado la 2, la 3, la 7, la 10, la 11, la 12, la 13 y la 15.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="41796" />
+          <seg>Oídos los grupos parlamentarios, entonces, pasamos a votar primeramente las enmiendas por separado.</seg>
+          <seg>Empezamos por la enmienda número 2. (Pausa.) Por tanto, la enmienda número 2 queda rechazada por 14 votos en contra, 3 a favor.</seg>
+          <seg>Enmienda número 3 del Partido Más Madrid. (Pausa.) Queda rechazada la enmienda número 3 por 14 votos a 3.</seg>
+          <seg>Pasamos a la enmienda número 4. (Pausa.) Queda rechazada por 10 votos en contra, 1 abstención, 6 votos a favor.</seg>
+          <seg>Enmienda número 7. (Pausa.) Por tanto, queda rechazada por 14 votos a 3.</seg>
+          <seg>Pasamos a la enmienda número 10. (Pausa.) Queda rechazada la enmienda por 13 votos en contra, 3 a favor, 1 abstención.</seg>
+          <seg>Enmienda número 11. (Pausa.) Queda rechazada por 14 votos frente, 3 votos a favor.</seg>
+          <seg>Pasamos a la enmienda número 12. (Pausa.) Queda por tanto rechazada la enmienda número 12 por 14 votos en contra, 3 a favor.</seg>
+          <seg>Enmienda número 13. (Pausa.) Queda rechazada por 13 votos en contra, 1 abstención, 3 votos a favor.</seg>
+          <seg>Pasamos a la enmienda 15. (Pausa.) Queda, por tanto, rechazada por 14 votos en contra, 3 a favor.</seg>
+          <seg>Y hemos terminado, por tanto, las votaciones de las enmiendas por separado del Grupo Parlamentario Más Madrid. Entonces, quedarían para votar en bloque la 5, la 6, la 8, la 14 y la 16, que votaríamos en bloque. (Pausa.) Quedan, por tanto, rechazadas las enmiendas restantes por 11 votos en contra y 6 a favor.</seg>
+          <seg>Seguidamente vamos a pasar a las enmiendas del Grupo Parlamentario Socialista. Igualmente que la anterior, solicito a los grupos parlamentarios si quieren votar alguna por separado. ¿Grupo Parlamentario Vox?</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u30">
+          <pb n="41797" />
+          <seg>Sí. Yo quiero la 3, 6, 7, 20, 29, 30, 34, 35, 43, 44, 45, 46, 48, 50, 51 y 52.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="41797" />
+          <seg>De acuerdo, anotadas. ¿Otro grupo parlamentario quisiera indicar otras diferentes a estas para votar por separado? ¿Grupo Parlamentario Más Madrid?</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u32">
+          <pb n="41797" />
+          <seg>Bueno, no sé, ha dicho tantas que a lo mejor coinciden, pero... La 17, 21... ¿La 28 ya no está o sí?</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u33">
+          <pb n="41797" />
+          <seg>Sí.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u34">
+          <pb n="41797" />
+          <seg>28, 29, 30 y 35.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="41797" />
+          <seg>¿Alguna otra petición más para votación por separado Grupo Popular? No se votarán, perfecto.</seg>
+          <seg>Pues, entonces, pasamos todos a votar la enmienda número 3 del Grupo Socialista. (Pausa.) Queda, por tanto, rechazada con 10 votos en contra, 6 a favor, 1 abstención.</seg>
+          <seg>Pasamos a la enmienda número 6. (Pausa.) Queda rechazada la enmienda número 6 por 10 votos en contra, 6 a favor, 1abstención.</seg>
+          <seg>Enmienda número 7 del Grupo Socialista. (Pausa.) Queda, por tanto, rechazada la enmienda número 7 por 11 votos en contra frente a 6 a favor.</seg>
+          <seg>Pasamos a la enmienda número 17. (Pausa.) Queda, por tanto, rechazada la enmienda por 14 votos en contra, 3 a favor.</seg>
+          <seg>Pasamos a la enmienda número 20. (Pausa.) Queda rechazada, entonces, esta enmienda por 10 votos en contra, 6 a favor, 1 abstención.</seg>
+          <seg>Enmienda número 21. (Pausa.) Queda, por tanto, rechazada la enmienda por 14 votos en contra, 3 a favor.</seg>
+          <seg>Pasamos a la 28. (Pausa.) Queda rechazada la enmienda por 14 votos en contra, 3 a favor.</seg>
+          <seg>Pasamos a la enmienda 29. (Pausa.) Queda, por tanto, rechazada la enmienda por 13 votos en contra frente a 4 a favor.</seg>
+          <seg>Enmienda número 30. (Pausa.) Queda rechazada la enmienda por 13 votos en contra frente a 4 votos a favor.</seg>
+          <seg>Enmienda número 34. (Pausa.) Queda rechazada la enmienda 34 por 10 votos en contra, 6 a favor, 1 abstención.</seg>
+          <seg>Pasamos a la enmienda 35. (Pausa.) Queda, por tanto, rechazada la enmienda por 13 votos en contra, 4 a favor.</seg>
+          <seg>Pasamos a la enmienda 43. (Pausa.) Queda rechazada la enmienda 43 por 10 votos en contra, 6 a favor, 1 abstención.</seg>
+          <seg>Enmienda 44. (Pausa.) Queda, por tanto, rechazada la enmienda por 10 votos en contra, 6 a favor, 1 abstención.</seg>
+          <seg>Enmienda número 45. (Pausa.) Queda, por tanto, rechazada la enmienda por 10 votos en contra, 6 a favor, 1 abstención.</seg>
+          <seg>Enmienda número 46. (Pausa.) Queda, por tanto, rechazada la enmienda 46 por 10 votos en contra, 6 a favor, 1 abstención.</seg>
+          <seg>Pasamos a la enmienda 48. (Pausa.) Queda, por tanto, rechazada la enmienda por 10 votos en contra, 7 a favor.</seg>
+          <seg>Pasamos a la enmienda 50. (Pausa.) Queda, por tanto, rechazada la enmienda 50 por 10 votos en contra, 7 a favor.</seg>
+          <seg>Enmienda 51. (Pausa.) Queda, por tanto, rechazada la enmienda 51 por 10 votos en contra, 6 a favor, 1 abstención.</seg>
+          <seg>Y, por último, enmienda 52. (Pausa.) Queda, por tanto, rechazada la enmienda 52 por 10 votos en contra, 6 a favor, 1 abstención.</seg>
+          <seg>A continuación, vamos a votar de manera conjunta las restantes que sería la enmienda 1, la 2, la 4, la 8, la 11, la 13, la 19, la 24...</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u36">
+          <pb n="41799" />
+          <seg>Perdón, ¿puedes repetir?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="41799" />
+          <seg>La 1, la 2, la 4, la 8, la 11, la 13, la 19, 24, 31, 32, 37, 38, 41, 42, 47, 49. ¿De acuerdo? Votamos todas estas enmiendas de manera conjunta. (Pausa.) Queda, por tanto, rechazada en conjunto estas enmiendas por 11 votos en contra, 6 a favor.</seg>
+          <seg>Pasamos, a continuación, a votar las del Grupo Parlamentario Vox. ¿Alguno quisiera votar de manera separada? ¿Algunas enmiendas de Vox de manera separada? ¿Ninguno? (La señora Bernardo Llorente pide la palabra.) ¿Puede indicar cuáles le gustaría votar de manera separada?</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u38">
+          <pb n="41799" />
+          <seg>Quiero votar por separado la 1, la 4, la 5, 7, 8, 9, 10, 13, 16, 19, 20, 36, 39; de la 41 a la 44; de la 46 a la 60; de la 62 a la 64; de la 66 a la 68; y de la 70 a la 77.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="41799" />
+          <seg>Son todas salvo la 3 y la 12.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u40">
+          <pb n="41799" />
+          <seg>Me he quedado más feliz que un regaliz.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="41799" />
+          <seg>¿Algún otro grupo quería pedirlo por separado? ¿Alguno quiere votar por separado la 3 y la 12? Empezamos, entonces, por la enmienda número 1 del Grupo Parlamentario Vox. (Pausa.) Por tanto, queda rechazada por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda número 4. (Pausa.) Queda, por tanto, rechazada la enmienda número 4 por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda número 5. (Pausa.) Queda rechazada la enmienda por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda número 7. (Pausa.) Queda rechazada, por tanto, por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda número 8. (Pausa.) Queda, por tanto, rechazada por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda número 9. (Pausa.) Queda rechazada por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda número 10. (Pausa.) Queda, por tanto, rechazada por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda número 13. (Pausa.) Queda rechazada por 16 votos a favor, 1 en contra.</seg>
+          <seg>Enmienda número 16. (Pausa.) Queda rechazada por 16 votos en contra, 1 a favor.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u42">
+          <pb n="41800" />
+          <seg>Quería votarme que no muchas veces. (Risas).</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="41800" />
+          <seg>Por favor, por favor, sigamos con la votación, seriedad. (Rumores.) Señorías, silencio, por favor. Señorías, sigamos con las votaciones.</seg>
+          <seg>Enmienda número 19. (Pausa.) Queda rechazada por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda número 20. (Pausa.) Queda rechazada por 16 votos en contra, 1 a favor.</seg>
+          <seg>Pasamos, entonces, ya, a la 36, porque la 29, 30, 31, 32, 33 y 34 han sido aprobadas por transaccional y, por tanto, quedan retiradas.</seg>
+          <seg>Enmienda 36. (Pausa.) Queda rechazada por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda 39. (Pausa.) Queda rechazada por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda 41. (Pausa.) (Rumores.) No, no. Son por separadas. Si no votamos en bloque, votamos una a una. (Rumores.) Vale, perfecto. De la 41 a la 44. Entonces, votaríamos las enmiendas 41, 42, 43 y 44. (Pausa.) Quedan, por tanto, rechazadas las enmiendas 41, 42, 43 y 44 por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda número 46... (Pausa.) (Rumores.) Vale, del 46 al 60. Se votan, entonces, de 46 a 50 por separado. Entonces, se votan de forma conjunta la 46, 47, 48, 49, 51, 52... La 50 la habéis pedido por separado en concreto. La 51, 52, 53, 54, 55, 56, 57, 58, 59 y 60. (Pausa.) Quedan rechazadas, por tanto, este bloque de enmiendas por 16 votos en contra, 1 a favor.</seg>
+          <seg>Enmienda número 50... (Rumores.) No, pero ya la hemos separado. Hay que votar la enmienda número 50... La 50 que ha pedido el Grupo Parlamentario Más Madrid votarla por separado. (Pausa.) Por tanto, la 50 no queda aprobada por 16 votos a favor, 1 abstención.</seg>
+          <seg>Pasamos ahora al grupo de la 62 a la 77. Votamos, entonces, la 62, 63 y 64. (Pausa.) Quedan rechazadas por 16 votos en contra, 1 a favor.</seg>
+          <seg>Y la siguiente agrupación serían las enmiendas 66, 67 y 68. (Pausa.) Quedan rechazadas, por tanto, por 16 votos en contra, 1 a favor, la 66, 67 y 68.</seg>
+          <seg>Y, ahora, el último grupo, de la 70 a la 77. Pues, serían la 70, 71, 72, 73, 74, 75, 76 y 77, todas en bloque. (Pausa.) Quedan rechazadas, por tanto, por 16 votos en contra, 1 a favor.</seg>
+          <seg>Quedarían, entonces, para votar de manera conjunta solo las enmiendas 3 y 12. (Rumores.) Lo que quedaría restan son las enmiendas 3 y 12, que se votan en conjunto. (Pausa.) Quedan, por tanto, rechazas las enmiendas número 3 y 12 por 13 votos en contra, 4 a favor.</seg>
+          <seg>Continuamos. Vamos, entonces, a votar la corrección técnica por redundancia en el texto resultante en el apartado 2, del artículo 24, del texto informado por la ponencia, en el sentido de suprimir el texto: "en ningún caso podrá aprobarse la implantación del sistema mientras no se emita el informe favorable". Se suprime la reserva realizada por el informe jurídico de la letrada y se mantendría inalterado el resto del precepto redactado con la transaccional entre el texto del proyecto de ley y las enmiendas 35, 37 y 38 del Grupo Parlamentario Vox, aprobado por la ponencia. (Pausa.) Queda aprobado por unanimidad.</seg>
+          <seg>Votamos seguidamente la corrección técnica de la incongruencia observada entre la rúbrica del artículo 46 del proyecto de ley y el texto de la exposición de motivos, apartado 7, transaccional aprobada entre el Grupo Parlamentario Socialista y el proyecto de ley a la enmienda número 39. (Pausa.) En la corrección técnica de la incongruencia observada en la rúbrica entre... (Pausa.) Se aprueba por unanimidad.</seg>
+          <seg>Votamos seguidamente las correcciones formales al texto informado por la ponencia como resultado de las transaccionales que se aprobaron en la última reunión de la ponencia, que las he leído anteriormente correspondientes a quitar unas comas a una serie de artículos y de más. (Pausa.) Quedan, por tanto, aprobadas por unanimidad.</seg>
+          <seg>Seguidamente, votamos el texto articulado del proyecto de ley en su conjunto con integración de los efectos correspondientes a las votaciones previas; es decir, lo que estamos votando es la totalidad. Todo lo que se ha aprobado y se ha integrado es lo que se va a votar en este momento, el texto todo integrado. ¿Tenemos claro lo que votamos, entonces? El texto articulado, el texto del proyecto de ley en su conjunto, con la integración de las correspondiente en las votaciones previas. (Pausa.) Queda, por tanto, aprobado el texto articulado por 11 votos a favor, 3 votos en contra, 3 abstenciones.</seg>
+          <seg>Procedemos a continuación a la votación... Ha levantado la mano en abstenciones. Repetimos la votación para que quede constancia.... Esta presidencia ha observado que ha levantado la mano cuando se les ha pedido las abstenciones. Pero, no obstante, repetimos la votación para que no haya problema en la intención de voto de cada grupo parlamentario. (Pausa.) Quedamos, entonces, con 11 votos a favor, 3 votos en contra, 3 abstenciones.</seg>
+          <seg>Pasamos, entonces, a la votación de la exposición de motivos en su conjunto, con la integración de los efectos correspondientes de las votaciones anteriores. A la votación de la exposición de motivos, ¿de acuerdo? (Pausa.) Queda, por tanto, 11 votos a favor, 3 en contra, 3 abstenciones. Por tanto, queda aprobado.</seg>
+          <seg>Y con ello, queda aprobado el dictamen de la comisión del Proyecto de ley 11/26, de la Administración Digital e Inteligencia Artificial de la Comunidad de Madrid, que será elevado a la Mesa de la Asamblea para su tramitación subsiguiente que proceda, conforme a lo dispuesto en el artículo 146 del Reglamento de la Asamblea.</seg>
+          <seg>Recordamos a los grupos parlamentarios, en virtud del artículo 147.1 y 2 del Reglamento, que dentro de los dos días siguientes deberán comunicar por escrito a la Mesa de la Asamblea las enmiendas y votos particulares que, habiéndose debatidos y votados en comisión y los hayan incorporado al dictamen, pretendan defenderse en el pleno. ¿Entendido? Cuarenta y ocho; dos días a partir de este momento. Asimismo, los grupos deberán comunicar a la Mesa de la Asamblea, dentro del mismo plazo, las solicitudes de votaciones singulares previstas en el artículo 148.5 del Reglamento.</seg>
+          <seg>Finalizada la tramitación y la iniciativa legislativa, pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u44">
+          <pb n="41802" />
+          <seg>¿Algún ruego o pregunta? (Pausa.) Muy bien, pues, antes de concluir, sí quisiera dar las gracias...</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u45">
+          <pb n="41802" />
+          <seg>Que por favor nunca más se tramite una ley a esta velocidad pudiéndose haber hecho en febrero. Tenemos a la pobre letrada todas las noches hasta las 5 de la mañana. Me parece totalmente injusto con una trabajadora, una funcionaria de esta Asamblea, y me parece que lo podíamos haber hecho de otra manera, en este caso. Lo demás todo bien, pero eso, la verdad que creo que lo podíamos haber hecho mejor. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u46">
+          <pb n="41802" />
+          <seg>Tomo nota de su ruego. Y antes de levantar la sesión, quisiera dar las gracias a los distintos portavoces por el buen trato y ánimo que ha habido durante las discusiones en el debate de la ponencia, a los miembros de la Mesa también por su trabajo e implicación, y fundamentalmente a la letrada de esta comisión que ha demostrado y que es un orgullo tener trabajadores públicos de la talla de nuestra letrada. Los madrileños deben sentirse muy orgullosos de tener trabajadores públicos de la talla de la letrada Almudena. Dicho lo cual, se levanta la sesión. Muchas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 12 horas y 1 minuto).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -66,3 +66,27 @@ con conteos hecho/pendiente/bloqueo por órgano en cada tanda.
 ## Criterio de integración (decisión de Rojo, 29-12-2026)
 
 Repo público ligero y consultable por otro agente: base de turnos partida por órgano/año en git con índice maestro, TEI/traducción/metadatos/scripts/informes en git, derivados pesados (.ana/.conllu/.vert) como assets de release por órgano (primera: derivados-v1). Sanidad conserva derivados en git para no romper enlaces.
+
+## Tanda 2 e interrupción (2026-12-29 15:17 CET, revisión programada)
+
+El bucle de descarga/procesamiento murió sin terminar sobre las
+13:16 CET (descarga en 190/1.056 fichas, procesamiento en la sesión
+20 de la primera lista, Diario 909 a medias). Relanzado de forma
+reanudable a las 15:18 CET: la descarga conserva los ficheros ya
+válidos sin redescargarlos y escribe el manifiesto cada 25 fichas;
+el procesamiento salta las sesiones completas.
+
+Integrada la tanda 2: 12 sesiones (Diarios 897–908), solo ligero
+(TEI, -en, -meta, .registry; derivados pesados .ana/.conllu/.vert
+quedan en local para release por órgano). Raíz reconstruida y
+validada RNG: **68 sesiones** (49 Sanidad + 19 resto), 6.540 turnos,
+291 personas, 0 @who sin registro. Base de datos partida regenerada:
+12 particiones órgano/año.
+
+Hecho por órgano (integrado): Sanidad 49; Presupuestos y Hacienda 8;
+Estudio «ley de Nietos» 3; Digitalización 2; Turismo y Deporte 2;
+Pleno 1; Presidencia/Justicia/Administración Local 1; Educación,
+Ciencia y Universidades 1; Medio Ambiente, Agricultura e Interior 1.
+Pendiente: resto del denominador (1.056 fichas; descarga en curso,
+190/1.056 al morir el bucle). Bloqueo: ninguno; Diario 672 de
+Sanidad sigue declarado no descargable.
