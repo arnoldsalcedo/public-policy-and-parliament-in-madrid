@@ -156,10 +156,23 @@ def ana_sentences(u):
                     tok.xpos = val
             elif ana:
                 tok.xpos = ana
-            tok.xpos = e.get("msd") or tok.xpos
+            # ParlaMint .ana: pos=UPOS; msd="UPosTag=NOUN|Gender=Fem|..."
+            if e.get("pos"):
+                tok.upos = e.get("pos")
+            msd = e.get("msd") or ""
+            if msd:
+                feats = []
+                for part in msd.split("|"):
+                    if part.startswith("UPosTag="):
+                        if tok.upos == "_":
+                            tok.upos = part.split("=", 1)[1]
+                    elif "=" in part:
+                        feats.append(part)
+                if feats:
+                    tok.feats = "|".join(sorted(feats))
             if local(e.tag) == "pc" and tok.upos == "_":
                 tok.upos = "PUNCT"
-            tok.feats = e.get("feats") or "_"
+            tok.feats = e.get("feats") or tok.feats
             if e.get("join") == "right":
                 tok.space_after = False
             if id(e) in ne_of:
@@ -170,8 +183,12 @@ def ana_sentences(u):
         for tok in tokens:
             if tok.xml_id in deps:
                 head_id, deprel = deps[tok.xml_id]
-                tok.head = str(pos.get(head_id, 0))
-                tok.deprel = deprel
+                if head_id == tok.xml_id:
+                    # Raíz UD-SYN (head=dep=self) -> HEAD 0 en CoNLL-U.
+                    tok.head, tok.deprel = "0", "root"
+                else:
+                    tok.head = str(pos.get(head_id, 0))
+                    tok.deprel = deprel
             elif deps:
                 tok.head, tok.deprel = "0", "root"
         if tokens:
