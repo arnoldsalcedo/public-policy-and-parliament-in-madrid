@@ -1104,3 +1104,49 @@ de acortar el slug, no codificados. Bloqueo: ninguno; Diario 672
 sigue declarado no descargable. Traducción al inglés: al final, tras
 descarga y etiquetado completos (decisión de Rojo del 2026-12-29
 17:07 CET).
+
+## Tanda 30, descarga completa y vigesimoséptima interrupción (2026-12-30 ~14:30 CET, revisión programada)
+
+La descarga terminó: **1.056/1.056 fichas recorridas, 974 PDF
+descargados, 80 sin transcripción y 2 errores** (FIN en
+`descarga.log`). Denominador cerrado de sesiones con Diario en la
+lista local de procesamiento: **833 fuera de Sanidad + 49 de Sanidad
+= 882**. No descargables declaradas: Diario 672 de Sanidad
+(02-02-2026, timeout/404 ya conocido), Presidencia/Justicia/
+Administración Local y Familia y Asuntos Sociales del 02-02-2026
+(PDF adjunto 404 en el sitio) y Radio Televisión Madrid del
+08-10-2024 (timeout de descarga, reintentable).
+
+El bucle murió de nuevo por reemplazo de VM tras procesar los
+Diarios 1-20 y dejar el 21 a medias (sin procesos vivos al revisar).
+Relanzado de forma reanudable y sin traducción: salta las completas
+(verificado en el log) y sigue con el resto de la lista de 833.
+Interrupciones acumuladas: 27.
+
+Integrada la tanda 30: 19 sesiones (Diarios 1-8 y 10-20, sin
+traducción), solo ligero (TEI, -meta regenerado tras la raíz,
+.registry; derivados pesados .ana/.conllu/.vert quedan en local para
+release por órgano). Raíz reconstruida con `--incluir-organos` y
+validada RNG: **613 sesiones** (49 Sanidad + 564 resto), 51.624
+turnos, 761 personas, 0 @who sin registro. Aviso de raíz:
+@vicepresidente-tercero usado en 8 órganos, posible colisión de
+identificador genérico de Mesa a resolver en el conversor. Base de
+datos partida regenerada: 613 sesiones, 80 particiones.
+
+Hecho por órgano (integrado): Presupuestos y Hacienda 65; Sanidad
+49; Pleno 48; Turismo y Deporte 38; Familia y Asuntos Sociales,
+Medio Ambiente/Agricultura/Interior y Educación/Ciencia/
+Universidades 36; Digitalización 35; Cultura y Presidencia/Justicia/
+Administración Local 34; Vivienda/Transportes/Infraestructuras 31;
+Economía y Empleo 29; Políticas Integrales de la Discapacidad 21;
+Mujer 20; Vigilancia de las Contrataciones, Juventud y Radio
+Televisión Madrid 19; Participación 14; Estudio de la Droga 13;
+Estudio del Concierto Singular de Cataluña 10; Estudio «ley de
+Nietos» 3; Estudio de la Tecnología/Infancia y Estatuto de
+Autonomía 2. Pendiente: 269 sesiones de la lista de 833 fuera de
+Sanidad (882 en total con Sanidad; 613 integradas). Los Diarios de la
+Comisión de Investigación cátedras UCM con slug demasiado largo
+siguen pendientes de acortar el slug, no codificados. Bloqueo:
+ninguno; sesiones no descargables declaradas arriba. Traducción al
+inglés: al final, tras descarga y etiquetado completos (decisión de
+Rojo del 2026-12-29 17:07 CET).

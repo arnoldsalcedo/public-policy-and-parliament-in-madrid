@@ -1,0 +1,1091 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2023-06-13-pleno-1" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 1, Pleno, 2023-06-13 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Pleno</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión plenaria, 2023-06-13</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="32" xml:lang="es">32 intervenciones</measure>
+        <measure unit="words" quantity="7007" xml:lang="es">7007 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 1</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2023-06-13">2023-06-13</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="1">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="1">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="918">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="38">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="32">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="plenary" xml:lang="es">Pleno</name>
+          <date when="2023-06-13">2023-06-13</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día 44 45 46 47</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 6 minutos).</note>
+        <u who="#presidente-de-la-mesa-de-edad-calabuig-martinez" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Señorías, se declara abierta la sesión constitutiva de la XIII legislatura de la Asamblea de Madrid, que se desarrollará sin interrupción.</seg>
+          <seg>La sesión será presidida inicialmente por el diputado electo de mayor edad -quien tiene el honor de hablarles-, Mariano Calabuig Martínez, acompañado y asistido por los secretarios de menor edad, doña Carlota Pasarón González y doña Laura Castilla Rodríguez. La sesión se desarrollará de conformidad con lo previsto en los artículos 9 a 11 del vigente Reglamento de la Asamblea de Madrid.</seg>
+          <seg>Señorías, desde la Mesa de Edad de la constitución de la Asamblea en esta XIII legislatura, en mi calidad de presidente por razón de edad y en nombre de mis dos compañeras, les doy a todos mi más cordial enhorabuena. Hoy vamos a adquirir la condición de diputados en la Asamblea de Madrid como representantes de todos los madrileños. Les animo -yo me animo- a que asumamos con enorme ilusión el compromiso que tenemos con ellos, compromiso en sacar adelante el trabajo que nos han encomendado. Durante los próximos cuatro años, si Dios quiere, trabajaremos a su servicio mediante la elaboración de diferentes normas legislativas, colaborando y controlando a su vez al Gobierno que en estos días se proclame. Por supuesto, esa colaboración y ese control será con la noble ambición de mejorar la calidad de vida de todos nuestros conciudadanos madrileños; servicio al que nos debemos con total dedicación y esfuerzo, pues para eso estamos aquí: para servirles. Me van a permitir que les repita unas palabras de mi última intervención en estas mismas condiciones, con las que les dije que un representante político o gobernante que se autoproclame demócrata tiene la obligación moral de trabajar por el bien común independientemente de su ideología, de trabajar para todos, escuchándoles, atendiéndoles, e intentar, dentro de sus capacidades, ayudarles a conseguir sus demandas. Señorías, que este sea nuestro trabajo a partir de hoy.</seg>
+          <seg>Ya sin más preámbulos vamos a iniciar esta sesión de constitución según el guion que nos ha trasladado la Secretaría General de la Asamblea. Seguidamente, a tenor de lo dispuesto en el artículo 11.1 del Reglamento de la Asamblea de Madrid, se procederá por la señora secretaria primera de la Mesa, doña Carlota Pasarón, a la lectura del Decreto 15/2023, de 3 de abril, de la presidenta de la Comunidad de Madrid, por el que se convocan elecciones a la Asamblea de Madrid.</seg>
+        </u>
+        <u who="#secretaria-primera-de-la-mesa-de-edad-pasaron-gonzalez" ana="#chair #turno.intervencion" xml:id="u2">
+          <seg>“Decreto 15/2023, de 3 de abril, de la presidenta de la Comunidad de Madrid, por el que se convocan elecciones a la Asamblea de Madrid.</seg>
+          <seg>“De conformidad con lo dispuesto por el artículo 10 del Estatuto de Autonomía de la Comunidad de Madrid y por el artículo 8 de la Ley 11/1986, de 16 de diciembre, Electoral de la Comunidad de Madrid, dispongo:</seg>
+          <seg>“Artículo 1. Convocatoria.</seg>
+          <seg>3</seg>
+          <seg>“Se convocan elecciones a la Asamblea de Madrid, que se celebrarán el 28 de mayo de 2023.</seg>
+          <seg>“Artículo 2. Número de diputados.</seg>
+          <seg>“El número de diputados a elegir será de 135, en aplicación del artículo 10.2 del Estatuto de Autonomía y de acuerdo con las cifras oficiales de población resultantes de la revisión del Padrón Municipal referidas a 1 de enero de 2022, según Real Decreto 1037/2022, de 20 de diciembre.</seg>
+          <seg>“Artículo 3. Duración de la campaña electoral.</seg>
+          <seg>“La campaña electoral, de quince días de duración, comenzará a las cero horas del viernes 12 de mayo de 2023 y finalizará a las cero horas del sábado 27 de mayo de 2023.</seg>
+          <seg>“Artículo 4. Constitución de la Asamblea.</seg>
+          <seg>“La sesión constitutiva de la Asamblea se celebrará el día 13 de junio de 2023, a las 10:00 horas.</seg>
+          <seg>“Artículo 5. Régimen jurídico.</seg>
+          <seg>“Las elecciones convocadas por el presente decreto se regirán por el Estatuto de Autonomía de la Comunidad de Madrid; la Ley 11/1986, de 16 de diciembre, Electoral de la Comunidad de Madrid; el Decreto 17/1987, de 9 de abril, por el que se regulan las condiciones materiales y aquellos otros aspectos necesarios para la celebración de elecciones a la Asamblea de Madrid, y la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General, y sus disposiciones de desarrollo.</seg>
+          <seg>“Disposición final única. Publicación y entrada en vigor.</seg>
+          <seg>“El presente decreto se publicará en el Boletín Oficial de la Comunidad de Madrid el 4 de abril de 2023, fecha en la que entrará en vigor.</seg>
+          <seg>“Dado en Madrid, a 3 de abril de 2023.”.</seg>
+        </u>
+        <u who="#presidente-de-la-mesa-de-edad-calabuig-martinez" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Muchísimas gracias, señora secretaria.</seg>
+          <seg>A continuación, según lo establecido en el precepto reglamentario antes citado, la señora secretaria segunda de la Mesa de Edad, doña Laura Castilla Rodríguez, dará lectura a la relación de diputados electos, según acta de proclamación y acuerdos de la Junta Electoral Provincial de Madrid.</seg>
+        </u>
+        <u who="#secretaria-segunda-de-la-mesa-de-edad-castilla-rodriguez" ana="#chair #turno.intervencion" xml:id="u4">
+          <seg>Acta de proclamación:</seg>
+          <seg>De acuerdo con los resultados reflejados en el presente cuadro, se proclama electos a los siguientes candidatos:</seg>
+          <seg>4</seg>
+          <seg>Isabel Natividad Díaz Ayuso.</seg>
+          <seg>Alfonso Carlos Serrano Sánchez-Capuchino.</seg>
+          <seg>Enrique Matías Ossorio Crespo.</seg>
+          <seg>María Eugenia Carballedo Berlanga.</seg>
+          <seg>Francisco Javier Fernández-Lasquetty y Blanc.</seg>
+          <seg>Paloma Martín Martín.</seg>
+          <seg>Enrique Ruiz Escudero.</seg>
+          <seg>Ana Belén Millán Arroyo.</seg>
+          <seg>Pedro Muñoz Abrines.</seg>
+          <seg>Jorge Rodrigo Domínguez.</seg>
+          <seg>Ignacio Vázquez Casavilla.</seg>
+          <seg>Jesús Moreno García.</seg>
+          <seg>Elisa Adela Vigil González.</seg>
+          <seg>José Antonio Sánchez Serrano.</seg>
+          <seg>María Mar Blanco Garrido.</seg>
+          <seg>Carlos Díaz-Pache Gosende.</seg>
+          <seg>Miguel López-Valverde Argüeso.</seg>
+          <seg>Miguel Ángel García Martín.</seg>
+          <seg>Ana Dávila-Ponce de León Municio.</seg>
+          <seg>Patricia Isaura Reyes Rivera.</seg>
+          <seg>José Enrique Núñez Guijarro.</seg>
+          <seg>Carlos Novillo Piris.</seg>
+          <seg>Oliva Cristina García Robredo.</seg>
+          <seg>Miriam Bravo Sánchez.</seg>
+          <seg>5</seg>
+          <seg>José Virgilio Menéndez Medrano.</seg>
+          <seg>Rafael Núñez Huesca.</seg>
+          <seg>Eduardo Raboso García-Baquero.</seg>
+          <seg>Rocío Albert López.</seg>
+          <seg>Mirina Cortés Ortega.</seg>
+          <seg>Daniel Portero de la Torre.</seg>
+          <seg>Ramón Cubián Martínez.</seg>
+          <seg>José María Arribas del Barrio.</seg>
+          <seg>Alma Lucía Ezcurra Almansa.</seg>
+          <seg>Daniel Rodríguez Asensio.</seg>
+          <seg>María Yolanda Ibarrola de la Fuente.</seg>
+          <seg>Isabel Vega de la Vara.</seg>
+          <seg>Jaime Miguel de los Santos González.</seg>
+          <seg>Francisco Galeote Perea.</seg>
+          <seg>Carlos González Maestre.</seg>
+          <seg>Susana Pérez Quislant.</seg>
+          <seg>Ignacio Catalá Martínez.</seg>
+          <seg>Esther Platero San Román.</seg>
+          <seg>Miguel Olite Lumbreras.</seg>
+          <seg>Pablo Posse Praderas.</seg>
+          <seg>Juana Beatriz Pérez Abraham.</seg>
+          <seg>Pedro María Corral Corral.</seg>
+          <seg>Sandra Samboal Ugena.</seg>
+          <seg>Jorge García Díaz.</seg>
+          <seg>6</seg>
+          <seg>José María Ortiz Claver.</seg>
+          <seg>Alicia Sánchez-Camacho Pérez.</seg>
+          <seg>Rafael García González.</seg>
+          <seg>Carlos Daniel Martínez Rodríguez.</seg>
+          <seg>Nikolay Yordanov Atanasov.</seg>
+          <seg>Paula Raquel de las Heras Tundidor.</seg>
+          <seg>Mónica Lavín Moreno-Torres.</seg>
+          <seg>Gustavo Alaín Eustache Soteldo.</seg>
+          <seg>Raúl Martín Galán.</seg>
+          <seg>Alberto Tomé González.</seg>
+          <seg>Ana Collado Jiménez.</seg>
+          <seg>Marta Marbán de Frutos.</seg>
+          <seg>Álvaro Ballarín Valcárcel.</seg>
+          <seg>María Mercedes Zarzalejo Carbajo.</seg>
+          <seg>Juan José Murillo Moreno.</seg>
+          <seg>Laura Gutiérrez Barreno.</seg>
+          <seg>Jonatan Alberto Arroyo Perea.</seg>
+          <seg>Tomás Pedro Burgos Beteta.</seg>
+          <seg>Carlota Pasarón González.</seg>
+          <seg>Laura Castilla Rodríguez.</seg>
+          <seg>David Jonathan Parry Lafont.</seg>
+          <seg>Miguel Ángel Rumayor Fernández.</seg>
+          <seg>Juan Lobato Gandarias.</seg>
+          <seg>María de los Llanos Castellanos Garijo.</seg>
+          <seg>7</seg>
+          <seg>Esteban Álvarez León.</seg>
+          <seg>Marta Bernardo Llorente.</seg>
+          <seg>Carlos Moreno Vinués.</seg>
+          <seg>Leticia Lorenzo Brito.</seg>
+          <seg>Fernando Fernández Lara.</seg>
+          <seg>María del Mar Espinar Mesa-Moles.</seg>
+          <seg>Jesús Ángel Celada Pérez.</seg>
+          <seg>Cristina González Álvarez.</seg>
+          <seg>Rafael Martínez Pérez.</seg>
+          <seg>Lorena Morales Porro.</seg>
+          <seg>Javier Guardiola Arévalo.</seg>
+          <seg>María Tatiana Jiménez Liébana.</seg>
+          <seg>José Carmelo Cepeda García de León.</seg>
+          <seg>Manuela Villa Acosta.</seg>
+          <seg>Agustín Vinagre Alcázar.</seg>
+          <seg>María del Carmen Mena Romero.</seg>
+          <seg>José Luis García Sánchez.</seg>
+          <seg>Isabel Sofía Cadórniga Varela.</seg>
+          <seg>Diego Cruz Torrijos.</seg>
+          <seg>Silvia Monterrubio Hernando.</seg>
+          <seg>Guillermo Martín Jiménez.</seg>
+          <seg>Emilia Sánchez Prieto.</seg>
+          <seg>Daniel Rubio Caballero.</seg>
+          <seg>Santiago José Rivero Cruz.</seg>
+          <seg>8</seg>
+          <seg>Sara Bonmatí García.</seg>
+          <seg>Mónica García Gómez.</seg>
+          <seg>Javier Padilla Bernáldez.</seg>
+          <seg>Manuela María Bergerot Uncal.</seg>
+          <seg>Pablo Gómez Perpinyà.</seg>
+          <seg>Carla Delgado Gómez.</seg>
+          <seg>Loreto Arenillas Gómez.</seg>
+          <seg>Alberto Oliver Gómez de la Vega.</seg>
+          <seg>María Pastor Valdés.</seg>
+          <seg>María Acín Carrera.</seg>
+          <seg>Antonio Sánchez Domínguez.</seg>
+          <seg>Esther Rodríguez Moreno.</seg>
+          <seg>Jorge Moruno Danzi.</seg>
+          <seg>Alicia Torija López.</seg>
+          <seg>Alejandro Sánchez Pérez.</seg>
+          <seg>Alodia Pérez Muñoz.</seg>
+          <seg>Héctor Tejero Franco.</seg>
+          <seg>Diana Carol Paredes Choquehuanca.</seg>
+          <seg>Hugo Martínez Abarca.</seg>
+          <seg>Beatriz Borrás Vergel.</seg>
+          <seg>Marta Lozano Sabroso.</seg>
+          <seg>Emilio Delgado Orgaz.</seg>
+          <seg>Jazmín Beirak Ulanosky.</seg>
+          <seg>Pablo José Padilla Estrada.</seg>
+          <seg>9</seg>
+          <seg>Jimena González Gómez.</seg>
+          <seg>Marta Carmona Osorio.</seg>
+          <seg>Diego Figuera Álvarez.</seg>
+          <seg>Santiago Eduardo Gutiérrez Benito.</seg>
+          <seg>Rocío Monasterio San Martín.</seg>
+          <seg>José Luis Ruiz Bartolomé.</seg>
+          <seg>Ana María Cuartero Lorenzo.</seg>
+          <seg>Iñigo Henríquez de Luna Losada.</seg>
+          <seg>Jorge Arturo Cutillas Cordón.</seg>
+          <seg>Ana María Velasco Vidal-Abarca.</seg>
+          <seg>Isabel Pérez Moñino-Aranda.</seg>
+          <seg>José Antonio Fúster Lamelas.</seg>
+          <seg>José Ignacio Arias Moreno.</seg>
+          <seg>María Belén González Moreno.</seg>
+          <seg>Mariano Calabuig Martínez.</seg>
+        </u>
+        <u who="#presidente-de-la-mesa-de-edad-calabuig-martinez" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muchísimas gracias, señora secretaria. No consta en la Asamblea la interposición de recursos contencioso-electorales contra la proclamación de electos y no procede, en consecuencia, su lectura, de acuerdo con las prescripciones reglamentarias reiteradamente invocadas.</seg>
+          <seg>Según lo previsto en los artículos 11.2 y 51.2 del Reglamento de Asamblea de Madrid, tendrá lugar a continuación la elección de la Mesa de la Asamblea, lo que se llevará a término de conformidad con lo previsto en el artículo 52 de dicho texto normativo, debiéndose observar igualmente lo establecido en el artículo 12.2.c) del Estatuto de Autonomía de la Comunidad de Madrid, de manera que los grupos parlamentarios participen en este órgano rector en proporción al número de sus miembros, tal y como, asimismo, ha señalado el Tribunal Constitucional en su Sentencia 35/2022, de 9 de marzo, dictada en el recurso de amparo contra el acto del presidente de la Mesa de Edad de la Asamblea de Madrid en la sesión constitutiva de 11 de junio de 2019. Se elegirá, en primer lugar, la presidencia; en segundo lugar, las tres vicepresidencias simultáneamente; en tercer lugar, dos secretarías y, por último, la tercera secretaría, no pudiendo en ningún caso ser elegidos más de cuatro diputados pertenecientes a la misma formación política cuya candidatura hubiera obtenido escaños en la Asamblea de Madrid. En todos los</seg>
+          <seg>10</seg>
+          <seg>casos estas elecciones se realizarán mediante votación secreta por papeletas, según lo dispuesto en el apartado 1 del artículo 52 del Reglamento de la Asamblea.</seg>
+          <seg>A continuación, va a procederse a la elección de la presidencia, conforme a lo dispuesto por los apartados 2 y 5 del artículo 52 del Reglamento. A tal efecto, cada diputado electo escribirá un solo nombre en la papeleta correspondiente, color salmón, de la que ya disponen sus señorías. Resultará elegido el diputado electo que obtenga el voto de la mayoría absoluta de los miembros de la Asamblea, es decir, al menos 68 votos a favor. Si ningún diputado electo obtuviera en primera votación dicha mayoría, se repetirá la elección entre los dos diputados que hubieran alcanzado mayor número de votos en la votación precedente, resultando elegido el que obtenga más votos en la nueva votación. Si en alguna votación se produjera empate, se celebrarán sucesivas votaciones entre los diputados igualados en votos hasta que el empate quede dirimido; si en la cuarta votación persistiera el empate, se considerará elegido el diputado que forme parte de la candidatura más votada en las elecciones autonómicas.</seg>
+          <seg>Vamos a proceder, por tanto, a la elección de la presidencia. La señora secretaria primera de la Mesa de Edad, doña Carlota Pasarón González, realizará el llamamiento nominal de los diputados electos por orden alfabético para que depositen la papeleta en la urna correspondiente, votando al final, por orden inverso de precedencia, los miembros del Gobierno que ostenten la condición de diputados y la Mesa de Edad.</seg>
+        </u>
+        <u who="#secretaria-primera-de-la-mesa-de-edad-pasaron-gonzalez" ana="#chair #turno.intervencion" xml:id="u6">
+          <seg>Acín Carrera, María (Vota).</seg>
+          <seg>Albert López, Rocío (Vota).</seg>
+          <seg>Arenillas Gómez, Loreto (Vota).</seg>
+          <seg>Arias Moreno, José Ignacio (Vota).</seg>
+          <seg>Arribas del Barrio, José María (Vota).</seg>
+          <seg>Arroyo Perea, Jonatan Alberto (Vota).</seg>
+          <seg>Ballarín Valcárcel, Álvaro (Vota).</seg>
+          <seg>Beirak Ulanosky, Jazmín (Vota).</seg>
+          <seg>Bergerot Uncal, Manuela María (Vota).</seg>
+          <seg>Bernardo Llorente, Marta (Vota).</seg>
+          <seg>Blanco Garrido, María Mar (Vota).</seg>
+          <seg>11</seg>
+          <seg>Bonmatí García, Sara (Vota).</seg>
+          <seg>Borrás Vergel, Beatriz (Vota).</seg>
+          <seg>Bravo Sánchez, Miriam (Vota).</seg>
+          <seg>Burgos Beteta, Tomás Pedro (Vota).</seg>
+          <seg>Cadórniga Varela, Isabel Sofía (Vota).</seg>
+          <seg>Carballedo Berlanga, Eugenia (Vota).</seg>
+          <seg>Carmona Osorio, Marta (Vota).</seg>
+          <seg>Castellanos Garijo, María de los Llanos (Vota).</seg>
+          <seg>Catalá Martínez, Ignacio (Vota).</seg>
+          <seg>Celada Pérez, Jesús Ángel (Vota).</seg>
+          <seg>Cepeda García de León, José Carmelo (Vota).</seg>
+          <seg>Collado Jiménez, Ana (Vota).</seg>
+          <seg>Corral Corral, Pedro María (Vota).</seg>
+          <seg>Cortés Ortega, Mirina (Vota).</seg>
+          <seg>Cruz Torrijos, Diego (Vota).</seg>
+          <seg>Cuartero Lorenzo, Ana María (Vota).</seg>
+          <seg>Cubián Martínez, Ramón (Vota).</seg>
+          <seg>Cutillas Cordón, Jorge Arturo (Vota).</seg>
+          <seg>Dávila-Ponce de León Municio, Ana (Vota).</seg>
+          <seg>Delgado Gómez, Carla (Vota).</seg>
+          <seg>Delgado Orgaz, Emilio (Vota).</seg>
+          <seg>Díaz-Pache Gosende, Carlos (Vota).</seg>
+          <seg>Espinar Mesa-Moles, María del Mar (Vota).</seg>
+          <seg>Eustache Soteldo, Gustavo Alaín (Vota).</seg>
+          <seg>12</seg>
+          <seg>Ezcurra Almansa, Alma Lucía (Vota).</seg>
+          <seg>Fernández Lara, Fernando (Vota).</seg>
+          <seg>Figuera Álvarez, Diego (Vota).</seg>
+          <seg>Fúster Lamelas, José Antonio (Vota).</seg>
+          <seg>Galeote Perea, Francisco (Vota).</seg>
+          <seg>García Gómez, Mónica (Vota).</seg>
+          <seg>García González, Rafael (Vota).</seg>
+          <seg>García Martín, Miguel Ángel (Vota).</seg>
+          <seg>García Robredo, Oliva Cristina (Vota).</seg>
+          <seg>García Sánchez, José Luis (Vota).</seg>
+          <seg>Gómez Perpinyà, Pablo (Vota).</seg>
+          <seg>González Álvarez, Cristina (Vota).</seg>
+          <seg>González Gómez, Jimena (Vota).</seg>
+          <seg>González Maestre, Carlos (Vota).</seg>
+          <seg>González Moreno, María Belén (Vota).</seg>
+          <seg>Guardiola Arévalo, Javier (Vota).</seg>
+          <seg>Álvarez León, Esteban (Vota).</seg>
+          <seg>Gutiérrez Barreno, Laura (Vota).</seg>
+          <seg>Gutiérrez Benito, Santiago Eduardo (Vota).</seg>
+          <seg>Henríquez de Luna Losada, Íñigo (Vota).</seg>
+          <seg>De las Heras Tundidor, Paula Raquel (Vota).</seg>
+          <seg>García Díaz, Jorge (Vota).</seg>
+          <seg>Ibarrola de la Fuente, María Yolanda (Vota).</seg>
+          <seg>Jiménez Liébana, María Tatiana (Vota).</seg>
+          <seg>13</seg>
+          <seg>Lavín Moreno-Torres, Mónica (Vota).</seg>
+          <seg>Lobato Gandarias, Juan (Vota).</seg>
+          <seg>López-Valverde Argüeso, Miguel (Vota).</seg>
+          <seg>Lorenzo Brito, Leticia (Vota).</seg>
+          <seg>Lozano Sabroso, Marta (Vota).</seg>
+          <seg>Marbán de Frutos, Marta (Vota).</seg>
+          <seg>Martín Galán, Raúl (Vota).</seg>
+          <seg>Martín Jiménez, Guillermo (Vota).</seg>
+          <seg>Martínez Abarca, Hugo (Vota).</seg>
+          <seg>Martínez Pérez, Rafael (Vota).</seg>
+          <seg>Martínez Rodríguez, Carlos Daniel (Vota).</seg>
+          <seg>Mena Romero, María del Carmen (Vota).</seg>
+          <seg>Menéndez Medrano, José Virgilio (Vota).</seg>
+          <seg>Millán Arroyo, Ana Belén (Vota).</seg>
+          <seg>Monasterio San Martín, Rocío (Vota).</seg>
+          <seg>Monterrubio Hernando, Silvia (Vota).</seg>
+          <seg>Morales Porro, Lorena (Vota).</seg>
+          <seg>Moreno García, Jesús (Vota).</seg>
+          <seg>Moreno Vinués, Carlos (Vota).</seg>
+          <seg>Moruno Danzi, Jorge (Vota).</seg>
+          <seg>Muñoz Abrines, Pedro (Vota).</seg>
+          <seg>Murillo Moreno, Juan José (Vota).</seg>
+          <seg>Novillo Piris, Carlos (Vota).</seg>
+          <seg>Núñez Guijarro, José Enrique (Vota).</seg>
+          <seg>14</seg>
+          <seg>Núñez Huesca, Rafael (Vota).</seg>
+          <seg>Olite Lumbreras, Miguel (Vota).</seg>
+          <seg>Oliver Gómez de la Vega, Alberto (Vota).</seg>
+          <seg>Ortiz Claver, José María (Vota).</seg>
+          <seg>Padilla Bernáldez, Javier (Vota).</seg>
+          <seg>Padilla Estrada, Pablo José (Vota).</seg>
+          <seg>Paredes Choquehuanca, Diana Carol (Vota).</seg>
+          <seg>Parry Lafont, David Jonathan (Vota).</seg>
+          <seg>Pastor Valdés, María (Vota).</seg>
+          <seg>Pérez Abraham, Juana Beatriz (Vota).</seg>
+          <seg>Pérez Moñino-Aranda, Isabel (Vota).</seg>
+          <seg>Pérez Muñoz, Alodia (Vota).</seg>
+          <seg>Pérez Quislant, Susana (Vota).</seg>
+          <seg>Platero San Román, Esther (Vota).</seg>
+          <seg>Portero de la Torre, Daniel (Vota).</seg>
+          <seg>Posse Praderas, Pablo (Vota).</seg>
+          <seg>Raboso García-Baquero, Eduardo (Vota).</seg>
+          <seg>Reyes Rivera, Patricia Isaura (Vota).</seg>
+          <seg>Rivero Cruz, Santiago José (Vota).</seg>
+          <seg>Rodrigo Domínguez, Jorge (Vota).</seg>
+          <seg>Rodríguez Asensio, Daniel (Vota).</seg>
+          <seg>Rodríguez Moreno, Esther (Vota).</seg>
+          <seg>Rubio Caballero, Daniel (Vota).</seg>
+          <seg>Ruiz Bartolomé, José Luis (Vota).</seg>
+          <seg>15</seg>
+          <seg>Rumayor Fernández, Miguel Ángel (Vota).</seg>
+          <seg>Samboal Ugena, Sandra (Vota).</seg>
+          <seg>Sánchez Domínguez, Antonio (Vota).</seg>
+          <seg>Sánchez Pérez, Alejandro (Vota).</seg>
+          <seg>Sánchez Prieto, Emilia (Vota).</seg>
+          <seg>Sánchez Serrano, José Antonio (Vota).</seg>
+          <seg>Sánchez-Camacho Pérez, Alicia (Vota).</seg>
+          <seg>De los Santos González, Jaime Miguel (Vota).</seg>
+          <seg>Serrano Sánchez-Capuchino, Alfonso Carlos (Vota).</seg>
+          <seg>Tejero Franco, Héctor (Vota).</seg>
+          <seg>Tomé González, Alberto (Vota).</seg>
+          <seg>Torija López, Alicia (Vota).</seg>
+          <seg>Vázquez Casavilla, Ignacio (Vota).</seg>
+          <seg>Vega de la Vara, Isabel (Vota).</seg>
+          <seg>Velasco Vidal-Abarca, Ana María (Vota).</seg>
+          <seg>Vigil González, Elisa Adela (Vota).</seg>
+          <seg>Villa Acosta, Manuela (Vota).</seg>
+          <seg>Vinagre Alcázar, Agustín (Vota).</seg>
+          <seg>Yordanov Atanasov, Nikolay (Vota).</seg>
+          <seg>Zarzalejo Carbajo, María Mercedes (Vota).</seg>
+          <seg>Ruiz Escudero, Enrique (Vota).</seg>
+          <seg>Fernández-Lasquetty y Blanc, Francisco Javier (Vota).</seg>
+          <seg>Martín Martín, Paloma (Vota).</seg>
+          <seg>Ossorio Crespo, Enrique Matías (Vota).</seg>
+          <seg>16</seg>
+          <seg>Díaz Ayuso, Isabel Natividad (Vota).</seg>
+          <seg>Castilla Rodríguez, Laura (Vota).</seg>
+          <seg>Pasarón González, Carlota (Vota).</seg>
+          <seg>Calabuig Martínez, Mariano (Vota).</seg>
+        </u>
+        <u who="#presidente-de-la-mesa-de-edad-calabuig-martinez" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Se procederá a continuación por la señora secretaria segunda de la Mesa, doña Laura Castilla Rodríguez, al recuento en voz alta de los votos emitidos. (Pausa).</seg>
+          <seg>El resultado de la votación es el siguiente: votos para su señoría, don Enrique Ossorio Crespo, 70; para el diputado don José Ignacio Arias Moreno, 11; para la diputada Esther Rodríguez, 27, y votos en blanco, 27. En consecuencia, habiendo obtenido don Enrique Ossorio Crespo el voto de la mayoría absoluta de los miembros de la Asamblea reglamentariamente exigidos, se proclama presidente de la Asamblea de Madrid a don Enrique Ossorio Crespo. (Aplausos).</seg>
+          <seg>A continuación, se procederá a la elección simultánea de las vicepresidencias primera, segunda y tercera, conforme a lo dispuesto por los apartados 3 y 5 del artículo 52 del Reglamento. A tal fin, cada diputado electo escribirá un solo nombre en la papeleta correspondiente de color azul, de la que ya disponen sus señorías. Resultarán elegidos, por orden sucesivo, los tres diputados electos que obtengan mayor número de votos. Si en la votación se produjese empate, se celebrarán sucesivas votaciones entre los candidatos igualados en votos hasta que el empate quede dirimido; si en la cuarta votación persistiera el empate, será proclamado el candidato que forme parte de la candidatura más votada en las elecciones a la Asamblea de Madrid de 28 de mayo de 2023.</seg>
+          <seg>Se inicia la elección de las vicepresidencias primera, segunda y tercera. Procédase por la señora secretaria primera de la Mesa de Edad, doña Carlota Pasarón González, al llamamiento nominal de los diputados electos, por orden alfabético para que depositen la papeleta en la urna correspondiente, votando al final, por orden inverso de precedencia, los miembros del Gobierno que ostentan la condición de diputados y la Mesa de Edad.</seg>
+        </u>
+        <u who="#secretaria-primera-de-la-mesa-de-edad-pasaron-gonzalez" ana="#chair #turno.intervencion" xml:id="u8">
+          <seg>Acín Carrera, María (Vota).</seg>
+          <seg>Albert López, Rocío (Vota).</seg>
+          <seg>Álvarez León, Esteban (Vota).</seg>
+          <seg>Arenillas Gómez, Loreto (Vota).</seg>
+          <seg>Arias Moreno, José Ignacio (Vota).</seg>
+          <seg>17</seg>
+          <seg>Arribas del Barrio, José María (Vota).</seg>
+          <seg>Arroyo Perea, Jonatan Alberto (Vota).</seg>
+          <seg>Ballarín Valcárcel, Álvaro (Vota).</seg>
+          <seg>Beirak Ulanosky, Jazmín (Vota).</seg>
+          <seg>Bergerot Uncal, Manuela María (Vota).</seg>
+          <seg>Bernardo Llorente, Marta (Vota).</seg>
+          <seg>Blanco Garrido, María Mar (Vota).</seg>
+          <seg>Bonmatí García, Sara (Vota).</seg>
+          <seg>Borrás Vergel, Beatriz (Vota).</seg>
+          <seg>Bravo Sánchez, Miriam (Vota).</seg>
+          <seg>Burgos Beteta, Tomás Pedro (Vota).</seg>
+          <seg>Cadórniga Varela, Isabel Sofía (Vota).</seg>
+          <seg>Carballedo Berlanga, Eugenia (Vota).</seg>
+          <seg>Carmona Osorio, Marta (Vota).</seg>
+          <seg>Castellanos Garijo, María de los Llanos (Vota).</seg>
+          <seg>Catalá Martínez, Ignacio (Vota).</seg>
+          <seg>Celada Pérez, Jesús Ángel (Vota).</seg>
+          <seg>Cepeda García de León, José Carmelo (Vota).</seg>
+          <seg>Collado Jiménez, Ana (Vota).</seg>
+          <seg>Corral Corral, Pedro María (Vota).</seg>
+          <seg>Cortés Ortega, Mirina (Vota).</seg>
+          <seg>Cruz Torrijos, Diego (Vota).</seg>
+          <seg>Cuartero Lorenzo, Ana María (Vota).</seg>
+          <seg>Cubián Martínez, Ramón (Vota).</seg>
+          <seg>18</seg>
+          <seg>Cutillas Cordón, Jorge Arturo (Vota).</seg>
+          <seg>Dávila-Ponce de León Municio, Ana (Vota).</seg>
+          <seg>Delgado Gómez, Carla (Vota).</seg>
+          <seg>Delgado Orgaz, Emilio (Vota).</seg>
+          <seg>Díaz-Pache Gosende, Carlos (Vota).</seg>
+          <seg>Espinar Mesa-Moles, María del Mar (Vota).</seg>
+          <seg>Eustache Soteldo, Gustavo Alaín (Vota).</seg>
+          <seg>Ezcurra Almansa, Alma Lucía (Vota).</seg>
+          <seg>Fernández Lara, Fernando (Vota).</seg>
+          <seg>Figuera Álvarez, Diego (Vota).</seg>
+          <seg>Fúster Lamelas, José Antonio (Vota).</seg>
+          <seg>Galeote Perea, Francisco (Vota).</seg>
+          <seg>García Díaz, Jorge (Vota).</seg>
+          <seg>García Gómez, Mónica (Vota).</seg>
+          <seg>García González, Rafael (Vota).</seg>
+          <seg>García Martín, Miguel Ángel (Vota).</seg>
+          <seg>García Robredo, Oliva Cristina (Vota).</seg>
+          <seg>García Sánchez, José Luis (Vota).</seg>
+          <seg>Gómez Perpinyà, Pablo (Vota).</seg>
+          <seg>González Álvarez, Cristina (Vota).</seg>
+          <seg>González Gómez, Jimena (Vota).</seg>
+          <seg>González Maestre, Carlos (Vota).</seg>
+          <seg>González Moreno, María Belén (Vota).</seg>
+          <seg>Guardiola Arévalo, Javier (Vota).</seg>
+          <seg>19</seg>
+          <seg>Gutiérrez Barreno, Laura (Vota).</seg>
+          <seg>Gutiérrez Benito, Santiago Eduardo (Vota).</seg>
+          <seg>Henríquez de Luna Losada, Íñigo (Vota).</seg>
+          <seg>De las Heras Tundidor, Paula Raquel (Vota).</seg>
+          <seg>Ibarrola de la Fuente, María Yolanda (Vota).</seg>
+          <seg>Jiménez Liébana, María Tatiana (Vota).</seg>
+          <seg>Lavín Moreno-Torres, Mónica (Vota).</seg>
+          <seg>Lobato Gandarias, Juan (Vota).</seg>
+          <seg>López-Valverde Argüeso, Miguel (Vota).</seg>
+          <seg>Lorenzo Brito, Leticia (Vota).</seg>
+          <seg>Lozano Sabroso, Marta (Vota).</seg>
+          <seg>Marbán de Frutos, Marta (Vota).</seg>
+          <seg>Martín Galán, Raúl (Vota).</seg>
+          <seg>Martín Jiménez, Guillermo (Vota).</seg>
+          <seg>Martínez Abarca, Hugo (Vota).</seg>
+          <seg>Martínez Pérez, Rafael (Vota).</seg>
+          <seg>Martínez Rodríguez, Carlos Daniel (Vota).</seg>
+          <seg>Mena Romero, María del Carmen (Vota).</seg>
+          <seg>Menéndez Medrano, José Virgilio (Vota).</seg>
+          <seg>Millán Arroyo, Ana Belén (Vota).</seg>
+          <seg>Monasterio San Martín, Rocío (Vota).</seg>
+          <seg>Monterrubio Hernando, Silvia (Vota).</seg>
+          <seg>Morales Porro, Lorena (Vota).</seg>
+          <seg>Moreno García, Jesús (Vota).</seg>
+          <seg>20</seg>
+          <seg>Moreno Vinués, Carlos (Vota).</seg>
+          <seg>Moruno Danzi, Jorge (Vota).</seg>
+          <seg>Muñoz Abrines, Pedro (Vota).</seg>
+          <seg>Murillo Moreno, Juan José (Vota).</seg>
+          <seg>Novillo Piris, Carlos (Vota).</seg>
+          <seg>Núñez Guijarro, José Enrique (Vota).</seg>
+          <seg>Núñez Huesca, Rafael (Vota).</seg>
+          <seg>Olite Lumbreras, Miguel (Vota).</seg>
+          <seg>Oliver Gómez de la Vega, Alberto (Vota).</seg>
+          <seg>Ortiz Claver, José María (Vota).</seg>
+          <seg>Padilla Bernáldez, Javier (Vota).</seg>
+          <seg>Padilla Estrada, Pablo José (Vota).</seg>
+          <seg>Paredes Choquehuanca, Diana Carol (Vota).</seg>
+          <seg>Parry Lafont, David Jonathan (Vota).</seg>
+          <seg>Pastor Valdés, María (Vota).</seg>
+          <seg>Pérez Abraham, Juana Beatriz (Vota).</seg>
+          <seg>Pérez Moñino-Aranda, Isabel (Vota).</seg>
+          <seg>Pérez Muñoz, Alodia (Vota).</seg>
+          <seg>Pérez Quislant, Susana (Vota).</seg>
+          <seg>Platero San Román, Esther (Vota).</seg>
+          <seg>Portero de la Torre, Daniel (Vota).</seg>
+          <seg>Posse Praderas, Pablo (Vota).</seg>
+          <seg>Raboso García-Baquero, Eduardo (Vota).</seg>
+          <seg>Reyes Rivera, Patricia Isaura (Vota).</seg>
+          <seg>21</seg>
+          <seg>Rivero Cruz, Santiago José (Vota).</seg>
+          <seg>Rodrigo Domínguez, Jorge (Vota).</seg>
+          <seg>Rodríguez Asensio, Daniel (Vota).</seg>
+          <seg>Rodríguez Moreno, Esther (Vota).</seg>
+          <seg>Rubio Caballero, Daniel (Vota).</seg>
+          <seg>Ruiz Bartolomé, José Luis (Vota).</seg>
+          <seg>Rumayor Fernández, Miguel Ángel (Vota).</seg>
+          <seg>Samboal Ugena, Sandra (Vota).</seg>
+          <seg>Sánchez Domínguez, Antonio (Vota).</seg>
+          <seg>Sánchez Pérez, Alejandro (Vota).</seg>
+          <seg>Sánchez Prieto, Emilia (Vota).</seg>
+          <seg>Sánchez Serrano, José Antonio (Vota).</seg>
+          <seg>Sánchez-Camacho Pérez, Alicia (Vota).</seg>
+          <seg>De los Santos González, Jaime Miguel (Vota).</seg>
+          <seg>Serrano Sánchez-Capuchino, Alfonso Carlos (Vota).</seg>
+          <seg>Tejero Franco, Héctor (Vota).</seg>
+          <seg>Tomé González, Alberto (Vota).</seg>
+          <seg>Torija López, Alicia (Vota).</seg>
+          <seg>Vázquez Casavilla, Ignacio (Vota).</seg>
+          <seg>Vega de la Vara, Isabel (Vota).</seg>
+          <seg>Velasco Vidal-Abarca, Ana María (Vota).</seg>
+          <seg>Vigil González, Elisa Adela (Vota).</seg>
+          <seg>Villa Acosta, Manuela (Vota).</seg>
+          <seg>Vinagre Alcázar, Agustín (Vota).</seg>
+          <seg>22</seg>
+          <seg>Yordanov Atanasov, Nikolay (Vota).</seg>
+          <seg>Zarzalejo Carbajo, María Mercedes (Vota).</seg>
+          <seg>Ruiz Escudero, Enrique (Vota).</seg>
+          <seg>Fernández-Lasquetty y Blanc, Francisco Javier (Vota).</seg>
+          <seg>Martín Martín, Paloma (Vota).</seg>
+          <seg>Ossorio Crespo, Enrique Matías (Vota).</seg>
+          <seg>Díaz Ayuso, Isabel Natividad (Vota).</seg>
+          <seg>Castilla Rodríguez, Laura (Vota).</seg>
+          <seg>Pasarón González, Carlota (Vota).</seg>
+          <seg>Calabuig Martínez, Mariano (Vota).</seg>
+        </u>
+        <u who="#presidente-de-la-mesa-de-edad-calabuig-martinez" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Por la señora secretaria segunda de la Mesa de Edad, doña Laura Castilla Rodríguez, se efectuará acto seguido el recuento en voz alta de los votos emitidos. (Pausa).</seg>
+          <seg>La votación arroja el siguiente resultado: Ana Millán Arroyo, 70 votos; Esther Rodríguez, 27; Diego Cruz, 26; José Ignacio Arias Moreno, 11, y 1 voto en blanco. Por consiguiente, en función de los resultados de la votación, se proclama vicepresidenta primera de la Asamblea de Madrid a doña Ana Belén Millán, vicepresidenta segunda a Esther Rodríguez y vicepresidente tercero a don Diego Cruz. (Aplausos).</seg>
+          <seg>Se celebrará a continuación la elección de las secretarías primera y segunda, simultáneamente, conforme a lo dispuesto en los apartados 4 y 5 del artículo 52 del Reglamento. Con tal objeto, cada diputado electo escribirá un solo nombre en la papeleta correspondiente, color verde, de la que ya disponen sus señorías. Resultarán elegidos, por orden sucesivo, los dos diputados electos que obtengan mayor número de votos. Si en la votación se produjese empate, se celebrarán sucesivas votaciones entre los candidatos igualados en votos hasta que el empate quede dirimido; si en la cuarta votación persistiera el empate, será proclamado el candidato que forme parte de la candidatura más votada en las elecciones a la Asamblea del pasado 28 de mayo de 2023.</seg>
+          <seg>Se inicia la elección de las secretarias primera y segunda, y, por la secretaria primera de la Mesa, doña Carlota Pasarón González, se efectuará el llamamiento nominal de los diputados electos por orden alfabético para que depositen la papeleta en la urna correspondiente, votando al final, por orden inverso de precedencia, los miembros del Gobierno que ostenten la condición de diputados y la Mesa de Edad.</seg>
+          <seg>23</seg>
+        </u>
+        <u who="#secretaria-primera-de-la-mesa-de-edad-pasaron-gonzalez" ana="#chair #turno.intervencion" xml:id="u10">
+          <seg>Acín Carrera, María (Vota).</seg>
+          <seg>Albert López, Rocío (Vota).</seg>
+          <seg>Álvarez León, Esteban (Vota).</seg>
+          <seg>Arenillas Gómez, Loreto (Vota).</seg>
+          <seg>Arias Moreno, José Ignacio (Vota).</seg>
+          <seg>Arribas del Barrio, José María (Vota).</seg>
+          <seg>Arroyo Perea, Jonatan Alberto (Vota).</seg>
+          <seg>Ballarín Valcárcel, Álvaro (Vota).</seg>
+          <seg>Beirak Ulanosky, Jazmín (Vota).</seg>
+          <seg>Bergerot Uncal, Manuela María (Vota).</seg>
+          <seg>Bernardo Llorente, Marta (Vota).</seg>
+          <seg>Blanco Garrido, María Mar (Vota).</seg>
+          <seg>Bonmatí García, Sara (Vota).</seg>
+          <seg>Borrás Vergel, Beatriz (Vota).</seg>
+          <seg>Bravo Sánchez, Miriam (Vota).</seg>
+          <seg>Burgos Beteta, Tomás Pedro (Vota).</seg>
+          <seg>Cadórniga Varela, Isabel Sofía (Vota).</seg>
+          <seg>Carballedo Berlanga, Eugenia (Vota).</seg>
+          <seg>Carmona Osorio, Marta (Vota).</seg>
+          <seg>Castellanos Garijo, María de los Llanos (Vota).</seg>
+          <seg>Catalá Martínez, Ignacio (Vota).</seg>
+          <seg>Celada Pérez, Jesús Ángel (Vota).</seg>
+          <seg>Cepeda García de León, José Carmelo (Vota).</seg>
+          <seg>24</seg>
+          <seg>Collado Jiménez, Ana (Vota).</seg>
+          <seg>Corral Corral, Pedro María (Vota).</seg>
+          <seg>Cortés Ortega, Mirina (Vota).</seg>
+          <seg>Cruz Torrijos, Diego (Vota).</seg>
+          <seg>Cuartero Lorenzo, Ana María (Vota).</seg>
+          <seg>Cubián Martínez, Ramón (Vota).</seg>
+          <seg>Cutillas Cordón, Jorge Arturo (Vota).</seg>
+          <seg>Dávila-Ponce de León Municio, Ana (Vota).</seg>
+          <seg>Delgado Gómez, Carla (Vota).</seg>
+          <seg>Delgado Orgaz, Emilio (Vota).</seg>
+          <seg>Díaz-Pache Gosende, Carlos (Vota).</seg>
+          <seg>Espinar Mesa-Moles, María del Mar (Vota).</seg>
+          <seg>Eustache Soteldo, Gustavo Alaín (Vota).</seg>
+          <seg>Ezcurra Almansa, Alma Lucía (Vota).</seg>
+          <seg>Fernández Lara, Fernando (Vota).</seg>
+          <seg>Figuera Álvarez, Diego (Vota).</seg>
+          <seg>Fúster Lamelas, José Antonio (Vota).</seg>
+          <seg>Galeote Perea, Francisco (Vota).</seg>
+          <seg>García Díaz, Jorge (Vota).</seg>
+          <seg>García Gómez, Mónica (Vota).</seg>
+          <seg>García González, Rafael (Vota).</seg>
+          <seg>García Martín, Miguel Ángel (Vota).</seg>
+          <seg>García Robredo, Oliva Cristina (Vota).</seg>
+          <seg>García Sánchez, José Luis (Vota).</seg>
+          <seg>25</seg>
+          <seg>Gómez Perpinyà, Pablo (Vota).</seg>
+          <seg>González Álvarez, Cristina (Vota).</seg>
+          <seg>González Gómez, Jimena (Vota).</seg>
+          <seg>González Maestre, Carlos (Vota).</seg>
+          <seg>González Moreno, María Belén (Vota).</seg>
+          <seg>Guardiola Arévalo, Javier (Vota).</seg>
+          <seg>Gutiérrez Barreno, Laura (Vota).</seg>
+          <seg>Gutiérrez Benito, Santiago Eduardo (Vota).</seg>
+          <seg>Henríquez de Luna Losada, Íñigo (Vota).</seg>
+          <seg>De las Heras Tundidor, Paula Raquel (Vota).</seg>
+          <seg>Ibarrola de la Fuente, María Yolanda (Vota).</seg>
+          <seg>Jiménez Liébana, María Tatiana (Vota).</seg>
+          <seg>Lavín Moreno-Torres, Mónica (Vota).</seg>
+          <seg>Lobato Gandarias, Juan (Vota).</seg>
+          <seg>López-Valverde Argüeso, Miguel (Vota).</seg>
+          <seg>Lorenzo Brito, Leticia (Vota).</seg>
+          <seg>Lozano Sabroso, Marta (Vota).</seg>
+          <seg>Marbán de Frutos, Marta (Vota).</seg>
+          <seg>Martín Galán, Raúl (Vota).</seg>
+          <seg>Martín Jiménez, Guillermo (Vota).</seg>
+          <seg>Martínez Abarca, Hugo (Vota).</seg>
+          <seg>Martínez Pérez, Rafael (Vota).</seg>
+          <seg>Martínez Rodríguez, Carlos Daniel (Vota).</seg>
+          <seg>Mena Romero, María del Carmen (Vota).</seg>
+          <seg>26</seg>
+          <seg>Menéndez Medrano, José Virgilio (Vota).</seg>
+          <seg>Millán Arroyo, Ana Belén (Vota).</seg>
+          <seg>Monasterio San Martín, Rocío (Vota).</seg>
+          <seg>Monterrubio Hernando, Silvia (Vota).</seg>
+          <seg>Morales Porro, Lorena (Vota).</seg>
+          <seg>Moreno García, Jesús (Vota).</seg>
+          <seg>Moreno Vinués, Carlos (Vota).</seg>
+          <seg>Moruno Danzi, Jorge (Vota).</seg>
+          <seg>Muñoz Abrines, Pedro (Vota).</seg>
+          <seg>Murillo Moreno, Juan José (Vota).</seg>
+          <seg>Novillo Piris, Carlos (Vota).</seg>
+          <seg>Núñez Guijarro, José Enrique (Vota).</seg>
+          <seg>Núñez Huesca, Rafael (Vota).</seg>
+          <seg>Olite Lumbreras, Miguel (Vota).</seg>
+          <seg>Oliver Gómez de la Vega, Alberto (Vota).</seg>
+          <seg>Ortiz Claver, José María (Vota).</seg>
+          <seg>Padilla Bernáldez, Javier (Vota).</seg>
+          <seg>Padilla Estrada, Pablo José (Vota).</seg>
+          <seg>Paredes Choquehuanca, Diana Carol (Vota).</seg>
+          <seg>Parry Lafont, David Jonathan (Vota).</seg>
+          <seg>Pastor Valdés, María (Vota).</seg>
+          <seg>Pérez Abraham, Juana Beatriz (Vota).</seg>
+          <seg>Pérez Moñino-Aranda, Isabel (Vota).</seg>
+          <seg>Pérez Muñoz, Alodia (Vota).</seg>
+          <seg>27</seg>
+          <seg>Pérez Quislant, Susana (Vota).</seg>
+          <seg>Platero San Román, Esther (Vota).</seg>
+          <seg>Portero de la Torre, Daniel (Vota).</seg>
+          <seg>Posse Praderas, Pablo (Vota).</seg>
+          <seg>Raboso García-Baquero, Eduardo (Vota).</seg>
+          <seg>Reyes Rivera, Patricia Isaura (Vota).</seg>
+          <seg>Rivero Cruz, Santiago José (Vota).</seg>
+          <seg>Rodrigo Domínguez, Jorge (Vota).</seg>
+          <seg>Rodríguez Asensio, Daniel (Vota).</seg>
+          <seg>Rodríguez Moreno, Esther (Vota).</seg>
+          <seg>Rubio Caballero, Daniel (Vota).</seg>
+          <seg>Ruiz Bartolomé, José Luis (Vota).</seg>
+          <seg>Rumayor Fernández, Miguel Ángel (Vota).</seg>
+          <seg>Samboal Ugena, Sandra (Vota).</seg>
+          <seg>Sánchez Domínguez, Antonio (Vota).</seg>
+          <seg>Sánchez Pérez, Alejandro (Vota).</seg>
+          <seg>Sánchez Prieto, Emilia (Vota).</seg>
+          <seg>Sánchez Serrano, José Antonio (Vota).</seg>
+          <seg>Sánchez-Camacho Pérez, Alicia (Vota).</seg>
+          <seg>De los Santos González, Jaime Miguel (Vota).</seg>
+          <seg>Serrano Sánchez-Capuchino, Alfonso Carlos (Vota).</seg>
+          <seg>Tejero Franco, Héctor (Vota).</seg>
+          <seg>Tomé González, Alberto (Vota).</seg>
+          <seg>Torija López, Alicia (Vota).</seg>
+          <seg>28</seg>
+          <seg>Vázquez Casavilla, Ignacio (Vota).</seg>
+          <seg>Vega de la Vara, Isabel (Vota).</seg>
+          <seg>Velasco Vidal-Abarca, Ana María (Vota).</seg>
+          <seg>Vigil González, Elisa Adela (Vota).</seg>
+          <seg>Villa Acosta, Manuela (Vota).</seg>
+          <seg>Vinagre Alcázar, Agustín (Vota).</seg>
+          <seg>Yordanov Atanasov, Nikolay (Vota).</seg>
+          <seg>Zarzalejo Carbajo, María Mercedes (Vota).</seg>
+          <seg>Ruiz Escudero, Enrique (Vota).</seg>
+          <seg>Fernández-Lasquetty y Blanc, Francisco Javier (Vota).</seg>
+          <seg>Martín Martín, Paloma (Vota).</seg>
+          <seg>Ossorio Crespo, Enrique Matías (Vota).</seg>
+          <seg>Díaz Ayuso, Isabel Natividad (Vota).</seg>
+          <seg>Castilla Rodríguez, Laura (Vota).</seg>
+          <seg>Pasarón González, Carlota (Vota).</seg>
+          <seg>Calabuig Martínez, Mariano (Vota).</seg>
+        </u>
+        <u who="#presidente-de-la-mesa-de-edad-calabuig-martinez" ana="#chair #turno.intervencion" xml:id="u11">
+          <seg>Por la secretaria segunda de la Mesa, doña Laura Castilla Rodríguez, se efectuará acto seguido el recuento en voz alta de los votos emitidos. (Pausa).</seg>
+          <seg>El resultado de la votación es el siguiente: don Francisco Galeote, 53 votos; don José Ignacio Arias Moreno, 28; don Hugo Martínez Abarca, 27, y 27 votos en blanco. Por tanto, según los resultados de la votación, se proclama secretario primero de la Asamblea de Madrid a don Francisco Galeote y secretario segundo de la Asamblea de Madrid a don José Ignacio Arias Moreno. (Aplausos).</seg>
+          <seg>Tendrá lugar, por último, la elección de la secretaría tercera, conforme a lo dispuesto en los apartados 4 y 5 del artículo 52 del Reglamento. A tal efecto, cada diputado electo escribirá un solo nombre en la papeleta correspondiente, de color amarillo, de la que ya disponen sus señorías. Resultará elegido el diputado electo que obtenga mayor número de votos. Si en la votación se produjese empate, se celebrarán sucesivas votaciones entre los candidatos igualados en votos hasta que el empate quede</seg>
+          <seg>29</seg>
+          <seg>dirimido; si en la cuarta votación persistiera el empate, será proclamado el candidato que forme parte de la candidatura más votada en las elecciones a la Asamblea de Madrid de 28 de mayo de 2023.</seg>
+          <seg>Iniciamos la elección de la secretaría tercera. La señora secretaria primera de la Mesa de Edad, doña Carlota Pasarón González, procederá al llamamiento nominal de los diputados electos por orden alfabético para que depositen la papeleta en la urna correspondiente, votando al final, por orden inverso, los miembros de Gobierno que ostenten la condición de diputados y la Mesa de Edad.</seg>
+        </u>
+        <u who="#secretaria-primera-de-la-mesa-de-edad-pasaron-gonzalez" ana="#chair #turno.intervencion" xml:id="u12">
+          <seg>Acín Carrera, María (Vota).</seg>
+          <seg>Albert López, Rocío (Vota).</seg>
+          <seg>Álvarez León, Esteban (Vota).</seg>
+          <seg>Arenillas Gómez, Loreto (Vota).</seg>
+          <seg>Arias Moreno, José Ignacio (Vota).</seg>
+          <seg>Arribas del Barrio, José María (Vota).</seg>
+          <seg>Arroyo Perea, Jonatan Alberto (Vota).</seg>
+          <seg>Ballarín Valcárcel, Álvaro (Vota).</seg>
+          <seg>Beirak Ulanosky, Jazmín (Vota).</seg>
+          <seg>Bergerot Uncal, Manuela María (Vota).</seg>
+          <seg>Bernardo Llorente, Marta (Vota).</seg>
+          <seg>Blanco Garrido, María Mar (Vota).</seg>
+          <seg>Bonmatí García, Sara (Vota).</seg>
+          <seg>Borrás Vergel, Beatriz (Vota).</seg>
+          <seg>Bravo Sánchez, Miriam (Vota).</seg>
+          <seg>Burgos Beteta, Tomás Pedro (Vota).</seg>
+          <seg>Cadórniga Varela, Isabel Sofía (Vota).</seg>
+          <seg>Carballedo Berlanga, Eugenia (Vota).</seg>
+          <seg>Carmona Osorio, Marta (Vota).</seg>
+          <seg>30</seg>
+          <seg>Castellanos Garijo, María de los Llanos (Vota).</seg>
+          <seg>Catalá Martínez, Ignacio (Vota).</seg>
+          <seg>Celada Pérez, Jesús Ángel (Vota).</seg>
+          <seg>Cepeda García de León, José Carmelo (Vota).</seg>
+          <seg>Collado Jiménez, Ana (Vota).</seg>
+          <seg>Corral Corral, Pedro María (Vota).</seg>
+          <seg>Cortés Ortega, Mirina (Vota).</seg>
+          <seg>Cruz Torrijos, Diego (Vota).</seg>
+          <seg>Cuartero Lorenzo, Ana María (Vota).</seg>
+          <seg>Cubián Martínez, Ramón (Vota).</seg>
+          <seg>Cutillas Cordón, Jorge Arturo (Vota).</seg>
+          <seg>Dávila-Ponce de León Municio, Ana (Vota).</seg>
+          <seg>Delgado Gómez, Carla (Vota).</seg>
+          <seg>Delgado Orgaz, Emilio (Vota).</seg>
+          <seg>Díaz-Pache Gosende, Carlos (Vota).</seg>
+          <seg>Espinar Mesa-Moles, María del Mar (Vota).</seg>
+          <seg>Eustache Soteldo, Gustavo Alaín (Vota).</seg>
+          <seg>Ezcurra Almansa, Alma Lucía (Vota).</seg>
+          <seg>Fernández Lara, Fernando (Vota).</seg>
+          <seg>Figuera Álvarez, Diego (Vota).</seg>
+          <seg>Fúster Lamelas, José Antonio (Vota).</seg>
+          <seg>Galeote Perea, Francisco (Vota).</seg>
+          <seg>García Díaz, Jorge (Vota).</seg>
+          <seg>García Gómez, Mónica (Vota).</seg>
+          <seg>31</seg>
+          <seg>García González, Rafael (Vota).</seg>
+          <seg>García Martín, Miguel Ángel (Vota).</seg>
+          <seg>García Robredo, Oliva Cristina (Vota).</seg>
+          <seg>García Sánchez, José Luis (Vota).</seg>
+          <seg>Gómez Perpinyà, Pablo (Vota).</seg>
+          <seg>González Álvarez, Cristina (Vota).</seg>
+          <seg>González Gómez, Jimena (Vota).</seg>
+          <seg>González Maestre, Carlos (Vota).</seg>
+          <seg>González Moreno, María Belén (Vota).</seg>
+          <seg>Guardiola Arévalo, Javier (Vota).</seg>
+          <seg>Gutiérrez Barreno, Laura (Vota).</seg>
+          <seg>Gutiérrez Benito, Santiago Eduardo (Vota).</seg>
+          <seg>Henríquez de Luna Losada, Íñigo (Vota).</seg>
+          <seg>De las Heras Tundidor, Paula Raquel (Vota).</seg>
+          <seg>Ibarrola de la Fuente, María Yolanda (Vota).</seg>
+          <seg>Jiménez Liébana, María Tatiana (Vota).</seg>
+          <seg>Lavín Moreno-Torres, Mónica (Vota).</seg>
+          <seg>Lobato Gandarias, Juan (Vota).</seg>
+          <seg>López-Valverde Argüeso, Miguel (Vota).</seg>
+          <seg>Lorenzo Brito, Leticia (Vota).</seg>
+          <seg>Lozano Sabroso, Marta (Vota).</seg>
+          <seg>Marbán de Frutos, Marta (Vota).</seg>
+          <seg>Martín Galán, Raúl (Vota).</seg>
+          <seg>Martín Jiménez, Guillermo (Vota).</seg>
+          <seg>32</seg>
+          <seg>Martínez Abarca, Hugo (Vota).</seg>
+          <seg>Martínez Pérez, Rafael (Vota).</seg>
+          <seg>Martínez Rodríguez, Carlos Daniel (Vota).</seg>
+          <seg>Mena Romero, María del Carmen (Vota).</seg>
+          <seg>Menéndez Medrano, José Virgilio (Vota).</seg>
+          <seg>Millán Arroyo, Ana Belén (Vota).</seg>
+          <seg>Monasterio San Martín, Rocío (Vota).</seg>
+          <seg>Monterrubio Hernando, Silvia (Vota).</seg>
+          <seg>Morales Porro, Lorena (Vota).</seg>
+          <seg>Moreno García, Jesús (Vota).</seg>
+          <seg>Moreno Vinués, Carlos (Vota).</seg>
+          <seg>Moruno Danzi, Jorge (Vota).</seg>
+          <seg>Muñoz Abrines, Pedro (Vota).</seg>
+          <seg>Murillo Moreno, Juan José (Vota).</seg>
+          <seg>Novillo Piris, Carlos (Vota).</seg>
+          <seg>Núñez Guijarro, José Enrique (Vota).</seg>
+          <seg>Núñez Huesca, Rafael (Vota).</seg>
+          <seg>Olite Lumbreras, Miguel (Vota).</seg>
+          <seg>Oliver Gómez de la Vega, Alberto (Vota).</seg>
+          <seg>Ortiz Claver, José María (Vota).</seg>
+          <seg>Padilla Bernáldez, Javier (Vota).</seg>
+          <seg>Padilla Estrada, Pablo José (Vota).</seg>
+          <seg>Paredes Choquehuanca, Diana Carol (Vota).</seg>
+          <seg>Parry Lafont, David Jonathan (Vota).</seg>
+          <seg>33</seg>
+          <seg>Pastor Valdés, María (Vota).</seg>
+          <seg>Pérez Abraham, Juana Beatriz (Vota).</seg>
+          <seg>Pérez Moñino-Aranda, Isabel (Vota).</seg>
+          <seg>Pérez Muñoz, Alodia (Vota).</seg>
+          <seg>Pérez Quislant, Susana (Vota).</seg>
+          <seg>Platero San Román, Esther (Vota).</seg>
+          <seg>Portero de la Torre, Daniel (Vota).</seg>
+          <seg>Posse Praderas, Pablo (Vota).</seg>
+          <seg>Raboso García-Baquero, Eduardo (Vota).</seg>
+          <seg>Reyes Rivera, Patricia Isaura (Vota).</seg>
+          <seg>Rivero Cruz, Santiago José (Vota).</seg>
+          <seg>Rodrigo Domínguez, Jorge (Vota).</seg>
+          <seg>Rodríguez Asensio, Daniel (Vota).</seg>
+          <seg>Rodríguez Moreno, Esther (Vota).</seg>
+          <seg>Rubio Caballero, Daniel (Vota).</seg>
+          <seg>Ruiz Bartolomé, José Luis (Vota).</seg>
+          <seg>Rumayor Fernández, Miguel Ángel (Vota).</seg>
+          <seg>Samboal Ugena, Sandra (Vota).</seg>
+          <seg>Sánchez Domínguez, Antonio (Vota).</seg>
+          <seg>Sánchez Pérez, Alejandro (Vota).</seg>
+          <seg>Sánchez Prieto, Emilia (Vota).</seg>
+          <seg>Sánchez Serrano, José Antonio (Vota).</seg>
+          <seg>Sánchez-Camacho Pérez, Alicia (Vota).</seg>
+          <seg>De los Santos González, Jaime Miguel (Vota).</seg>
+          <seg>34</seg>
+          <seg>Serrano Sánchez-Capuchino, Alfonso Carlos (Vota).</seg>
+          <seg>Tejero Franco, Héctor (Vota).</seg>
+          <seg>Tomé González, Alberto (Vota).</seg>
+          <seg>Torija López, Alicia (Vota).</seg>
+          <seg>Vázquez Casavilla, Ignacio (Vota).</seg>
+          <seg>Vega de la Vara, Isabel (Vota).</seg>
+          <seg>Velasco Vidal-Abarca, Ana María (Vota).</seg>
+          <seg>Vigil González, Elisa Adela (Vota).</seg>
+          <seg>Villa Acosta, Manuela (Vota).</seg>
+          <seg>Vinagre Alcázar, Agustín (Vota).</seg>
+          <seg>Yordanov Atanasov, Nikolay (Vota).</seg>
+          <seg>Zarzalejo Carbajo, María Mercedes (Vota).</seg>
+          <seg>Ruiz Escudero, Enrique (Vota).</seg>
+          <seg>Fernández-Lasquetty y Blanc, Francisco Javier (Vota).</seg>
+          <seg>Martín Martín, Paloma (Vota).</seg>
+          <seg>Ossorio Crespo, Enrique Matías (Vota).</seg>
+          <seg>Díaz Ayuso, Isabel Natividad (Vota).</seg>
+          <seg>Castilla Rodríguez, Laura (Vota).</seg>
+          <seg>Pasarón González, Carlota (Vota).</seg>
+          <seg>Calabuig Martínez, Mariano (Vota).</seg>
+        </u>
+        <u who="#presidente-de-la-mesa-de-edad-calabuig-martinez" ana="#chair #turno.intervencion" xml:id="u13">
+          <seg>La señora secretaria segunda de la Mesa de Edad, doña Laura Castilla Rodríguez, efectuará el recuento en voz alta de los votos emitidos. (Pausa).</seg>
+          <seg>El resultado de la votación es el siguiente: doña Susana Pérez Quislant, 70 votos; Hugo Martínez Abarca, 27; votos en blanco, 38. Así pues, en función de los resultados de la votación, se</seg>
+          <seg>35</seg>
+          <seg>proclama secretaria tercera de la Mesa de la Asamblea de Madrid a doña Susana Pérez Quislant. (Aplausos).</seg>
+          <seg>Señorías, finalizadas las votaciones y elegida la Mesa de la Asamblea, sus miembros ocuparán, según lo dispuesto en el artículo 11.3 del Reglamento, sus puestos en la Mesa, con lo que cesará en sus funciones esta Mesa de Edad y se dará por constituido el órgano rector de la Cámara. Muchas gracias. (Aplausos.) (Pausa).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u14">
+          <seg>Señorías, a continuación, de acuerdo con lo previsto en el artículo 11.4 del Reglamento de la Asamblea de Madrid, se va a proceder a la prestación de promesa o juramento de acatamiento de la Constitución española y del Estatuto de Autonomía de la Comunidad de Madrid, conforme a lo dispuesto en la fórmula del artículo 12.1.c) del Reglamento de la Cámara. Les ruego se pongan en pie, conforme se efectúe su llamamiento. Se inicia el trámite con la promesa o juramento de esta presidencia a instancia de la ilustrísima señora secretaria general.</seg>
+        </u>
+        <u who="#secretaria-general-en-funciones" ana="#chair #turno.intervencion" xml:id="u15">
+          <seg>Muchas gracias. Señor don Enrique Ossorio Crespo, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u16">
+          <seg>Sí, juro.</seg>
+          <seg>Se solicitará seguidamente la promesa o juramento de los restantes miembros de la Mesa.</seg>
+          <seg>Señora vicepresidenta primera, doña Ana Millán Arroyo, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#vicepresidenta-primera-pleno" ana="#chair #turno.intervencion" xml:id="u17">
+          <seg>Sí, juro.</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u18">
+          <seg>Señora vicepresidenta segunda, doña Esther Rodríguez Moreno, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#vicepresidenta-segunda-pleno" ana="#chair #turno.intervencion" xml:id="u19">
+          <seg>Sí, prometo.</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u20">
+          <seg>Señor vicepresidente tercero, don Diego Cruz Torrijos, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#vicepresidente-tercero" ana="#chair #turno.intervencion" xml:id="u21">
+          <seg>Sí, prometo.</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u22">
+          <seg>Señor secretario primero, don Francisco Galeote Perea, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#secretario-primero" ana="#chair #turno.intervencion" xml:id="u23">
+          <seg>Sí, juro.</seg>
+          <seg>36</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u24">
+          <seg>Señor secretario segundo, don José Ignacio Arias Moreno, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#secretario-segundo" ana="#chair #turno.intervencion" xml:id="u25">
+          <seg>Sí, juro.</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u26">
+          <seg>Señora secretaria tercera, doña Susana Pérez Quislant, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#secretaria-tercera" ana="#chair #turno.intervencion" xml:id="u27">
+          <seg>Sí, juro.</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u28">
+          <seg>Se requiere a continuación la promesa o juramento de los demás diputados electos, a cuyo efecto responderán al llamamiento nominal, por orden alfabético, del señor secretario primero. Los diputados electos, puestos en pie, contestarán al llamamiento afirmativamente, sentándose seguidamente. Señorías, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#secretario-primero" ana="#chair #turno.intervencion" xml:id="u29">
+          <seg>Acín Carrera, María.</seg>
+          <seg>Albert López, Rocío.</seg>
+          <seg>Álvarez León, Esteban.</seg>
+          <seg>Arenillas Gómez, Loreto.</seg>
+          <seg>Arribas del Barrio, José María.</seg>
+          <seg>Arroyo Perea, Jonatan Alberto.</seg>
+          <seg>Ballarín Valcárcel, Álvaro.</seg>
+          <seg>Beirak Ulanosky, Jazmín.</seg>
+          <seg>Bergerot Uncal, Manuela María.</seg>
+          <seg>Bernardo Llorente, Marta.</seg>
+          <seg>Blanco Garrido, María Mar.</seg>
+          <seg>Bonmatí García, Sara.</seg>
+          <seg>Borrás Vergel, Beatriz.</seg>
+          <seg>Bravo Sánchez, Miriam.</seg>
+          <seg>Burgos Beteta, Tomás Pedro.</seg>
+          <seg>37</seg>
+          <seg>Cadórniga Varela, Isabel Sofía.</seg>
+          <seg>Calabuig Martínez, Mariano.</seg>
+          <seg>Carballedo Berlanga, Eugenia.</seg>
+          <seg>Carmona Osorio, Marta.</seg>
+          <seg>Castellanos Garijo, María de los Llanos.</seg>
+          <seg>Castilla Rodríguez, Laura.</seg>
+          <seg>Catalá Martínez, Ignacio.</seg>
+          <seg>Celada Pérez, Jesús Ángel.</seg>
+          <seg>Cepeda García de León, José Carmelo.</seg>
+          <seg>Collado Jiménez, Ana.</seg>
+          <seg>Corral Corral, Pedro María.</seg>
+          <seg>Cortés Ortega, Mirina.</seg>
+          <seg>Cuartero Lorenzo, Ana María.</seg>
+          <seg>Cubián Martínez, Ramón.</seg>
+          <seg>Cutillas Cordón, Jorge Arturo.</seg>
+          <seg>Dávila-Ponce de León Municio, Ana.</seg>
+          <seg>Delgado Gómez, Carla.</seg>
+          <seg>Delgado Orgaz, Emilio.</seg>
+          <seg>Díaz Ayuso, Isabel.</seg>
+          <seg>Díaz-Pache Gosende, Carlos.</seg>
+          <seg>Espinar Mesa-Moles, María del Mar.</seg>
+          <seg>Eustache Soteldo, Gustavo Alaín.</seg>
+          <seg>Ezcurra Almansa, Alma Lucía.</seg>
+          <seg>Fernández Lara, Fernando.</seg>
+          <seg>38</seg>
+          <seg>Fernández-Lasquetty y Blanc, Francisco Javier.</seg>
+          <seg>Figuera Álvarez, Diego.</seg>
+          <seg>Fúster Lamelas, José Antonio.</seg>
+          <seg>García Díaz, Jorge.</seg>
+          <seg>García Gómez, Mónica.</seg>
+          <seg>García González, Rafael.</seg>
+          <seg>García Martín, Miguel Ángel.</seg>
+          <seg>García Robredo, Oliva Cristina.</seg>
+          <seg>García Sánchez, José Luis.</seg>
+          <seg>Gómez Perpinyà, Pablo.</seg>
+          <seg>González Álvarez, Cristina.</seg>
+          <seg>González Gómez, Jimena.</seg>
+          <seg>González Maestre, Carlos.</seg>
+          <seg>González Moreno, María Belén.</seg>
+          <seg>Guardiola Arévalo, Javier.</seg>
+          <seg>Gutiérrez Barreno, Laura.</seg>
+          <seg>Gutiérrez Benito, Santiago Eduardo.</seg>
+          <seg>Henríquez de Luna Losada, Íñigo.</seg>
+          <seg>De las Heras Tundidor, Paula Raquel.</seg>
+          <seg>Ibarrola de la Fuente, María Yolanda.</seg>
+          <seg>Jiménez Liébana, María Tatiana.</seg>
+          <seg>Lavín Moreno-Torres, Mónica.</seg>
+          <seg>Lobato Gandarias, Juan.</seg>
+          <seg>López-Valverde Argüeso, Miguel.</seg>
+          <seg>39</seg>
+          <seg>Lorenzo Brito, Leticia.</seg>
+          <seg>Lozano Sabroso, Marta.</seg>
+          <seg>Marbán de Frutos, Marta.</seg>
+          <seg>Martín Galán, Raúl.</seg>
+          <seg>Martín Jiménez, Guillermo.</seg>
+          <seg>Martín Martín, Paloma.</seg>
+          <seg>Martínez Abarca, Hugo.</seg>
+          <seg>Martínez Pérez, Rafael.</seg>
+          <seg>Martínez Rodríguez, Carlos Daniel.</seg>
+          <seg>Mena Romero, María del Carmen.</seg>
+          <seg>Menéndez Medrano, José Virgilio.</seg>
+          <seg>Monasterio San Martín, Rocío.</seg>
+          <seg>Monterrubio Hernando, Silvia.</seg>
+          <seg>Morales Porro, Lorena.</seg>
+          <seg>Moreno García, Jesús.</seg>
+          <seg>Moreno Vinués, Carlos.</seg>
+          <seg>Moruno Danzi, Jorge.</seg>
+          <seg>Muñoz Abrines, Pedro.</seg>
+          <seg>Murillo Moreno, Juan José.</seg>
+          <seg>Novillo Piris, Carlos.</seg>
+          <seg>Núñez Guijarro, José Enrique.</seg>
+          <seg>Núñez Huesca, Rafael.</seg>
+          <seg>Olite Lumbreras, Miguel.</seg>
+          <seg>Oliver Gómez de la Vega, Alberto.</seg>
+          <seg>40</seg>
+          <seg>Ortiz Claver, José María.</seg>
+          <seg>Padilla Bernáldez, Javier.</seg>
+          <seg>Padilla Estrada, Pablo José.</seg>
+          <seg>Paredes Choquehuanca, Diana Carol.</seg>
+          <seg>Parry Lafont, David Jonathan.</seg>
+          <seg>Pasarón González, Carlota.</seg>
+          <seg>Pastor Valdés, María.</seg>
+          <seg>Pérez Abraham, Juana Beatriz.</seg>
+          <seg>Pérez Moñino-Aranda, Isabel.</seg>
+          <seg>Pérez Muñoz, Alodia.</seg>
+          <seg>Platero San Román, Esther.</seg>
+          <seg>Portero de la Torre, Daniel.</seg>
+          <seg>Posse Praderas, Pablo.</seg>
+          <seg>Raboso García-Baquero, Eduardo.</seg>
+          <seg>Reyes Rivera, Patricia Isaura.</seg>
+          <seg>Rivero Cruz, Santiago José.</seg>
+          <seg>Rodrigo Domínguez, Jorge.</seg>
+          <seg>Rodríguez Asensio, Daniel.</seg>
+          <seg>Rubio Caballero, Daniel.</seg>
+          <seg>Ruiz Bartolomé, José Luis.</seg>
+          <seg>Ruiz Escudero, Enrique.</seg>
+          <seg>Rumayor Fernández, Miguel Ángel.</seg>
+          <seg>Samboal Ugena, Sandra.</seg>
+          <seg>Sánchez Domínguez, Antonio.</seg>
+          <seg>41</seg>
+          <seg>Sánchez Pérez, Alejandro.</seg>
+          <seg>Sánchez Prieto, Emilia.</seg>
+          <seg>Sánchez Serrano, José Antonio.</seg>
+          <seg>Sánchez-Camacho Pérez, Alicia.</seg>
+          <seg>De los Santos González, Jaime Miguel.</seg>
+          <seg>Serrano Sánchez-Capuchino, Alfonso Carlos.</seg>
+          <seg>Tejero Franco, Héctor.</seg>
+          <seg>Tomé González, Alberto.</seg>
+          <seg>Torija López, Alicia.</seg>
+          <seg>Vázquez Casavilla, Ignacio.</seg>
+          <seg>Vega de la Vara, Isabel.</seg>
+          <seg>Velasco Vidal-Abarca, Ana María.</seg>
+          <seg>Vigil González, Elisa Adela.</seg>
+          <seg>Villa Acosta, Manuela.</seg>
+          <seg>Vinagre Alcázar, Agustín.</seg>
+          <seg>Yordanov Atanasov, Nikolay.</seg>
+          <seg>Zarzalejo Carbajo, María Mercedes.</seg>
+          <seg>(Los diputados electos, conforme a lo dispuesto por el artículo 11 del Reglamento de la Asamblea de Madrid, prestan promesa o juramento de acatamiento de la Constitución española y del Estatuto de Autonomía de la Comunidad de Madrid).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u30">
+          <seg>Muchas gracias. Excelentísimas e ilustrísimas autoridades que nos acompañan en esta sesión constitutiva de la Asamblea de Madrid, señorías, señoras y señores, me dirijo a ustedes brevemente, en primer lugar, para felicitar a todos los miembros de la Mesa por su reciente elección y agradecer a sus señorías que nos han designado para desempeñar tan alta responsabilidad. De manera personal, quiero expresar mi profunda gratitud al Grupo Parlamentario Popular y muy especialmente a la presidenta en funciones de la Comunidad de Madrid, doña Isabel Díaz Ayuso, por haberme honrado al proponerme como candidato para presidir la Asamblea de Madrid. Gracias a quienes me han otorgado su confianza en la votación y, por supuesto, mi más absoluto respeto a quienes no lo</seg>
+          <seg>42</seg>
+          <seg>han hecho; confío que esforzándome en el trabajo día a día podré obtener al final la aprobación de unos y otros.</seg>
+          <seg>Tras la pandemia, su crisis económica y las consecuencias de la guerra de Ucrania tenemos por delante una legislatura con importantes retos. Los ciudadanos esperan de nosotros que nos esforcemos en la búsqueda del interés común. En este contexto, me comprometo a ser el presidente de todas sus señorías sin excepción y contribuir con equidad y con imparcialidad a que la relación de los grupos parlamentarios sea fluida y lo más fructífera posible, poniendo siempre a los ciudadanos en el centro de nuestra acción política.</seg>
+          <seg>Hace ya cuarenta años ingresé como funcionario en la Administración pública y desde entonces he intentado servir siempre al interés general con el máximo esfuerzo, tal y como aprendí de mis mayores. Es el mismo principio con el que he desempeñado distintos altos cargos en la Administración del Estado y en la Administración de la Comunidad de Madrid. Entré por primera vez en esta Asamblea en la calle de San Bernardo en el año 1997, compareciendo en pleno y comisión muchas veces durante los siguientes quince años. Luego, en 2015 fui elegido diputado, revalidando esa condición en 2019, 2021 y 2023. Ha sido y es un inmenso honor que siempre agradeceré a los madrileños.</seg>
+          <seg>Durante cuatro años fui portavoz de un grupo parlamentario en esta Asamblea y esa posición me permitió conocer más en profundidad el trabajo que se desarrolla aquí, por los diputados, por la Mesa, en la Junta de Portavoces, en las comisiones, por supuesto en el pleno, y por todo el personal de la Cámara; una labor del personal de la Cámara que probablemente es menos conocida por los ciudadanos y por los medios de comunicación, pero, sin duda, es absolutamente esencial. Esta trayectoria y esta experiencia que he contado, unidas a una enorme ilusión, estarán al servicio de la tarea que hoy asumo. Me comprometo a velar por el respeto estricto del Reglamento de la Asamblea, que es el instrumento que esta se ha dado para garantizar los derechos y la actuación de todos los diputados y los grupos políticos. Apelo a la mejor disposición para el entendimiento de todas sus señorías y el respeto mutuo, algo que es perfectamente compatible con la defensa firme de las convicciones y con el debate democrático. El contraste de puntos de vista ha de hacerse compatible con la cortesía parlamentaria que proclaman nuestras normas. Asumo la responsabilidad de velar para que en esta Cámara se cumplan todos estos principios porque son los que deben presidir la labor de un órgano de representación de nuestro Estado de derecho en el marco de nuestro Estatuto de Autonomía y de la Constitución.</seg>
+          <seg>Termino ya agradeciendo de antemano el respaldo de todos los miembros de la Mesa, con los que tendré que trabajar muy estrechamente, y también de los servicios de la Cámara, consciente como ya he dicho de hasta qué punto son indispensables. La voluntad democrática de los ciudadanos ha conformado esta Asamblea que se constituye hoy y en nuestras manos está no defraudar su confianza.</seg>
+          <seg>Tras estas palabras de salutación, y de acuerdo con el artículo 11, apartados 5 y 6, del Reglamento, se declara constituida la Asamblea de Madrid en su XIII legislatura, de lo que se dará</seg>
+          <seg>43</seg>
+          <seg>cuenta a su majestad el rey, al Senado, al Gobierno de la nación y a la presidencia de la Comunidad de Madrid.</seg>
+          <seg>De conformidad con el artículo 14.2 del Estatuto de Autonomía de la Comunidad de Madrid y el artículo 83.2 del Reglamento de la Asamblea, en la sesión constitutiva de la Cámara, y una vez constituida esta, la Diputación Permanente de la XII legislatura rendirá cuenta al pleno de los asuntos tratados y de las decisiones adoptadas desde la disolución de la XII legislatura. Para ello, el señor secretario segundo, don José Ignacio Arias Moreno, procederá a dar lectura del informe de la Diputación Permanente.</seg>
+        </u>
+        <u who="#secretario-segundo" ana="#chair #turno.intervencion" xml:id="u31">
+          <seg>Presidente. “Informe de la Diputación Permanente de la Asamblea de Madrid, fin de la XII legislatura. Extinguido, con fecha 26 de mayo de 2023, el mandato parlamentario de la XII legislatura de la Asamblea de Madrid, por caducidad del plazo previsto al efecto en el artículo 10 del Estatuto de Autonomía de la Comunidad de Madrid, la Diputación Permanente, de acuerdo con lo dispuesto en los artículos 14.2 del Estatuto de Autonomía de la Comunidad de Madrid y 79 del Reglamento de la Asamblea, entró en funciones, sin que haya celebrado sesión alguna. Por su parte, la Mesa de la Diputación Permanente celebró sesión el día 8 de junio de 2023.” Gracias, presidente.</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u32">
+          <seg>Muchas gracias. Señorías, cumplimentado en su integridad el orden del día de esta sesión constitutiva, y de conformidad con lo dispuesto en el artículo 11.5 del Reglamento de la Asamblea de Madrid, se levanta la sesión. Muchas gracias. (Aplausos).</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 12 horas y 12 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

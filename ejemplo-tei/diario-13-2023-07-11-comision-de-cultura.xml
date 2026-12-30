@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2023-07-11-comision-de-cultura-13" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 13, Comisión de Cultura, 2023-07-11 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Cultura</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Cultura, 2023-07-11</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="8" xml:lang="es">8 intervenciones</measure>
+        <measure unit="words" quantity="1916" xml:lang="es">1916 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 13</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2023-07-11">2023-07-11</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="1">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="1">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="100">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="38">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="8">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Cultura</name>
+          <date when="2023-07-11">2023-07-11</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día 281 282 283</head>
+        <note type="transcriber">(Se abre la sesión a las 12 horas y 30 minutos).</note>
+        <u who="#vicepresidente-tercero" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días. Señorías, se abre la sesión. Primer punto del orden del día.</seg>
+          <seg>Lectura de los acuerdos de la Mesa sobre composición e integración de la Comisión.</seg>
+          <seg>De conformidad con lo previsto en los artículos 62 y 72 del Reglamento de la Asamblea, vamos a proceder a la constitución de la Comisión de Cultura como comisión permanente legislativa. En virtud de lo dispuesto en el artículo 63 del Reglamento, la Mesa de la Cámara, oída la Junta de Portavoces en su reunión celebrada el 30 de junio de 2023, acordó que la Comisión de Cultura estará compuesta por 17 diputados y diputadas, correspondiendo a cada grupo parlamentario, en proporción a su importancia numérica en la Asamblea, los siguientes miembros:</seg>
+          <seg>Grupo Parlamentario Popular: 10 diputados y diputadas.</seg>
+          <seg>Grupo Parlamentario Más Madrid: 3 diputados y diputadas.</seg>
+          <seg>Grupo Parlamentario Socialista: 3 diputados y diputadas.</seg>
+          <seg>Grupo Parlamentario Vox en Madrid: 1 diputado o diputada.</seg>
+          <seg>En su reunión de 7 de julio de 2023, la Mesa de la Asamblea, en cumplimiento de lo establecido en el artículo 64.1 del Reglamento de la Asamblea, declaró formalmente la integración de la Comisión de Cultura, tomando como miembros de la misma a los diputados y diputadas previamente designados ante la Mesa de la Cámara por los grupos parlamentarios. Seguidamente, la señora letrada dará lectura a esta declaración formal; por favor.</seg>
+        </u>
+        <u who="#letrada-comision-de-cultura" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Gracias, presidente. “Acuerdo. De conformidad con lo dispuesto en los artículos 64.1 y 72 del Reglamento de la Asamblea de Madrid, la Mesa acuerda designar a los miembros de las comisiones una vez revisados los escritos recibidos de los grupos parlamentarios y declarar formalmente la integración de la Comisión de Cultura en la forma siguiente:</seg>
+          <seg>Grupo Parlamentario Popular:</seg>
+          <seg>D. Pedro María Corral Corral, portavoz.</seg>
+          <seg>D.ª Sandra Samboal Ugena, portavoz adjunta.</seg>
+          <seg>D. Eduardo Raboso García-Baquero.</seg>
+          <seg>D. Nikolay Yordanov Atanasov.</seg>
+          <seg>D.ª Isabel Vega de la Vara.</seg>
+          <seg>275</seg>
+          <seg>D.ª Carlota Pasarón González.</seg>
+          <seg>D.ª Mirina Cortés Ortega.</seg>
+          <seg>D.ª Mónica Lavín Moreno-Torres.</seg>
+          <seg>D.ª Alicia Sánchez-Camacho Pérez.</seg>
+          <seg>D. José Virgilio Menéndez Medrano.</seg>
+          <seg>Grupo Parlamentario Más Madrid:</seg>
+          <seg>D.ª Jazmín Beirak Ulanosky, portavoz.</seg>
+          <seg>D.ª Diana Carol Paredes Choquehuanca, portavoz adjunta.</seg>
+          <seg>D.ª Beatriz Borrás Vergel.</seg>
+          <seg>Grupo Parlamentario Socialista:</seg>
+          <seg>D.ª Manuela Villa Acosta, portavoz.</seg>
+          <seg>D.ª María del Mar Espinar Mesa-Moles, portavoz adjunta.</seg>
+          <seg>D. Guillermo Martín Jiménez.</seg>
+          <seg>Grupo Parlamentario Vox en Madrid:</seg>
+          <seg>D.ª María Belén González Moreno, portavoz”.</seg>
+        </u>
+        <u who="#vicepresidente-tercero" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Punto segundo del orden del día. A continuación, y según lo establecido en el artículo 65 del Reglamento, tendrá lugar la elección de la Mesa de la Comisión, que estará compuesta por una presidencia, una vicepresidencia y una secretaría.</seg>
+          <seg>Elección de la Mesa de la Comisión.</seg>
+          <seg>Esta elección se verificará de acuerdo con lo establecido en los artículos 51 y 52 del Reglamento de la Cámara para los miembros de la Mesa de la Asamblea adaptados al número de vacantes a cubrir. En todos los casos, estas elecciones se realizarán mediante votación secreta por papeletas, según lo dispuesto en el apartado 1 del artículo 52 del Reglamento.</seg>
+          <seg>En la primera votación serán elegidas la presidencia y la vicepresidencia. A tal efecto cada diputado y diputada escribirá un solo nombre en la papeleta correspondiente, la de color azul, de la que ya disponen sus señorías. Resultarán elegidos, por orden sucesivo, los dos diputados o diputadas que</seg>
+          <seg>276</seg>
+          <seg>obtengan mayor número de votos. Si en la votación se produjese empate, se celebrarán sucesivas votaciones entre los candidatos o candidatas igualados en votos hasta que el empate quede dirimido. Si en la cuarta votación persistiera el empate, será proclamado el candidato o la candidata que forme parte de la candidatura más votada en las elecciones a la Asamblea de Madrid del pasado 28 de mayo de 2023.</seg>
+          <seg>En la segunda votación se elegirá la secretaría. Cada diputado escribirá un solo nombre en la papeleta correspondiente, la de color verde, resultando elegido el diputado o diputada que obtenga el mayor número de votos. En caso de empate, se celebrarán sucesivas votaciones en los mismos términos. Si en la cuarta votación persistiera el empate, se considerará elegido o elegida el diputado o diputada que forme parte de la candidatura más votada en las elecciones autonómicas pasadas.</seg>
+          <seg>Asimismo se informa de que, en virtud de lo dispuesto en el artículo 120 del Reglamento de la Asamblea, durante el desarrollo de la votación esta presidencia no concederá el uso de la palabra a ningún diputado ni diputada y ninguno podrá entrar en la sala ni abandonarla, salvo en caso de fuerza mayor y siempre con la venia de esta presidencia.</seg>
+          <seg>Antes de iniciarse la votación, y siguiendo lo preceptuado en el artículo 64.2, último párrafo, del Reglamento de la Cámara, se ruega a los grupos parlamentarios que comuniquen, en su caso, las sustituciones de sus miembros. ¿Por el Grupo Parlamentario Vox? (Pausa.) ¿Por el Grupo Parlamentario Socialista? (Pausa.) ¿Por el Grupo Parlamentario Más Madrid? (Pausa.) ¿Por el Grupo Parlamentario Popular? (Pausa).</seg>
+          <seg>Señor ujier, cierre las puertas. Se inicia la votación para la elección de la presidencia y de la vicepresidencia. Procede la señora letrada al llamamiento nominal de los diputados y diputadas, por orden alfabético, para que depositen la papeleta en la urna correspondiente.</seg>
+        </u>
+        <u who="#letrada-comision-de-cultura" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Gracias, señor presidente.</seg>
+          <seg>D.ª Jazmín Beirak Ulanosky.</seg>
+          <seg>D.ª Beatriz Borrás Vergel.</seg>
+          <seg>D. Pedro María Corral Corral.</seg>
+          <seg>D.ª Mirina Cortés Ortega.</seg>
+          <seg>D.ª María del Mar Espinar Mesa-Moles.</seg>
+          <seg>D.ª María Belén González Moreno.</seg>
+          <seg>D.ª Mónica Lavín Moreno-Torres.</seg>
+          <seg>D. Guillermo Martín Jiménez.</seg>
+          <seg>277</seg>
+          <seg>D. José Virgilio Menéndez Medrano.</seg>
+          <seg>D.ª Diana Carol Paredes Choquehuanca.</seg>
+          <seg>D.ª Carlota Pasarón González.</seg>
+          <seg>D.ª Sandra Samboal Ugena.</seg>
+          <seg>D.ª Alicia Sánchez-Camacho Pérez.</seg>
+          <seg>D.ª Isabel Vega de la Vara.</seg>
+          <seg>D.ª Manuela Villa Acosta.</seg>
+          <seg>D. Nikolay Yordanov Atanasov.</seg>
+        </u>
+        <u who="#vicepresidente-tercero" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>A continuación, la señora letrada efectuará el recuento en voz alta de los votos emitidos. (Pausa).</seg>
+          <seg>La votación arroja el siguiente resultado: don Nikolay Yordanov Atanasov, 9 votos; don Guillermo Martín Jiménez, 5 votos, y doña María Belén González Moreno, 1 voto. Por consiguiente, en función de los resultados de la votación, se proclama presidente de la Comisión de Cultura a don Nikolay Yordanov Atanasov y vicepresidente de la misma a don Guillermo Martín Jiménez.</seg>
+          <seg>A continuación procedemos a la elección de la secretaría. A tal efecto, cada diputado o diputada escribirá un solo nombre en la papeleta correspondiente, la de color verde, y saldrá elegido, como he dicho antes, el diputado o diputada que obtenga mayor número de votos. Le ruego, por favor, señora letrada, que pase al llamamiento nominal de los diputados y diputadas, por orden alfabético, para que depositen la papeleta en la urna correspondiente.</seg>
+        </u>
+        <u who="#letrada-comision-de-cultura" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Gracias, presidente.</seg>
+          <seg>D.ª Jazmín Beirak Ulanosky... (Pausa).</seg>
+          <seg>D.ª Beatriz Borrás Vergel.</seg>
+          <seg>D. Pedro María Corral Corral.</seg>
+          <seg>D.ª Mirina Cortés Ortega.</seg>
+          <seg>D.ª María del Mar Espinar Mesa-Moles.</seg>
+          <seg>D.ª María Belén González Moreno.</seg>
+          <seg>D.ª Mónica Lavín Moreno-Torres.</seg>
+          <seg>278</seg>
+          <seg>D. Guillermo Martín Jiménez.</seg>
+          <seg>D. José Virgilio Menéndez Medrano.</seg>
+          <seg>D.ª Diana Carol Paredes Choquehuanca.</seg>
+          <seg>D.ª Carlota Pasarón González.</seg>
+          <seg>D. Eduardo Raboso García-Baquero.</seg>
+          <seg>D.ª Sandra Samboal Ugena.</seg>
+          <seg>D.ª Alicia Sánchez-Camacho Pérez.</seg>
+          <seg>D.ª Isabel Vega de la Vara.</seg>
+          <seg>D.ª Manuela Villa Acosta.</seg>
+          <seg>D. Nikolay Yordanov Atanasov.</seg>
+        </u>
+        <u who="#vicepresidente-tercero" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Bien. Acto seguido, la señora letrada efectuará la lectura y el recuento, en voz alta, de los votos emitidos. (Pausa).</seg>
+          <seg>La votación arroja el siguiente resultado: doña Isabel Vega de la Vara, 9 votos; doña María Belén González Moreno, 1 voto, y en blanco, 6 votos. Por consiguiente, en función de los resultados de la votación, se proclama secretaria de la Comisión de Cultura a doña Isabel Vega de la Vara.</seg>
+          <seg>Finalizadas las votaciones, los elegidos o elegidas ocuparán sus puestos en la Mesa, con lo que se considera constituida la comisión y concluidas las funciones de esta presidencia en el seno de la misma. Muchas gracias y enhorabuena.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u8">
+          <seg>Buenos días, señorías. Lo primero que quiero hacer es daros la bienvenida a todos. Es un placer para mí estar aquí al frente de la Comisión de Cultura y estoy seguro de que vamos a desarrollar unos magníficos trabajos por la Comunidad de Madrid.</seg>
+          <seg>Una vez constituida esta comisión, se solicita de la misma, de conformidad con el artículo 107.3 del Reglamento, la inclusión de un asunto en el orden del día: se trataría de la delegación por parte de esta comisión en esta Mesa del ejercicio de las facultades previstas en los artículos 70 y 221 del Reglamento. ¿Acepta la comisión el tratamiento de este asunto? (Pausa.) Se considera aceptado por asentimiento.</seg>
+          <seg>Delegación en la Mesa de la Comisión de la facultad de adopción de los acuerdos previstos en los artículos 70.1 y 221 del Reglamento de la Asamblea.</seg>
+          <seg>279</seg>
+          <seg>El artículo 70.2 del Reglamento de la Asamblea prevé la delegación de la comisión en su Mesa de las competencias para la adopción de los acuerdos que el artículo 70.1 del Reglamento atribuye a la comisión. Estos acuerdos son los siguientes:</seg>
+          <seg>“a) Solicitar del Consejo de Gobierno los datos, informes y documentos que obren en poder de este como consecuencia de actuaciones administrativas realizadas por la Administración pública de la Comunidad de Madrid. El Consejo de Gobierno deberá, en plazo no superior a treinta días y para su más conveniente traslado a la comisión solicitante, facilitar los datos, informes y documentos solicitados, o manifestar las razones fundadas en Derecho que lo impidan, siendo de aplicación a estos efectos lo establecido en el artículo 18.3 y 4 del Reglamento.</seg>
+          <seg>“b) Solicitar de la Administración del Estado o de la Administración local los datos, informes o documentos que tengan a bien proporcionar sobre materias que sean de competencia o de interés de la Comunidad de Madrid.</seg>
+          <seg>“c) Requerir la comparecencia ante ellas de los miembros del Consejo de Gobierno competentes por razón de la materia para que informen a la comisión acerca de los extremos sobre los que fueran requeridos, en los términos previstos en el artículo 209.1 b) del Reglamento de la Cámara.</seg>
+          <seg>“d) Requerir la comparecencia ante ellas de las autoridades y funcionarios públicos de la Comunidad de Madrid competentes por razón de la materia para que informen a la comisión acerca de los extremos sobre los que fueran requeridos, en los términos previstos en el artículo 210.1 del Reglamento de la Cámara.</seg>
+          <seg>“e) Formular invitación de comparecencia ante ellas de otras entidades o personas a efectos de informe y asesoramiento, según lo dispuesto en el artículo 211.1 del Reglamento de la Cámara”.</seg>
+          <seg>Por su parte, el artículo 221.3 del Reglamento permite la delegación de la comisión en su respectiva Mesa de la competencia para adoptar los acuerdos a los que se refiere el artículo 221.2. Estos acuerdos son los siguientes:</seg>
+          <seg>“a) Solicitar del Consejo de Administración de la entidad los datos, informes o documentos que obren en poder de este como consecuencia de las actuaciones realizadas en el ejercicio de sus funciones. El Consejo de Administración deberá, en un plazo no superior a treinta días y para su más conveniente traslado a la comisión solicitante, facilitar los datos, informes o documentos solicitados, o manifestar las razones fundadas en Derecho que lo impidan, siendo de aplicación a estos efectos lo establecido en el artículo 18.3 y 4 del presente Reglamento.</seg>
+          <seg>“b) Requerir la comparecencia ante ellas del presidente del Consejo de Administración, del consejero delegado, del director general, gerente o cargos asimilados de la entidad para que informen a la comisión acerca de los extremos sobre los que fueran requeridos, en los términos previstos en los artículos 70.1 d) y 210.1 de este Reglamento”.</seg>
+          <seg>280</seg>
+          <seg>¿Efectúa la comisión la delegación en esta Mesa para la adopción de los citados acuerdos? (Pausa.) La delegación queda efectuada por asentimiento.</seg>
+          <seg>Señorías, cumplimentado en su integridad el orden del día de esta sesión constitutiva, se levanta la sesión. Muchísimas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 12 horas y 50 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
