@@ -1297,3 +1297,41 @@ regenerando desde la raíz como hasta ahora) o copiar a mano a
 convertir → raíz → derivados/meta → base de datos. Los scripts de
 análisis y `particionar_base_datos.py` ya buscan en
 `<organo>/<año>/`. Traducción al inglés: al final, sin cambio.
+
+## Tanda 34 (2026-12-30 ~16:43 CET)
+
+Bucle vivo al revisar (sin traducción, relanzado en la tanda 33):
+descarga ya completa, 1.056/1.056 fichas, 974 PDF, 80 sin
+transcripción, 2 errores declarados en la tanda 30.
+Interrupciones acumuladas: 30.
+
+Integrada la tanda 34: 23 sesiones completas y validadas en la
+salida local (Diarios 43-52, 54-66, sin traducción; el 67 estaba en
+curso y queda para la siguiente), solo ligero en la estructura
+nueva `ejemplo-tei/<organo>/<año>/` (TEI, -meta regenerado desde la
+raíz, .registry; derivados pesados .ana/.conllu/.vert en local para
+release por órgano). Raíz reconstruida con `--incluir-organos` y
+validada RNG: **656 sesiones** (49 Sanidad + 607 resto), 55.763
+turnos, 788 personas, 0 @who sin registro. Aviso de raíz:
+@vicepresidente-tercero usado en 8 órganos, posible colisión de
+identificador genérico de Mesa a resolver en el conversor. Base de
+datos partida regenerada: 656 sesiones, 80 particiones.
+
+Hecho por órgano (integrado): Presupuestos y Hacienda 68; Pleno 55;
+Sanidad 49; Turismo y Deporte 40; Familia y Asuntos Sociales,
+Medio Ambiente/Agricultura/Interior y Educación/Ciencia/
+Universidades 39; Digitalización 38; Presidencia/Justicia/
+Administración Local y Cultura 37; Vivienda/Transportes/
+Infraestructuras 35; Economía y Empleo 33; Políticas Integrales de
+la Discapacidad 22; Vigilancia de las Contrataciones 21; Mujer,
+Juventud y Radio Televisión Madrid 20; Participación 14; Estudio de
+la Droga 13; Estudio del Concierto Singular de Cataluña 10; Estudio
+«ley de Nietos» 3; Estatuto de Autonomía y Estudio de la
+Tecnología/Infancia 2. Pendiente: 226 sesiones del denominador
+cerrado de 882 con Diario (833 fuera de Sanidad + 49 de Sanidad;
+656 integradas). Los Diarios de la Comisión de Investigación
+cátedras UCM con slug demasiado largo siguen pendientes de acortar
+el slug, no codificados. Bloqueo: ninguno; sesiones no descargables
+declaradas en la tanda 30. Traducción al inglés: al final, tras
+descarga y etiquetado completos (decisión de Rojo del 2026-12-29
+17:07 CET).
