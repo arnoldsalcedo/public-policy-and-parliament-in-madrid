@@ -1,0 +1,550 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2023-12-15-comision-de-presidencia-justicia-y-administracion-local-110" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 110, Comisión de Presidencia, Justicia y Administración Local, 2023-12-15 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Presidencia, Justicia y Administración Local</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Presidencia, Justicia y Administración Local, 2023-12-15</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="85" xml:lang="es">85 intervenciones</measure>
+        <measure unit="words" quantity="11210" xml:lang="es">11210 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 110</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2023-12-15">2023-12-15</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="2">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="2">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="268">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="38">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="85">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Presidencia, Justicia y Administración Local</name>
+          <date when="2023-12-15">2023-12-15</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 8 horas y 36 minutos).</note>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días a todos. Vamos a dar comienzo a la comisión. En primer lugar, y antes de pasar al orden del día...</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Perdón, presidenta. Quería, antes de empezar la sesión, comentar un tema en relación con el acta que nos han enviado esta misma mañana: la modificación del acta, que creo que no corresponde con lo que ayer aquí pasó.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Explíquese, porque yo creo que sí corresponde.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>En el último punto, en relación con la sesión de la Comisión del día 18 de diciembre, en concreto, pone: “La presidenta solicita a los grupos parlamentarios que comuniquen lo que quieren incluir en el orden del día...” -ta, ta, ta- “La portavoz del Grupo Parlamentario Socialista dice que no tenía pensado celebrar la comisión porque entendían que, al estar convocados en sesión de presupuestos, no habría sesión...” (Rumores.) Hombre, porque entendía que, si es el acta de lo de ayer, tendremos que aclarar primero el acta de ayer. (Rumores.) Bueno, el acta en relación con la Mesa de ayer, que es posterior... (Rumores.) ¿Ruegos y preguntas? (Rumores.) Perfecto, sin problema.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u5">
+          <seg>Presidenta, tengo una cuestión previa relacionada con la sesión de hoy. Antes de comenzar la sesión, quería...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u6">
+          <seg>Si no hemos comenzado la sesión, es difícil que presente usted nada. Vamos, primero, a comenzar la sesión. Pido a todos los grupos, por favor, que me digan si hay alguna sustitución.</seg>
+        </u>
+        <u who="#menendez-medrano" ana="#regular #turno.intervencion" xml:id="u7">
+          <seg>Buenos días a todos. Nuestras sustituciones son: Nikolay Yordanov por Ana Millán, y Juan Carlos Carretero por Lorenzo.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u8">
+          <seg>Muchas gracias. También quisiera preguntar a los grupos parlamentarios si hay alguna enmienda transaccional que quieran presentar.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u9">
+          <seg>Yo tengo una sustitución, presidenta.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u10">
+          <seg>Perdón. ¿Sí?</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u11">
+          <seg>Yo misma, Ana Cuartero, sustituiré a Isabel Pérez Moñino como portavoz, y dividiré mi turno de intervención con la diputada Ana Velasco, participando los primeros cinco minutos Ana Velasco y los segundos cinco minutos yo. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u12">
+          <seg>Muy bien. Gracias, señoría. ¿Alguna enmienda transaccional que se vaya a presentar? (Pausa.) ¿Ninguna? (Pausa.) Muy bien. Pasamos entonces al primer punto del orden del día.</seg>
+          <seg>4826</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u13">
+          <seg>Como cuestión previa... ¿Ahora sí puedo? Porque influye en el orden del día de la sesión.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u14">
+          <seg>Señoría.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u15">
+          <seg>Quería presentar a la Mesa un escrito, en el que solicitamos, por un lado, que se reconsidere la posición tomada ayer de no enviar para la valoración del Gobierno la enmienda de Más Madrid que supone una modificación de los créditos, y, por otro lado, que las enmiendas puedan ser votadas individualmente. Como no está abierto el registro, entregaré a la letrada una copia del escrito que vamos a presentar en cuanto abra, y, automáticamente, en cuanto llegue el escrito registrado, le haré entrega de otra copia con el número correspondiente de registro. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u16">
+          <seg>Muy bien. ¿Sí, señoría?</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u17">
+          <seg>Yo quiero dejar constancia de lo que ha pasado, antes de empezar la comisión, para que quede registrado. El acta de la Mesa de ayer, que da lugar a esta comisión, se nos envió a las 10 horas y 8 minutos de la noche, con el registro de esta Asamblea cerrado y sin que haya registro electrónico 24 horas al día. Se convocó una comisión a las 8:30 de la mañana, cuando el registro abre a las 9 horas de la mañana, sin que haya, insisto, registro electrónico 24 horas al día, como mandata la ley. De acuerdo con el artículo 143.3 del Reglamento de la Asamblea de Madrid, desde que se notifica, se abre un periodo de tres días para presentar reconsideraciones. Respecto a los acuerdos de ayer, ese periodo empezaría hoy, y nosotros tenemos interés en solicitar una reconsideración, que afecta al orden del día de la comisión de hoy. Por lo tanto, hemos presentado a la Mesa, no al registro -porque es imposible, porque se ha convocado para que no haya registro-, un escrito solicitando la suspensión de esta comisión, porque no se ha ejecutado el plazo de reconsideración al que tenemos derecho los diputados. La Mesa ha tenido a bien no aceptar esa suspensión, y entiendo que lo mantiene ante esta solicitud. Quiero que conste en acta que se ha denegado esa reconsideración, a la que tenemos derecho de acuerdo con el artículo 143.3 del Reglamento de la Asamblea de Madrid.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u18">
+          <seg>Señoría, esta presidenta le ha dicho que en el momento en que esté presentado en registro se suspenderá la...</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u19">
+          <seg>Efectivamente. Un registro que es imposible en los plazos que hemos tenido.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u20">
+          <seg>Se suspenderá cuando esté registrada. En estos momentos, no está registrada. El registro abre a las 9 horas; en cuanto esté registrado, esta presidenta no tendrá ningún inconveniente en suspender la comisión.</seg>
+          <seg>Debate y votación de las enmiendas a la PROP.L-5(XIII)/2023 RGEP.14618, de medidas para la simplificación y mejora de la eficacia de instituciones y organismos de la Comunidad de Madrid y aprobación del Dictamen de dicha Proposición de Ley.</seg>
+          <seg>4827</seg>
+          <seg>De conformidad con el artículo 143.1, párrafo segundo, del Reglamento de la Mesa, la comisión ha acordado admitir a trámite todas las enmiendas al articulado presentadas por los grupos parlamentarios Vox en Madrid, Socialista, Más Madrid y Popular, y ordenar el debate y votación de la siguiente manera: el debate se desarrollará con un primer turno de intervención, de diez minutos para cada grupo parlamentario, de menor a mayor, para fijar posición respecto a la Proposición de Ley 5/23 y enmiendas al articulado presentadas; posteriormente tendrá lugar un segundo turno de intervención de los grupos parlamentarios que lo deseen, por un tiempo máximo de tres minutos, de réplica o posicionamiento. Concluido el debate de las enmiendas y de la proposición de ley, se procederá a la votación conforme al siguiente esquema: en primer lugar, se votarán las enmiendas de los grupos parlamentarios por artículos y, después, el artículo de la ley; a continuación se procederá a la votación de las enmiendas; luego, la exposición de motivos de la proposición de ley; después, se votará esta, y, finalmente, se votará el dictamen de la comisión con la incorporación de las enmiendas aprobadas al texto de la proposición de ley. Como verán sus señorías, después de celebrada la Mesa de ayer, esta ha reconsiderado sus peticiones y ha ordenado así el debate para que puedan ser votadas una a una todas las enmiendas.</seg>
+          <seg>Una vez explicado cómo se va a sustanciar la sesión, se abre el turno de intervención de los grupos parlamentarios, de mayor a menor, para defender sus enmiendas y fijar su posición, por un tiempo de diez minutos. Tiene la palabra la portavoz del Grupo Parlamentario Vox; cuando quiera, señoría.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u21">
+          <seg>Buenos días. Yo voy a centrar mi intervención en las modificaciones de la Ley 8/2015. Tengo que decir que la premura de esta reunión no me ha permitido revisar todo en profundidad; no obstante, en primer lugar, voy a hablar sobre las modificaciones que se han hecho en el Partido Popular a la ley; es decir, se modifican a sí mismos. Yo creo que el motivo de enmendarse a sí mismos es que tenían un informe jurídico que les decía que no estaban ajustándose a la ley ni cumpliendo el Reglamento de la propia comunidad; por eso, de alguna manera -de alguna manera, pero no lo suficiente-, recuperan funciones para esta comisión de la Asamblea. Por ejemplo, recuperan que va a determinar la idoneidad del nombramiento del director general -lo habían eliminado- , a convocar al candidato para verificar si cumple con los requisitos -eso lo habían eliminado también-, y que se trasladará su criterio a la Junta General de Accionistas -el traslado de criterio no significa una toma de decisión-. También dicen que la comisión será informada de la propuesta de sustituto y que ratificará su idoneidad -bien-, eliminan la concreción de quiénes serán los 15 miembros que conformarán el consejo y dicen que será la comisión la que los proponga -eso también está bien-. En cualquier caso, nosotros consideramos que son cambios que no se deberían haber hecho, y que debería haberse dejado la ley como estaba.</seg>
+          <seg>Por otra parte, creemos que todas estas modificaciones que se pretenden introducir en la ley siguen hurtando a la Asamblea de Madrid, a pesar de las enmiendas que se ha hecho a sí mismo el Partido Popular, de buena parte de sus funciones de control, y dan al Gobierno de la comunidad campo libre para hacer y deshacer a su antojo, que es el motivo real de los cambios en la ley. Por ejemplo, algo que no han modificado en sus enmiendas es que abre la puerta a que puedan incorporarse a los</seg>
+          <seg>4828</seg>
+          <seg>informativos profesionales que no sean periodistas y a la externalización de su producción. Por otro lado, permite que la carta básica se convierta en imperecedera, al igual que el contrato-programa; elimina la transparencia financiera, como ya he dicho; priva al consejo de administración de su función de gobierno de Radio Televisión Madrid; elimina la creación del consejo de redacción, y, además, lo sitúan absolutamente en manos del grupo que los ha nombrado -porque eso tampoco lo han modificado- . Por otra parte, dan mucho más poder a la Junta General de Accionistas y al consejo de administración, en detrimento de esta Asamblea. Y algo muy importante, se les permite tener intereses en empresas de producción de programas, cuando hay que recordar que Radio Televisión Madrid va a recibir casi 100 millones de euros de dinero público, de todos los madrileños, y eso no puede terminar en productoras de los propios directivos de la empresa ya que sería gravísimo. Por otra parte, nosotros también nos oponemos a que el director general sea considerado alto cargo y a que, de facto, su mandato sea renovable in aeternum.</seg>
+          <seg>En principio, nosotros hemos presentado bastantes enmiendas. No vamos a aceptar las enmiendas del resto de grupos y vamos a votar las nuestras. Nos preocupa mucho esta modificación de la ley, y esperamos que acepten las enmiendas que vamos a presentar. Muchas gracias.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u22">
+          <seg>Continúo yo con las enmiendas al resto de los textos legales. Efectivamente, el Grupo Parlamentario Popular ha presentado enmiendas en cuanto a la Ley de Profesionalización del Sermas. Queremos recordar que nos vamos a oponer a estas enmiendas, porque, igual que con la Ley de la Cámara de Cuentas, la Ley de Profesionalización del Sermas -acortando el nombre- nunca ha sido desarrollada. Por lo tanto, consideramos que la posición del Partido Popular responde más a su oposición a una ley que nunca quiso aprobar, pero entonces no tenía la mayoría suficiente, como tiene ahora, para legislar en solitario. Por tanto, lo que hacen ahora es eliminar aquellos preceptos que les resultan molestos, y de una forma bastante dudosa en cuanto a la metodología para su tramitación. No se puede vender como urgente algo que lleva parado, en este caso, desde el año 2017. Es decir, que después de seis años de paralización de la implementación de un reglamento para la profesionalización de todos los trabajadores sanitarios se haga con urgencia, cuando alcanzan la mayoría absoluta, es bastante discutible.</seg>
+          <seg>En cuanto a las modificaciones, o correcciones, que se han querido hacer respecto a la Ley de Transparencia y Protección de Datos, aunque, como dije ayer en mi intervención, pretenden dar un baño de independencia al organismo que constituyen tanto para la transparencia como para la protección de datos, como se ha dicho en varias ocasiones ya, son dos conceptos jurídicos contrapuestos, y lo que tienen que hacer es una balanza; digamos, poner en equilibrio el derecho de acceso a los datos que maneja el Gobierno por parte de los ciudadanos y el derecho a la intimidad de las personas, la protección de datos de carácter personal, y no solo para aquellas personas que forman parte del Gobierno, porque, en un determinado momento, el derecho de los ciudadanos a conocer los datos debe prevalecer sobre determinados aspectos que podrían ser propios de la intimidad. Por ejemplo, mientras yo no ejerza una actividad pública, nadie tiene por qué conocer mi expediente académico, pero, desde el momento en que yo soy una autoridad y se publica en el Portal de Transparencia mi titulación, evidentemente, cualquier ciudadano podría solicitar que yo acreditase esa</seg>
+          <seg>4829</seg>
+          <seg>titulación. Y, si ese expediente estuviera abierto en el Consejo de Transparencia por una negativa a publicar mis calificaciones personales, sería bastante poco razonable que, debido a la modificación de la Ley de Transparencia, se dijera que el cambio de los consejeros de Transparencia haría cambiar de manos a los responsables de dirimir el correspondiente expediente. Eso es algo que creo que todos entendemos y que nos costaría disculpar en caso de que fuera otro grupo parlamentario el que impulsase semejante modificación.</seg>
+          <seg>Respecto a las enmiendas a la Cámara de Cuentas, creo que no ha hecho ninguna el Partido Popular. Sí las ha hecho el Partido Socialista, sí las ha hecho Más Madrid. Respecto a las de Más Madrid, nos abstendremos, porque son bastante similares a las que ha hecho nuestro propio grupo parlamentario. Respecto a las del partido Socialista a la Cámara de Cuentas, votaremos en contra de la enmienda número 8, donde proponen un aumento a cinco consejeros, siendo el razonamiento el mismo por el que nos oponemos tanto a la modificación de la Ley de Profesionalización como a esta, y es que son leyes a las que no se ha dado la oportunidad de desplegar sus efectos y, por lo tanto, de poder valorar realmente si el bien que perseguían cuando se formularon y votaron -recuerdo, por unanimidad de todos los grupos parlamentarios presentes- se ha conseguido, o no se ha conseguido. Se ha producido un bloqueo sistemático, y no vamos a apoyar nada que no sea realmente mejorar lo que ya se hizo. Es decir, como proponemos nosotros con nuestras enmiendas, se podría mejorar la forma de dar transparencia a esa elección de consejeros mediante unos procedimientos abiertos, los denominados querying, en los que haya una participación de todos los ciudadanos; un concurso abierto, en el que puedan presentar sus candidaturas, y, a partir de ahí, que los grupos parlamentarios propongan de entre todos aquellos ciudadanos que se hayan presentado voluntariamente para ocupar esos puestos. Eso sí sería una mejora respecto a la ley que había, y no supondría un paso hacia atrás, no supondría derogar aquello que ya se aprobó como mejora, sino seguir en la misma línea de conseguir un consejo independiente y de profesionalidad acreditada para la Cámara de Cuentas. Todo el resto significa recuperar el número de consejeros sin que haya una justificación de por qué cinco son mejor que tres, o por qué siete consejeros son mejor que tres.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u23">
+          <seg>Señoría, vaya terminando, que han pasado ya los cinco minutos.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u24">
+          <seg>Para terminar, simplemente decir que, como se ve, es imposible, por el tiempo que tenemos, debatir y tratar nuestra posición relativa. Lo hemos intentado hacer, pero mi compañera solo ha podido valorar nuestra posición respecto a las enmiendas del Partido Popular para la Ley de Telemadrid, cuando hay enmiendas de los otros grupos parlamentarios, y, por mi parte, solo he podido, de forma muy, muy escueta, y muy sucinta, manifestar nuestra posición respecto a las enmiendas de otros grupos.</seg>
+          <seg>Desde nuestro punto de vista, este debate es absolutamente insuficiente para llevar a cabo esta ley. No se debería confundir la urgencia. Podríamos haber alargado esta sesión durante el día de hoy todo lo que se hubiera querido, todo lo que hubiera sido necesario, porque una cosa es la urgencia y otra cosa es el debate que debemos tener en esta comisión no habiendo tenido ponencia para poder</seg>
+          <seg>4830</seg>
+          <seg>sacar adelante un texto, sin un debate real sobre las enmiendas presentadas, porque todos tenemos derecho a que nuestras enmiendas sean valoradas por todos los grupos parlamentarios. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u25">
+          <seg>Gracias, señoría. A continuación tiene la palabra el Grupo Parlamentario Socialista por tiempo de diez minutos.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u26">
+          <seg>Gracias, presidenta. Realmente, el conjunto de enmiendas que hoy se traen aquí -que trae, en este caso, el Grupo Parlamentario Socialista, al igual que creo que el resto de los grupos parlamentarios- son un reflejo claro del esperpéntico procedimiento por el que ha hecho esta ley, esta modificación de 15 leyes, que se basa totalmente en la no transparencia. Nosotros queremos dejar reflejado aquí que este no es el camino ni la forma que se tiene que dar para la aprobación de una ley, y menos, como ya les he dicho en alguna ocasión a ustedes, cuando se tiene mayoría absoluta en el parlamento. Si ustedes no saben gestionar su mayoría absoluta, tienen un problema. Realmente, no conocemos por qué se ha estado llevando la modificación de estas leyes de esta manera, por qué todo el procedimiento por carácter urgente. Hemos preguntado en varias ocasiones, pero no sabemos el motivo de la urgencia, aunque lo iremos viendo poco a poco, igual que vimos anoche el motivo por el que se tenía que convocar esta comisión a las 8:30, sí o sí, sin que, en este caso, la pregunta que hice fuera contestada. Iremos viendo, poco a poco, el motivo real de la urgencia de esta modificación de 15 leyes. Lo que está claro es que ustedes no quieren tener transparencia con la ciudadanía -ya no solamente con los grupos parlamentarios, sino con la ciudadanía- , y que van a coartar derechos a cada uno de los ciudadanos y de las ciudadanas de Madrid. Lo que puede suceder es que, mientras se avanza en el tema de transparencia a nivel mundial, nosotros estemos retrocediendo 20 años, 30 años, o no sabemos cuántos, y sabremos en poco tiempo los motivos. No sabemos si los motivos son que no se hagan preguntas incómodas sobre los políticos, no sabemos si el motivo es que no se hagan preguntas incómodas al Gobierno sobre las empresas públicas. No sabemos exactamente el motivo, pero, como le digo, lo iremos viendo.</seg>
+          <seg>Nuestras enmiendas están basadas en volver otra vez a la transparencia. Es verdad que las leyes que ya estaban en vigor no eran las mejores leyes, quizás, y quizás se tenían que haber hecho modificaciones a esas leyes -seguramente-, pero no de esta forma ni de esta manera, sobre todo por las propuestas que nos traen ustedes aquí, que simplemente son, como he dicho antes, coartar la libertad, coartar la transparencia y coartar el saber de la ciudadanía. Ustedes se tienen que dar cuenta, aunque tengan su mayoría absoluta, que la están utilizando de la manera que la están utilizando, cuando sucede que gobiernan para todos los madrileños. Lo que no puede ser es que haya secretos constantemente respecto a las decisiones que toma el Gobierno, porque, como dije también ayer en el pleno, la única consecuencia que puede traer, que para ustedes puede ser un problema que ya se ha vivido en esta comunidad autónoma, es que al final todo esto termine en corrupción. Ustedes sabrán lo que hacen; insisto, ustedes sabrán lo que hacen. Creemos que deberían haber reconsiderado lo que les hemos dicho tantas veces, que es que estas leyes no hace falta aprobarlas con tanta urgencia, porque ustedes tienen el mes de febrero; incluso, podían haber habilitado el mes de enero para estas comisiones, y no, como han hecho ustedes desde el principio, en cada una de las comisiones ir recortando tiempos, ir recortando comparecencias. Que no se nos olvide, dos comparecencias por grupo</seg>
+          <seg>4831</seg>
+          <seg>parlamentario para la modificación de 15 leyes totalmente diferentes, que en nada tienen que ver. Yo no sé si es que ustedes conocían algún experto que nos podía hablar de 15 temas totalmente diferentes.</seg>
+          <seg>Ni la Cámara de Cuentas tiene que estar dirigida por ustedes; ni, por decreto, deberían decidir ustedes, como grupo parlamentario, el estatus de los expresidentes; ni deberían seguir aplicando el rodillo, aplicando su mayoría absoluta, con estas formas y con este fondo, que lo único que quiere es coartar el derecho de los grupos parlamentarios, de los parlamentarios que están aquí, y también el de la ciudadanía, que creo que es algo, incluso, más importante. Así que, nuestras enmiendas van dirigidas a que la ciudadanía tenga sus derechos, a que los grupos parlamentarios tengan sus derechos. Es una pena que este Gobierno haya decidido... (Rumores.) Perdón, es que no puedo ni hablar, porque es que están chucuchú, chucuchú, chucuchú, por aquí. Por favor. ¡Por favor! Creo que aquí nadie ha interrumpido a nadie. Como decía, es una pena que se utilicen las instituciones de esta forma que se están utilizando, simplemente para aprobar algo que hasta ustedes mismos saben que no están haciendo ni en tiempo ni en forma reglamentaria. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u27">
+          <seg>Muchas gracias. A continuación tiene la palabra el portavoz del Grupo Parlamentario Más Madrid por tiempo de diez minutos.</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u28">
+          <seg>Al principio de esta sesión ha dicho la presidenta que, cuando estuviera registrada nuestra solicitud de suspensión de la comisión, se valoraría. Nuestra solicitud de la suspensión de la comisión está registrada -punto número uno-. porque son las 9 horas y 1 minuto y ya lo he enviado. Aunque es potestativo de todo ciudadano español, cuando hay un registro electrónico, poder registrar las 24 horas del día, en esta Asamblea se incumple la ley.</seg>
+          <seg>En segundo lugar, ayer se produjo un suceso muy revelador de lo que es esta derecha, que se define como liberal pero que en realidad es simplemente sociópata. Ayer el señor Milei -el de “viva la libertad, carajo”- anunció que iba a reprimir violentamente todas las manifestaciones que hubiera de protesta contra todas sus decisiones, y eso, digamos, no es muy compatible con la libertad. Pero pasa lo mismo que está pasando con esta ley, porque esta es una ley de los de la libertad, de los de la desconcentración de poder, de los del constitucionalismo, que supone, simplemente, menos libertad, mayor concentración de poder -todo en manos de la presidenta Ayuso-, mayor arbitrariedad y, finalmente, un procedimiento absolutamente contrario al parlamentarismo. Han puesto ustedes a la Mesa de la Asamblea y de esta comisión al servicio del Gobierno, lo cual es absolutamente infame y es contrario al parlamentarismo. Su función es hacer exactamente lo contrario, es decir, preservar los derechos de los diputados, los de esta Mesa y los de la Mesa de la Asamblea de Madrid. Y se ha hecho todo lo contrario hasta el obsceno punto de que ha llegado a la Mesa de la Asamblea la consideración del Gobierno sobre la ley antes de que estuviera calificada dicha ley, y la Mesa de la Asamblea dijo que estaba perfectamente hecho, y, tan perfectamente hecho estaba que, unas horas después, no se sabe cómo, se enteró el Gobierno de que había habido esa discusión, y el Gobierno rectificó lo que ellos mismos habían hecho porque era una auténtica vergüenza, como todo lo que está pasando con esta ley. Lo que no les voy a negar es la coherencia, ya que la forma en la que están tramitando esta ley es perfectamente coherente con su contenido, que es autoritarismo, es perder las formas parlamentarias,</seg>
+          <seg>4832</seg>
+          <seg>es someter el legislativo al ejecutivo, es todo lo contrario de lo que dijo la señora Ayuso el 1 de diciembre en su precioso discurso del 40 Aniversario de la Comunidad de Madrid.</seg>
+          <seg>Telemadrid, una vez más, al servicio del Gobierno de la señora Ayuso. Lo de la Cámara de Cuentas es impresentable -es que es muy temprano para encontrar palabras más finas, no voy a utilizar ninguna palabra, ningún adjetivo-. Además, se nos ha dicho durante todo el recorrido de esta ley que la Cámara de Cuentas estaba bloqueada, cuando la oposición llevamos desde que estamos aquí pidiendo la renovación de la Cámara de Cuentas. ¡Es el Partido Popular el que bloquea la renovación de la Cámara de Cuentas y, luego, se da a sí mismo la mayoría suficiente para renovar la Cámara de Cuentas porque dice que hay bloqueo! Y, por cierto, esto es lo mismo que pasó con Telemadrid. En este caso, vino un candidato, propuesto por el Consejo de Administración de Telemadrid, al que no se encontró ninguna mácula, porque lo peor que dijo el Partido Popular sobre dicho candidato es que no sabían cómo iba a utilizar Telemadrid TikTok -esta fue la gran pega que pusieron-, pero el Partido Popular votó en contra utilizando de excusa que se había bloqueado la renovación de Telemadrid y, así, poder nombrar a dedo un administrador provisional, cuya provisionalidad dura ya tres años. Respecto a lo del Consejo de Transparencia, aquí hubo dos comparecientes expertas en transparencia que nos explicaron la posible inconstitucionalidad de lo que están haciendo por estar mezclando transparencia con protección de datos y, con ello, quitando independencia a la protección de datos, cosa que vulneraría la Ley Orgánica de Protección de Datos.</seg>
+          <seg>El procedimiento es tan absurdo que, a nosotros, desde luego, no nos ha dado tiempo a valorar las enmiendas que se nos han mandado, pero es que creo que a los que han escrito las enmiendas tampoco. Yo todavía no he encontrado la diferencia. Hay una enmienda del PP, la enmienda número 11 de modificación de la ley, en la que no se modifica la ley, ¡es exactamente el mismo texto que llevan en la proposición porque no les ha dado tiempo! Es todo tan chapucero, ¡tan chapucero!, que se hacen enmiendas a ustedes mismos de modificación sin copiar nada. (Rumores.) Sí, señor Virgilio, yo entiendo que a ustedes todo esto se lo ha mandado hacer el Gobierno, que ustedes no están haciendo esto. No es una proposición de ley, es un proyecto de ley, y alguien les manda las enmiendas para corregir sus propias chapuzas, pero la propia enmienda es una chapuza.</seg>
+          <seg>Este procedimiento en ningún caso se tendría que estar celebrando. Se tendría que estar celebrando con calma un procedimiento para reformar 15 leyes. Nadie lo entiende. Nadie ha conseguido decirnos cuál es la urgencia, cuando la urgencia lo único que está generando es una chapuza. Ustedes van a meter chapuzas absolutas en una ley. Están haciendo un procedimiento chapucero, que está sometido a todo tipo de recursos, dado lo que están haciendo. Ahora, cuando decidan, yo, que ustedes, haría caso a nuestro escrito, suspendería la ley, y que el pobre señor Virgilio se entere de qué enmienda le han mandado. (Rumores.) Perdone, el pobre señor Menéndez, que me cae muy bien; yo hablo con él “de tú”. (Rumores.) ¡Mire, a mí aquí me han llamado totalitario!, ¿vale? O sea, aquí el respeto se ha perdido siempre. (Rumores.) ¡No!, ¡me lo ha llamado su grupo! (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u29">
+          <seg>Vamos a calmarnos todos.</seg>
+          <seg>4833</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u30">
+          <seg>¡Me lo ha llamado su grupo! (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u31">
+          <seg>Vamos a guardar la correspondiente cortesía en la comisión, por favor. (Rumores).</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u32">
+          <seg>¡No!, ¡yo no trato de inventar...! (Rumores.) ¡No, no, no, no, no!</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u33">
+          <seg>Señorías, guardemos, por favor, las formas.</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u34">
+          <seg>Quiero aclarar lo que digo. Yo no digo que el señor Menéndez Medrano no entienda ni que no sea capaz, ¡no!, lo que digo es que el Gobierno de la Comunidad de Madrid se ha saltado el Reglamento presentando como proposición de ley lo que es un proyecto de ley. Eso no tiene nada que ver con que nadie sea imbécil, quiere decir que es un gobierno que se salta el reglamento, que para mí es peor que ser imbécil. (Rumores.) Vale... (Rumores.) Bien.... (Rumores.) Sí... (Rumores.) No diré que a nadie le gusta la fruta ni nada por el estilo, que eso es monopolio de otros grupos. (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u35">
+          <seg>Señor Menéndez, por favor. Vamos a calmarnos todos y a guardar la cortesía parlamentaria, por favor. (Rumores).</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u36">
+          <seg>Hombre, quienes dicen que la sociedad no existe no somos nosotros, y eso es odio a la sociedad, sociopatía.</seg>
+          <seg>Nada más. Esto es un disparate de procedimiento. Creo que la enmienda 11 del PP es el paradigma de que este procedimiento es un disparate. Yo, que ustedes, suspendería este procedimiento, retiraría esta ley, y empezaría en febrero a hacer una tramitación regular, normal, acorde con el procedimiento y que esté más blindada a posibles recursos que tumben este desastre. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u37">
+          <seg>Muchas gracias, señoría. Han llegado a la Mesa, efectivamente, los escritos tanto de Más Madrid como del Partido Socialista pidiendo una reconsideración; por lo tanto, se suspende la comisión, como así marca el Reglamento, y se reanudará cuando la Mesa así lo haya resuelto. Señorías, les ruego que no se vayan muy lejos porque la Mesa está reunida y les convocaré cuando esté resuelto para continuar con esta comisión. Muchas gracias.</seg>
+          <seg>(Se suspende la sesión a las 9 horas y 9 minutos).</seg>
+          <seg>(Se reanuda la sesión a las 13 horas y 47 minutos).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u38">
+          <seg>Vamos a reanudar la sesión una vez suspendida tras la solicitud de reconsideraciones. La Mesa de la Asamblea, reunida hoy, ha acordado lo siguiente respecto al asunto que señalaba. Respecto a la reconsideración del Grupo Parlamentario Vox: “La Mesa, oída la Junta de Portavoces y constándole que se ha suspendido la sesión de la Comisión de Presidencia, Justicia y Administración Local y que no procederá a su reanudación hasta la resolución de las solicitudes, de</seg>
+          <seg>4834</seg>
+          <seg>conformidad con el artículo 49.2 del Reglamento de la Asamblea, acuerda desestimar la solicitud de reconsideración y ratificar el acuerdo adoptado por la Mesa de la Comisión de Presidencia, Justicia y Administración Local, en sus reuniones de 14 de diciembre de 2023, en relación con la Proposición de Ley 5/2003.” Si queréis, luego hacemos copia y la tenéis en papel; es que solamente tengo una copia.</seg>
+          <seg>Respecto al Grupo Parlamentario Más Madrid: “La Mesa, oída la Junta de Portavoces y constándole que se ha suspendido la sesión de la Comisión de Presidencia...” Bueno, exactamente igual. “La Asamblea acuerda desestimar la misma y ratificar el acuerdo adoptado por la Mesa de la Comisión de Presidencia, Justicia y Administración Local, en sus reuniones del 14 de diciembre de 2023.” Están fundamentadas... No sé si realmente queréis que lo lea todo; ¿os hago copia? (Rumores.) Yo creo que podemos hacer copias y os las entrego; pensé que había tres copias, pero hay solamente una.</seg>
+          <seg>Respecto al Grupo Parlamentario Socialista: “La Asamblea acuerda desestimar la solicitud de reconsideración y ratificar los acuerdos adoptados por las Mesas de las comisiones de Familia y Asuntos Sociales y de Presidencia, Justicia y Administración Local.” Puesto que su escrito de reconsideración era unificado para ambas comisiones, hacemos copia y os doy una de cada uno de los acuerdos, que están fundamentados, por no leerlos en su integridad.</seg>
+          <seg>Vamos a continuar con... ¿Sí?</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u39">
+          <seg>Una cosa que no había dicho antes, y que quiero decir. Es obvio que esta mañana alguna mención que ha hecho el señor Menéndez Medrano ha sido entendida, y sin duda por mi culpa, como un desprecio personal. No quiero explicarlo, porque seguramente serían aún peor, así que simplemente quiero retirar toda mención que he hecho al señor Menéndez Medrano.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u40">
+          <seg>Muchísimas gracias, señoría. Seguimos donde dejamos el orden del día. Tenía que intervenir el Grupo Parlamentario Popular; señoría, tiene diez minutos.</seg>
+        </u>
+        <u who="#menendez-medrano" ana="#regular #turno.intervencion" xml:id="u41">
+          <seg>Gracias, presidenta. Buenos mediodías a todos. Gracias, señor Martínez Abarca, por sus palabras.</seg>
+          <seg>Analizamos las enmiendas presentadas por todos los grupos parlamentarios, las 149 enmiendas. Miradas las enmiendas de los tres grupos, del bloque de la oposición, no las vemos adecuadas para el propósito que tenemos con esta proposición de ley de simplificación y mejora de las instituciones. Creemos que no agilizan las instituciones en la medida que consideramos necesaria. Creemos que no se superan los modelos, que no están funcionando bien, ya que han llevado a la Cámara de Cuentas y demás al bloqueo, y, sobre todo, no han desbloqueado dichas instituciones.</seg>
+          <seg>Nosotros, hemos presentado 17 enmiendas con una finalidad exclusiva, que es dar más garantías. Y lo hacemos tras la reflexión, realizar las comparecencias y nuestras propias consideraciones sobre el texto, fundamentalmente para garantizar la norma, las propuestas. Aparte de eso, tienen diferentes finalidades: mejorar el texto desde el punto de vista técnico; reforzar el control parlamentario sobre instituciones a las que afecta el texto, por ejemplo, con ese paso por la Comisión de Telemadrid</seg>
+          <seg>4835</seg>
+          <seg>del candidato a director general; dar más representatividad a los órganos de gobierno de dichas instituciones, y buscar la representatividad, que todos los grupos parlamentarios madrileños estén representados. Añadimos, expresamente, que el desarrollo de la elaboración de normas se debe ajustar a la normativa básica estatal, que es una referencia que nos parece necesaria y que no estaba. Puntualizamos, respecto a las competencias del Consejo de Transparencia, ya que esta mañana tenían dudas sobre dos enmiendas y decían “se han confundido”, -creo que se referían a la 11 y la 14-, que añadimos una coletilla, que es “protección de datos de carácter personal”, porque creemos que es necesaria. No sé si es necesario que haga dos comentarios sobre el debate, pero, desde luego, si acometemos estas modificaciones en transparencia es para adaptarnos a la normativa estatal, como ya les he dicho en el pleno dos veces, con lo cual, tan mal no iremos.</seg>
+          <seg>Y, por favor, no aceptamos, como grupo parlamentario, lecciones de práctica política y de moralina sobre los trámites, sobre la transparencia, o sobre la lucha contra la corrupción o la utilización de las instituciones. Creo que vivimos un momento político en España en el que están pasando cosas lo suficientemente graves como para no cargar tintas sobre esta proposición de ley y su tramitación. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u42">
+          <seg>Muchísimas gracias, señoría. A continuación se abre el segundo turno de intervención de los grupos parlamentarios por tiempo máximo de tres minutos. En primer lugar, el Grupo Parlamentario Vox; señoría.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u43">
+          <seg>Gracias, presidenta. No puedo más que hacer referencia a la última intervención del señor Menéndez Medrano. La realidad es que el bloqueo que se ha producido en la Cámara de Cuentas no es un bloqueo de la Cámara de Cuentas, porque, incluso, ustedes han festejado los informes que la Cámara de Cuentas ha emitido a instancias de esta Asamblea, a solicitud de esta Asamblea, en relación, por ejemplo, con las compras covid, o en relación con la fiscalización de los contratos para el acogimiento residencial de menores extranjeros no acompañados; con lo cual, es sorprendente, cuando el consejero Lasquetty ha sacado pecho tantas veces de sus compras por contratos de emergencias, o porque no hay ningún problema por la constante convalidación de gasto correspondiente a los contratos ya extintos de acogimiento residencial de menos extranjeros no acompañados porque los ha fiscalizado la Cámara de Cuentas, que ustedes basen toda su argumentación en ese supuesto bloqueo y ese mal funcionamiento de la Cámara de Cuentas, que no es tal. Lo único que se ha bloqueado es la renovación del Consejo de la Cámara de Cuentas, y se ha bloqueado justo el tiempo en el que ustedes no podían mantener la mayoría absoluta de los consejeros, que es lo que se produce ahora mismo, porque, lógicamente, el Partido Socialista, a pesar de la querencia de acompañarlos en este tipo de viajes, no iba a poder mantener un consejero si no tiene otro Más Madrid, que ahora mismo lidera la oposición. Ese es el motivo por el que el Partido Socialista pide cinco consejeros, y ese es el motivo por el que ustedes se ven abocados a aumentar el número de consejeros, porque, si ahora mismo el líder de la oposición fuera el Partido Socialista, no me cabe la menor duda de que no tendrían ustedes tanto problema en coger dos consejeros para la Cámara de Cuentas, dejarle uno al Partido Socialista y, entre unos y otros, seguir manteniendo el control político de la Cámara de Cuentas. Por tanto, creo que es importante decir que, a veces, cuando se dice bloqueo</seg>
+          <seg>4836</seg>
+          <seg>no se dice exactamente qué es lo que se ha bloqueado por parte del Partido Popular, necesario para esa mayoría de dos tercios. No le quepa la menor duda de que, si ustedes no hubieran sido necesarios para la mayoría de dos tercios, aquello hubiera salido ya en la X legislatura, en la que estábamos presentes muchos de los que hoy tomamos parte en esta comisión.</seg>
+          <seg>Respecto al resto, creo que los razonamientos son muy análogos. Yo creo que basta conocer cuál ha sido el funcionamiento del Consejo de Transparencia y las últimas noticias. Está claro que algo es lo que motiva que ustedes traigan esta ley.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u44">
+          <seg>Señoría, vaya concluyendo; ya han pasado los tres minutos.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u45">
+          <seg>Sí, concluyo. Creo que al final todo acaba sabiendo a la luz y que en poco tiempo sabremos cuál es el motivo fundamental. Igual que supimos el de la revisión de la Cámara de Cuentas para la ocultación de aquellas páginas de la Fundación Jiménez Díaz, ahora sabremos qué los lleva a ustedes a tener tanta prisa por legislar en este sentido. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u46">
+          <seg>Gracias, señoría. A continuación tiene la palabra el Grupo Parlamentario Socialista por tiempo de tres minutos.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u47">
+          <seg>Gracias. No vamos a repetir el discurso de esta mañana. Todos sabemos lo que está pasando aquí y lo que ha pasado, y lo que pase lo veremos en los próximos meses, sin lugar a duda.</seg>
+          <seg>Decía el señor Menéndez Medrano que están pasando en este país cosas muy graves y que cómo podemos estar pensando en estas cosas, pero es que yo creo que precisamente las cosas graves están pasando en esta comunidad, como el hecho de aprobar estas leyes de la forma que se están aprobando, y el contenido de dichas leyes. Sin más, gracias, presidenta.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u48">
+          <seg>Gracias, señoría. A continuación tiene la palabra el Grupo Parlamentario Más Madrid por tiempo de tres minutos.</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u49">
+          <seg>Yo también creo que el debate, básicamente, ya se ha hecho, y quiero explicar, un poco, nuestro voto en las enmiendas. En un ejercicio de coherencia, votaremos a favor de nuestras enmiendas. Vamos a votar en contra de las enmiendas del PP porque pensamos que el PP tendría que retirar esta ley; no enmendarse a sí mismo, sino retirarla. Respecto a las enmiendas del PSOE, vamos a votar a favor, excepto un par, en las que nos abstendremos, siendo una la del estatuto del expresidente, porque nos parece superflua; es decir, que una ley remita a una ley nos parece que no hace falta. Creo que lo que correspondería sería suprimir el artículo, que me parece que es el 1, de la proposición de ley. Y la otra enmienda es la que mantiene lo que propone el Partido Popular de siete miembros en el Consejo de Administración de Telemadrid. Yo entiendo para qué lo hace el Partido Popular, que es tener una mayoría absoluta que no tiene, pero no creo que le convenga al Consejo de Administración modificar su número de miembros. Lo que conviene es modificar el sistema de elección modificando el que había en 2015. En cuanto a Vox, respecto a las enmiendas de supresión,</seg>
+          <seg>4837</seg>
+          <seg>como estamos a favor de la devolución de la ley, vamos a votar a favor; las de modificación, me parece que hay alguna que votaremos a favor, pero, en general, nos vamos a abstener, porque ese sentido político no es el que nosotros en general mantendríamos y lo que nosotros haríamos con esta ley está en nuestras enmiendas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u50">
+          <seg>Muchas gracias, señoría. El Grupo Parlamentario Popular dispone de tres minutos.</seg>
+        </u>
+        <u who="#menendez-medrano" ana="#regular #turno.intervencion" xml:id="u51">
+          <seg>Esta mañana hemos asistido aquí a una declaración casi de amor entre Vox y Más Madrid; no ha sido solo ya la cercanía física, sino que se votan ustedes mutuamente, se ponen ojitos. En cualquier caso, y a lo serio, simplificación, mejora, mayor representatividad, son las claves de esta proposición de ley. Ustedes -evidentemente, no lo van a hacer-, creo que hubieran apoyado las enmiendas del Partido Popular, porque recogen lo que pedían en comisión, lo que pedían en las comparecencias; esto es, mayores garantías, mayor representatividad y la presencia de los grupos parlamentarios en todos los órganos de control.</seg>
+          <seg>No voy a entrar, señora Bernardo, en el debate que me sugiere, porque creo que no hay comparación con dónde están llevando ustedes al país con un presidente de Gobierno que no pasa de los 121 diputados, porque nosotros no estamos quebrantando la Constitución ni la legalidad y, desde luego, lo que tenemos es mayoría absoluta, por mandato de los madrileños, para legislar en esta comunidad dentro de los parámetros y del marco del Estado de derecho. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u52">
+          <seg>Muchas gracias, señoría. Concluido el debate, pasamos a votación. Ruego a los servicios de la Cámara que cierren las puertas.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u53">
+          <seg>Presidenta...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u54">
+          <seg>Sí, me señala el secretario que se han presentado enmiendas técnicas por parte del Grupo Parlamentario Vox. En cualquier caso, como son enmiendas técnicas, las puede presentar ahora o las puede presentar, según el artículo 148, después de la aprobación del dictamen. Como enmiendas técnicas se tratarán. ¿Las ha dirigido a la Mesa de la Asamblea?</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u55">
+          <seg>Está pendiente de remitirlas, dirigiéndolas a la Mesa de la comisión.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u56">
+          <seg>En cualquier caso, se verán.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u57">
+          <seg>Sí, pero no era eso; le iba a pedir simplemente que nos recordara cuál va a ser el orden, porque esta mañana se ha referido a los artículos pero, si no recuerdo mal, no se ha referido a la exposición de motivos y la vamos a votar. (Pausa.) ¿Sí se ha referido?</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u58">
+          <seg>Sí, sí, a todo.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u59">
+          <seg>Pero ¿por qué empezamos?</seg>
+          <seg>4838</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u60">
+          <seg>Por los artículos; luego, las disposiciones y la exposición de motivos, y, por supuesto, se votarán todas las enmiendas.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u61">
+          <seg>Vale. Quisiera solicitar la votación separada de cada una de nuestras enmiendas en cada uno de los artículos.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u62">
+          <seg>Así se hará, señoría. En primer lugar, procedemos a la votación de las enmiendas de los grupos parlamentarios al artículo 1 de la proposición de ley. Votamos, en primer lugar, la enmienda número 2 del Grupo Parlamentario Vox al artículo 1. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 6 del Grupo Parlamentario Socialista al artículo 1. (Pausa.) Queda rechazada con 3 votos a favor, 11 votos en contra y 3 abstenciones.</seg>
+          <seg>Votamos las enmiendas números 2, 3, 4 y 5 del Grupo Parlamentario Más Madrid al artículo 1.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u63">
+          <seg>Pero será cada una por separado. (Rumores.) Yo pido voto por separado.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u64">
+          <seg>Muy bien, pues se hace voto separado. Votamos la enmienda número 2 del Grupo Parlamentario Más Madrid al artículo 1. (Pausa.) La enmienda número 2 queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos la enmienda número 3 del Grupo Parlamentario Más Madrid al artículo 1. (Pausa.) Queda rechazada la enmienda con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos la enmienda número 4 del Grupo Parlamentario Más Madrid al artículo 1. (Pausa.) Queda rechazada la enmienda con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos la enmienda número 5 del Grupo Parlamentario Más Madrid al artículo 1. (Pausa.) La enmienda queda rechazada con 3 votos a favor, 11 votos en contra y 3 abstenciones.</seg>
+          <seg>Votamos la enmienda número 2 del Grupo Parlamentario Popular al artículo 1.</seg>
+        </u>
+        <u who="#menendez-medrano" ana="#regular #turno.intervencion" xml:id="u65">
+          <seg>Yo, las de mi grupo, las de por artículo, quiero votarlas agrupadas. (Rumores.) Como ha ordenado la presidenta, pero, en vez de hacer como ahora ha hecho la señora Bernardo, de 2, 3, 4, 5, pues...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u66">
+          <seg>¿El Grupo Parlamentario Popular pide que se voten en conjunto todas sus enmiendas? No entiendo.</seg>
+        </u>
+        <u who="#menendez-medrano" ana="#regular #turno.intervencion" xml:id="u67">
+          <seg>Siga usted igual.</seg>
+          <seg>4839</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u68">
+          <seg>Votamos la enmienda número 2 del Grupo Parlamentario Popular al artículo 1. (Pausa.) La enmienda queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Votamos a continuación el artículo 1 de la proposición de ley. (Pausa.) Queda aprobado con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas al artículo número 2 de la proposición de ley. Votamos, en primer lugar, la enmienda número 7 del Grupo Parlamentario Socialista al artículo 2. (Pausa.) Queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos la enmienda número 6 del Grupo Parlamentario Más Madrid al artículo 2. (Pausa.) Queda rechazada con 3 votos a favor y 14 votos en contra.</seg>
+          <seg>Votamos el artículo 2 de la proposición de ley. (Pausa.) Queda aprobado con 11 votos a favor y 6 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas al artículo 3 de la proposición de ley. Votamos, en primer lugar, las enmiendas números 3 a 11 del Grupo Parlamentario Vox al artículo 3.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u69">
+          <seg>Solicitar la votación enmienda por enmienda. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u70">
+          <seg>Votamos la enmienda número 3 del Grupo Parlamentario Vox al artículo 3. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 4 del Grupo Parlamentario Vox al artículo 3. (Pausa.) Queda rechazada con 1 voto a favor, 13 votos en contra y 3 abstenciones.</seg>
+          <seg>Votamos la enmienda número 5 del Grupo Parlamentario Vox al artículo 3. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 6 del Grupo Parlamentario Vox al artículo 3. (Pausa.) Queda rechazada con 1 voto a favor, 13 votos en contra y 3 abstenciones.</seg>
+          <seg>Votamos la enmienda número 7 del Grupo Parlamentario Vox al artículo 3. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 8 del Grupo Parlamentario Vox al artículo 3. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 9 del Grupo Parlamentario Vox al artículo 3. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 10 del Grupo Parlamentario Vox al artículo 3. (Pausa.) Queda rechazada con 1 voto a favor, 13 votos en contra y 3 abstenciones.</seg>
+          <seg>4840</seg>
+          <seg>Votamos la enmienda número 11 del Grupo Parlamentario Vox al artículo 3. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 8 del Grupo Parlamentario Socialista al artículo 3. (Pausa.) Queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos las enmiendas números 7 a 18 del Grupo Parlamentario Más Madrid al artículo 3. (Pausa.) Su señoría pide votación separada de las enmiendas números 8, 9 y 10. En ese caso, votamos las enmiendas números 7 a 18 del Grupo Parlamentario Más Madrid, a excepción de las enmiendas números 8, 9 y 10, que se votarán de forma separada. (Pausa.) Quedan rechazadas con 6 votos a favor, 10 votos en contra y 1 abstención.</seg>
+          <seg>Votamos la enmienda número 8 del Grupo Parlamentario Más Madrid al artículo 3. (Pausa.) Queda rechazada con 7 votos a favor y 10 votos en contra.</seg>
+          <seg>Votamos la enmienda número 9 del Grupo Parlamentario Más Madrid al artículo 3. (Pausa.) Queda rechazada con 6 votos a favor, 10 votos en contra y 1 abstención.</seg>
+          <seg>Votamos la enmienda número 10 del Grupo Parlamentario Más Madrid al artículo 3. (Pausa.) Queda rechazada con 7 votos a favor y 10 votos en contra.</seg>
+          <seg>Votamos el artículo 3 de la proposición de ley. (Pausa.) Queda aprobado con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas al artículo 4. Votamos la enmienda número 9 del Grupo Parlamentario Socialista al artículo 4. (Pausa.) Queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos el artículo 4 de la proposición de ley. (Pausa.) Queda aprobado con 11 votos a favor y 6 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas al artículo 5 de la proposición de ley. Votamos, en primer lugar, las enmiendas números 12 a 15 del Grupo Parlamentario Vox al artículo 5.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u71">
+          <seg>Solicitamos el voto separado. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u72">
+          <seg>Votamos la enmienda número 12 del Grupo Parlamentario Vox al artículo 5. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 13 del Grupo Parlamentario Más Madrid al artículo 5. (Pausa.) Queda rechazada con 1 voto a favor, 13 votos en contra y 3 abstenciones.</seg>
+          <seg>Votamos la enmienda número 10 del Grupo Parlamentario Socialista al artículo 5. (Pausa.) Queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>4841</seg>
+          <seg>Votamos la enmienda número 15 del Grupo Parlamentario Vox al artículo 5. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 10 del Grupo Parlamentario Socialista al artículo 5. (Pausa.) Queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos la enmienda número 19 del Grupo Parlamentario Más Madrid al artículo 5. (Pausa.) Queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos la enmienda número 3 del Grupo Parlamentario Popular al artículo 5. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Votamos la enmienda número 4 del Grupo Parlamentario Popular al artículo 5. (Pausa.) Queda aprobada con 10 votos a favor, 6 votos en contra y 1 abstención.</seg>
+          <seg>Votamos el artículo 5 de la proposición de ley. (Pausa.) Queda aprobado con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas al artículo 6. Votamos, en primer lugar, las enmiendas números 16 a 40 del Grupo Parlamentario Vox. ¿Todas de forma independiente?</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u73">
+          <seg>Sí, por favor, de una en una.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u74">
+          <seg>Votamos la enmienda número 16 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 1 voto a favor y 16 votos en contra.</seg>
+          <seg>Votamos la enmienda número 17 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 1 voto a favor y 16 votos en contra.</seg>
+          <seg>Votamos la enmienda número 18 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 19 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 20 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 21 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 22 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>4842</seg>
+          <seg>Votamos la enmienda número 23 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 24 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 1 voto a favor, 13 votos en contra y 3 abstenciones.</seg>
+          <seg>Votamos la enmienda número 25 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 26 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 27 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 28 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 29 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 30 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 31 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 32 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 33 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 1 voto a favor, 13 votos en contra y 1 abstención.</seg>
+          <seg>Votamos la enmienda número 34 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 35 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 1 voto a favor, 13 votos en contra y 3 abstenciones.</seg>
+          <seg>Votamos la enmienda número 36 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 1 voto a favor, 13 votos en contra y 3 abstenciones.</seg>
+          <seg>Votamos la enmienda número 37 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>4843</seg>
+          <seg>Votamos la enmienda número 38 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 39 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 40 del Grupo Parlamentario Vox al artículo 6. (Pausa.) Queda rechazada con 1 voto a favor, 13 votos en contra y 3 abstenciones.</seg>
+          <seg>Votamos la enmienda número 11 del Grupo Parlamentario Socialista al artículo 6. (Pausa.) Queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos las enmiendas números 20 a 45 del Grupo Parlamentario Más Madrid al artículo 6. (Pausa.) Quedan rechazadas con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos las enmiendas números 5 a 8 del Grupo Parlamentario Popular al artículo 6. (Pausa.) Quedan aprobadas con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Votamos el artículo 6 de la proposición de la ley. (Pausa.) Queda aprobado con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas al artículo 7. Votamos, en primer lugar, la enmienda número 41 del Grupo Parlamentario Vox al artículo 7. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 12 del Grupo Parlamentario Socialista al artículo 7. (Pausa.) Queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos las enmiendas números 46 y 47 del Grupo Parlamentario Más Madrid al artículo 7. (Pausa.) Quedan rechazadas con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos las enmiendas números 9 y 10 del Grupo Parlamentario Popular al artículo 7. (Pausa.) Quedan aprobadas con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Votamos el artículo 7 de la proposición de ley. (Pausa.) Queda aprobado con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas al artículo 8. Votamos, en primer lugar, las enmiendas números 42 a 46 del Grupo Parlamentario Vox al artículo 8.</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u75">
+          <seg>Se solicita votación separada, por favor.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u76">
+          <seg>¿De todas ellas, señoría?</seg>
+        </u>
+        <u who="#cuartero-lorenzo" ana="#regular #turno.intervencion" xml:id="u77">
+          <seg>Sí.</seg>
+          <seg>4844</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u78">
+          <seg>Muy bien. Votamos la enmienda número 42 del Grupo Parlamentario Vox al artículo 8. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 43 del Grupo Parlamentario Vox al artículo 8. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 44 del Grupo Parlamentario Vox al artículo 8. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 45 del Grupo Parlamentario Vox al artículo 8. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 46 del Grupo Parlamentario Vox al artículo 8. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 13 del Grupo Parlamentario Socialista al artículo 8. (Pausa.) Queda rechazada con 7 votos a favor y 10 votos en contra.</seg>
+          <seg>Votamos las enmiendas números 48 y 49 del Grupo Parlamentario Más Madrid al artículo 8. (Pausa.) Quedan rechazadas con 3 votos a favor y 14 votos en contra.</seg>
+          <seg>Votamos la enmienda número 50 del Grupo Parlamentario Más Madrid al artículo 8. (Pausa.) Queda rechazada con 6 votos a favor, 10 votos en contra y 1 abstención.</seg>
+          <seg>Votamos las enmiendas números 11 a 15 del Grupo Parlamentario Popular al artículo 8. (Pausa.) Quedan aprobadas con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Votamos el artículo 8 de la proposición de ley. (Pausa.) Queda aprobado con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas al artículo 9. Votamos, en primer lugar, la enmienda número 47 del Grupo Parlamentario Vox al artículo 9. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 16 del Grupo Parlamentario Popular al artículo 9. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Votamos el artículo 9 de la proposición de ley. (Pausa.) Queda aprobado con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Al artículo 10 no se han presentado enmiendas; por tanto, votamos el artículo en su integridad. Votamos el artículo 10 de la proposición de ley. (Pausa.) Queda aprobado con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>4845</seg>
+          <seg>Votamos las enmiendas a la disposición adicional primera. Votamos, en primer lugar, la enmienda número 48 del Grupo Parlamentario Vox a la disposición adicional primera. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 51 del Grupo Parlamentario Más Madrid a la disposición adicional primera. (Pausa.) Queda rechazada con 7 votos a favor y 10 votos en contra.</seg>
+          <seg>Votamos la disposición adicional primera de la proposición de ley. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas a la disposición adicional segunda. Votamos, en primer lugar, la enmienda número 49 del Grupo Parlamentario Vox a la disposición adicional segunda. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos, en primer lugar, la enmienda número 49 del Grupo Parlamentario Vox a la disposición adicional segunda. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 52 del Grupo Parlamentario Más Madrid a la disposición adicional segunda. (Pausa.) Queda rechazada con 6 votos a favor, 10 votos en contra y 1 abstención.</seg>
+          <seg>Votamos la disposición adicional segunda de la proposición de ley. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas a la disposición adicional tercera. Votamos, en primer lugar, la enmienda número 50 del Grupo Parlamentario Vox a la disposición adicional tercera. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 53 del Grupo Parlamentario Más Madrid a la disposición adicional tercera. (Pausa.) Queda rechazada con 6 votos a favor, 10 votos en contra y 1 abstención.</seg>
+          <seg>Votamos la disposición adicional tercera de la proposición de ley. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>A continuación procedemos a la votación de las enmiendas a la disposición adicional cuarta. Votamos, en primer lugar, la enmienda número 51 del Grupo Parlamentario Vox a la disposición adicional cuarta. (Pausa.) Queda rechazada con 1 voto a favor y 16 votos en contra.</seg>
+          <seg>Votamos la disposición adicional cuarta de la proposición de ley. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas a la disposición adicional quinta. Votamos la enmienda número 52 del Grupo Parlamentario Vox a la disposición adicional quinta. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>4846</seg>
+          <seg>Votamos la enmienda número 16 del Grupo Parlamentario Socialista a la disposición adicional quinta. (Pausa.) Queda rechazada con 6 votos a favor, 10 votos en contra y 1 abstención.</seg>
+          <seg>Votamos la disposición adicional quinta de la proposición de ley. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas a la disposición transitoria única. Votamos, en primer lugar, la enmienda número 17 del Grupo Parlamentario Socialista a la disposición transitoria única. (Pausa.) Queda rechazada con 6 votos a favor, 10 votos en contra y 1 abstención.</seg>
+          <seg>Votamos las enmiendas números 54, 58 y 59 del Grupo Parlamentario Más Madrid a la disposición transitoria única (Pausa.) Quedan rechazadas con 6 votos a favor, 10 votos en contra y 1 abstención.</seg>
+          <seg>Votamos la enmienda número 17 del Grupo Parlamentario Popular a la disposición transitoria única. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Votamos la disposición transitoria única de la proposición de ley. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a continuación a la votación de las enmiendas a la disposición derogatoria única. En primer lugar, votamos la enmienda número 53, del Grupo Parlamentario Vox, a la disposición derogatoria única. (Pausa.) Queda rechazada con 4 votos a favor y 13 votos en contra.</seg>
+          <seg>Votamos la enmienda número 55, del Grupo Parlamentario Más Madrid, a la disposición derogatoria única. (Pausa.) Queda rechazada con 6 votos a favor, 10 votos en contra y 1 abstención.</seg>
+          <seg>Votamos la disposición derogatoria única de la proposición de ley. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación de las enmiendas a la disposición final primera. En primer lugar, votamos la enmienda número 18, del Grupo Parlamentario Socialista, a la disposición final primera. (Pausa.) Queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos la enmienda número 56 del Grupo Parlamentario Más Madrid a la disposición final primera. (Pausa.) Queda rechazada con 6 votos a favor, 10 votos en contra y 1 abstención.</seg>
+          <seg>Votamos la disposición final primera de la proposición de ley. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos ahora a la votación de las enmiendas a la disposición final segunda. En primer lugar, votamos la enmienda número 19, del Grupo Parlamentario Socialista, a la disposición final segunda. (Pausa.) Queda rechazada con 6 votos a favor, 10 votos en contra y 1 abstención.</seg>
+          <seg>4847</seg>
+          <seg>Votamos la enmienda número 57 del Grupo Parlamentario Más Madrid a la disposición final segunda. (Pausa.) Queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos la disposición final segunda de la proposición de ley. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos ahora a la votación de las enmiendas a la disposición final tercera. En primer lugar, votamos la enmienda número 54, del Grupo Parlamentario Vox, a la disposición final tercera. (Pausa.) Queda rechazada con 1 voto a favor, 13 votos en contra y 3 abstenciones.</seg>
+          <seg>Votamos la disposición final tercera de la proposición de ley. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Procedemos a la votación del resto de las disposiciones finales de ley a las que no se han presentado enmiendas. Votamos las disposiciones finales cuarta, quinta y sexta de la proposición de ley, a las que no se han presentado enmiendas. (Pausa.) Quedan aprobadas con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Pasamos a votar ahora las enmiendas correspondientes a la exposición de motivos. Votamos la enmienda número 1, del Grupo Parlamentario Vox, a la exposición de motivos. (Pausa.) Queda rechazada con 1 voto a favor y 16 votos en contra.</seg>
+          <seg>Votamos las enmiendas números 1 a 5, del Grupo Parlamentario Socialista, a la exposición de motivos, con excepción de la enmienda número 3. (Pausa.) Quedan rechazadas con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos la enmienda número 3, del Grupo Parlamentario Socialista, a la exposición de motivos. (Pausa.) Queda rechazada con 3 votos a favor, 10 votos en contra y 4 abstenciones.</seg>
+          <seg>Votamos la enmienda número 1, del Grupo Parlamentario Más Madrid, a la exposición de motivos. (Pausa.) Queda rechazada con 6 votos a favor y 11 votos en contra.</seg>
+          <seg>Votamos la enmienda número 1, del Grupo Parlamentario Popular, a la exposición de motivos. (Pausa.) Queda aprobada con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Se procede a la votación del texto de la exposición de motivos. (Pausa.) Queda aprobada la exposición de motivos con 10 votos a favor y 7 votos en contra.</seg>
+          <seg>Finalmente, vamos a votar la proposición de ley con las enmiendas que se han incorporado ante el resultado de las votaciones. (Pausa.) Queda aprobado con 10 votos a favor y 7 votos en contra el dictamen de la comisión de la Proposición de Ley 5/2023, de Medidas para la Simplificación y Mejora de la Eficacia de Instituciones y Organismos de la Comunidad de Madrid.</seg>
+          <seg>4848</seg>
+          <seg>Les recuerdo a sus señorías que, de conformidad con lo previsto en el artículo 147 del Reglamento de la Asamblea, los grupos parlamentarios, dentro de los dos días siguientes a la aprobación del dictamen de la comisión, deben comunicar por escrito a la Mesa de la Asamblea las enmiendas y votos particulares que, habiendo sido debatidos y votados en comisión y no incorporados al dictamen, quieran defender en el pleno.</seg>
+          <seg>Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>Ruegos y preguntas 4850</head>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u79">
+          <seg>(Pausa.) Sí, señoría, tiene la palabra.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u80">
+          <seg>Quería retomar lo que he comentado esta mañana del acta, porque creo que ahora es el momento; lo de la modificación del acta de ayer. Decía esta mañana que en el último punto, “Sesión de la comisión del día 18 de diciembre”, en el segundo párrafo dice: “La portavoz del Grupo Parlamentario Socialista dice que no tenía pensado celebrar la comisión porque entendían que, al estar convocada sesión de presupuestos, no habría sesión.” Yo no dije eso en ningún momento. Y, luego, sigue: “La letrada les informa que, como solo hay Comisión de Presupuestos por la mañana...” -ta, ta, ta, ta- Y, luego, sigue: “La portavoz del Grupo Parlamentario Socialista, además, quiere que conste en acta que siempre se hace necesario celebrar la Mesa.” Hasta ahí, bien. Y, luego: “Su grupo parlamentario no tiene intención de incluir ninguna iniciativa. Los demás grupos parlamentarios no desean incluir ninguna iniciativa.” Realmente, los que estuvimos ahí sabemos que esto no fue así, porque fui la última en expresarme, fui la última en ser preguntada sobre si el partido Socialista iba a presentar alguna iniciativa a la comisión. Hablaron primeros los otros grupos parlamentarios; es más, fue la primera vez que habló en toda la sesión el portavoz del Grupo Parlamentario Popular, porque no había hablado en toda la sesión, y fue el primero que dijo que no iba a incluir ninguna iniciativa; luego, hablaron el resto de grupos políticos, y la última en hablar fui yo, pero yo no dije que no iba a incluir ninguna iniciativa.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u81">
+          <seg>Señoría, si no me equivoco, lo que usted solicita es que se quite el primer párrafo de esa acta, para que exclusivamente figure que todos los grupos parlamentarios manifiestan que no van a incluir ninguna iniciativa en la comisión.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u82">
+          <seg>No, que al preguntar la presidenta si íbamos a incluir alguna iniciativa en la comisión, para convocarla o no, yo fui la última en ser preguntada, porque tocó así, tampoco por otra cosa, porque parece que fui yo quien inició el tema diciendo “no, no, que no se meta nada para que no haya comisión”, cuando realmente no fue así; no fue así. Y, en el segundo párrafo, lo de que “la portavoz del Grupo Socialista dice que no tenía pensado celebrar la comisión porque entendía que al estar convocada...” Eso tampoco.</seg>
+          <seg>4849</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u83">
+          <seg>No hay ningún inconveniente, se quita ese párrafo, y lo firmaré así, letrada, en el sentido de que los grupos parlamentarios no van a incluir ninguna iniciativa para el orden del día de la comisión prevista para la tarde.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u84">
+          <seg>Gracias. Por mi parte, he terminado.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u85">
+          <seg>Muchas gracias. Se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 14 horas y 55 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

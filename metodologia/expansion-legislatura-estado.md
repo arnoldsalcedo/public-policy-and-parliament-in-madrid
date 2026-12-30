@@ -1406,3 +1406,29 @@ Investigación cátedras UCM con slug demasiado largo pendientes de
 acortar. Traducción al inglés: al final, tras descarga y etiquetado
 completos (73 sesiones con `-en.xml` ya existente; decisión de Rojo
 del 2026-12-29 17:07 CET).
+
+## Tanda 37 (2026-12-30 18:57 CET, revisión programada)
+
+El bucle relanzado en la tanda 36 murió de nuevo tras completar el
+Diario 123 (el 125 quedó a medias y se apartó para reprocesarlo), sin
+procesos vivos al revisar a las 18:57 CET; descarga ya completa
+(1.056/1.056 fichas, 974 PDF, 80 sin transcripción, 2 errores
+declarados). Relanzado de forma reanudable y sin traducción a las
+18:58 CET: bucle vivo, las completas se saltan. Interrupciones
+acumuladas: 33.
+
+Integrada la tanda 37: 11 sesiones (Diarios 109-123 con huecos, sin
+traducción), solo ligero en `ejemplo-tei/<organo>/<año>/` (TEI,
+-meta, .registry; derivados pesados .ana/.conllu/.vert en local para
+release por órgano). Raíz reconstruida con `--incluir-organos` y
+validada RNG: **705 sesiones** (49 Sanidad + 656 resto), 60.341
+turnos, 835 personas, 0 @who sin registro. Base de datos partida
+regenerada: 705 sesiones, 80 particiones.
+
+Pendiente: 177 sesiones del denominador cerrado de 882 con Diario
+(705 procesadas e integradas contando Sanidad). Bloqueo: ninguno;
+sesiones no descargables declaradas en la tanda 30 y Diarios de la
+Comisión de Investigación cátedras UCM con slug demasiado largo
+pendientes de acortar. Traducción al inglés: al final, tras descarga
+y etiquetado completos (73 sesiones con `-en.xml` ya existente;
+decisión de Rojo del 2026-12-29 17:07 CET).

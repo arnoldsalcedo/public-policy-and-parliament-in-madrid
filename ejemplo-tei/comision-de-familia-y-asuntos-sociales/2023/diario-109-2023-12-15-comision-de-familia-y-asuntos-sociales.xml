@@ -1,0 +1,656 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2023-12-15-comision-de-familia-y-asuntos-sociales-109" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 109, Comisión de Familia y Asuntos Sociales, 2023-12-15 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Familia y Asuntos Sociales</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Familia y Asuntos Sociales, 2023-12-15</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="118" xml:lang="es">118 intervenciones</measure>
+        <measure unit="words" quantity="11901" xml:lang="es">11901 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 109</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2023-12-15">2023-12-15</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="2">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="2">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="308">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="38">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="118">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Familia y Asuntos Sociales</name>
+          <date when="2023-12-15">2023-12-15</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 8 horas y 31 minutos).</note>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, señorías. Se abre la sesión de la Comisión de Familia y Asuntos Sociales del día 15 de diciembre de 2023. Antes de cumplimentar el orden del día previsto, como primera cuestión previa, de conformidad con el artículo 64 del Reglamento de la Asamblea, ruego, por favor, a los portavoces de los grupos parlamentarios que comuniquen, en su caso, las sustituciones existentes. ¿Grupo Parlamentario Vox?</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Compartiremos las intervenciones entre la diputada Ana Belén González y yo. De todas maneras, también el grupo, como cuestión previa, queremos leer un documento y entregarlo a la Mesa para que conste en acta; como cuestión previa.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Bien, voy a continuar y ahora...</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Sí, sí, sí.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>¿Grupo Parlamentario Socialista?</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Sí, señor presidente, el señor Guardiola, que está a punto de llegar, va a sustituir a la señora Morales. Y nuestro grupo también quiere hacer entrega a la Mesa y a la letrada de un escrito antes de que empiece la sesión de la comisión. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>¿Grupo Parlamentario Más Madrid?</seg>
+        </u>
+        <u who="#perez-munoz" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Sí, la señora Jimena González, que vendrá ahora, sustituye a la señora Diana Paredes.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>¿Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#lavin-moreno-torres" ana="#regular #turno.intervencion" xml:id="u10">
+          <seg>Marcos Crespo sustituye a Inmaculada Pérez Bordejé, Marta Marbán a Beatriz Pérez Abraham y Carlota Pasarón a Alma Lucía Ezcurra.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u11">
+          <seg>A continuación, procedemos a cumplimentar el orden del día previsto. Como primer punto... ¡Ay, perdón! Si quieren hacer entrega de los documentos a la... Les voy a dar diez segundos simplemente para que expliquen el documento y lo entregan... (Rumores.) Treinta segundos. En su documento y en el documento ya está reflejado; lo explican brevemente y lo entregan.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u12">
+          <seg>Lo leeremos en la intervención.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u13">
+          <seg>Vale.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u14">
+          <seg>Entrego el documento.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u15">
+          <seg>Vale. (Pausa.) Perfecto.</seg>
+          <seg>4795</seg>
+          <seg>Designación de la Vicepresidenta, de acuerdo con el artículo 65.5 del Reglamento de la Asamblea.</seg>
+          <seg>Conforme a lo dispuesto por el artículo 65.5 del Reglamento de la Asamblea, informo de la propuesta de designación formulada por el Grupo Parlamentario Más Madrid, al que pertenecía la anterior vicepresidente de la comisión, consistente en proponer a la señora Emilia Sánchez-Pantoja Belenguer. ¿Acepta la comisión la propuesta de designación de doña Emilia Sánchez-Pantoja Belenguer como vicepresidenta de la comisión? (Pausa.) Bien. (Pausa).</seg>
+          <seg>Si quieren entregar ustedes el documento...</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u16">
+          <seg>Vale, sí, a mí sí me gustaría, antes de entregarlo, decir muy someramente que lo que pedimos es la suspensión de la comisión por la vulneración de los derechos de los diputados: en primer lugar, porque no nos ha llegado..., no se nos han notificado los acuerdos de la Mesa de ayer y, por tanto, no tenemos la documentación necesaria, con el plazo previo de doce horas, para hacer el trabajo parlamentario; lo único que nos llegó fue la convocatoria de la comisión, pero no el libro de enmiendas, ni sabemos tampoco a ciencia cierta, porque nuestro grupo tampoco está en la Mesa, qué enmiendas pasaron y qué enmiendas no. Por tanto, es un documento que vamos a registrar a las nueve, cuando abra el registro, porque cuando nos llega la notificación el registro ya estaba cerrado y, por tanto, no hemos podido registrar. Eso en primer lugar.</seg>
+          <seg>En segundo lugar, vamos a impugnar los acuerdos de la Mesa por los que debaten las enmiendas en bloque, porque, según la doctrina del Tribunal Constitucional, tenemos derecho a debatir las enmiendas una por una; así que le pedimos, señor diputado, señor presidente, y a la Mesa, que, al menos hasta que termine la Mesa de la Asamblea de Madrid que tiene lugar a las nueve y media de hoy, suspenda la sesión y, si no la suspende, pues tendrá que asumir las consecuencias porque, evidentemente, vamos a ir hasta el Tribunal Constitucional para impugnar esta vulneración de los derechos que se está produciendo en esta comisión hacia los grupos parlamentarios y los diputados. Así que les hago entrega del documento a la señora letrada, como garante de la legalidad de esta comisión, y al señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u17">
+          <seg>Bien, muchas gracias. (Pausa.) Perfecto. Me dice la letrada que ayer se les notificó el acuerdo y que, bueno...</seg>
+        </u>
+        <u who="#perez-munoz" ana="#regular #turno.intervencion" xml:id="u18">
+          <seg>Sí, bueno, nosotros sí que recibimos ayer el acta de la letrada a las nueve de la noche y también queremos registrar un escrito, porque no hemos tenido tiempo porque el registro ha estado cerrado desde que lo recibimos hasta ahora, que sigue cerrado. Simplemente es lo mismo: que queremos reconsidere algunas... (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u19">
+          <seg>No, son doce horas antes, ¿no? (Rumores.) ¿A qué hora...? (Pausa.) Me dice la letrada que sí se notificó con doce horas de antelación y que, por tanto, podemos continuar. (Rumores.) No, no; sí se notificó con el tiempo suficiente. (Rumores.) El orden del día, efectivamente. (Pausa.) El acta no es necesario, solo... (Rumores).</seg>
+          <seg>4796</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u20">
+          <seg>Señor presidente, si depende lo que vamos a..., o sea, el orden del día es el debate y aprobación, en su caso -que tampoco viene en el orden del día el “en su caso”-, de las enmiendas y el dictamen de la comisión. Si nosotros no tenemos con doce horas de antelación, que es lo que marca el plazo, las enmiendas que han pasado y las que no, no se está cumpliendo el plazo de doce horas establecido...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u21">
+          <seg>Lo único que se tiene que notificar con doce horas de antelación es el orden del día. ¿Es así, no?</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u22">
+          <seg>¿Y la documentación no?</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u23">
+          <seg>La documentación ya la tienen.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u24">
+          <seg>Pero yo no sé si la documentación... Yo no tengo constancia con doce horas de antelación de si la documentación que yo tengo es la que vamos a ver o no en la comisión.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u25">
+          <seg>Solo es el orden del día, ¿no?, y está notificado. Bien, vamos a continuar.</seg>
+        </u>
+        <u who="#perez-munoz" ana="#regular #turno.intervencion" xml:id="u26">
+          <seg>Bueno, es que nuestro escrito... En realidad, queremos anular la comisión pero por otra razón: porque queremos reconsiderar las decisiones que se tomaron ayer en Mesa y no tenemos el plazo... O sea, si empezamos ahora la comisión no podemos reconsiderar las decisiones que se tomaron ayer en Mesa porque no hay plazo de registro para...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u27">
+          <seg>Bueno, pueden hacerlo ustedes, pero no...</seg>
+        </u>
+        <u who="#perez-munoz" ana="#regular #turno.intervencion" xml:id="u28">
+          <seg>A posteriori, una vez que ya se haya aprobado el dictamen... ¡O sea, no tiene mucho sentido!</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u29">
+          <seg>Aparte, señor presidente... (Pausa).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u30">
+          <seg>Miren, si ustedes quieren suspenderlo, lo pueden hacer, pero vía registro y a partir de...</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u31">
+          <seg>Yo le pediría...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u32">
+          <seg>Yo no puedo suspender...</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u33">
+          <seg>Hombre, usted puede suspender la comisión, la Mesa puede suspender la comisión, tiene esa potestad y, además, lo estoy pidiendo no solo porque no nos ha llegado la documentación, sino que se reconsidere también el que las enmiendas se debatan en bloque. Si se lee el escrito -que creo que no lo ha hecho y les pido que tanto la letrada como usted se lean el escrito que hemos presentado-, usted no nos puede decir que presentemos un registro cuando convocan la comisión a una hora y nos llega la notificación y los acuerdos de la Mesa a una hora en la que el registro está cerrado y no abre hasta después de que comience la comisión. Entonces, como usted comprenderá, se están vulnerando nuestros derechos, que están recogidos en el Reglamento, a pedir la</seg>
+          <seg>4797</seg>
+          <seg>reconsideración de los acuerdos de la Mesa. Si usted decide seguir adelante será bajo su responsabilidad y asumiendo las consecuencias de incumplir la doctrina del Tribunal Constitucional; queda grabado y queda en acta. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u34">
+          <seg>Muchas gracias a usted. Bien, vamos a continuar. De todas maneras, más adelante contaré lo de las enmiendas, que no va a ser por bloques, se van a ir votando, o sea lo vamos a hacer... (Rumores.) El debate. Vale. Ahora lo iré contando.</seg>
+          <seg>Bien, la señora doña Emilia Sánchez-Pantoja Belenguer ocupa ya su puesto en la Mesa, por lo que continuamos con el siguiente punto del orden del día.</seg>
+          <seg>Debate y votación de enmiendas y aprobación del Dictamen de la Proposición de Ley 6(XIII)/2023 RGEP.14651, por la que se modifica la Ley 2/2016, de 29 de marzo, de Identidad y Expresión de Género e Igualdad Social y no Discriminación de la Comunidad de Madrid.</seg>
+          <seg>Se informa de que, en su función de calificación y admisión a trámite de las enmiendas, la Mesa de la comisión, en su reunión del día 14 de diciembre, ha acordado lo siguiente: admitir a trámite todas las enmiendas al articulado presentadas por los Grupos Parlamentarios Vox en Madrid, Socialista, Más Madrid y Popular, incorporando las correcciones técnicas formuladas por la letrada en el informe jurídico elaborado al efecto, de conformidad con el artículo 143.1 del Reglamento de la Asamblea. Se ha distribuido a sus señorías un listado de enmiendas para facilitar su votación.</seg>
+          <seg>Tal como se acordó en la reunión de la Mesa y Portavoces de la comisión del día de ayer, les informo de la ordenación del debate y votación. El debate se desarrollará con un primer turno de intervención de siete minutos por cada grupo parlamentario, de menor a mayor, para fijar posición respecto a la Proposición de Ley 6/23 y las enmiendas al articulado presentadas, posteriormente tendrá lugar un segundo turno de intervención de los grupos parlamentarios que lo deseen por un tiempo máximo de tres minutos. A continuación, se desarrollará el debate relativo a la Proposición de Ley 7/23 con un primer turno de intervención de siete minutos para cada grupo parlamentario, de menor a mayor, para fijar su posición respecto de la proposición de ley y de las enmiendas al articulado presentadas, posteriormente tendrá lugar un segundo turno de intervención de los grupos parlamentarios que lo deseen por un tiempo máximo de tres minutos.</seg>
+          <seg>Concluido el debate de las proposiciones de ley, se procederá a la votación, en primer lugar, de la Proposición de Ley 6/23 y, concluidas todas las votaciones relativas a aquella, las de la Proposición de Ley 7/23, conforme al siguiente esquema: en primer lugar, se votarán las enmiendas presentadas por los grupos parlamentarios, de menor a mayor, sin perjuicio de que pueda solicitarse la votación separada de alguna de ellas. Posteriormente, se procederá a la votación del texto articulado de la proposición no de ley y, a continuación, se procederá a la votación de la exposición de motivos de la</seg>
+          <seg>4798</seg>
+          <seg>proposición no de ley. Los resultados de las citadas votaciones constituirán los dictámenes de la comisión.</seg>
+          <seg>Se abre, por tanto, el turno de intervención de los grupos parlamentarios, de menor a mayor, para fijar su posición. Tiene la palabra, en primer lugar, el portavoz del Grupo Parlamentario Vox en Madrid, señor don Mariano Calabuig... (Rumores.), perdón, doña Belén González, por un tiempo máximo de siete minutos. Muchas gracias.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u35">
+          <seg>Muchas gracias, señor presidente. Buenos días a todos. Yo quisiera empezar mi intervención leyendo el escrito que acabamos de presentar a la Mesa de esta comisión, para que conste en el Diario de Sesiones: “Como cuestión previa, se solicita la incorporación del presente escrito al acta de la Comisión de Familia y Asuntos Sociales de la Asamblea de Madrid. En pos de los derechos fundamentales que este diputado ostenta, recogidos en el artículo 23 de la Constitución, solicita a la Comisión de Familia y Asuntos Sociales, celebrada a las ocho y media del día 15 de diciembre, en la sede de la Asamblea de Madrid, el debate y votación de las enmiendas a la propuesta de ley 6 y 7, de conformidad con el artículo 145.1 del Reglamento de la Asamblea de Madrid, es decir, artículo por artículo y enmienda por enmienda a partir del texto del articulado informado favorablemente por aquella.</seg>
+          <seg>“Hasta la fecha no consta la remisión al Gobierno tanto de la enmienda número 29 del Grupo Parlamentario Vox como de la enmienda número 8 del Grupo Parlamentario Más Madrid a la Proposición de Ley 7, que, de conformidad con el artículo 143.2 del Reglamento de la Asamblea de Madrid, requiere la apreciación y conformidad del Gobierno para su tramitación por advertirse la posible incidencia en los créditos presupuestarios del ejercicio económico en curso. Se solicita de nuevo, con carácter previo a la negociación de las enmiendas, a la Presidencia de esta comisión la remisión de dichas enmiendas al Gobierno por el conducto estipulado al efecto por el Derecho Parlamentario español, para recibir su respuesta razonada y por escrito en el plazo concebido al efecto, que son quince días, recogido en el párrafo segundo del artículo 143.2 del Reglamento de la Asamblea de Madrid, al desconocerse si dichas enmiendas suponen un aumento de gasto o una disminución de ingreso, estando limitada la acción de la comisión por la del Gobierno al ser implícita a la forma de gobierno parlamentario racionalizado y, además, por esta sustentado por distinta jurisprudencia constitucional.</seg>
+          <seg>“Se advierte a la comisión de la posible vulneración de derechos fundamentales, quedando así constancia del grave hecho que supone que entre la celebración de la reunión de Mesa y Portavoces de la Comisión de Familia y Asuntos Sociales que fija el orden del día para la calificación y admisión a trámite de las enmiendas presentadas las Proposiciones de Ley 6 y 7 y la propia votación de las mismas concurren menos de catorce horas de diferencia, vulnerándose con ello los derechos fundamentales de los diputados que forman parte de la mayoría de los grupos parlamentarios presentes en la comisión y que, desoyendo las solicitudes y ruegos realizados por estos, vulneran con ello, entre otros derechos, el del ejercicio de negociar las enmiendas incardinado en el ius in officium del diputado atentando contra el propio texto que se pretende finalmente aprobar, que a todas luces nace viciado”.</seg>
+          <seg>4799</seg>
+          <seg>Bueno, dicho esto, quería decirles que el Grupo Parlamentario Vox reconoce que esta proposición de ley que modifica la Ley 2/2016 es un avance para la libertad y la igualdad real entre todas las personas; de hecho, ha sido Vox quien ha registrado sin descanso iniciativas en este sentido en las pasadas legislaturas intentando que el Partido Popular rectificara cuanto antes. Lo ideal para garantizar la libertad y la igualdad real de todas las personas sería su derogación y en este camino de corrección que falta por hacer hasta su completa derogación el Grupo Parlamentario Vox ha presentado 29 enmiendas, que, por una parte, establecen la postura nuestra con respecto a este asunto y, por otra, incorporan definiciones y figuras nuevas que consideramos que hay que tener en cuenta porque han sido creadas como consecuencia del mal que estas políticas están haciendo.</seg>
+          <seg>Nuestras enmiendas están dirigidas a acabar con esto que se denomina la autodeterminación de género para terminar con la posible confusión entre lo que puede ser un deseo temporal o incluso una patología con un derecho absoluto y para terminar, con el intento de difuminar las nociones de hombre y mujer para sustituirlas por nuevos derechos ficticios. Están dirigidas también a proteger más a las mujeres con respecto a las competiciones deportivas, cárceles, etcétera, y están dirigidas de manera muy especial a proteger más a los menores, para que no se vea amenazado su sano desarrollo accediendo desde tempranas edades a procesos de hormonación y mutilación sin apenas obstáculos. Están dirigidas a proteger a las familias para impedir los enfrentamientos de los menores con sus padres y también a prohibir el adoctrinamiento por parte de activistas en las aulas en materia sexual y moral. Están orientadas a acabar con la ideología de género contraria a la realidad biológica y responsable de la corrupción de la inocencia y la salud de los más pequeños. Están dirigidas también a terminar con la premisa falsa de la discriminación generalizada y sistemática a ciertos grupos por el hecho de serlo y poder avanzar en el camino de la reconciliación de las familias y de los españoles. Están orientadas a terminar con el dinero público con el que se riegan multitud de talleres, seminarios y charlas para la reconstrucción de la masculinidad, a la que se juzga tóxica, donde se desprecia a la maternidad y se ataca a la familia.</seg>
+          <seg>Además, como decía, se tienen en cuenta las nuevas realidades sociales, como son las personas que destransicionan; por eso, hay enmiendas relativas a su atención sanitaria, social y de educación y van encaminadas en gran parte a tener en cuenta las personas y las familias afectadas por la disforia de género de inicio rápido. Consideramos que hay que ser muy precavido y tener en cuenta que lo que hay detrás de todo esto en ocasiones es el contagio social, otros problemas de cualquier índole y problemas asociados a la adolescencia. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u36">
+          <seg>Muchas gracias, señoría. Tiene la palabra a continuación el portavoz del Grupo Parlamentario Socialista, el señor don Santiago José Rivero Cruz, por un tiempo máximo de siete minutos.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u37">
+          <seg>Sí, muchas gracias, señor presidente. Señorías de Vox, quiero decirles que estamos totalmente de acuerdo con el escrito que han registrado a la mesa, de hecho, el nuestro va también en ese sentido. Como tengo siete minutos, voy a pasar a leerlo para que conste en el Diario de Sesiones y también en la grabación:</seg>
+          <seg>4800</seg>
+          <seg>“Juan Lobato Gandarias, portavoz del Grupo Parlamentario Socialista, al amparo de lo previsto en el artículo 49 en relación a lo previsto en el artículo 143.3 de nuestro Reglamento, solicita la reconsideración de los acuerdos adoptados por las Mesas de la Comisión de Familia y Asuntos Sociales y de la Comisión de Presidencia, Justicia y Administración Local, adoptados en el día de hoy” -se hizo el escrito ayer-, “14 de diciembre de 2023, en relación a la tramitación de las proposiciones de ley presentadas por el Partido Popular” -las dos debatimos aquí y la tercera, la llamada ley ómnibus.2-. “Y ello en base a las siguientes consideraciones: primera, el artículo 145 del Reglamento ordena el debate de las enmiendas al articulado de las iniciativas de carácter legislativo en las comisiones, de manera que se realizará artículo por artículo y enmienda por enmienda, a partir del texto articulado informado favorablemente por la ponencia. Lamentablemente, las Mesas de ambas comisiones han decidido que el debate y votación se realizará en bloque de enmiendas presentadas por cada grupo parlamentario, convocando para ello las comisiones para mañana” -es decir, hoy-, “día 15 de diciembre, a las ocho y media de la mañana. La convocatoria se realiza sin que al menos los miembros de la Comisión de Familia y Asuntos Sociales hayan tenido acceso a la documentación necesaria para pronunciarse en un debate y votación, lo que infringe el artículo 111 del Reglamento de la Asamblea y lo que impide una correcta formación de la voluntad del órgano que ha decidir sobre los textos objeto de debate. Al menos a la hora de la recepción del presente escrito, 22 horas del día 14 de diciembre, los diputados del Grupo Socialista que forman parte de esta Comisión de Familia y Asuntos Sociales no tienen a su disposición documento alguno.</seg>
+          <seg>“Resulta común para la tramitación de las tres proposiciones de ley que las Mesas de las respectivas comisiones han realizado una interpretación restrictiva del Reglamento, adoptando unos acuerdos que exceden de sus funciones y vulnerando con ello el ius in officium de los diputados en una doble vertiente: la imposibilidad de debatir en sede parlamentaria cada una de las enmiendas del articulado presentadas por todos los grupos y la imposibilidad de ejercer su derecho a voto. Como consecuencia, se cercena el derecho fundamental de participación y se produce la lesión del derecho del cargo de representante de los ciudadanos y el derecho a la participación en igualdad en los procesos legislativos al no poder participar en la defensa, en el debate y en la votación de sus enmiendas.</seg>
+          <seg>“La Mesa de la Asamblea no puede ignorar que se está eludiendo el procedimiento reglamentario previsto desde la presentación de estas proposiciones de ley por el Grupo Popular y que la función de la propia Mesa de la Asamblea, como ahora las funciones de las Mesas de las comisiones, que deberán limitarse únicamente a la función de ordenar y racionalizar el debate, han sido sustituidas por un procedimiento en el que prima un criterio de oportunidad política. Como dice nuestro Tribunal Constitucional, el órgano que sirve de instrumento para el ejercicio de los ciudadanos de la soberanía participando en los asuntos públicos por medio de representantes es la Asamblea Legislativa, no su Mesa, que cumple la función jurídico-técnico de ordenar y racionalizar el funcionamiento de las Cámaras para su mayor eficacia, precisamente como tal foro de debate y participación en la cosa pública. En lugar de ello, se pretende el debate de las enmiendas en bloque, lo que impide ese debate y participación, incluso el acuerdo de la aceptación de las propuestas individualizadas de los otros grupos políticos presentes en la Cámara, lo que carece de toda lógica, pues es a través del debate cómo los</seg>
+          <seg>4801</seg>
+          <seg>textos pueden cambiar, precisamente convenciendo de la necesidad o la oportunidad de cada propuesta ajena.</seg>
+          <seg>“Las consecuencias de la adopción de este procedimiento impedirán la participación y la intervención de los diputados y de los grupos en los que se integran en el trámite de elaboración de las leyes, vaciando la formación de la voluntad de la Cámara o, en palabras de nuestro alto tribunal, ‘El derecho de enmienda en el procedimiento legislativo entronca directamente con el derecho de participación política reconocido en el artículo 23.1 de la Constitución, formando parte integrante del contenido del ius in officium de los parlamentarios. El derecho de enmienda no es un mero derecho reglamentario, sino un auténtico contenido central de su derecho de participación del artículo 23.2 de la Constitución española, es uno de los principales instrumentos a través del cual los diputados y los grupos parlamentarios participan e intervienen en el ejercicio de la potestad legislativa con la pretensión de incidir mediante la formulación de propuestas de rechazo, de alteración o de modificación sobre la iniciativa legislativa en cada caso concernida. El derecho de enmienda cumple, por consiguiente, la relevante función de garantizar la participación e intervención de los diputados y de los grupos en el proceso de elaboración de la ley y, en último término, en la configuración del texto legislativo, contribuyendo de este modo a la formación de la voluntad de la Cámara. La importancia de esta formulación legislativa lleva al Tribunal Constitucional a que es la máxima expresión del ejercicio de la soberanía popular del Estado democrático’.”.</seg>
+          <seg>Como no sé el tiempo que me queda, voy a ir a lo que solicitamos a la Mesa: “Se solicita...”.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u38">
+          <seg>Dos minutos.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u39">
+          <seg>¿Perdón?</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u40">
+          <seg>Dos minutos.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u41">
+          <seg>Dos, perfecto, pues leo esto y hago una consideración. “Por todo lo anterior, se solicita a la Mesa de la Asamblea la nulidad de los acuerdos adoptados por las Mesas, la suspensión de las reuniones de las comisiones afectadas y, dado que la convocatoria de las comisiones está prevista a las ocho y media del día 15 de diciembre, hora en la que aún no están operativos los servicios de la Cámara destinados al registro de entrada parlamentario ni por lo tanto puede ser convocada reunión de la Mesa de la Asamblea para que este escrito de reconsideración pueda ser calificado y, en su caso, admitidas nuestras pretensiones, se solicita que sea recepcionado por la Mesa de la comisión”, como así lo hemos hecho llegar. Como se va a registrar a las nueve y, por tanto, se tiene que paralizar la comisión a las nueve, nuestro grupo parlamentario no va a participar en un debate que consideramos que no es legal, que vulnera nuestros derechos, y no vamos a defender ni vamos a entrar en el contenido de ninguna de las enmiendas hasta que la Mesa de la Asamblea tome una decisión respecto a nuestras reconsideraciones. Muchas gracias.</seg>
+          <seg>4802</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u42">
+          <seg>Muchas gracias, señoría. Bien, a continuación tiene la palabra la portavoz del Grupo Parlamentario Más Madrid, señora Alodia Pérez Muñoz, por un tiempo máximo de siete minutos.</seg>
+        </u>
+        <u who="#perez-munoz" ana="#regular #turno.intervencion" xml:id="u43">
+          <seg>Sí, bueno, yo también voy a hacer lectura del documento que hemos entregado y que registraremos a las nueve de la mañana, en el que nuestra portavoz, doña Manuela Bergerot Uncal, solicita con carácter urgente a la Mesa de la Asamblea de Madrid suspender esta sesión prevista para hoy, día 15 de diciembre, para la tramitación de las Proposiciones de Ley 6/23 y 7/23, por las que se modifica la Ley de Identidad y Expresión de Género y de Igualdad Social y no Discriminación de la Comunidad de Madrid y también la Ley de Protección Integral contra la LGTBI-fobia y la Discriminación por Razón de Orientación e Identidad Sexual en la Comunidad de Madrid, porque no se ha cumplido con lo dispuesto en el artículo 143, y sus apartados 2 y 3, del Reglamento de la Asamblea por los siguientes motivos: el artículo 143.3 del Reglamento de la Asamblea establece que, cuando un diputado autor de una enmienda al articulado de un proyecto de ley o un grupo parlamentario discreparan del acuerdo adoptado por la Mesa de la comisión competente al respecto en el ejercicio de las funciones a las que se refiere el apartado 1, podrá solicitar la reconsideración del acuerdo mediante escrito presentado ante la Mesa de la Asamblea en el plazo de los tres días siguientes a su notificación. Al producirse la notificación de los acuerdos de Mesa de la comisión celebrada el 14 de diciembre de 2023 ayer por la tarde, a las nueve de la noche, no se ha puesto en marcha el plazo de los tres días que establece tal artículo para las posibles solicitudes de reconsideración a las que tenemos derecho los diputados y diputadas autores de las enmiendas. No ha lugar la celebración de esta comisión que ha de debatir sobre las enmiendas antes de que se haya notificado el acuerdo que da lugar al plazo de solicitud de reconsideración y que, por tanto, genera desamparo de los derechos de participación política de los diputados y de las diputadas.</seg>
+          <seg>Por otro lado, el artículo 143.2 del Reglamento de la Asamblea de Madrid establece que las enmiendas al articulado de un proyecto de ley que supongan aumento de los créditos o disminución de los ingresos presupuestarios del ejercicio económico en su curso requerirán de la conformidad del Consejo de Gobierno para su tramitación. Cuando realizamos enmiendas desde mi grupo parlamentario queremos que sean unas enmiendas firmes, rigurosas y serias y queremos saber si el Consejo de Gobierno nos da el visto bueno o no, más allá de que el Consejo de Gobierno decida participar o no. Es notorio que las enmiendas a la proposición 6 y 7 del Grupo Parlamentario de Más Madrid suponen un incremento de gasto, sin que se haya comunicado la conformidad o disconformidad del Consejo de Gobierno a la tramitación de las mismas preceptiva para el debate en esta comisión. La tramitación de las enmiendas supone su votación y eventual aprobación y el hecho de que no contemos con la preceptiva conformidad del Consejo de Gobierno de enmiendas que se hubieran aprobado y supongan aumento de créditos quebraría los principios de seguridad jurídica y de estabilidad presupuestaria, principios que exigen para su salvaguarda la conformidad previa del Consejo de Gobierno, tal y como dispone el artículo 143.2.</seg>
+          <seg>4803</seg>
+          <seg>La suspensión de esta sesión tiene como finalidad evitar la indefensión, inseguridad jurídica y perjuicio insoslayable que supondría para los derechos de los diputados reconocidos en el artículo 23.2 de la Constitución española en relación con el 23.1 de la Constitución española. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u44">
+          <seg>Muchas gracias. Bien, a continuación, tiene la palabra, finalmente, la portavoz del Grupo Parlamentario Popular, señora doña Mónica Lavín Moreno-Torres, por un tiempo máximo de siete minutos.</seg>
+        </u>
+        <u who="#lavin-moreno-torres" ana="#regular #turno.intervencion" xml:id="u45">
+          <seg>Gracias, señor presidente. Desde este grupo no vamos a entrar en consideraciones previas ni en ninguna otra que no tenga que ver con el objeto del debate, que es el contenido de las enmiendas y, en definitiva, el resultado de la ley que vamos a aprobar con las reformas oportunas. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u46">
+          <seg>Muchas gracias. A continuación se abre el segundo turno de intervención de los grupos parlamentarios, por un tiempo máximo de tres minutos. En primer lugar interviene el portavoz del Grupo Parlamentario Vox en Madrid, el señor Mariano..., perdón, la señora Belén González, por un tiempo máximo de tres minutos.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u47">
+          <seg>Gracias, señor presidente. Habida cuenta de las circunstancias, este grupo parlamentario no tiene nada que decir. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u48">
+          <seg>Bien. Tiene la palabra, a continuación, el portavoz del Grupo Parlamentario Socialista, el señor don Santiago José Rivero Cruz, por un tiempo máximo de tres minutos.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u49">
+          <seg>Muchas gracias, presidente. Son ya las nueve de la mañana y los escritos probablemente estén entrando en registro. No entendemos, si sabía usted que se iba a paralizar la comisión diez o quince minutos después de empezarla, porque así lo marca el Reglamento, por qué no ha paralizado o no ha suspendido usted la comisión, al menos temporalmente...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u50">
+          <seg>Si lo...</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u51">
+          <seg>Déjeme que termine, señor presidente, por favor, que estoy en mi uso de la palabra.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u52">
+          <seg>Sí.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u53">
+          <seg>Por lo tanto, nosotros, como he indicado en mi anterior intervención, no vamos a participar en un debate hasta que en la Mesa de la Asamblea no se proceda a las reconsideraciones que hemos hecho para que se suspenda esta comisión. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u54">
+          <seg>Muchas gracias. Mire, se lo voy a decir yo: no está en mi función paralizar esta comisión, no es... A menos que yo reciba un escrito... Bueno, si yo recibo ese escrito, documentado y... (Rumores.) Bien, perfecto, pero estaría esperando ese documento si ustedes lo</seg>
+          <seg>4804</seg>
+          <seg>registran, pues ahora de esa manera... A continuación, tiene la palabra la portavoz del Grupo Parlamentario Más Madrid, doña Alodia.</seg>
+        </u>
+        <u who="#perez-munoz" ana="#regular #turno.intervencion" xml:id="u55">
+          <seg>Bueno, me uno a las consideraciones. Somos conocedores todos en esta sala de que se están registrando ahora mismo todos estos escritos y no entiendo por qué estamos continuando con esta sesión. Y, evidentemente, el presidente de la comisión es el que tiene la potestad de parar una comisión en el momento en el que lo considere sensato, lógico, razonable y ajustado al Reglamento de esta Cámara.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u56">
+          <seg>Bien. Tiene la palabra, a continuación, la portavoz del Grupo Parlamentario Popular, la señora doña Mónica Lavín Moreno-Torres.</seg>
+        </u>
+        <u who="#lavin-moreno-torres" ana="#regular #turno.intervencion" xml:id="u57">
+          <seg>Gracias. Bueno, yo, para entrar en el fondo del debate y sobre las enmiendas, decir que nuestro grupo, tras haberlas estudiado, agradece el trabajo de los diputados, pero no estamos de acuerdo con las mismas y votaremos en contra.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u58">
+          <seg>Muy bien. Bien, pues vamos, a continuación, al siguiente punto del orden del día.</seg>
+          <seg>Debate y votación de enmiendas y aprobación del Dictamen de la Proposición de Ley 7(XIII)/2023 RGEP.14652, por la que se modifica la Ley 3/2016, de 22 de julio, de Protección Integral contra la LGTBIfobia y la Discriminación por Razón de Orientación e Identidad Sexual en la Comunidad de Madrid.</seg>
+          <seg>Se informa de que, en su función de calificación y admisión a trámite de las enmiendas, la Mesa de la comisión, en su reunión del 14 de diciembre, ha acordado lo siguiente: admitir a trámite todas las enmiendas al articulado presentadas por los Grupos Parlamentarios Vox en Madrid, Socialista, Más Madrid y Popular, incorporando las correcciones técnicas formuladas por la letrada en el informe jurídico elaborado al efecto, de conformidad con el artículo 143.1 del Reglamento de la Asamblea. Se ha distribuido a sus señorías un listado de enmiendas para facilitar su votación.</seg>
+          <seg>Ya se ha informado a sus señorías sobre los turnos y tiempos de intervención. Se abre, por tanto, el turno de intervención de los grupos parlamentarios, de menor a mayor, para fijar su posición. Tiene la palabra, en primer lugar, el portavoz..., ¿en este caso va a ser usted, don Mariano Calabuig?, pregunto. (Rumores.) No, no, es que le tengo aquí registrado y no sé si va a ser usted o doña Belén. Bueno, tiene la palabra el portavoz, don Mariano Calabuig, por un tiempo máximo de siete minutos. (Pausa.) (Rumores.) Sí, estamos...</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u59">
+          <seg>(Palabras que no se perciben al no estar encendido el micrófono).</seg>
+          <seg>4805</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u60">
+          <seg>¡Claro, exacto!, pero es que el presidente ha pasado a la Ley 3, o sea, a la Ley 7 en este caso. (Rumores.) (Pausa).</seg>
+          <seg>Señor presidente, si el debate se va a hacer por grupos de enmiendas de cada grupo político, entendemos que, como en cualquier iniciativa parlamentaria que se debate en comisión, tendría que haber un turno de exposición inicial del grupo proponente, un turno para cada grupo parlamentario de siete minutos, la réplica y, luego, pasaríamos al grupo de enmiendas de otro grupo político. ¿O nos vamos a ventilar el debate de todas las enmiendas en un solo turno? Porque, de hecho, usted ha dicho, y consta en acta, que se iban a debatir las enmiendas del Grupo Parlamentario Vox única y exclusivamente.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u61">
+          <seg>Bien, vamos a suspender momentáneamente la sesión, porque ha entrado esto...</seg>
+        </u>
+        <u who="#monterrubio-hernando" ana="#regular #turno.intervencion" xml:id="u62">
+          <seg>Presidente, debería indicar el tiempo por el que suspende la sesión.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u63">
+          <seg>Bien, hasta la resolución de la Mesa, obviamente; se suspende la sesión, hasta la resolución de la Mesa de la Asamblea. (Rumores.) Bueno, hasta que nos informen; yo les informaré a ustedes.</seg>
+          <seg>(Se suspende la sesión a las 9 horas y 7 minutos).</seg>
+          <seg>(Se reanuda la sesión a las 13 horas y 53 minutos).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u64">
+          <seg>Muy bien, señorías, se reanuda la comisión. Vamos a continuar con el tercer punto del orden del día: debate y votación de enmiendas y aprobación del dictamen de la Proposición de Ley 7/23, por la que se modifica la Ley 3/2016, de 22 de julio, de Protección Integral contra la LGTBI-fobia y la Discriminación por Razón de Orientación e Identidad Sexual en la Comunidad de Madrid. Se informa de que, en su función de calificación y admisión a trámite de las enmiendas, la Mesa de la comisión, en su reunión del día 14 de diciembre, ha acordado lo siguiente: admitir a trámite todas las enmiendas al articulado presentadas por los Grupos Parlamentarios Vox en Madrid, Socialista, Más Madrid y Popular, incorporando las correcciones técnicas formuladas por la letrada en el informe jurídico elaborado al efecto, de conformidad con el artículo 143.1 del Reglamento de la Asamblea. Se ha distribuido a sus señorías un listado de enmiendas para facilitar su votación.</seg>
+          <seg>Ya se les ha informado a sus señorías sobre los turnos y tiempos de intervención. Se abre, por tanto, el turno de intervención de los grupos parlamentarios, de menor a mayor, para fijar su posición. Tiene la palabra, en primer lugar, el portavoz del Grupo Parlamentario Vox en Madrid, el señor don Mariano Calabuig Martínez, ahora sí, por un tiempo máximo de siete minutos. Es la segunda ley.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u65">
+          <seg>Muchas gracias, señor presidente. Desde hace muchos años antes de que Vox estuviera en las instituciones este partido viene reclamando la derogación de las Leyes 2 y 3 aprobadas en 2026; son leyes, quiero recordar, que eran del Gobierno de doña Cristina Cifuentes,</seg>
+          <seg>4806</seg>
+          <seg>presidenta en su momento del Partido Popular, leyes, también quiero recordar, que no todos los diputados del Partido Popular votaron pues tres de ellos se ausentaron del pleno en el momento de la votación, leyes que nadie había reclamado. Estas leyes suponen un riesgo para el régimen de libertades, pero no hay conciencia general de lo que suponen pues se presentaron con una apariencia de buenismo, envueltas en un lenguaje suave de derechos y lucha por la igualdad que no se corresponde con su contenido real.</seg>
+          <seg>Tengo que reconocer desde mi posición personal, no solo como diputado del Grupo Parlamentario Vox, que me produce un cierto grado de satisfacción que estemos debatiendo su modificación después de tantos años; fueron muchos años, desde la sociedad civil, de lucha por su derogación y/o modificación. Transmito mi satisfacción en nombre de todos aquellos que me acompañaron en aquellos años, en nombre de mi antecesor don Benigno Blanco, que tanto trabajó en su derogación y de todas las leyes similares que existían en otras comunidades, como la gallega, Extremadura, etcétera.</seg>
+          <seg>Sin embargo, a la vista de lo ocurrido en esta mañana, no entiendo la incoherencia del partido en el Gobierno de la comunidad por las prisas y urgencias que les han entrado después de haberlas dejado dormir tantos años. Creo que con esto he demostrado mi malestar con todo lo ocurrido y con la falta de respeto del partido en el Gobierno al resto de los grupos y, por tanto, a los ciudadanos madrileños amparándose en su mayoría absoluta. Nada más. Muchas gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u66">
+          <seg>Muchas gracias, señor Calabuig. A continuación, tiene la palabra el portavoz del Grupo Parlamentario Socialista, el señor don Santiago José Rivera Cruz, por un tiempo máximo de siete minutos. Muchas gracias.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u67">
+          <seg>Muchas gracias, presidente. Es Rivero, Ribera teníamos una consejera pero ya no está y el otro Rivera creo que tampoco.</seg>
+          <seg>Bien, en primer lugar, respecto a las enmiendas voy a ser muy breve. Resulta curioso que el grupo proponente de la iniciativa registre veinte enmiendas de su propio texto; esto solo viene a constatar la chapuza, la tremenda chapuza que han supuesto estas dos leyes o estas dos proposiciones de ley.</seg>
+          <seg>Sí que me gustaría desde aquí pedir disculpas a la ciudadanía por la bochornosa imagen que hoy ha dado esta Cámara, pedir disculpas a los periodistas, pedir disculpas a los servicios de la Cámara, a los letrados y letradas, por esta artimaña del Partido Popular para sacar estas dos leyes y la otra ley para eliminar el Consejo de Transparencia para que nadie pueda fiscalizar a la presidenta, ¡el día de la lotería! Si ustedes nada tienen que ocultar, si ustedes nada tienen de lo que avergonzarse y si ustedes nada tienen de lo que, en fin, arrepentirse, entendemos que no habría ningún problema, teniendo ustedes además mayoría absoluta en esta Cámara, para que estas leyes, estas tres leyes, ¡que encima la otra ley modifica nada más y nada menos que quince leyes!, hubieran seguido un curso normal y habitual. Ustedes han convocado y desconvocado Mesas, han faltado al rigor, estamos debatiendo en siete minutos cincuenta enmiendas más o menos de cada ley, están ustedes coartando el derecho de</seg>
+          <seg>4807</seg>
+          <seg>los grupos parlamentarios a debatir un texto que se va a aprobar en esta Cámara... Y a mí me gustaría que conste en acta nuestra frontal oposición a que no se haga un debate enmienda por enmienda como correspondería.</seg>
+          <seg>Y me gustaría también terminar, porque no vamos a ser partícipes de esta tomadura de pelo a los grupos parlamentarios y a la propia ciudadanía, a los que el Grupo Popular nos ha sometido haciendo uso de su mayoría absoluta en esta Cámara, advirtiendo de que intentar impedir el pluralismo político coartando los derechos de la oposición no es compatible con defender la democracia, como supuestamente hace la señora Ayuso; impedir a los grupos políticos que debatamos, que deliberemos sobre unas enmiendas de tres leyes en este caso que van a suponer cambios muy trascendentales en la vida de los madrileños y de las madrileñas y también del control político del Gobierno al que debería estar sometido todo Gobierno, entendemos que el Partido Popular marca una senda de autoritarismo en esta Cámara y de la que nosotros, desde luego, no vamos a ser partícipes. Así que yo concluyo diciendo que la imagen que hemos dado hoy a la ciudadanía es vergonzosa, es bochornosa, y ustedes, señores y señoras del Partido Popular, son responsables de la imagen que hemos dado. Nada más y muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u68">
+          <seg>Muchas gracias, señor Rivero. Tiene la palabra la portavoz del Grupo Parlamentario Más Madrid, la señora doña Jimena González Gómez, por un tiempo máximo de siete minutos. Muchas gracias.</seg>
+        </u>
+        <u who="#gonzalez-gomez" ana="#regular #turno.intervencion" xml:id="u69">
+          <seg>Bien, gracias, voy a ser muy breve. Verdaderamente no tiene nombre la chapuza técnica que finalmente parece que se va a aprobar violentando, vulnerando los derechos de las diputadas y los diputados de esta Cámara, es tal la chapuza técnica que el propio Partido Popular ha tenido que llenar de enmiendas su propio texto que presentó hace un mes y medio ante un informe jurídico que se lo exigía. Este es un proceso legislativo absolutamente adulterado, porque ningún procedimiento legislativo está pensado o está diseñado para violentar la democracia como se está haciendo en esta Cámara ni para retroceder en derechos consolidados de una parte importante de la población. Por eso, todo este procedimiento es una auténtica burla al parlamentarismo, es una burla a esta Cámara, es una falta de respeto a la ciudadanía de esta región y, por supuesto, a las diputadas y a los diputados de la Asamblea de Madrid.</seg>
+          <seg>Llevamos todo este mes y medio de vergüenza y de infamia desde que se anunció la derogación de las leyes trans y LGTBI de la Comunidad de Madrid diciéndoles que esto les perseguirá, que este retroceso histórico absolutamente inaudito en España en derechos de la comunidad LGTBI nos pone en la peligrosa senda que han seguido países como Polonia, Hungría y Rusia, porque así empezaron: por estas derogaciones parciales de derechos, por la prohibición de la visibilidad, por la eliminación de los fondos específicos en bibliotecas...; así empezaron también allí. Llevamos todo este mes y medio diciéndoles que esta infamia les va a perseguir, señorías del Partido Popular, pero es que parece que les va a perseguir en más sentidos, porque este procedimiento absolutamente burdo, chapucero y en el que claramente se están vulnerando los derechos de las diputadas y los diputados a</seg>
+          <seg>4808</seg>
+          <seg>tener un debate en condiciones y con los tiempos que requiere, probablemente requerirá responsabilidades más allá de las morales. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u70">
+          <seg>Muchas gracias, señoría. Tiene la palabra, finalmente, la portavoz del Grupo Parlamentario Popular, la señora doña Mónica Lavín Moreno-Torres, por un tiempo máximo de siete minutos.</seg>
+        </u>
+        <u who="#lavin-moreno-torres" ana="#regular #turno.intervencion" xml:id="u71">
+          <seg>Gracias, señor presidente. Quería decirle al señor Rivero que fue el año pasado, precisamente un 22 de diciembre, cuando se aprobó en el Congreso de los Diputados la ley trans. No entiendo, entonces, qué es lo que le molesta de que se apruebe en esta Cámara justo un año después.</seg>
+          <seg>Por lo demás, sobre nuestras enmiendas, lo que pretendemos con la presentación de estas enmiendas es aportar aún más claridad y seguridad jurídica e incluir las realidades que hasta ahora no se habían tenido en cuenta, y que son fruto del debate y de haber escuchado a los afectados, precisamente porque tenemos la obligación de que la ley esté bien hecha para evitar abusos, porque solo evitando esos abusos garantizaremos los derechos y la protección efectiva de todos. Nada más. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u72">
+          <seg>Muchas gracias, señoría. A continuación, se abre el segundo turno de intervención de los grupos parlamentarios, por tiempo máximo de tres minutos. En primer lugar, interviene el portavoz del Grupo Parlamentario Vox en Madrid, el señor don Mariano Calabuig Martínez, por un tiempo máximo de tres minutos.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u73">
+          <seg>Gracias, señor presidente. No lo he dicho antes, pero ¡nuestras enmiendas son fenomenales!, ¡son unas enmiendas estupendas! Entonces, esperamos el apoyo de todas y cada una de ellas por parte del Partido Popular, con los que llevamos muchos años, yo personalmente muchísimos años, hablando sobre estas leyes.</seg>
+          <seg>Nos ha llamado la atención en sus autoenmiendas que hayan presentado o hayan incorporado a la ley Montero, esa reforma que propuso el PSOE en el Parlamento, en el Congreso de los Diputados, y que ustedes se leyeron. Nos ha llamado poderosamente la atención esa enmienda que han incorporado ahora, cuando la habían quitado; en fin, la han incorporado y no la llegamos a entender, espero que en su turno de réplica nos la explique.</seg>
+          <seg>Como quiero ser breve, como todos, para dar agilidad a la comisión, muchísimas gracias, señor presidente, y le devuelvo la palabra para que se la ceda usted a quien crea conveniente. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u74">
+          <seg>Muchas gracias, señor Calabuig. A continuación, tiene la palabra el señor Rivero Cruz por un tiempo máximo de tres minutos.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u75">
+          <seg>Muchas gracias, presidente. Solo dos apreciaciones: una, al final resulta que ustedes han tenido que incluir en sus propias enmiendas algunas de las cosas que nosotros les</seg>
+          <seg>4809</seg>
+          <seg>llevamos diciendo, como la referencia directa al proceso sancionador de la ley estatal o como, por ejemplo, la referencia a los tratamientos de proximidad para las personas trans. Es decir, igual tampoco íbamos muy desencaminados en la crítica. Es verdad que ustedes no hablando tampoco de la educación y dejan esto al libre albedrío de lo que considere el Gobierno.</seg>
+          <seg>Y, señora Lavín, la Ley 4/2023, que creo que es a la que ha hecho alusión usted, es del 28 de febrero... (Rumores.) No sé... ¿Se votó el 22? Pues si hace unos días, no fue el 22. Creo que no fue el mismo día que la lotería, pero, bueno, puedo estar equivocado, puedo estar equivocado; se puede buscar y se puede comprobar. Aun así, es que, miren, yo creo que ustedes no tienen justificación alguna, y además lo saben, y esto no se lo digo como una crítica feroz, y creo que hoy todos los diputados y diputadas de esta Cámara hemos vivido una escena bochornosa: la comisión paralizada no sé cuánto tiempo, ajustando ustedes los mecanismos de la propia Asamblea para que no pudiéramos registrar cosas para que no se pudiera paralizar la comisión, un dictamen de la Mesa que tarda tres horas y media, casi cuatro, en llegar... Hombre, yo creo que ustedes tienen que reconocer que muy bien, muy bien, muy bien, para saber gobernar, como dice el señor Almeida, muy bien, muy bien, muy bien, no han tenido en cuenta los derechos de los parlamentarios y parlamentarias de esta Asamblea.</seg>
+          <seg>Concluyo ya diciéndoles que yo creo que ustedes han fallado y han hecho el ridículo y nos han hecho hacer el ridículo a toda la institución, porque ustedes se piensan que su mayoría absoluta puede sustituir a esta Cámara y lo han demostrado. Y vuelvo a reiterar que quien olvida y quien intenta anteponerse al pluralismo político aun teniendo mayoría absoluta no está atacando a los grupos de la oposición, está atacando directamente a la democracia. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u76">
+          <seg>Muchas gracias. Tiene la palabra la portavoz del Grupo Parlamentario Más Madrid, Jimena González Gómez, por un tiempo máximo de tres minutos. Gracias.</seg>
+        </u>
+        <u who="#gonzalez-gomez" ana="#regular #turno.intervencion" xml:id="u77">
+          <seg>Gracias, presidente. Nos decía hace unas semanas la señora Lavín precisamente que no había ningún problema con la eliminación del Título IV de la Ley 3/2026, el título sancionador, y que se había hecho en aras de la calidad legislativa. Efectivamente, ¡claro que había problema!, tanto que había problema que han tenido ustedes que enmendarlo obviamente y han tenido además ustedes que enmendarlo haciendo referencia a la ley trans y LGTBI estatal, que, dígame, señora Lavín, ¿siguen defendiendo que si llegan al Gobierno de España van a derogar la ley trans estatal? Porque, entonces, ¿qué va a pasar si en la derogación de las leyes trans y LGTBI de la Comunidad de Madrid remiten a la ley trans y LGTBI estatal, que ustedes afirman también querer derogar? ¿En qué escenario nos están poniendo? ¿De verdad esta es la calidad legislativa de la que usted nos hablaba y de la que hace gala? Esto es una absoluta vergüenza. Están ustedes poniendo a la Asamblea de Madrid a los pies de los caballos de los caprichos de la señora Ayuso. Esto es una absoluta infamia y, desde luego -repito-, les perseguirá. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u78">
+          <seg>Muchas gracias. Tiene la palabra, finalmente, la portavoz del Grupo Parlamentario Popular, la señora Mónica Lavín Moreno-Torres, por un tiempo máximo de tres minutos.</seg>
+          <seg>4810</seg>
+        </u>
+        <u who="#lavin-moreno-torres" ana="#regular #turno.intervencion" xml:id="u79">
+          <seg>Gracias. Sí, señor Rivero, el día 22 se votó en el Congreso y fue el mismo día que la señora Carmen Calvo tuvo que abandonar y no votó con el resto de sus compañeros, fue el mismo día de la lotería; hace justo un año.</seg>
+          <seg>Con respecto al régimen sancionador, el espíritu de la norma es exactamente el mismo, porque decía su señoría de Vox que nos remitimos a la ley Montero; por supuesto que estamos sujetos a la norma estatal, como no puede ser de otra manera y así lo hemos referido en el régimen sancionador, que ya estaba antes y lo único que hemos hecho es poner expresamente el nombre de esa ley, aparte de las otras que ya incluíamos. O sea que es una aclaración jurídica y técnica que es precisa para la seguridad jurídica que defendemos, con lo cual total coherencia por nuestra parte con el rigor jurídico y técnico de las normas para mayor claridad y seguridad jurídica. Por lo demás, sus reformas son completamente contrarias a nuestro espíritu, al espíritu de la reforma que proponemos.</seg>
+          <seg>Con respecto a las enmiendas presentadas por Vox, algunas de ellas coinciden con las que nos han hecho llegar, entre otros grupos, asociaciones como Amanda, y son realidades de las que venimos hablando mucho tiempo y de las que nosotros precisamente hemos incorporado en nuestras propuestas de enmienda; con lo cual, en lo que entendemos que estamos de acuerdo con ustedes, viene incluido en nuestra norma y, por eso, vamos a votar en contra de sus enmiendas. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u80">
+          <seg>Bien, finalizado el debate de las dos proposiciones de ley y de las enmiendas presentadas por los grupos parlamentarios a estas, se procede a la votación. Como hemos adelantado al inicio de la sesión, se procederá a la votación, en primer lugar, de la Proposición de Ley 6/23 y, concluidas todas las votaciones relativas a aquella, la de la Proposición de Ley 7/23. Los resultados de las citadas votaciones constituirán los dictámenes de la comisión. Procedemos a iniciar la votación, artículo por artículo, enmienda por enmienda, de la Proposición de Ley 6/2023. Se votarán en relación con cada artículo, en primer lugar, las enmiendas que en su caso se hubieran presentado y, en segundo lugar, el texto del articulado con las enmiendas en su caso incorporadas.</seg>
+          <seg>Vamos a proceder. Artículo único, enmienda número 2 del PSOE. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada esta enmienda.</seg>
+          <seg>En relación con el apartado 1, enmienda 2 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazado.</seg>
+          <seg>Enmienda número 3 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazado.</seg>
+          <seg>Enmienda 4 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>Enmienda número 5 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazado.</seg>
+          <seg>4811</seg>
+          <seg>Enmienda 1 del PP. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aceptada.</seg>
+          <seg>Votación el apartado 1. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>Bien, en relación con el apartado 2, enmienda número 6 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>Enmienda número 1 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>Votación del apartado 2. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) (Rumores.) Queda aprobado.</seg>
+          <seg>En relación con el apartado 3, enmienda número 9 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>Enmienda número 2 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>Votación del apartado 3. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>En relación con el apartado 4, enmienda 10 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazado.</seg>
+          <seg>Votación del apartado 4. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado. (Rumores.) Recogemos su abstención. No se preocupen que todavía nos quedan unas cuantas votaciones, así que, con cierto orden, lo sacamos.</seg>
+          <seg>Bien, vamos en relación con el apartado 5, que es una votación única por el apartado. Votación del apartado 5. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>Apartado 6. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>Apartado 7, enmienda 3 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>En relación con el apartado 7, votación del apartado. (Rumores.) Sí, del apartado 7, en el que estaba esta enmienda. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>4812</seg>
+          <seg>Número 8, enmienda 4 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>En relación con la votación del apartado 8, votación del apartado. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>En relación con el apartado 9. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>En relación con el apartado 10. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>En relación con el apartado 11, enmienda 15 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>En relación la enmienda 5 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>En relación con la enmienda 5 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>Enmienda número 6 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada -perdón, porque se hace uno un poco de lío-.</seg>
+          <seg>Enmienda número 3 del PP. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobada.</seg>
+          <seg>Enmienda 4 del PP. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobada.</seg>
+          <seg>Enmienda 5 del PP. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobada.</seg>
+          <seg>En relación con la votación de todo el apartado 11. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) Queda aprobado.</seg>
+          <seg>En relación con el apartado 12, enmienda 16 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>Enmienda número 7 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>Enmienda número 6 del PP. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobada.</seg>
+          <seg>4813</seg>
+          <seg>Votación del apartado 12. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>En relación con el apartado 13, enmienda 17 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>Enmienda 7 del PP. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobada.</seg>
+          <seg>Enmienda 8 del PP. ¿Votos a favor? (Pausa.) (Rumores.) No se preocupe, no se la cuento; no se preocupe, no hay problema. ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Señor Calabuig, ¿es abstención o...? (Rumores.) Ah, vale, vale, perfecto. Queda apro... No se preocupen, si nos queda mucho, o sea que aquí nos vamos a equivocar todos y yo el primero, o sea que con tranquilidad.</seg>
+          <seg>Enmienda 9 del PP. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Vale, queda aprobada.</seg>
+          <seg>En relación con el apartado 13, votación del apartado 13. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>En relación con el apartado 14, enmienda 18 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>Enmienda 8 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>En relación con la votación del apartado 14. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) Queda aceptado. (Rumores.) Perdón, ¿abstención había alguna? (Rumores.) Ah, vale, vale, perdón... Bueno, lo recogemos en el acta, no se preocupe usted.</seg>
+          <seg>Bien, vamos con el número 15, enmienda 19 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada.</seg>
+          <seg>En relación con el apartado 15. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>En relación con el apartado 16. ¿Votos a favor? (Pausa.) Apartado 16, estamos votando el apartado 16. ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda aprobado.</seg>
+          <seg>Apartado 17, enmienda 22 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Queda rechazada. Tranquilidad que nos queda todavía mucho, ¿eh?</seg>
+          <seg>Bien, continuemos. Enmienda número 11 del PP. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobada.</seg>
+          <seg>4814</seg>
+          <seg>En relación con el apartado, votación del apartado 17. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) (Rumores.) ¿En contra o abstención? (Pausa.) En contra. Vale, no hay abstenciones. Aprobado el apartado.</seg>
+          <seg>Votación 18, es solo del apartado: apartado 18. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) No hay. Vale, aprobado.</seg>
+          <seg>19, enmienda 24 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>Votación del apartado 19 completo. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Vale, se aprueba el 19.</seg>
+          <seg>Apartado número 20, enmienda 9 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) Abstenciones no hay. Se rechaza.</seg>
+          <seg>Votación del apartado. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>21, votación del apartado. Ahora son varias de votación del apartado -les cuento-. Votación del apartado 21. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Vale, aprobado.</seg>
+          <seg>22. (Rumores.) Perdón, votación del apartado 22. Sí, no se preocupen que nos queda, o sea que... Tranquilidad que tenemos varias páginas de votaciones. (Rumores.) Son... Vamos por la mitad de la tres, así que tranquilamente. 22 y 23 es votación del apartado, los haré cada uno por separado. (Rumores.) Continuamos. Votación del apartado 22. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>23. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>Vamos con el 24, enmienda 13 del PP. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) No hay. Aprobada.</seg>
+          <seg>Votación del apartado completo. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado el apartado 24.</seg>
+          <seg>25, votación del apartado, solo votación del apartado. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) No hay. Aprobado el 25.</seg>
+          <seg>Disposición final única. Votación de la disposición final. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobada.</seg>
+          <seg>Enmiendas de adición. Voy una detrás de otra, ¿de acuerdo? Bien, son unas cuantas. (Pausa.) Las voy a nombrar una detrás de otra, según grupo, pero una detrás de otra. Bien, la 1, la 7..., de Vox,</seg>
+          <seg>4815</seg>
+          <seg>perdón, 1 de Vox, 7 de Vox, 11 de Vox... (Rumores.) Perdón, que me he saltado. (La Sra. SECRETARIA: 1, 7, 8....) Gracias. ... 11, 12, 13, 14, 20, 21, 23 y 29, que por error de numeración debe ser la 25, un error que había. De Vox todas; son adicionales. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) No hay abstenciones.</seg>
+          <seg>Enmienda 10 de Más Madrid. Estamos en las enmiendas de adición, enmiendas de adición, ¿de acuerdo?</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u81">
+          <seg>Es que, igual he entendido yo mal, pero ha dicho usted que se votaban enmiendas por separado y ahora hemos votado...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u82">
+          <seg>No, no, no. Bueno, sí, las hemos... (Rumores).</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u83">
+          <seg>O sea son... Es que no me he enterado. No lo digo por molestar, lo digo porque no me he enterado bien de lo que acabamos de hacer. O sea, hemos votado seis enmiendas, creo, del mismo apartado de la Ley 2. Es que creo que ninguno nos hemos enterado de lo que hemos votado.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u84">
+          <seg>No, a ver, son enmiendas de adición de Vox al texto de la proposición; de Vox.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u85">
+          <seg>Vale, ¿pero no había dicho que íbamos a votar enmienda por enmienda? Al principio; es que yo creo que lo ha dicho, ¿eh? No...</seg>
+        </u>
+        <u who="#secretaria-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u86">
+          <seg>Sí, pretendíamos aligerar un poco porque son todas juntas del mismo apartado. Si quieres que las nombremos de una en una pues las nombramos de una en una...</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u87">
+          <seg>No, hombre, a mí me da un poco igual, lo digo porque, en fin, ya que tal, que por menos...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u88">
+          <seg>Son del mismo apartado...</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u89">
+          <seg>Si cambiamos el sistema de votación, por aclaración de los que estamos votando, que ya es un poco engorroso votar todo porque no tenemos... O sea, el documento que tiene usted, que entiendo que es el cuadernillo de enmiendas ordenado por artículos y tal nosotros no lo tenemos y tenemos que ir cambiando de documento a documento y entonces nos es un poco más complicado. Por eso, si cambia el sistema de votación, que no nos estamos oponiendo, simplemente que nos lo diga para saber, porque yo me había perdido.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u90">
+          <seg>Sí, lo explico y lo recalco: es juntar todas las adicionales por grupos porque son todas del mismo... (Rumores.) Las de adición, perdón, por son todas de..., para aligerar.</seg>
+          <seg>De Más Madrid solo hay una, con lo cual, enmienda 10 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) (Rumores.) ¿Abstenciones? (Pausa).</seg>
+          <seg>4816</seg>
+          <seg>Bien, ahora son adicionales, cuatro del PP de adición: enmiendas 2, 10, 12 y 14. ¿De acuerdo? Del Partido Popular. Adición. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Quedan aprobadas estas enmiendas.</seg>
+          <seg>A continuación, se procede a la votación del texto articulado de la proposición de ley con las enmiendas en su caso incorporadas. ¿Votos a favor? (Pausa.) (Rumores.) Sí, de lo que acabamos de hacer. ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Por lo tanto, queda aprobado el texto articulado de la proposición de ley.</seg>
+          <seg>Finalmente, se procede a la votación del texto de la exposición de motivos. Teóricamente iba antes, lo hemos puesto por orden al final. Va al final. Enmienda número 1 del PSOE. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) Vale, rechazada.</seg>
+          <seg>Luego, texto de la exposición de motivos de esta proposición de ley. ¿Votos a favor? (Pausa.) (Rumores.) De la exposición de motivos, estamos en la exposición de motivos. ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Vale, queda aprobada.</seg>
+          <seg>Por lo tanto, queda aprobado el texto de la exposición de motivos. Como resultado de las votaciones anteriores, queda aprobado el dictamen de la comisión respecto a la Proposición de Ley 6/23, por la que se modifica la Ley 2/16, de 29 de marzo, de Identidad y Expresión de Género e Igualdad y No Discriminación de la Comunidad de Madrid, que, de acuerdo con lo establecido en el artículo 146 del Reglamento, será elevado a la Mesa de la Asamblea para la tramitación subsiguiente que proceda.</seg>
+          <seg>Bien, en relación con la Proposición de Ley 7, procedemos a realizar la votación artículo por artículo, enmienda por enmienda, de la Proposición 7/23. Se votarán en relación con cada artículo, en primer lugar, las enmiendas que en su caso se hubieran presentado y, en segundo, el texto del articulado con las enmiendas en su caso incorporadas. (Rumores.) Perdón, dígame.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u91">
+          <seg>Señor presidente, a ver, y voy a hacer una propuesta: a lo mejor estoy equivocado por desconocimiento, pero ¿no se pueden coger todas las enmiendas de un partido, una detrás de otra, y votarlas?, ¿no o sí? (Rumores.) Bien, ahora estoy proponiendo, a la vista del carajal...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u92">
+          <seg>Señorías, así es como se acordó ayer y así lo tenemos que hacer. (Rumores).</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u93">
+          <seg>Pero estamos todos aquí, podemos...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u94">
+          <seg>Ah, perdón, ayer se acordó por grupos y hoy se ha pedido por separado.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u95">
+          <seg>Sí, sí, ayer fue por grupos, efectivamente. Eso fue lo que se acordó ayer.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u96">
+          <seg>Y hoy se ha pedido por separado. (Rumores).</seg>
+          <seg>4817</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u97">
+          <seg>Pero ¿lo hemos acordado? Porque ayer sí estábamos todos y ayer acordamos una cosa. Yo creo que es mucho más sencillo lo que estoy proponiendo, a lo mejor no, ¿eh? (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u98">
+          <seg>A ver, si están todos de acuerdo, me dice la letrada que lo podemos hacer.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u99">
+          <seg>¿Están todos de acuerdo?</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u100">
+          <seg>Pero si algún diputado... En este caso los del PSOE han dicho que se haga así y lo estamos haciendo porque es la... Si hacemos la modificación, pues por unanimidad. (Rumores.) A ver, señores del Partido Socialista, ¿quieren ustedes que sea por separado o seguimos así? (Pausa.) Pues nada.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u101">
+          <seg>¿Sí? ¿Estáis seguros?</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u102">
+          <seg>Mariano, nos queda poco y nosotros hemos solicitado...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u103">
+          <seg>No queda mucho.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u104">
+          <seg>Vale, vale, vale.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u105">
+          <seg>... como la votación por separado. Aunque estemos diez minutos más, nuestro grupo, por coherencia, aunque a ninguno ya a estas horas nos apetezca estar aquí, pero, por coherencia, nosotros vamos a mantener la votación por separado, que además creo que en esta proposición de ley hay menos enmiendas que en la anterior.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u106">
+          <seg>Eso también es verdad.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u107">
+          <seg>Así que yo lo siento, de verdad... (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u108">
+          <seg>Bueno, vamos a continuar, no abran un debate, porque, imagínense, vamos a salir de aquí el lunes. Nos quedan unas páginas, así que vamos.</seg>
+          <seg>Bien, procedimiento, artículo 1, enmienda número 2 del PSOE. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>En relación con el apartado 1, votación completa del apartado. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>Apartado 2. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>En relación con el apartado 3, enmienda de Vox número 2. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>4818</seg>
+          <seg>En relación con el apartado 3, votación de todo el apartado. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? Aprobado.</seg>
+          <seg>En relación con el apartado 4, enmienda de Vox número 3. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>Votación del apartado completo, el apartado 4. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>En relación con el apartado 5, enmienda 2 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>Votación del apartado 5. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>En relación con el apartado 6, enmienda número 1 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>En relación con el apartado 6, todo el apartado. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) No hay abstenciones, ¿no? (Rumores.) Mariano, vale; el señor Calabuig.</seg>
+          <seg>Con el apartado 7, enmienda 4 de Vox. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>Enmienda 1 del PP. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aceptada.</seg>
+          <seg>Votación de todo el apartado. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>En relación con el apartado 8, enmienda 3 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazado.</seg>
+          <seg>Votación del apartado 8. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>Bueno, ya vamos terminando; no se preocupen que estamos ya en las dos últimas páginas. Bien, vamos con la 9, enmienda número 7 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>Votación del apartado 9. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>4819</seg>
+          <seg>Número 10, enmienda 8 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>Votación del apartado 10. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>Apartado 11, enmienda 9 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>Votación del apartado 11. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>Enmienda 12 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>De todo el apartado 12, votación del apartado. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>Del apartado 13, solo votación del apartado 13. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>Del apartado 14, enmienda 14 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>De todo el apartado 14. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado el 14.</seg>
+          <seg>Apartado 15, enmienda 15 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>Votación de todo el apartado 15. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aceptado.</seg>
+          <seg>16, enmienda 16 de Más Madrid. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazada.</seg>
+          <seg>Enmienda 5 del PP. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobada.</seg>
+          <seg>Votación de todo el apartado 16. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado el apartado 16.</seg>
+          <seg>Disposición final única, votación del apartado. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>4820</seg>
+          <seg>Volvemos a lo mismo, todas las enmiendas de adición. Voy con las de Vox en primer lugar: la 1, la 5, la 6, la 7, la 8, la 9, la 10 y la 11, ¿de acuerdo? ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazadas.</seg>
+          <seg>Enmiendas de Más Madrid: la 4, la 5, la 6, la 10, la 11 y la 13. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Rechazadas.</seg>
+          <seg>Por último, las enmiendas del Partido Popular, son: la 2, la 3, la 4 y la 6. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobadas.</seg>
+          <seg>A continuación, se procede a la votación del texto de todo el articulado de la proposición de ley con las enmiendas en su caso incorporadas. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) No hay. Por tanto, queda aprobado el texto del articulado de la proposición de ley.</seg>
+          <seg>Finalmente, se procede a la votación del texto de la exposición de motivos de la proposición de ley. Enmienda número 1 del PSOE. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones, hay alguna abstención? (Pausa.) Rechazada.</seg>
+          <seg>Y texto de la exposición de motivos de esta ley. ¿Votos a favor? (Pausa.) ¿Votos en contra? (Pausa.) ¿Abstenciones? (Pausa.) Aprobado.</seg>
+          <seg>Por lo tanto, queda aprobado el texto de la exposición de motivos. Como resultado de las votaciones anteriores, queda aprobado el dictamen de la comisión respecto a la Proposición de Ley 7/2023, por la que se modifica la Ley 3/2016, de 22 de julio, de Protección Integral contra la LGTBI- fobia y Discriminación por Razón de Orientación e Identidad Sexual de la Comunidad de Madrid, que, de acuerdo con lo establecido en el artículo 146 del Reglamento, será elevado a la Mesa de la Asamblea para la tramitación subsiguiente que proceda.</seg>
+          <seg>Les recuerdo a sus señorías que, de conformidad con lo previsto en el artículo 147 del Reglamento de la Asamblea, los grupos parlamentarios, dentro de los dos días siguientes a la aprobación del dictamen de la comisión, deben comunicar por escrito a la Mesa de la Asamblea las enmiendas y votos particulares que, habiendo sido debatidos y votados en comisión y no incorporados al dictamen, pretendan defender en el pleno.</seg>
+          <seg>Último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>Ruegos y preguntas 4822</head>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u109">
+          <seg>(Pausa.) Señor Rivero, que ha levantado primero la mano.</seg>
+          <seg>4821</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u110">
+          <seg>Vale, nada, es una cosa muy breve. Simplemente quería dar las gracias a los servicios de la Cámara y a la letrada por el gran trabajo que ha hecho en muy corto período de tiempo, a horas que creo que los servicios de la Cámara no deberían estar trabajando, y desde mi grupo parlamentario, si en algún momento hemos causado algún perjuicio, pedir disculpas, pero simplemente para valorar tu trabajo, María, que creo que también es importante.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u111">
+          <seg>Adelante.</seg>
+        </u>
+        <u who="#gonzalez-gomez" ana="#regular #turno.intervencion" xml:id="u112">
+          <seg>Era exactamente lo mismo: el reconocimiento desde mi grupo parlamentario a las letradas y letrados de la Cámara, que se han visto absolutamente forzados dentro de este procedimiento absurdo.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u113">
+          <seg>Vale. Señora Lavín.</seg>
+        </u>
+        <u who="#lavin-moreno-torres" ana="#regular #turno.intervencion" xml:id="u114">
+          <seg>Sí, yo también agradezco a los servicios de la Cámara toda su asistencia y su trabajo, gracias, de verdad.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u115">
+          <seg>¡No me voy a quedar solo! (Risas.) Ha sido todo el rato solo, pero esta vez no quiero quedarme solo.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u116">
+          <seg>Pensaba que se iba a abstener usted, señor Calabuig.</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u117">
+          <seg>Quiero agradecer, efectivamente, a la letrada y, además, al presidente, que la paciencia que ha podido tener desde hace varios días, no sabiendo por dónde le venían las cosas y pudiendo torearlas y haber llegado a este momento... Muchas gracias, gracias a toda la Mesa, a la letrada muy especialmente y al presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u118">
+          <seg>Bueno, muchas gracias también. Yo, sinceramente, independientemente de las discrepancias políticas y todo lo que nos ha supuesto esto en el plano personal, les agradezco la colaboración estrecha para que las cosas salieran, con todo lo que ha supuesto desde el punto de vista político. Muchas gracias a todos. Vámonos a comer. Se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 14 horas y 51 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
