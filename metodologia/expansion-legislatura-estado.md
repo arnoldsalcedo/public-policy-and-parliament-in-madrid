@@ -944,3 +944,42 @@ pendiente de acortar el slug, no codificado. Bloqueo: ninguno; Diario
 672 sigue declarado no descargable. Traducción al inglés: al final,
 tras descarga y etiquetado completos (decisión de Rojo del 2026-12-29
 17:07 CET).
+
+## Tanda 26 y vigesimoquinta interrupción (2026-12-30 ~12:15 CET, revisión programada)
+
+El bucle relanzado al cerrar la tanda 25 murió de nuevo: descarga
+parada en la ficha 591/1.056 y procesamiento tras completar el Diario
+458 (19 sesiones nuevas completas en `salida/`), sin procesos vivos al
+revisar a las 12:12 CET. Relanzado de forma reanudable y sin
+traducción: descarga y procesamiento vivos (la descarga reescanea las
+fichas ya conservadas sin red antes de seguir con las nuevas; las
+sesiones completas se saltan). Interrupciones acumuladas: 25.
+
+Integrada la tanda 26: 21 sesiones (Diarios 403, 404, 428 y 440-448,
+450-458 con Diario, sin traducción; 403 y 404 se completaron tras el
+relanzamiento), solo ligero (TEI, -meta, .registry; derivados pesados
+.ana/.conllu/.vert quedan en local para release por órgano). Raíz
+reconstruida con `--incluir-organos` y validada RNG: **469 sesiones**
+(49 Sanidad + 420 resto), 40.170 turnos, 649 personas, 0 @who sin
+registro. Base de datos partida regenerada: 469 sesiones, 44
+particiones.
+
+Hecho por órgano (integrado): Presupuestos y Hacienda 51; Sanidad 49;
+Pleno 31; Turismo y Deporte 29; Educación/Ciencia/Universidades y
+Digitalización 27; Medio Ambiente/Agricultura/Interior 26;
+Vivienda/Transportes/Infraestructuras y Cultura 25;
+Presidencia/Justicia/Administración Local y Familia y Asuntos
+Sociales 24; Economía y Empleo 22; Políticas Integrales de la
+Discapacidad 16; Vigilancia de las Contrataciones, Radio Televisión
+Madrid y Juventud 15; Mujer 14; Estudio de la Droga 12; Participación
+y Estudio del Concierto Singular de Cataluña 9; Estudio «ley de
+Nietos» 3; Estatuto de Autonomía 1. Pendiente: resto del denominador
+(1.056 fichas; descarga en curso, 591/1.056 recorridas antes de la
+última interrupción; lista local de procesamiento con 469 sesiones
+con Diario fuera de Sanidad, 420 integradas fuera de Sanidad al cerrar
+la tanda, con sesiones nuevas completándose para la siguiente). El
+Diario 422 (Comisión de Investigación cátedras UCM) sigue pendiente de
+acortar el slug, no codificado. Bloqueo: ninguno; Diario 672 sigue
+declarado no descargable. Traducción al inglés: al final, tras
+descarga y etiquetado completos (decisión de Rojo del 2026-12-29
+17:07 CET).

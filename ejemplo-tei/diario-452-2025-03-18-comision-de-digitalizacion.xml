@@ -1,0 +1,555 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-03-18-comision-de-digitalizacion-452" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 452, Comisión de Digitalización, 2025-03-18 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Digitalización</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Digitalización, 2025-03-18</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="86" xml:lang="es">86 intervenciones</measure>
+        <measure unit="words" quantity="12901" xml:lang="es">12901 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 452</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-03-18">2025-03-18</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="4">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="4">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="84">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="180">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="86">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Digitalización</name>
+          <date when="2025-03-18">2025-03-18</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 40 minutos).</note>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, señorías. Damos comienzo a la sesión de la Comisión de Digitalización del día de hoy. Como cuestión preliminar, solicito a los grupos que comuniquen las sustituciones de diputados. ¿Vox? (Pausa.) ¿Partido Socialista? (Pausa.) ¿Más Madrid? (Pausa.) ¿Partido Popular? (Pausa.) Gracias, señorías.</seg>
+          <seg>Cumplido este trámite, abrimos el primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-433/2025 RGEP.1366. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Carmona Osorio, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: valoración del impacto sobre la atención a los usuarios de las reiteradas caídas del sistema informático de atención primaria durante diciembre de 2024 y enero de 2025 en el Servicio Madrileño de Salud. La Consejería de Digitalización comunicó a los servicios de la Cámara que las preguntas que figuran en el orden del día serán respondidas por la directora general de Salud Digital, doña Nuria Ruiz Hombrebueno, a quien agradecemos su presencia esta mañana, damos la bienvenida y solicitamos que se incorpore a la mesa. Del referido escrito ha tenido conocimiento la Mesa de la comisión en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La pregunta se tramitará de conformidad con lo establecido por el artículo 196.1 del Reglamento y corresponde a la señora Carmona Osorio, del Grupo Parlamentario Más Madrid. Señoría, tiene la palabra.</head>
+        <u who="#carmona-osorio" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Gracias, señor presidente. Primero de todo, ya siento marearla, señora directora general, porque, como ya hemos hablado, esto es una pregunta que yo registré para Sanidad, para que me contaran la parte desde Sanidad, y la Mesa de la Asamblea decidió que había que sustanciarla en Digitalización y que tenía que ser desde esta parte; entonces, ya lo siento, porque es verdad que ya ha hablado dos veces aquí, pero bueno. Creo que podemos aprovechar porque hay algunas preguntas sobre el procedimiento operativo de emergencia que creo que pueden ser interesantes.</seg>
+          <seg>Hablo como diputada pero con el conocimiento que me da ser FEA del Sermas y además tener la buena o mala fortuna -diría que buena, en general- de haber utilizado todos los tipos de historia clínica que hay en el Sermas, tanto el Selene, Selene basado en formularios y Selene basado en notas, el HCIS y, gracias a un programa de enlace, también el AP Madrid. El OMI Madrid es verdad que no llegué a conocerlo, pero el AP Madrid en concreto, que es de cuyas caídas hemos hablado aquí, sí.</seg>
+          <seg>Claro, una de las preguntas es cómo es posible que se haya tardado cinco años en tener un POE claro, pero, bueno, en cualquier caso, yo creo que hay consenso en que mejor tenerlo que no tenerlo. Cuando yo la escuché a usted hablar en la comisión pasada sobre este procedimiento, les trasladé a mis compañeros de Atención Primaria y les pregunté que cómo veían y si les parecía útil el</seg>
+          <seg>POE. Y se lo pregunté a tres y me dieron tres respuestas distintas que creo que reflejan y recogen muy bien la situación en la Atención Primaria con este tipo de cosas. Uno, que además de ser facultativo es jefe de su centro de salud, me dijo: “Ah, sí. En Gerencia están muy contentos. Funciona muy bien”. Otro me dijo: “Ah, sí. Creo que es una diapositiva que he visto en algún sitio; luego te la busco”, y otro me dijo: “No me creo que hayan hecho nada; si acaso, será un protocolo para decirnos que es una caída parcial pero que en realidad funciona todo, que es lo que pasa cada vez que se cae el sistema”. El POE es un hecho que existe -yo lo he visto y está bien-, pero que haya facultativos y haya personal clínico que tienen esa sensación de que un procedimiento es en realidad decir: “no, no, si funciona todo” y esa sensación de luz de gas dice mucho de uno de los problemas fundamentales -lo estábamos hablando previamente-, que es la comunicación con los profesionales cuando hay incidencias. De manera que a ningún clínico se nos pasa por la cabeza -o, por lo menos, si alguien lo hace, todos consideramos que es muy mal clínico-, no le decimos a un paciente: “como en la prueba de imagen no sale nada, eso es que no te duele”, que la sensación que tienen muchos profesionales sea que desde Informática lo que les dicen es: “no, no hay caída; está todo funcionando bien” cuando ellos tienen la pantalla en blanco y no pueden acceder a los datos es tremendamente frustrante.</seg>
+          <seg>Hay una sensación muy generalizada en el Sermas de que desde Cesus o desde los distintos sistemas de apoyo no se entiende bien la idiosincrasia del trabajo clínico y eso genera mucha frustración. Es verdad que las caídas o las incidencias, sean parciales o no -que eso al clínico le da exactamente igual-, a veces te pasan en una situación banal de consulta y no pasa nada, y a veces pasan en momentos de estar comunicando noticias difíciles o situaciones muy complejas, o en entrevistas que se están torciendo o en relaciones terapéuticas que ya están tensadas. Entonces, en esos momentos, que el paciente tenga la sensación de que el personal que le atiende está más pendiente de pelearse con el ordenador que de atenderle genera mucha frustración, y cuando luego vemos las tasas de burnout en Primaria, lo vemos.</seg>
+          <seg>Una de las preguntas es, por ejemplo, si se han planteado en el plan de mejora... Porque cuando se cae el sistema o cuando de repente, en cualquiera de los sistemas, tienes la pantalla en blanco y no te funciona, que se pudieran mandar banners, por ejemplo, a los escritorios de los facultativos, con “hay una incidencia. Estamos resolviéndola”, para que no haya que pasarte por consultas de al lado, llamar a tus compañeros o intentar enterarte, porque la mayoría de las veces nos enteramos por wasap o porque compañeros del centro nos dicen si han confirmado incidencia o no. Entonces, sería una forma de, a lo mejor, generar menos incertidumbre.</seg>
+          <seg>Quería preguntar también si se ha planteado, a partir de incidencias -parciales o totales, me da igual, pero si a los profesionales no les permiten utilizar el sistema son suficientes; me da igual lo profundas o no que sean en ese sentido-, la posibilidad de informar a los pacientes citados en ese día, vía SMS o de la forma que sea, de que es probable que haya demoras en su centro de salud o en su centro de especialidades o en su hospital debido a la caída del sistema, porque generalmente los pacientes lo que peor toleran es la incertidumbre. En el momento en que les informen que hay demoras por causas ajenas a su médico en concreto, el nivel de enfado, el nivel de cabreo y la potencialidad de situaciones conflictivas baja. Entonces, yo creo que merecería la pena pilotarlo.</seg>
+          <seg>Y en concreto, en la situación del POE de la AP Madrid, una de las cosas que dicen es: vale, se ha hecho un parte de IP... o sea, vale por un parte de IP que se hará después. ¿Planean en el plan de mejora desincrustar el IP web del MUP precisamente para que se pueda acceder desde vías diferentes? ¿Y se han planteado, por aquello de hacer de la necesidad virtud, ir trasladando, en un espíritu de desburocratización de la atención sanitaria, que puedan ser los pacientes los que accedan desde la web del Sermas directamente a tener ese tipo de documentos, de cara a implantar en el futuro declaraciones responsables, etcétera? Para que no todo tenga que pasar por Primaria y precisamente, dado que hemos visto que a veces no se puede emitir el parte de baja como tal, buscar una alternativa más centrada en el paciente. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u3">
+          <pb n="20819" />
+          <seg>Gracias, señoría. Le informo que ha consumido todo su tiempo, así que tiene ya todo el tiempo para responder la representante del Gobierno; tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-salud-digital-ruiz-hombrebueno" ana="#guest #turno.intervencion" xml:id="u4">
+          <pb n="20819" />
+          <seg>Perfecto. Gracias, señor presidente. Buenos días, señorías. El sistema de historia clínica electrónica de Atención Primaria AP Madrid se vio afectado por una incidencia, efectivamente, en 2024, que provocó una afectación del servicio. El día 29 de noviembre por la mañana se detectaron problemas de rendimiento en la aplicación en nuestra monitorización, observándose un comportamiento errático. Inmediatamente se activaron los distintos equipos implicados, haciéndose un análisis de situación, ejecutándose distintas acciones correctivas a lo largo de toda la mañana con intervenciones sobre los diferentes sistemas y estableciéndose un plan de acción.</seg>
+          <seg>Coincidiendo con el cambio de turno de los centros de salud para minimizar el impacto en el servicio, se realizó una intervención programada con Sanidad, observándose una clara mejoría y no reportándose ya ninguna incidencia a través del centro de soporte a usuarios desde las 15:30 horas del viernes, confirmándose con Sanidad, que estuvo en permanente contacto con la Gerencia Asistencial de Atención Primaria, que el sistema funcionaba con normalidad.</seg>
+          <seg>A lo largo de la tarde se estuvo monitorizando el comportamiento de la aplicación, comprobando y confirmando con el Sermas, usuarios asistenciales de los centros de salud y los servicios centrales que el servicio se estaba prestando sin incidencias.</seg>
+          <seg>Durante el fin de semana se continuó monitorizando. No se registró ninguna incidencia desde los distintos puntos de atención continuada -PAC-, y durante los siguientes días, 2 al 4 de diciembre, fue cuando se detectaron de nuevo problemas de lentitud en la aplicación AP Madrid, realizándose distintas intervenciones que mejoraron el rendimiento de la aplicación, y se activó un plan de acción, levantándose una infraestructura alternativa y mejorando el sistema lentamente hasta que quedó estabilizado.</seg>
+          <seg>Como ya he comentado en otras intervenciones, desde la Dirección General de Salud Digital se estuvo en permanente contacto con la Consejería de Sanidad, manteniéndoles informados de las distintas actuaciones y evolución de la incidencia y recibiendo información de distintos usuarios de los centros de salud.</seg>
+          <seg>Durante el tiempo que se vio afectado el servicio de historia clínica de Atención Primaria, se habilitaron accesos alternativos al tapiz del paciente y el MUP, informando a los centros desde la Gerencia de Atención Primaria. Desde algunos centros se comprobó con las oficinas de farmacia que la medicación se estaba prescribiendo en el MUP y era visualizada y se estaba dispensando.</seg>
+          <seg>Esta incidencia quedó solucionada tras los distintos trabajos e intervenciones realizadas y durante el mes de enero solo se reportó una incidencia en la aplicación AP Madrid, con afectación intermitente del servicio. Fue el 20 de enero a las 09:00 horas; se resolvió en unas horas y se comprobó que no tenía ninguna relación con la ocurrida en diciembre.</seg>
+          <seg>En relación con el impacto asistencial de esta afectación del sistema, que es lo que nos ocupa, se ha comparado la actividad realizada en el mismo periodo en diciembre de 2023, observándose que en diciembre de 2024, en medicina de familia, pediatría y enfermería, se realizaron el 91 por ciento de las consultas que se habían registrado en diciembre de 2023, con una diferencia únicamente de un 9 por ciento, a pesar de la afectación del sistema durante estos días. Durante el tiempo que se produjo la incidencia, se vio afectada intermitentemente la realización de recetas a través del módulo único de prescripción, la generación de informes o el acceso a algunos módulos del tapiz del paciente. Son dificultades que complican la prestación de la atención pero que no la impiden.</seg>
+          <seg>La historia clínica es uno de los documentos más importantes de la atención médica de los pacientes. Su digitalización ha sido una herramienta de ayuda para la gestión de la consulta, al agilizar el acceso a la información y a los distintos trámites que puede conllevar la visita; pero una incidencia en la historia clínica electrónica puede dificultar el proceso asistencial, evidentemente, aunque, por supuesto, no lo elimina, ya que nuestros profesionales tienen una sólida formación y distintos recursos, como la entrevista clínica, en la que se delimitan las necesidades del paciente, y puede ser ampliada por necesidades, antecedentes u otra información sobre la situación.</seg>
+          <seg>Aunque esta incidencia ha sido puntual, les aseguramos que estamos trabajando en distintas líneas de actuación para evitar estas situaciones.</seg>
+          <seg>En cuanto al POE que comentaba, hemos colaborado con la Gerencia Asistencial de Atención Primaria en la elaboración de este procedimiento operativo estandarizado para la gestión de contingencias ante caídas de los sistemas de información con el objetivo de mantener la prestación de los servicios de asistencia sanitaria con el menor impacto sobre los mismos en aquellos casos en que se produzca una suspensión temporal de los sistemas de información utilizados en la Atención Primaria.</seg>
+          <seg>Por otra parte, estamos llevando a cabo actualmente un plan de mejora del sistema AP Madrid y de toda la infraestructura tecnológica que permita una mayor eficiencia, seguridad y estabilidad del sistema, para garantizar la continuidad del servicio en todo momento. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u5">
+          <pb n="20820" />
+          <seg>Gracias, señora Ruiz. Finalizada la tramitación de la pregunta, agradecemos a la directora general la información facilitada y abrimos el segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>C-1310/2024 RGEP.21847. Comparecencia de la Sra. Consejera Delegada de la Agencia para la Administración Digital de la Comunidad de Madrid, a petición del Grupo Parlamentario Socialista, con el siguiente objeto: informar sobre proyectos realizados en el último año. (Por vía del artículo 221 del Reglamento de la Asamblea). Agradecemos su presencia a la señora consejera delegada de la Agencia para la Administración Digital de la Comunidad de Madrid, le damos la bienvenida y le ruego que ocupe su puesto en la mesa. Les informo de que la tramitación tendrá lugar de conformidad con el procedimiento establecido por el artículo 221.2 b) en concordancia con los artículos 210.2 y 209.2, ambos del Reglamento de la Asamblea. Para precisar las razones que motivan la solicitud de la comparecencia, tiene la palabra por el Grupo Parlamentario Socialista, autor de la iniciativa, y por tiempo máximo de tres minutos, la señora Bernardo Llorente. Adelante; tiene la palabra.</head>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u6">
+          <pb n="20821" />
+          <seg>Gracias, presidente. Gracias, consejera. Buenos días, señora Liria. Me estreno como portavoz de mi grupo parlamentario en esta comparecencia -creo que usted también en cuanto a comparecencias, porque sí que ha venido usted a contestar diferentes preguntas, pero en esta legislatura creo que es su primera comparecencia aquí- y, sin duda, me parecía muy importante que hoy estuviera usted aquí, primero, porque usted gestiona más del 60 por ciento del presupuesto de la consejería y, por esto, la mayoría de los proyectos que se están llevando a cabo dentro de la consejería, y por otro lado, porque usted es fundamental para que nos pueda informar, sin duda, sobre la evolución que ha hecho Madrid Digital a lo que es hoy la agencia. Además, considero fundamental también profundizar en el estado de la transformación digital de la Administración pública en la Comunidad de Madrid, un ámbito clave para mejorar la eficiencia, la transparencia y la calidad de los servicios que reciben los ciudadanos en esta comunidad.</seg>
+          <seg>Esperamos su intervención, pero hay muchas preguntas, muchas dudas que sí que nos gustaría que hoy nos aclarara. Y, además, creo que es el lugar idóneo para que hoy, como responsable de la agencia, nos aclare y nos cuente qué ha pasado con los ceses del señor Salamanca y del señor Carrasco; cómo puede ser que haya mantenido durante un año a dos señores que ahora acaban de cesar por incompatibilidad. Mire, hace un mes, mi compañero Santiago Rivero -que está aquí- ya lo dijo en el pleno de la Asamblea, en sede parlamentaria. En enero de 2024 ya hubo información por parte de un medio de comunicación que ya lo sacó, y ha tenido que sacarlo nuevamente un medio de comunicación a la luz para que ustedes al día siguiente cesaran a estos dos señores. Entonces, creo que qué mejor sitio que esta comisión para que usted nos cuente qué ha pasado. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="20821" />
+          <seg>Gracias, señoría, pero le informo que el objeto de la comparecencia es el de informar sobre proyectos realizados en el último año. Lo digo para que, por favor, estemos centrados en el tema. Sin más...</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u8">
+          <pb n="20821" />
+          <seg>Perdón, presidente, estos señores creo que han estado gestionando...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="20822" />
+          <seg>Perdón, perdón. No tiene la palabra. Perdón, perdón. No tiene la palabra. Tiene la palabra la representante del Gobierno. (Rumores.) (Pausa).</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.intervencion" xml:id="u10">
+          <pb n="20822" />
+          <seg>Muchas gracias, señor presidente. Buenos días, señorías. Muchas gracias por invitarme a esta comisión para informar sobre los proyectos realizados por la Agencia Madrid Digital durante 2024 y, además, aprovechar para trasladarles toda la actividad de 2024 que la agencia hace para la Comunidad de Madrid.</seg>
+          <seg>Madrid Digital, como saben, cubre todas las necesidades en materia de informática y comunicaciones para la Administración de la Comunidad de Madrid y, además de nuevos proyectos, realiza todas las actividades de operación en materia TIC esenciales para asegurar el funcionamiento de la Comunidad de Madrid. En 2024 hemos dado soporte TIC a las más de 4.700 sedes en la Comunidad de Madrid; damos soporte a hospitales, centros de salud, edificios, colegios, juzgados... a todo lo que son centros públicos de la Comunidad de Madrid les da soporte Madrid Digital desde el ámbito de las tecnologías de la información.</seg>
+          <seg>En 2024 hemos dado servicio TIC a todos los empleados públicos de la Comunidad de Madrid, más de 190.000 empleados, a los que dotamos puesto de trabajo, acceso a telefonía, red de datos -el puesto de trabajo suele ser fijo o portátil, según necesidad-; gestionamos las cuentas de correo, los accesos a sistemas, y en 2024 atendimos más de 630.000 incidencias, peticiones y consultas a través de nuestro CAU, un 11 por ciento más que en 2023, con un promedio de 1.700 por día. Además, proporcionamos formación a más de 67.000 usuarios, también un 4 por ciento más que en 2023, y a 31 de diciembre, estas son algunas de las cifras que estamos manejando: 232.000 cuentas de correo electrónico, un incremento de un 2 por ciento respecto a 2023; 137.000 ordenadores, un incremento de un 2,3 por ciento respecto a 2023; 110.000 líneas de teléfono, una reducción por un tema de consolidación y eficiencia entre telefonía fija y móviles, y gestionamos más de 1.800 sistemas de información sobre los que en 2024 hemos realizado 88.000 actuaciones.</seg>
+          <seg>Para atender todo este volumen de servicios, en 2024, Madrid Digital contó con un presupuesto de 439 millones de euros con fondos MRR incluidos.</seg>
+          <seg>En cuanto a los proyectos realizados en el último año, la Agencia Madrid Digital, como saben, sigue un plan estratégico que se publicó en septiembre de 2022. Nuestro plan estratégico tiene cinco ejes y 27 medidas, y todos los proyectos de Madrid Digital están enmarcados dentro de este plan estratégico cuyos ejes son: eje 1, “Innovación para una Administración digital”; eje 2, “Gestor y empleado público”; eje 3, “Infraestructuras, soluciones y arquitecturas digitales”; eje 4, “Ciberseguridad y seguridad”, y eje 5, “Transformación interna de Madrid Digital”. El plan se desarrolla en estos cinco ejes y en 2024, Madrid Digital ha trabajado en más de 136 proyectos estratégicos y en numerosas actuaciones y proyectos de actividad continua para mantener los servicios de la Comunidad de Madrid. Debido al volumen de proyectos de los que estamos hablando y al tiempo limitado, voy a destacar los</seg>
+          <seg>más relevantes en 2024, sobre todo centrándome en los tres primeros ejes, que son los que están más relacionados con la gestión y la operación de la Comunidad de Madrid.</seg>
+          <seg>El eje 1, “Innovación para la Administración digital”, son los proyectos más centrados en digitalización, en el ciudadano y en mejora de su experiencia con la Administración. Los más relevantes son el proyecto Innova, proyecto Cuenta Digital, programa Justicia Digital, proyectos de historia social única y teleasistencia avanzada y proyectos de desarrollo de casos de uso de inteligencia artificial en distintos ámbitos de la Comunidad de Madrid, y también todos los trabajos relacionados con el portal de “comunidad.madrid”, tanto el ámbito central como sectoriales.</seg>
+          <seg>Innova es un proyecto que desarrolla toda la digitalización de los servicios públicos madrileños. Rediseña y simplifica los procedimientos administrativos. Es un proyecto fundamental para abordar la digitalización de la Comunidad de Madrid y Madrid Digital lo impulsa junto con las consejerías y con sus gestores para simplificar todos los servicios públicos. Es un proyecto financiado con fondos MRR. Se han rediseñado en 2024 21 trámites dentro de este proyecto y tendrá continuidad a lo largo de toda la legislatura.</seg>
+          <seg>Cuenta Digital es la nueva plataforma de la Administración digital de la Comunidad de Madrid, que se publicó en julio de 2024. Es un espacio digital omnicanal, proactivo y personalizado, donde el ciudadano dispone de toda su información, trámites, documentos y carnés de la Comunidad de Madrid, y desde Cuenta podemos tramitar servicios en un clic como la natalidad, solicitud de ayuda del Carné Joven, solicitud de ayudas al alquiler o la cita para el registro de uniones de hecho. En 2024, la Cuenta Digital cuenta con 120 servicios digitales y seguiremos incrementándolos según vayamos acompañándolo con Innova y con esa simplificación de los servicios públicos. También es un proyecto financiado con los fondos MRR y el objetivo es centrarnos primeramente en el ciudadano, en el 85 por ciento de la volumetría de trámites del ciudadano, y seguir con el resto de trámites.</seg>
+          <seg>Proyecto Justicia Digital: en el ámbito judicial tenemos un conjunto de proyectos para digitalizar la Justicia. En 2024 se ha completado el expediente judicial electrónico; se han renovado el 30 por ciento de las salas de vistas con elementos audiovisuales; se ha implantado el Buscador 360, de inteligencia artificial, en todos los juzgados madrileños, y se ha implantado el cuadro de mando de estadísticas judiciales.</seg>
+          <seg>Historia social única también es otro de los grandes proyectos en el ejercicio 2024, junto con teleasistencia avanzada. Es una plataforma que integra información personalizada de los 610.000 usuarios de servicios sociales públicos de la Comunidad de Madrid, y teleasistencia avanzada incluirá información de diversos proveedores de servicios de teleasistencia. Estos proyectos se iniciaron en diciembre de 2023. También son con fondos europeos y cuentan con esa financiación, que supone una inversión de más de 33 millones.</seg>
+          <seg>Casos de uso de inteligencia artificial en distintos ámbitos de la Comunidad de Madrid: justicia, empleo, tributos... no entro en detalle y espero después poder, en mi segunda intervención, ampliar más.</seg>
+          <seg>En el ámbito de gestor y empleado público digital, los proyectos más destacados en 2024 son: en el ámbito de sistemas corporativos en la gestión económica, presupuestaria, financiera y de contratación, se han incorporado nuevas operaciones para el seguimiento de fondos MRR, verificación de información y se han seguido implantando módulos en los hospitales de la Comunidad de Madrid, y se ha incorporado también en Nexus la Agencia de Contratación Sanitaria. Se ha evolucionado el portal ASES, de autoservicio del empleado.</seg>
+          <seg>Dentro del ámbito de recursos humanos y función pública, se han implementado nuevas funcionalidades en todos los sistemas, especialmente en los procesos de selección, de gestión documental y procesos de nómina.</seg>
+          <seg>Y dentro del ámbito de recursos humanos del Sermas, cabe mencionar la incorporación en nómina del Hospital Clínico San Carlos, la implantación de la plataforma de gestión de turnos en el Hospital 12 de Octubre y evolución de módulos relacionados con los procesos de selección y traslados dentro del ámbito de Sanidad.</seg>
+          <seg>En el ámbito de Administración digital, hemos implantado un nuevo registro electrónico, hemos renovado la plataforma de Atlantis de gestión de procedimientos y hemos lanzado un proyecto de automatización de procedimientos, que se han puesto en funcionamiento en 2024 16 robots y están previstos 18 más ya en 2025, hasta llegar a unos 70 al año en ámbitos como empleo, asuntos sociales, tributos, justicia, donde estamos incrementando la productividad media de las personas el 75 por ciento y una reducción del tiempo de tramitación entre el 60 y el 66 por ciento.</seg>
+          <seg>Y para cada una de las consejerías, durante el año 2024 hemos llevado a cabo más de 44 proyectos enfocados en la incorporación de nuevas normativas, procedimientos, mejora de experiencia del ciudadano y modernización de sistemas en los que, si tengo tiempo, profundizaré en mi segunda intervención.</seg>
+          <seg>En cuanto a puesto de trabajo digital, hemos dotado de más de 19.800 puestos nuevos dentro de la Comunidad de Madrid; se ha dotado de audiovisuales al centro de orientación y emprendimiento de la Comunidad de Madrid, y se han puesto en marcha herramientas digitales, como el Copilot, dentro del entorno de Microsoft 365. Y en capacitación digital, hemos formado a más de 59.000 empleados públicos dentro del ámbito de forMadrid.</seg>
+          <seg>En el eje 3, “Infraestructuras de soluciones y arquitecturas digitales”, hemos lanzado proyectos relevantes en 2024, como el proyecto de transformación de la prestación de los servicios TIC en el ámbito del modelo cloud, con implantaciones de landing zone de distintas clouds. Hemos renovado, en el ámbito de arquitecturas, desarrollo de componentes necesarios para acelerar la transformación digital y mediante la integración de datos a través de apps y microservicios. Para reducir el riesgo de obsolescencia tecnológica, se han desarrollado múltiples actuaciones de renovación tecnológica. En la evolución de infraestructuras de sistemas, también se han puesto en marcha nuevas infraestructuras de back up, puesta en marcha de soluciones de nube privada y se ha desplegado una plataforma de virtualización de servidores.</seg>
+          <seg>También se han desarrollado numerosos proyectos en el ámbito de infraestructuras de comunicaciones, destacando los siguientes: evolución de la plataforma de call center en Comunidad de Madrid -se han puesto call centers en el ámbito del CAU, del centro de tributos, de humanización, de recursos humanos, del centro de atención informática, para tarjeta sanitaria-; también se ha realizado todo el proyecto de infraestructuras de comunicaciones del edificio Hospital 12 de Octubre; se ha renovado tecnológicamente el Hospital de La Princesa; se ha implantado la solución de doble respaldo de comunicaciones en 33 hospitales; se han adecuado y renovado tecnológicamente las infraestructuras de comunicaciones de 1.674 sedes en el proyecto Escuelas Conectadas, y se han migrado los servicios de voz y telefonía IP en distintos centros, como el Hospital Niño Jesús, el Hospital 12 de Octubre o varios centros de salud. Como decía al inicio, son demasiados proyectos para contar en diez minutos y tanta actividad que, si es posible, profundizaré en mi segunda intervención. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="20825" />
+          <seg>Gracias, consejera delegada. Abrimos a continuación el turno para que los representantes de los grupos parlamentarios fijen sus posiciones, hagan observaciones o formulen preguntas. Les recuerdo que las intervenciones se ordenan de menor a mayor y que cada representante dispone como máximo de siete minutos. Por el Grupo Parlamentario Vox tiene la palabra el señor Pérez Gallardo.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u12">
+          <pb n="20825" />
+          <seg>Muchas gracias, señor presidente. Muchas gracias, señora consejera delegada, por venir hoy aquí. La verdad es que me ha parecido superinteresante la exposición que ha hecho. Yo creo que... vamos, si el presidente me deja, voy a intentar no cubrir todo mi tiempo y cederle más, porque creo que lo interesante es que nos cuente un poco esos proyectos.</seg>
+          <seg>Yo sí quería hacerle una valoración un poco de lo que hemos dicho sobre esta agencia y qué es lo que pensamos, y me gustaría también, si podemos, utilizar esta intervención casi para que cambie de opinión. Porque nosotros lo que hemos visto es, a nivel presupuestario, que la agencia en general tiene más de 340 millones de euros de presupuesto en este último año; pero si nos remontamos, por ejemplo, a los datos, la suma desde 2017, son más de 2.000 millones de euros. 2.000 millones de euros dan para mucho en digitalización.</seg>
+          <seg>Pero es verdad que han contado muchísimos proyectos y a mí me gustaría si nos pudiera detallar, de todo lo que nos ha contado... o más bien, si nos pudiera hablar con datos... no tanto como porcentuales, pero cuánto consume simplemente mantener los sistemas que tenemos, que esto es una obligación, por así decirlo -es decir, hay que seguir manteniendo todo ese soporte TIC, por así decirlo- , y cuánto supone o cuánto estamos invirtiendo en avanzar en esa digitalización.</seg>
+          <seg>Con respecto a los avances de la digitalización, hay algunos datos concretos que me parecen muy interesantes. No sé si puede profundizar un poco más en la reducción de tiempos, en la reducción de procesos; sobre todo, en la optimización y en cómo desde el Gobierno de la Comunidad de Madrid o desde las diferentes consejerías han podido mejorar la implantación de sus políticas gracias a esta digitalización. Porque yo creo que ese es un poco el principal objetivo o la principal ventaja que nos trae la digitalización: no solamente reducir tiempos y ser más eficientes en la gestión del dinero público -</seg>
+          <seg>que ya con eso sería muchísimo, la verdad, porque cada euro que consigamos ahorrar por cada hora que consigamos ahorrar de algún trámite ya merecería la pena-, pero si nos puede hablar de qué está suponiendo esta digitalización y todos estos proyectos a la Comunidad de Madrid.</seg>
+          <seg>Y luego, también, pues eso, si lo podríamos comparar y podríamos hablar de... porque digitalización... ya tenemos muchas empresas que se dedican a esto y muchas soluciones tecnológicas que estas empresas pueden dar a su vez a otras empresas o a otras Administraciones. Para nosotros, siempre la pregunta es si la forma en la que estamos haciéndolo, tener una propia agencia que lleve esos proyectos en la casa, por así decirlo, es la forma más eficiente de hacerlo. No sé si también nos podría dar un poco más de luz sobre esto. Porque también vemos cómo en el sector público, simplemente para montar una agencia, al final, vas necesitando muchos recursos simplemente para el mantenimiento diario de la Administración. Y lo hemos visto simplemente con el soporte TIC que preguntaba al principio. Pero, a veces, externalizar estos proyectos puede suponer algo mucho más rentable, más eficaz e incluso hacerlo en menos tiempo. Incluso ustedes lo tienen, porque en los propios presupuestos vemos muchísimas partidas que se van a otros servicios, y nosotros es un poco lo que nos preguntamos: al final, tenemos una agencia para una Administración que se está llevando gran parte del presupuesto de la Consejería de Digitalización -de los 500 millones o algo así, 340- y, sin embargo, a su vez, vemos muchos proyectos que se les dan a otras empresas. Entiendo que puede haber una parte que es de licitación de licencias, y eso es lo que hay -es decir, no hay más; esto es lo que tiene-, pero también quería saber cuántos de estos proyectos los hacen otras empresas y si es mejor. Porque, realmente, a veces es imposible competir contra... ya no le digo los grandes sino incluso otras empresas más pequeñitas que puedan estar especializadas en ciertas cosas. Lo hemos visto, lo vimos el año pasado en la feria anual, esta semana, cómo hay mogollón de empresas que tienen cosas muy concretas que para la Administración pueden ser muy útiles y que, sin embargo, sería absurdo que nosotros tuviéramos que inventar la rueda. Entonces, ¿cuánto de la agencia podría ser más bien canalizar esos proyectos y esos contratos con terceros o cuánto es mejor tenerlo nosotros? Si nos puede dar un poco de luz a estas dos cuestiones, nosotros saldríamos bastante contentos con esta comparecencia. Así que, si el presidente me deja, le cedo lo que me queda del tiempo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="20826" />
+          <seg>Gracias, señoría. Por un tiempo máximo de siete minutos, tiene la palabra la señora Bernardo.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u14">
+          <pb n="20826" />
+          <seg>Gracias, presidente. Mire, consejera, sabemos que, efectivamente, hay muchos proyectos dentro de la consejería y dentro de la gerencia, y hay muchos que están ya puestos en marcha, pero sí que hemos detectado una serie de deficiencias y retrasos en la ejecución de proyectos que en teoría deberían ya estar consolidados. Y, para ello, me gustaría preguntarle algunas cuestiones concretas que nos preocupan y creo que la ciudadanía madrileña también tiene que estar informada, porque nosotros estamos aquí para fiscalizar el trabajo que hacen todos ustedes.</seg>
+          <seg>Hay proyectos que no se han ejecutado o que van muy lentos, como puede ser la implantación de servicios públicos digitales integrales, especialmente en diferentes áreas. Hay una parte que usted</seg>
+          <seg>nos ha informado antes, una parte de justicia, de Educación y de Sanidad que, efectivamente, hay proyectos en marcha, pero hay muchos casos que no se han empezado aún a ejecutar.</seg>
+          <seg>También, la puesta en marcha de iniciativas para reducir, por ejemplo, la brecha digital en zonas rurales, en municipios de baja población y en otros colectivos vulnerables que también están muy retrasados, o el desarrollo de las plataformas de interoperabilidad que faciliten la comunicación entre las Administraciones. Usted ahí tiene proyectos en marcha que, como le digo, todavía no han comenzado.</seg>
+          <seg>Mi pregunta es por qué hay retraso en estos proyectos, por qué no se han terminado de ejecutar o por qué no van en vías, en tiempo y forma, de su ejecución; cuáles son las razones y los retrasos. Me gustaría que nos informara de esto.</seg>
+          <seg>También hay otros proyectos, como la modernización de los sistemas informáticos de la Administración regional, que también nos ha comentado usted que ha habido modernización en ellos, que ha habido no sé cuántos nuevos, pero sí que hay un retraso en el resto de los proyectos que ustedes están poniendo en marcha. La implementación de herramientas de inteligencia artificial y el big data para mejorar la toma de decisiones y la atención al ciudadano, que también va con cierto retraso e incluso hay alguno que todavía no ha empezado, o los programas de formación, que también nos ha dicho usted que han atendido a -no sé si he tomado nota antes- cincuenta y tantos mil funcionarios a los que ustedes han formado; pero no solamente sobre la parte de Administración sino el retraso que llevan ustedes en la parte de información. También nos gustaría saber, en una parte crítica, una parte que ustedes tienen ahí, sabiendo que esto se puede mejorar, qué es lo que ha fallado en esta ejecución de estos proyectos, porque entiendo que usted también tendrá una parte crítica de la que usted nos pueda informar.</seg>
+          <seg>Mire, quiero recordar que la digitalización no es un fin en sí mismo sino una herramienta para mejorar la vida de las personas. Sin embargo, estos retrasos que le hemos dicho y la falta de ejecución de los proyectos están teniendo un impacto negativo en los ciudadanos, especialmente en aquellos que más dependen de los servicios públicos. Mi pregunta es cómo garantiza su agencia que la digitalización no deje a nadie atrás y que los servicios públicos sigan siendo accesibles para todos los madrileños.</seg>
+          <seg>Creemos en la importancia de la transformación digital pero también creemos en la responsabilidad de gestionar bien los recursos públicos y cumplir con los plazos y objetivos anunciados. Los ciudadanos madrileños merecen una Administración ágil, moderna, transparente y no podemos permitir que los retrasos y la falta de ejecución de proyectos al final saquen lo feo de un proyecto cuando en principio no tiene por qué ser así y lastren estos procesos.</seg>
+          <seg>Y, por otro lado, señora Liria, usted no nos ha aclarado el tema de los señores Salamanca y Carrasco. Y mire, estos dos señores -nos decía el presidente antes que no se podía hablar de ellos- forman parte de la agencia y estos dos señores han estado en la agencia mientras que todos estos proyectos por los que hemos preguntado se realizaban. Entonces, a mí me parece importantísimo, como responsables de contratación, responsables de personal, que estuvieran, como le he dicho, durante más</seg>
+          <seg>de un año, sabiendo por informaciones que estos dos señores no eran compatibles con su puesto de trabajo porque estaban gestionando una empresa, que nos diga usted qué es lo que ha pasado, qué es lo que va a pasar, si se va a quedar solamente en el cese de estas dos personas, porque nos parece muy importante que los madrileños sepan cómo ha habido dos personas en la agencia -y usted es la responsable; por eso se lo pregunto a usted- que han estado ocupando su tiempo, entiendo... Porque también estaría bien saber qué tiempo han estado trabajando para la agencia y qué tiempo han estado trabajando para su empresa. Porque, claro, estos proyectos necesitan del trabajo y, sobre todo, en cargos públicos y en cargos de libre designación, como entiendo que eran estos dos señores, señores que se han dedicado durante muchísimos años a puestos en otras consejerías, con lo cual saben perfectamente el trabajo que tenían que hacer, qué han estado haciendo a lo largo de estos años, si han estado trabajando para su empresa, que no era ni más ni menos que decir a otras empresas cómo tenían que contratar con la Administración pública. Entonces, creo, entiendo o desde aquí, desde luego, le pedimos que usted abra alguna línea de investigación dentro de su gerencia para saber exactamente qué es lo que ha pasado. Porque no creo que usted ahora mismo nos pueda decir si estos dos señores no han tratado de manera incompatible contratos en la consejería o en su agencia, de manera no muy ética, con clientes de su empresa. Entonces, yo creo que sería bueno hacer un ejercicio de responsabilidad, de transparencia, de claridad y que ustedes mismos investiguen, y que no tengamos que dejar otra vez a los medios de comunicación o a periodistas o a la oposición, que es verdad que estamos aquí para fiscalizarles, decirles lo que tienen o no tienen que hacer con estas personas. Desde luego, nosotros vamos a seguir paso a paso, contrato a contrato, qué es lo que está pasando, qué es lo que ha pasado y qué han hecho estos dos señores a lo largo de este tiempo. Y, por favor, también, pedirle explicaciones de por qué no han declarado su incompatibilidad en este año, que por lo menos en un año ustedes lo sabían. Anteriormente, yo creo que también, pero desde luego, en el último año, ustedes lo sabían porque ya se dijo en los medios de comunicación. Hace un mes lo dijo mi compañero, y han tenido que esperar a que volviera a salir otra vez en un medio de comunicación para que ustedes los cesaran. Entonces, yo creo que qué mejor que en su consejería hablar de transparencia y tratar este tema absolutamente con transparencia, y decirnos a todos qué es lo que ha pasado con estos dos señores. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="20828" />
+          <seg>Gracias, señoría. Tiene la palabra Más Madrid por un tiempo máximo de siete minutos.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u16">
+          <pb n="20828" />
+          <seg>(Palabras que no se perciben al no estar encendido el micrófono.) Muchas gracias, señor presidente, por el turno de palabra, y le he dado los buenos días a la señora consejera delegada. Señoría, usted lleva muchos años, si no estoy equivocado, vinculada a la Agencia para la Administración Digital de la Comunidad de Madrid; concretamente, desde el año 2005. En 2015 fue nombrada directora de Innovación y Transformación Digital de la Agencia y ya desde 2019, coincidiendo con el inicio del mandato de Isabel Díaz Ayuso, usted es nombrada consejera delegada de la agencia por decreto del Consejo de Gobierno. Eso significa, señoría, que, además de muchas de las tareas de las que nos ha hablado y nos ha ilustrado en el día de hoy, usted es responsable, por ejemplo, de la gestión del personal de la agencia, de las evaluaciones de desempeño profesional, de la coordinación de los funcionarios, etcétera, etcétera. Yo creo que hoy podríamos hablar, por ejemplo,</seg>
+          <seg>de los 22 años en los que lleva el Partido Popular anunciando esa historia social integrada a la que usted nos ha hecho referencia; pero como el tiempo está limitado por el Reglamento, yo me voy a saltar los preliminares para ir directamente al fondo de la cuestión.</seg>
+          <seg>Hoy, sobre todo, señoría, más que afirmaciones, tengo preguntas, porque la prudencia yo creo que es siempre una virtud en esto de la política. ¿Es cierto, señoría, que el Gobierno de la Comunidad de Madrid permitió durante más de dos años que el subdirector general y el director de los servicios jurídicos de la agencia que usted dirige operasen desde una empresa privada de su propiedad asesorando a terceros en materia de contratos públicos? ¿Es habitual esta práctica entre los altos funcionarios de la consejería? En todos los servicios de los que usted nos ha hablado en el día de hoy, ¿es esto algo habitual? ¿Cuántas de las empresas y particulares que solicitaron los servicios de los señores Antonio Carrasco y Ramiro Salamanca accedieron a contratos públicos con la Comunidad de Madrid? ¿Cuántas de las empresas y particulares que solicitaron los servicios de los señores Antonio Carrasco y ramiro Salamanca fueron beneficiadas de subvenciones a cargo de los fondos europeos para la digitalización? ¿Cuál era, señoría, el modus operandi de estos altos funcionarios de su agencia? ¿Lo sabe usted? Quizá no lo sepa.</seg>
+          <seg>¿Cómo desarrollan concretamente el trabajo de recursos humanos en la agencia que usted dirige? ¿Cómo pudo suceder que desde la Consejería de Digitalización nadie se percatara de esta práctica? ¿O es que sí que se sabía, señoría? ¿Qué tipo de rendición de cuentas o de intercambio de información se produce generalmente entre usted como consejera delegada de la agencia y el señor consejero de Digitalización? ¿Usted hizo algo para impedir, por ejemplo, que esta situación fuera conocida por el consejero de Digitalización y, por tanto, por el Consejo de Gobierno de la Comunidad de Madrid? ¿Sentía que tuviera algo que ocultar al Consejo de Gobierno? ¿O su gestión es conocida por quienes la nombraron consejera delegada?</seg>
+          <seg>¿Cuándo lo supo usted, señoría? ¿Cuándo supo usted que se producía esta incompatibilidad? ¿Cuándo descubrió que los máximos responsables de la contratación pública de su agencia simultáneamente asesoraban a empresarios que querían contratar con la comunidad...?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="20829" />
+          <seg>Señoría, por favor... perdóneme... Necesito que se atenga al objeto de la comparecencia. Si no, registren lo que quieren venir a hablar aquí, pero lo que no pueden utilizar es una comisión... Por favor, por favor. Lo que no pueden utilizar es una comisión para registrar una comparecencia y venir aquí a una auditoría o a una cuestión en concreto. Yo le pido, le exijo, le ruego por favor que se ciña al tema. Si no, le tengo que llamar a la cuestión. Le devuelvo el turno de palabra.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u18">
+          <pb n="20829" />
+          <seg>Sí. Señor presidente, el tema de la comparecencia, como usted bien sabe, es el trabajo realizado desde esta agencia, y una de las funciones que tiene atribuidas la consejera delegada es la que tiene que ver con la organización de los recursos humanos. Usted lo que me está pidiendo es que eluda que en los últimos días hemos conocido a través de los medios de comunicación una información extraordinariamente...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="20829" />
+          <seg>Perdón, perdón...</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u20">
+          <pb n="20830" />
+          <seg>Termino, termino.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="20830" />
+          <seg>Le leo la comparecencia.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u22">
+          <pb n="20830" />
+          <seg>Termino.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="20830" />
+          <seg>Le leo la comparecencia.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u24">
+          <pb n="20830" />
+          <seg>Pero, señor presidente, si me da el turno de palabra, tiene que dejar que le explique, y luego usted me da si quiere el contexto.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="20830" />
+          <seg>Por favor... (Rumores.) No tiene... (Rumores.) Lo que quiero es que usted me lea a mí la comparecencia. No quiero que me dé ninguna explicación. Lea la comparecencia.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u26">
+          <pb n="20830" />
+          <seg>Son los trabajos.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="20830" />
+          <seg>No, aquí no dice eso. Lea usted, a ver qué dice.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u28">
+          <pb n="20830" />
+          <seg>No, ¡léamela usted, que la tiene delante!</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="20830" />
+          <seg>Bueno, pues se la voy a leer yo a usted. Dice: “de la señora consejera...”.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u30">
+          <pb n="20830" />
+          <seg>Efectivamente. Para eso me ha interrumpido..., usted me ha interrumpido para eso.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="20830" />
+          <seg>Entonces no me interrumpa, por favor. “De la señora consejera delegada de la Agencia para la Administración Digital de la Comunidad de Madrid, a petición del Grupo Parlamentario Socialista, al objeto de informar sobre proyectos realizados en el último año”.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u32">
+          <pb n="20830" />
+          <seg>¡Claro! Proyectos es...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="20830" />
+          <seg>Yo no sé aquí qué tiene que ver todo lo que usted... Lleva más de tres minutos hablando sobre una cuestión que no sé aquí qué tiene que ver. (Rumores).</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u34">
+          <pb n="20830" />
+          <seg>O sea, resulta... señor presidente...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="20830" />
+          <seg>Si eso son proyectos realizados... (Rumores.) Bueno, bueno. Entonces, le hago... (Rumores.) No, ¡ningún berenjenal!</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u36">
+          <pb n="20830" />
+          <seg>Señor presidente...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="20830" />
+          <seg>Le digo, ¿va a hablar del tema o no? (Rumores).</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u38">
+          <pb n="20830" />
+          <seg>¿Le puedo contestar? (Rumores.) Señor presidente, yo le pido...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="20831" />
+          <seg>Por favor, no hay debate. Por favor..., ¡no hay debate! Tiene la palabra. Dígame.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u40">
+          <pb n="20831" />
+          <seg>Gracias, señor presidente. Evidentemente, el trabajo de la agencia tiene que ver con proyectos, ¿no? Y la gestión de esos proyectos la hacen personas. Y si tenemos conocimiento, a través de la prensa, de que altos funcionarios dependientes de esta agencia han podido estar en una situación de irregularidad por el incumplimiento de una disposición legal, lógicamente, desde la oposición, una oposición en un Parlamento democrático, tenemos el derecho y la obligación, diría, de preguntar y su señoría tiene la ocasión inmejorable de contestarme. Pero yo le pido, señor presidente, que me permita continuar haciendo las preguntas. Yo, lógicamente, no voy a montar un espectáculo; quiero decir, señor presidente, si usted me retira el turno de palabra, lo respetaré porque usted tiene la autoridad para hacerlo, pero yo le pido encarecidamente que me deje continuar exponiendo las cosas tal y como, en la libertad que nos asiste a mi grupo parlamentario, creemos que debemos hacerlo, porque lo que el Reglamento dice es que nosotros podemos hacer preguntas. Pues estoy haciendo, con todo el respeto a la compareciente, preguntas relativas al trabajo, es decir, obviamente, a los proyectos, a las personas que realizan esos proyectos, en su agencia. No le estoy preguntando por Avalmadrid, que a lo mejor le podía preguntar, pero no lo estoy haciendo. No le estoy preguntando por otros asuntos que a lo mejor podrían tener relación. Le estoy preguntando por la agencia exclusivamente.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="20831" />
+          <seg>Perdón, perdón... perdón. Usted puede hablar de todo lo que quiera, como todo el mundo, pero lo registra y entra en un orden del día; porque si no, entonces, ¿para qué tenemos un llamado a la cuestión y para qué tenemos que ceñirnos a un objeto del tema?</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u42">
+          <pb n="20831" />
+          <seg>No, no. Pero si es que la cuestión está muy clara: el trabajo y los proyectos...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="20831" />
+          <seg>Usted quiere hablar aquí de proyectos realizados en el último año. Lleva cuatro minutos hablando y no ha hablado de eso. Bueno, pues dígame entonces, ¿va a hablar o no va a hablar?</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u44">
+          <pb n="20831" />
+          <seg>No he hablado más tiempo porque me ha interrumpido usted. Ha ganado un minuto en este tiempo.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="20831" />
+          <seg>¿Pero va a hablar o no va a hablar de proyectos realizados en el último año?</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u46">
+          <pb n="20831" />
+          <seg>Si me deja continuar, podré continuar con mi intervención, pero no me va a decir el presidente cuál es la intervención que yo tengo que hacer. ¡Eso faltaría más!</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="20831" />
+          <seg>Le llamo a la cuestión por primera vez.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u48">
+          <pb n="20831" />
+          <seg>Muchísimas gracias, señor presidente. Señora consejera delegada, ¿tiene usted algo que decir al respecto de lo que se ha comentado por parte del Grupo Socialista y por</seg>
+          <seg>parte del Grupo Parlamentario Más Madrid? ¿Cree usted que por parte de la agencia que usted dirige se ha tolerado, por ejemplo, la infracción de la Ley de Incompatibilidades del Personal al Servicio de las Administraciones? ¿Cómo interpreta concretamente la consejera delegada el artículo 15 de la citada ley, que le voy a leer literalmente? “El personal al que se...”.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="20832" />
+          <seg>Señor Gómez Perpinyà, le llamo a la cuestión por segunda vez.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u50">
+          <pb n="20832" />
+          <seg>¡Estoy remitiéndome a una disposición legal, señoría! No sé... si quiere bajar usted aquí a hacer la intervención por parte de Más Madrid...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="20832" />
+          <seg>Al objeto de informar sobre proyectos realizados en el último año.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u52">
+          <pb n="20832" />
+          <seg>Señor presidente...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="20832" />
+          <seg>Me parece una falta de respeto a la compareciente. Me parece una falta de respeto. Si no, registren este tema y se trata este tema, pero no traigan aquí una comparecencia que no tiene que ver.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u54">
+          <pb n="20832" />
+          <seg>Me llama poderosamente la atención que sea la primera vez desde que soy portavoz en esta comisión que el presidente lleva a cabo este tipo de actuaciones. Ahora sí me llama la atención.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="20832" />
+          <seg>Será porque se han comportado técnicamente hasta ahora.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u56">
+          <pb n="20832" />
+          <seg>A mí nunca...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="20832" />
+          <seg>Será porque se han comportado técnicamente hasta hoy.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u58">
+          <pb n="20832" />
+          <seg>A mí usted nunca me ha dicho qué es lo que tenía que decir en mi intervención; nunca. Es la primera vez. (Rumores.) Ha dirigido esta comisión de forma extraordinaria hasta el día de hoy.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="20832" />
+          <seg>Segunda llamada a la cuestión, señor Perpinyà.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u60">
+          <pb n="20832" />
+          <seg>¿Por qué es? ¿Por qué pasa esto? (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="20832" />
+          <seg>A la tercera le voy a quitar el turno. Tiene la segunda llamada. Adelante.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u62">
+          <pb n="20832" />
+          <seg>Eso es su libertad, lógicamente, y la mía es la de protestar, que esa no me la va a quitar ni usted ni nadie. Señoría, le voy a leer literalmente el artículo 15 de la citada ley: “El personal al que se refiere esta ley no podrá invocar o hacer uso de su condición pública para el ejercicio de la actividad mercantil, industrial o profesional”. Le voy a leer textualmente lo que decía el señor Antonio Carrasco en la web de Aqualex, en la que ofrecía sus servicios de...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="20833" />
+          <seg>Señor Gómez Perpinyà, ha terminado; muchas gracias. (El Sr. GÓMEZ PERPINYÀ: Señoría, me gustaría expresar....) No tiene la palabra, señor Perpinyà; seguimos adelante. (El Sr. GÓMEZ PERPINYÀ: Ya, bueno... me gustaría expresar mi protesta, señoría....) Señoría Perpinyà, le llamo al orden por primera vez. (El Sr. GÓMEZ PERPINYÀ: Me gustaría que quedara claro el....) Señoría Perpinyà, le llamo al orden por primera vez. Ha terminado su turno. (El Sr. GÓMEZ PERPINYÀ: Me gustaría que quedara claro el motivo por el que la presidencia me está retirando la palabra.) Por favor... (El señor Gómez Perpinyà pronuncia palabras que no se perciben.) Tiene la palabra el Grupo Parlamentario Popular... (Rumores.) Le voy a llamar nuevamente al orden por segunda vez. Le llamo al orden por segunda vez, señor Perpinyà. (El Sr. GÓMEZ PERPINYÀ: Usted verá.) Muy bien. Tiene la palabra el Grupo Popular por siete minutos.</seg>
+        </u>
+        <u who="#pelegrina-lopez" ana="#regular #turno.intervencion" xml:id="u64">
+          <pb n="20833" />
+          <seg>Gracias, presidente, y gracias, consejera delegada, por la exposición detallada de gran parte de los proyectos que ha llevado a cabo la Agencia para la Administración Digital de la Comunidad de Madrid durante el pasado año 2024. Lo primero que tengo que hacer es manifestar mi sorpresa al escuchar a los portavoces distintos de Más Madrid y el Partido Socialista dedicar más tiempo de su intervención a una cosa diferente al objeto de la comparecencia. Nosotros sí nos vamos a centrar en el objeto de la comparecencia porque sí nos importa el trabajo serio y profesional que se desarrolla en la misma.</seg>
+          <seg>Como ha comentado en su comparecencia, en octubre de 2022 se aprobó el Plan Estratégico de Madrid Digital 2022-2026, donde se desarrolla toda la actividad que va a realizar la agencia en estos años. Para garantizar que este plan estratégico cumple con sus objetivos, se diseñaron y planificaron distintos mecanismos de control y seguimiento, de manera que se pueda realizar una evaluación de los logros alcanzados, detectar los riesgos para su cumplimiento y ejercer acciones para mitigarlos; todo ello, además, publicado en su evolución en el Portal de Transparencia. De alguna forma, ahí también se podría contestar a lo que ha comentado antes la portavoz Bernardo Llorente sobre el tema de que ciertos contratos o ciertos logros no se estaban consiguiendo, que había retrasos. Nosotros consideramos que vamos a buen ritmo.</seg>
+          <seg>Como también ha comentado, el plan estratégico se divide en cinco puntos estratégicos con diferentes hitos y objetivos a lograr durante los años siguientes del plan. Hemos escuchado algunos de los logros más importantes que se han alcanzado en 2024 pero, tal y como se puede observar en el Portal de Transparencia, la consecución de los objetivos marcados avanza a buen ritmo y, a juicio de nuestro grupo, es un aspecto que valoramos muy positivamente.</seg>
+          <seg>Sin entrar tanto en los detalles en los que sí ha entrado la consejera delegada, quisiera apuntar el grado de consecución de los objetivos que están expuestos en el plan a fecha de diciembre de 2024 y que están, repito, publicados en el Portal de Transparencia. De tal manera, en el eje 1, “Innovación para una Administración digital”, el porcentaje de consecución de los objetivos es del 51 por ciento, teniendo un grado de avance de los 58 proyectos del 74 por ciento. En el eje 2, “Gestor y empleado público digital”, el porcentaje de consecución es de un 63 por ciento, con un grado de avance de los 132 proyectos del 83 por ciento. En el eje número 3, “Infraestructuras, soluciones y arquitecturas</seg>
+          <seg>digitales”, el porcentaje de consecución de los objetivos es de un 46 por ciento, con un grado de avance de los 63 proyectos de un 85 por ciento. En el eje 4, “Ciberseguridad y seguridad de la información”, el grado de consecución es de un 81 por ciento, teniendo el grado de avance de los proyectos de un 98 por ciento. Y, por último, en el eje 5, “Transformación de Madrid Digital hacia una cultura digital”, el porcentaje de consecución de los objetivos es de un 53 por ciento, con un grado de avance de los 39 proyectos del 94 por ciento. Estos grados de consecución apelan, pasados dos años desde la puesta en marcha de este plan estratégico y cumpliendo, además, con el calendario establecido que viene estipulado, repito, y se puede observar en las memorias que están publicadas en el Portal de Transparencia... Reitero que son unos excelentes datos de ejecución y valoramos muy positivamente el grado de cumplimiento del mismo que está llevando la agencia, y aprovechamos para dar la enhorabuena a todo el equipo que forma parte de la agencia por el trabajo que se está realizando.</seg>
+          <seg>Sí me gustaría, aprovechando la presencia de la consejera delegada y si dispone de tiempo en su intervención -porque a nosotros sí nos interesa lo que realiza la agencia-, pedirle si puede entrar más en detalle de los proyectos más relevantes que llevan en las distintas consejerías o si nos pudiera hablar sobre el uso de la inteligencia artificial en Madrid Digital o, si pudiera, también profundizar en la digitalización de la Justicia.</seg>
+          <seg>Y es que se está haciendo mucho en materia de digitalización en nuestra región a través de la agencia y, gracias a ese trabajo y al resto de consejerías, tenemos un trato con la Administración cada vez más sencillo, rápido y seguro. Consecuencia de este enorme trabajo es que se ha incrementado un 45 por ciento la eficiencia de los servicios digitales, se ha reducido un 51 por ciento el tiempo de presentación de solicitudes y ha disminuido en un 35 por ciento el tiempo de respuesta al ciudadano. Trámites que antes requerían mucho tiempo para su gestión ahora se pueden hacer de manera ágil a golpe de ratón.</seg>
+          <seg>El último estudio del Instituto Nacional de Estadística en su encuesta sobre equipamiento y uso de tecnologías de información y comunicación en los hogares concluía que casi 8 de cada 10 personas de 16 a 74 años contactó o interactuó con las Administraciones o servicios públicos a través de internet. Esta realidad es innegable y avanza a un ritmo vertiginoso y necesita que la Administración esté a la altura de esta nueva época, y lo cierto es que la Comunidad de Madrid sí está a la vanguardia de todo este proceso, pero, además, siendo muy conscientes de que no se puede quedar nadie atrás, por lo que se implementan cada vez más medidas que ayudan a reducir al máximo la brecha digital, sobre todo de las personas mayores, pero no solo. Es un acierto, a nuestro juicio, que se trabaje con organizaciones como puede ser el Cermi para facilitar el acceso a todo el mundo, incluidas aquellas con mayores dificultades para hacerlo, como está siendo, por ejemplo, también la implantación del reconocimiento facial como sistema de identificación y firma digital, o la implantación del acceso por sistemas de voz para aquellas personas que tengan una discapacidad visual, sistema que se ha trabajado en colaboración con la ONCE, facilitando la autonomía de miles de ciudadanos.</seg>
+          <seg>En conclusión, se está acercando la Administración a los ciudadanos y a las empresas, y no solo hace la vida más fácil al ciudadano sino que nuestra región proyecta excelencia en el campo de la</seg>
+          <seg>digitalización, lo que conlleva que cada vez más empresas decidan apostar por Madrid para desarrollar sus proyectos digitales y tecnológicos, atrayendo y aflorando inversión, talento y empleo de calidad. Hoy, la Comunidad de Madrid ya es la región más digital de España, y todo ello es gracias al impulso que está llevando a cabo el Gobierno regional para fomentar la innovación y la transformación digital en empresas y en la Administración pública. Y es que la inversión extranjera en el sector de la tecnología en 2024 fue en nuestra región de más de 5.400 millones de euros, un 32 por ciento del total de la inversión extranjera en nuestra región, que supone, además, casi el 89 por ciento de toda la inversión extranjera que recibe nuestro país en el sector de la alta tecnología. Es decir, Madrid es el epicentro en España de esta nueva era digital.</seg>
+          <seg>Y todo ello repercute necesariamente en el empleo, habiendo a 1 de enero de 2025 más de 345.000 empleados en el sector de alta tecnología; un empleo, repito, de alta calidad. Por tanto, no solo la Administración regional está usando la digitalización para facilitar la vida a los madrileños sino que además se está convirtiendo en un motor muy importante de nuestra economía y palanca de transformación en estos nuevos tiempos. Y gran parte de todo ello se debe, sin duda, al trabajo que realiza la agencia, así como al resto de la consejería, por lo que reitero nuestra felicitación y enhorabuena por todo lo que se está consiguiendo, por hacer el trato con la Administración más fácil, más accesible y sin dejar a nadie atrás. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="20835" />
+          <seg>Gracias, señoría. Seguidamente, la consejera delegada dispone de un tiempo máximo de siete minutos para contestar de forma global a los grupos parlamentarios. Tiene la palabra, señora Liria.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.intervencion" xml:id="u66">
+          <pb n="20835" />
+          <seg>Muchísimas gracias. Contestaré al resto de preguntas al final, en el último turno. Voy a aprovechar esta segunda intervención para continuar con la contestación de los proyectos, no solamente para rebatir lo que dice la representante del Partido Socialista respecto a los retrasos, que no los ha concretado, para que vea todos los proyectos que hemos realizado, porque no ha habido retrasos, y también, por respeto a todos los empleados públicos de Madrid Digital, que se dejan la piel todos los días para hacer todos los proyectos para la Comunidad de Madrid que aquí estamos realmente infravalorando.</seg>
+          <seg>En el ámbito de la Consejería de Presidencia, Justicia y Administración Local, hemos trabajado en mejoras de la aplicación del Consejo de Gobierno; hemos dotado de un nuevo procedimiento administrativo en la aplicación de bastanteo para Abogacía de la Comunidad de Madrid. Y en el ámbito de justicia, hemos desarrollado toda la recepción de escritos de trámites por LexNet a través de la plataforma del ministerio; hemos puesto en uso una nueva aplicación de gestión administrativa de la secretaria del decanato de Madrid; hemos hecho un nuevo desarrollo en OFRE para notificación directa de recursos de apelación; mejoras en el sistema de gestión procesal para envío y visualización de documentos; incorporación de vídeos en el visor de documentos Horus, y nuevas tramitaciones en Fiscalía. Y en el ámbito de la Administración local, hemos continuado con el Plan de Inversión Regional</seg>
+          <seg>2022-2026 con la nueva convocatoria anual y el gasto corriente, y hemos integrado la Dirección General de Reequilibrio en la gestión de expedientes para el servicio jurídico de Infolex.</seg>
+          <seg>En la Consejería de Economía y Hacienda, en el ámbito de economía, hemos adecuado varios sistemas para soportar todos los cambios de bases reguladoras de todas las ayudas que se dotan desde la Consejería de Economía; hemos puesto en servicio el módulo de profesionales para mejorar la seguridad y tiempos de tramitación; hemos implantado infraestructuras de datos en estadística, nuevas funcionalidades en el módulo de arbitraje de consumo y mejoras de funcionalidades en el módulo de instalaciones industriales. Y en el ámbito de Hacienda, en concreto en la parte de tributos, adecuación a la normativa del Banco de España para pagos por transferencia; adaptación de la oficina virtual a medidas fiscales para la vivienda y la despoblación; adaptación a la nueva normativa estatal del impuesto sobre el patrimonio.</seg>
+          <seg>En el ámbito de la Consejería de Educación, en los sistemas que dan servicio a los servicios centrales, hemos migrado la web de estadística de enseñanza; hemos mecanizado varios procedimientos administrativos de la consejería, y hemos mecanizado el programa de auxiliares de danza. En los sistemas que dan servicio a los centros educativos, hemos integrado Raíces en los documentos oficiales LOMLOE de la ESO y de Bachillerato; implantado las enseñanzas artísticas superiores en Raíces; hemos integrado Raíces con el registro único de Atención Temprana; hemos integrado también en Raíces nuevos centros educativos; hemos adecuado para las convocatorias de claustro y consejo escolar el sistema de Raíces, y hemos adaptado procesos de las enseñanzas de artes plásticas y diseño. Y en los ámbitos de becas y ayudas en el ámbito de educación, hemos adaptado toda la tramitación para las convocatorias de 2024 para la beca de comedor escolar, las ayudas individualizadas de transportes, las becas del primer ciclo de Educación Infantil, las becas de Bachillerato, las becas de Formación Profesional y las becas para estudios de segunda oportunidad. En el ámbito de recursos humanos de educación, hemos adaptado todos los sistemas para los procesos de oposición, estabilización y reposición para los cuerpos de maestros, procesos de oposición para inspectores y la puesta en marcha de un nuevo proceso para el sorteo informático de temas de oposiciones de FP, concursos de traslados de personal docente de 2024 y elecciones sindicales de personal de administración y servicios.</seg>
+          <seg>En el ámbito de la Consejería de Vivienda, Transportes e Infraestructuras, en el ámbito de vivienda, hemos puesto en marcha dos nuevas convocatorias de ayudas al alquiler, gestión de bono joven, gestión de jóvenes y sectores, implementación del servicio del plan Alquila Comparte de compartir viviendas y hemos actualizado el sistema de gestión de calificación de viviendas con la nueva orden de precios. En el ámbito de transportes, hemos integrado todos los sistemas del Consorcio en las infraestructuras de Madrid Digital; hemos implantado nuevos procedimientos administrativos en el sancionador de carreteras y recursos administrativos de vivienda; hemos conectado todas las once oficinas de gestión del consorcio en la red de metro, y hemos trasladado la nueva sede a un nuevo edificio con todos sus empleados públicos.</seg>
+          <seg>En la Consejería de Sanidad, hemos mejorado el sistema de información para la gestión del censo e inspección de establecimientos de la Dirección General de Salud Pública; hemos hecho el plan de mejora del sistema de información para la autorización de centros, servicios y establecimientos sanitarios, competencias también de la Dirección General de Inspección y Ordenación Sanitaria; hemos integrado este sistema en el Colegio de Farmacéuticos para la carga de horarios de las oficinas de farmacia; hemos desarrollado un nuevo sistema de gestión de la formación continua y especializada de la Dirección General de Investigación y Docencia, y hemos integrado el 112 para facilitarles la información de los desfibriladores instalados en la Comunidad de Madrid.</seg>
+          <seg>En la Consejería de Medio Ambiente, Agricultura e Interior, en el ámbito de medio ambiente y agricultura, hemos reestructurado el procedimiento de planeamiento urbanístico; modificación de envío de boletines medioambientales; renovación tecnológica de los sistemas de soporte de la gestión del organismo pagador, y hemos pasado la auditoría Aenor para la certificación y seguridad de los mismos; hemos implantado un nuevo sistema de identificación electrónica de animales. Y en el ámbito de interior, hemos puesto en marcha el registro de planes de autoprotección; renovación de la aplicación de gestión de asociaciones; evolución de la aplicación Cecom para bomberos; puesta en marcha del procedimiento de voluntarios, y renovación tecnológica del sistema de gestión de emergencias de bomberos.</seg>
+          <seg>Y en el ámbito de familia, la gestión del bono social térmico para 2023 a más de 150.000 expedientes gestionados; la adaptación en ayudas para familias acogedoras de menores. En el ámbito de juventud, la newsletter del Carné Joven y la gestión de convocatorias de 2024, también para campus de voluntariado y campamentos de verano. En el ámbito de asuntos sociales, un nuevo módulo de valoración off line para la plataforma de gestión de dependencia; la implantación del registro único de Atención Temprana, y la incorporación del sistema de reconocimiento de grado de discapacidad con la plataforma Baredi del Estado, del Imserso.</seg>
+          <seg>Y, por último, en la Consejería de Cultura, Turismo y Deporte, hemos incorporado el Consorcio Regional de Transportes en las bibliotecas especializadas; hemos creado una nueva instancia para la red de bibliotecas escolares; hemos fusionado las ocho bibliotecas especializadas en una sola instalación; hemos renovado y fortalecido el sistema central de reservas. En el ámbito de turismo, hemos lanzado nuevas adaptaciones del procedimiento de guías oficiales y hemos lanzado el nuevo portal de turismo “visitmadrid.es”. Y en el ámbito de deportes, hemos incorporado el programa de deportes de edad escolar en el sistema de gestión de campeonatos escolares y la incorporación del módulo de eventos y acceso en el sistema de IA Cronos.</seg>
+          <seg>En cualquier caso, yo les digo que en la visita de la comisión que está prevista para el 25, si tienen cualquier duda o cualquier aclaración necesaria para cualquiera de estos proyectos, podemos ampliarles más información ya que, como digo, esta comparecencia está muy ajustada en el tiempo para explicar todos los proyectos que la organización de Madrid Digital hace para la Comunidad de Madrid. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="20838" />
+          <seg>Muchas gracias, consejera delegada. Pasamos al turno de réplica de los representantes de los grupos parlamentarios que así lo deseen por un tiempo máximo de tres minutos. ¿Vox desea intervenir? (Pausa.) Tiene la palabra.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u68">
+          <pb n="20838" />
+          <seg>Sí. Muchas gracias, señor presidente. Pues nada, como le decía antes, muy interesantes, la verdad, todos los proyectos que hacen tanto en las TIC para mantener el día a día del Gobierno de la Comunidad de Madrid, para mantener, en el fondo, todas las medidas que va aplicando, que puedan ser reales y que se puedan aplicar.</seg>
+          <seg>Pero me gustaría... pues eso, si nos puede dar un poco esa valoración de esto. O sea, que no solamente sea algo que estamos haciendo por necesidad, porque simplemente avanza y hay que ir haciendo, sino ese aporte de más que le da la agencia, que yo estoy convencido de que es así; si nos puede dar una valoración sobre esa reducción de tiempos, esa optimización de recursos públicos...</seg>
+          <seg>Y, luego, me gustaría también si pudiera ahondar, aunque fuese una pequeña idea, en relación con los municipios y principalmente en relación con los ayuntamientos; porque sí que es verdad que, aunque algún ayuntamiento -Madrid capital- tiene también su propia agencia, en general, los ayuntamientos no tienen recursos suficientes como para poder abordar esta digitalización, y muchas veces la ayuda que se ha prestado desde la Consejería de Digitalización a los municipios al final es, bueno, soportes informáticos, herramientas informáticas... Entonces, no sé si desde la agencia están valorando algún proyecto, sin meterse en la autonomía municipal -que entiendo que eso también es complicado-, pero que les pueda ayudar también en su día a día, en las cosas... Por ejemplo, se me ocurre que estamos en la legislatura de la vivienda. En todos aquellos trámites que puedan ayudar a reducir los tiempos en la aprobación de licencias, de tasas y todo lo referente a los trámites que realizan los ayuntamientos; ese proyecto u otros más. Entonces, no sé si nos puede ahondar también en los proyectos que realizan un poco de cara a los ayuntamientos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="20838" />
+          <seg>Gracias, señoría. ¿Desea intervenir el Grupo Socialista? (Pausa.) Tiene la palabra.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u70">
+          <pb n="20838" />
+          <seg>Gracias, presidente. Mire, consejera, esta es la Agencia para la Administración Digital, pero no todo es inteligencia artificial, ordenadores o robots: también hay personas y, efectivamente, esas 811 personas que usted puso en el presupuesto del año 2025; con lo cual, efectivamente, por respeto a esas 811 personas, a los trabajadores y trabajadoras, es de suma importancia que usted les diga, a ellos y a la ciudadanía, qué ha pasado al menos desde hace un año con estas dos personas no compatibles con su trabajo personal. Simplemente es eso; por respeto, como usted decía, al trabajo de esas 811 personas. Nada más y nada menos que dos personas que eran responsables de contratación y justo de recursos humanos, esas personas, esos trabajadores a los que usted, por supuesto, defendía y de los que en ningún caso tenemos nada en contra; al revés, sabemos perfectamente de su trabajo y de su buen hacer, y también, por qué no, de su buena ejecución en relación con la responsabilidad que tiene usted sobre ellos. En ningún caso se ha puesto en duda. Pero</seg>
+          <seg>sí que es verdad que es importante, y simplemente por esos 811 trabajadores que usted tiene a su cargo.</seg>
+          <seg>Además, esta es la consejería que lleva por bandera la transparencia -y yo creo que debe ser así-, y qué mejor y más transparente que se pueda hablar aquí de un tema normal que ha pasado dentro de su Administración. No entiendo que usted no quiera hablar de esta manera natural y que el presidente de la Mesa esté haciendo que esto no sea nada natural y que sea todavía peor y que incluso nos cause muchas más dudas de las que hay.</seg>
+          <seg>Como dice que no hay retraso en ninguno de los proyectos, entonces, lo que intentaremos hacer es ir preguntándole proyecto por proyecto, para que exactamente sepamos cómo está cada uno de ellos.</seg>
+          <seg>Mire, señora Liria, sé que es una consejería donde se trabaja, donde se reciben muchos fondos -por eso es ahora mismo la consejería joya-, fondos europeos y fondos del Gobierno de España, y, además, también me consta que están trabajando bien conjuntamente con todas las Administraciones; pero, como le decía antes, no pasa nada por reconocer retrasos en algunos de sus proyectos. No pasa nada, porque lo que hay que hacer es poner remedio a esos retrasos en su momento, proyectos en los que sabe usted que termina la subvención antes de finalizar 2025 y que todavía ustedes ni siquiera han empezado. No pasa nada; se pueden poner medidas y todavía estamos en el mes de marzo, y simplemente, que se reconozca aquí que eso está pasando. Simplemente esas eran las preguntas que quería trasladarle. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="20839" />
+          <seg>Gracias, señoría. ¿Desea intervenir Más Madrid? (Pausa.) Tiene la palabra.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u72">
+          <pb n="20839" />
+          <seg>Muchísimas gracias, señor presidente. Señoría, primeramente, me gustaría manifestar con absoluta claridad que desde mi grupo parlamentario entendemos que desde la presidencia de esta comisión, en el turno de intervención anterior, se ha vulnerado como mínimo el derecho de este diputado que habla a tener voz en la comisión, previsto en el artículo 16 del Reglamento; a ser informado de los asuntos que competen al Gobierno, previsto en el artículo 18 del Reglamento, y, por ende, mi derecho a la participación política, que emana directamente del artículo 23 de la Constitución española, y por tanto, señor presidente, ya le adelanto que tomaremos las medidas que consideremos oportunas al finalizar esta comisión para que esta situación no se vuelva a repetir.</seg>
+          <seg>Respecto a la intervención de la señora consejera delegada, sí manifestar mi sorpresa por la utilización maniquea del personal al servicio de la agencia. Cuando usted viene aquí, viene a comparecer en tanto que responsable designada por un Gobierno y, por tanto, usted tiene que hacer una comparecencia en ese sentido honesta y presentarse, digamos, con los resultados que le avalan y, por supuesto, también con la predisposición a contestar a las preguntas que la oposición tenga a bien formularle. En modo alguno es correcto utilizar la dignidad de los trabajadores o acusar al que pregunta de infravalorar a los trabajadores por poner en cuestionamiento algo que ha sido ya puesto generalmente en cuestionamiento por parte de los medios de comunicación.</seg>
+          <seg>Usted hoy tiene aquí la oportunidad de decirnos si de lo que se ha tratado ha sido de una infracción singular, absolutamente acotada; si es un error in vigilando, o si, señoría, nos encontramos ante un caso de corrupción. Eso es lo que usted nos tiene que contestar en el día de hoy y ese es el derecho de la oposición a preguntar al Gobierno. Muchas gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="20840" />
+          <seg>Gracias, señoría. ¿El Grupo Parlamentario Popular desea intervenir? (Pausa.) Tiene la palabra por tres minutos.</seg>
+        </u>
+        <u who="#pelegrina-lopez" ana="#regular #turno.intervencion" xml:id="u74">
+          <pb n="20840" />
+          <seg>Buenos días de nuevo. La verdad es que, escuchando a los distintos portavoces de Más Madrid y del Partido Socialista alejándose del objeto de la cuestión, que era la comparecencia de la consejera delegada de la agencia, y ya que se permite hablar un poquito generalmente de muchas cosas en vez del objeto, y contestando al señor Rivero, que aquí, en rueda de prensa, hablaba de chanchullo o no sé qué decía de los chanchullos... Y es que yo creo sinceramente que los señores de la izquierda están obsesionados con los chanchullos -eso es lo que yo creo-, y yo creo que están obsesionados porque viven rodeados de ellos si escudriñan el Gobierno de Pedro Sánchez. Porque lo que realmente sí es un chanchullo es ejercer una cátedra de excelencia en una universidad pública sin tener una licenciatura.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="20840" />
+          <seg>Señor Pelegrina, le llamo a la cuestión, por favor. Le llamo a la cuestión.</seg>
+        </u>
+        <u who="#pelegrina-lopez" ana="#regular #turno.intervencion" xml:id="u76">
+          <pb n="20840" />
+          <seg>No, claro... (Rumores.) Bueno, ¿y en la comparecencia sí?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="20840" />
+          <seg>No hay debate; no hay debate.</seg>
+        </u>
+        <u who="#pelegrina-lopez" ana="#regular #turno.intervencion" xml:id="u78">
+          <pb n="20840" />
+          <seg>Usted ha hablado de chanchullos, ha hablado de corrupción... (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="20840" />
+          <seg>Por favor, no hay debate. Tiene la palabra.</seg>
+        </u>
+        <u who="#pelegrina-lopez" ana="#regular #turno.intervencion" xml:id="u80">
+          <pb n="20840" />
+          <seg>Un poquito más con la inteligencia artificial.</seg>
+          <seg>Y, para concluir, decir simplemente que, si les obsesionan tanto los chanchullos, yo creo que es porque se miran en el espejo; y si tienen pesadillas con los chanchullos, yo les recomiendo que convoquen elecciones generales. Así dejarán de tener pesadillas y, de esa manera, los españoles nos harán un favor. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="20840" />
+          <seg>Muchas gracias, señoría. Cierra el turno final de dúplica la consejera delegada... (El Sr. RIVERO CRUZ: Me gustaría pedir la palabra por el 114.1, por alusiones del señor portavoz del Partido Popular.) No la tiene; no la tiene. (Protestas.) Por favor, no hay debate. (Protestas.) Por favor, por favor, no hay debate. (El Sr. RIVERO CRUZ: ¿Me puede explicar por qué, señor presidente?) No hay debate. (El Sr. RIVERO CRUZ: Pero ¡explíqueme por qué!) Tiene el turno de dúplica la consejera delegada por tiempo de cinco minutos; adelante.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.intervencion" xml:id="u82">
+          <pb n="20841" />
+          <seg>Voy a intentar dar respuesta a lo que tengo competencia para dar respuesta. Estas dos personas, lo primero, quería aclarar que no son altos cargos de la Comunidad de Madrid. La única alto cargo dentro de la agencia soy yo. No son alta dirección ni altos funcionarios. No existe esa categoría. Son empleados públicos con contrato laboral y, como empleados públicos, tienen el derecho a pedir la compatibilidad, que la competencia de la compatibilidad no la tiene la agencia. De hecho, yo ni me entero de las competencias que piden los empleados públicos, porque lo pueden ver, que es a través de la web de la Comunidad de Madrid que se solicita la compatibilidad y es Función Pública la que otorga la compatibilidad, y la tienen otorgada; con lo cual yo aquí solamente quería también aclararles, para su tranquilidad, que nunca han formado parte de ninguna mesa de contratación permanente dentro de la agencia y que la firma de contratos la tiene el órgano de contratación de la agencia y nunca ha delegado la firma de la contratación, con lo cual siempre, todos los contratos de la agencia los he firmado yo. Así que, por ese lado, tienen que estar tranquilos de que no hay absolutamente nada en estos términos.</seg>
+          <seg>Y por contestar a algunas de las preguntas que ha hecho el resto de los diputados, en la parte de Vox, cuando preguntaba por la agencia, la agencia es un modelo a seguir dentro de todas las comunidades autónomas. Todas las comunidades autónomas están siguiendo el ejemplo de Madrid, que desde hace muchísimos años, desde hace más de 35 años, Madrid Digital es un ente y una agencia que es un modelo y, además, somos de los más eficientes a la hora de organizar todo lo que es la gestión presupuestaria.</seg>
+          <seg>El ámbito por el que preguntabas, de cuánto es de servicio continuo, lo que llamamos un poco de abrir la ventana, cuando empieza la gestión, está en torno a un 65 o 66 por ciento y un 34 por ciento de inversión. Lo que pasa es que también es cierto que en los últimos años, con toda la ejecución de los fondos MRR, que desde Madrid Digital estamos ejecutando casi ya... Estamos finalizando ya en estos años todo lo que es la ejecución de los fondos MRR. Ahí hay un porcentaje que puede variar cuando haya menos fondos europeos.</seg>
+          <seg>Respecto al retraso, yo, encantada de seguir los proyectos que considere que tengan retraso. Yo creo que no hemos incumplido ningún proyecto o que tengamos retraso. De hecho, los de los fondos europeos tienen unas fechas que son superexigentes y la Comunidad de Madrid y Madrid Digital está cumpliendo con las fechas.</seg>
+          <seg>Y no sé si me dejo alguna pregunta más respecto a lo que era la comparecencia. Sí insistirles en la cantidad de proyectos, en la cantidad de actividad que realiza la agencia. Y no somos 811 todavía. Tenemos reservados para 811. Están dentro del presupuesto, porque se van a hacer nuevas incorporaciones de turno libre ahora, en marzo, para poder reforzar todo el trabajo y para cambiar jubilaciones y prejubilaciones. Entonces, yo creo que la valoración de Madrid Digital en cuanto al empuje que se está dando en digitalización en Comunidad de Madrid... estamos a la bandera de las comunidades autónomas. Todos están siguiendo nuestro ejemplo de digitalización, con proyectos como Innova y como Cuenta Digital, y yo creo que es para sacar pecho como comunidad autónoma en todo lo que</seg>
+          <seg>estamos haciendo de digitalización, ya que todas las comunidades autónomas quieren seguir nuestro ejemplo, y no solamente en España sino también a nivel europeo.</seg>
+          <seg>Y en el ámbito de inteligencia artificial también estamos a la cabeza de todas las comunidades autónomas y de las Administraciones públicas en ámbitos como Justicia, en ámbitos como tributos, empleo, economía, y todavía seguiremos estándolo porque no vamos a dejar de impulsar todos estos proyectos para dar cada día mejor servicio a los ciudadanos madrileños. Así que muchísimas gracias y bueno... siento que haya sido un poco revuelta la comparecencia.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="20842" />
+          <seg>Agradecemos a la señora Liria y, en particular, esta presidencia, por haber atendido incluso hasta temas que no eran objeto de ella con tal de satisfacer las necesidades y las insistencias de las señorías de esta comisión. Así que esperemos tenerla nuevamente por aquí y agradecemos las explicaciones dadas en el día de hoy.</seg>
+          <seg>Pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u84">
+          <pb n="20842" />
+          <seg>¿Ruegos y preguntas a esta Mesa? (Pausa.) Señora Bernardo.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u85">
+          <pb n="20842" />
+          <seg>Sí. Por favor, rogaría que constara en acta el porqué, el motivo por el que el presidente no le ha dicho a mi compañero, cuando ha pedido la palabra por el artículo 114, por qué usted no le ha dicho el motivo por el que no le da usted la palabra, que creo que debería habérselo dicho; al menos, el motivo por el que no le da la palabra. Entonces, por favor, me gustaría que constara en acta y ruego que conste en acta que el presidente ni siquiera ha motivado no dar la palabra por una petición que ha hecho.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u86">
+          <pb n="20842" />
+          <seg>Gracias, señoría. ¿Nada más? (Pausa.) Se levanta la sesión; muchas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 54 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

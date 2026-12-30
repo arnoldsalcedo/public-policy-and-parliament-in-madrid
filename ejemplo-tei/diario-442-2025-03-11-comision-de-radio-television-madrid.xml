@@ -1,0 +1,549 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-03-11-comision-de-radio-television-madrid-442" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 442, Comisión de Radio Televisión Madrid, 2025-03-11 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Radio Televisión Madrid</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Radio Televisión Madrid, 2025-03-11</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="97" xml:lang="es">97 intervenciones</measure>
+        <measure unit="words" quantity="9713" xml:lang="es">9713 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 442</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-03-11">2025-03-11</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="7">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="7">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="92">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="135">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="97">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Radio Televisión Madrid</name>
+          <date when="2025-03-11">2025-03-11</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 32 minutos).</note>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días. Vamos a iniciar la comisión de hoy. De conformidad con el artículo 54.2 del Reglamento, ruego a los grupos parlamentarios que comuniquen las sustituciones. ¿Por el Grupo Parlamentario Vox? (Pausa.) Ninguna. ¿Por el Grupo Parlamentario Socialista? (Pausa.) Ninguna, entiendo.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>No, no hay ninguna sustitución.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>De acuerdo. ¿Por el Grupo Parlamentario Más Madrid? (Pausa.) ¿Y por el Grupo Parlamentario Popular? (Pausa.) Ninguna. Pues damos inicio a la comisión y ruego al director general de Radio Televisión Madrid, don José Antonio Sánchez Domínguez, que suba a responder las preguntas. (Pausa.) Antes de sustanciar las preguntas, les recuerdo que, de conformidad al artículo 196 del Reglamento, el tiempo máximo para la tramitación de una pregunta es de diez minutos a repartir entre el diputado autor de la pregunta y el representante de Radio Televisión Madrid. Les recuerdo que tanto el diputado como el representante de Radio Televisión Madrid dispondrán de cinco minutos cada uno. Vamos a pasar al primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-5818/2024 RGEP.22422. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo José Padilla Estrada, diputado del Grupo Parlamentario Más Madrid, al Director General de Radio Televisión Madrid, con el siguiente objeto: ¿Cómo valora las actuales cifras de audiencia de RTVM? Para formular la pregunta tiene la palabra el señor don Pablo Padilla.</head>
+        <u who="#padilla-estrada" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Muchas gracias, presidente. Buenos días, director general. Queríamos saber cómo valora las cifras actuales de audiencia de Radio Televisión Madrid. Le tengo que confesar que para nosotros no son buenas cifras; pensamos que no son para sentirse orgullosos y que el máximo dirigente de una televisión pública con estas cifras debería hacer al menos una reflexión, como mínimo, un poco crítica. En todo caso, como usted ha venido aquí en ocasiones a cuestionar la medición de las audiencias, pues queríamos que nos contara un poco su valoración de las cifras de audiencia. Quizá, si quiere analizar todas las del año anterior, nos permita ver la situación en su conjunto, que puede ser algo positivo, pero, bueno, usted obviamente puede valorar las cifras que considere y, puesto que usted tiene experiencia en la televisión pública, nos gustaría que también nos dijera qué cree que conforma la audiencia de una televisión pública, si es la credibilidad de esa cadena, es la programación, es la capacidad de atraer a nuevos y diferentes públicos, es la innovación en nuevos formatos, es la atracción de profesionales reconocidos o si es un conjunto de todas estas cuestiones. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muchas gracias, señor Padilla. Tiene la palabra el señor José Antonio Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.intervencion" xml:id="u6">
+          <pb n="20402" />
+          <seg>Gracias, señor presidente. Buenos días, señorías. Muchas gracias, señor Padilla. Vamos a ver, esto de las audiencias... Lo que pasa es que, claro, yo lo que sí estoy es muy matizado por esta comisión, que siempre me reprocha, con cierta dosis de razón, que las audiencias en una televisión pública es lo de menos. Eso está en el Diario de Sesiones, dicho por ustedes. Muchas veces me reprochan eso, que las audiencias no tienen la importancia que tienen que tener en una televisión pública, que lo que tiene que hacer es prestar un servicio público y olvidarse de las audiencias. Ese es el reproche que yo recibo de esta comisión.</seg>
+          <seg>Dicho eso, ciñéndome a su pregunta, el tema de las audiencias es todo muy relativo, todo muy relativo. El agua del mar es muy saludable para los peces, pero es muy insana para el humano. Pero nunca se está satisfecho con las audiencias; yo nunca he estado satisfecho con las audiencias, porque siempre en esto, como en otras facetas de la vida, lo que uno quiere es más y mucho más. Entonces, no estoy satisfecho, pero no es con las actuales audiencias; si tuviéramos el doble o el triple, estaría igual de insatisfecho, porque siempre querría más, ¡siempre querría más! No obstante, si usted a lo que se está refiriendo más es al sistema de medición, bueno, pues sí le puedo decir que todas las televisiones autonómicas -a lo mejor las demás también, pero ahí no tengo información, porque no participo-, todos los meses, todos los directores generales nos reunimos y tal, y le puedo decir que no hay uno solo, ¡ni uno solo!, que no esté en desacuerdo con el sistema de medición. Gracias, señor presidente. Muchas gracias, señor Padilla.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="20402" />
+          <seg>Muchas gracias. Tiene la palabra el señor Padilla.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u8">
+          <pb n="20402" />
+          <seg>Muchas gracias. No me refería al sistema de medición. No sabía muy bien qué director general iba a venir hoy, si era el negacionista de los audímetros, el que piensa que hay una mano negra que le quita aparatitos y entonces la audiencia de Telemadrid baja, o el que saca pecho por las buenas audiencias que tiene Telemadrid, los informativos o las corridas de toros. Le digo que no sabía quién iba a venir porque yo le he escuchado en esta Cámara decir una cosa y decir la contraria respecto a las audiencias.</seg>
+          <seg>Mire, creo que de mi grupo no habrá escuchado a nadie decir que las audiencias no son importantes; lo que sí que le pasa a una televisión pública es que no solo tiene que mirar las audiencias, pero, hombre, entenderá que las audiencias si serán algo importante en un medio público para saber si el contenido que está produciendo genera interés, si al público le interesa, y la verdad es que usted ha conseguido que la audiencia de Telemadrid se arrastre por los suelos... (Rumores.) Le decía que usted ha conseguido que la audiencia de Telemadrid se arrastre por los suelos; tiene Telemadrid ahora mismo las peores cifras de audiencia desde 2018. Usted tiene el dudoso honor de haber conseguido que 2024 sea el año, desde que gobierna Isabel Díaz Ayuso, que menos gente ha visto Telemadrid. Hay casi una relación directamente proporcional en que, cada año que usted está al frente de Telemadrid, la ve menos gente. Usted llegó y cada año ve menos gente Telemadrid. Entonces, yo le quería preguntar si a usted esto le parece bien. Usted decía ahora: aunque tuviéramos el doble o el triple de audiencia, yo estaría insatisfecho. Ya, pero es que no tenemos el doble o el triple de audiencia, es que tenemos un</seg>
+          <seg>mísero 5,5 por ciento de share. Si usted estuviese igual de insatisfecho, entonces tenemos un problema. Nosotros esperamos de un director general que sea ambicioso, que tenga ganas, no que le den igual las audiencias, porque nos da la sensación de que a usted no le importa lo que le pase a Telemadrid. Usted parece que está tranquilo, con el trabajo bien hecho, que su trabajo aparentemente no es que Telemadrid vaya bien, sino... Ya veremos cuál es su trabajo, pero ese desde luego no.</seg>
+          <seg>Mire, ya le digo que usted ha conseguido desde 2018 tener las peores cifras de audiencia, desde 2018. ¿Esto a usted le parece bien o le parece mal?, ¿le parece que es una cosa de la que sentirse orgulloso? Yo creo que no. Si lo comparamos con otras televisiones autonómicas, que a usted le gusta mucho, Telemadrid no sale muy bien parado; de los doce canales principales, Telemadrid es el cuarto por la cola, solo supera las cifras de televisión extremeña, las 7TV y À Punt, las otras ocho cadenas autonómicas tienen mejores cifras que Telemadrid. Entonces, ¿qué va a hacer para mejorar las audiencias de Telemadrid? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="20403" />
+          <seg>Muchas gracias. Tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u10">
+          <pb n="20403" />
+          <seg>Muchas gracias, señor Padilla. En primer lugar, yo, como usted aquí bien ha afirmado, jamás he dicho una cosa y después la contraria. Si tiramos de Diario de Sesiones, en ese sentido, se lleva usted la palma. Bien, dice usted que cada vez ve menos gente Telemadrid. No, cada vez ve menos gente televisión. Eso sí es un dato que no se lo han debido de pasar bien, pero usted verá que cada vez se consume menos televisión en abierto, pero no Telemadrid. Pero bueno, ya que estamos como estamos, con datos y tal, y viendo que no tiene usted la información correcta, pues yo le voy a ilustrar para que pueda usted saber por dónde van las cosas.</seg>
+          <seg>Mire, Telemadrid se sitúa en febrero en el 4,8 de cuota de pantalla, siendo la media de los dos primeros meses del año del 5,1, en temporada, desde septiembre del 24; esta media está en un 5 por ciento de share. Se trata de un ascenso de 4 décimas respecto al resultado mensual obtenido justo hace un año, en febrero del 24, es decir, que ahora se ve más que el año pasado, de 5 décimas respecto al resultado parcial del año anterior, de enero y febrero del 24, y de otras 5 décimas respecto al resultado de la temporada que se tenía hace un año, de septiembre del 23 a febrero del 24. A la cifra actual de febrero hay que sumarle el 1 por ciento de La Otra y el 0,1 del canal internacional, lo que nos da un 5,9 de cuota de pantalla para Radio Televisión Madrid en este último mes cerrado, que asciende al 6,2 en lo que va de año y al 6 en lo que llevamos de temporada. No son cifras menores si se compara con las obtenidas por los grandes rivales generalistas, que tienen presupuestos muy superiores que les permiten tener una capacidad de producción y de compra mucho más elevada que nosotros, como es lógico. En febrero, en lo que respecta a la web, la cobertura de Telemadrid alcanza los 3.300.000 espectadores, La Otra obtiene 2.292.000 contactos acumulados y Telemadrid Internacional es el que más cobertura gana, alcanzando los 503.000 españoles, batiendo récord en el mes de febrero.</seg>
+          <seg>Respecto a los informativos, la media de las cuatro ediciones en febrero alcanza el 9,7 por ciento de share. Todos los programas informativos superan la media del canal, y todos los informativos</seg>
+          <seg>ganan audiencia respecto a febrero del año pasado; o sea, que se ven más en febrero del 25 que en febrero del 24. Destacan también en febrero los resultados obtenidos por otros programas como Madrid Directo, 6,5 de cuota media; Buenos días Madrid, 5,8; 120 Minutos, 7,8; el estreno de La Noche Golfa, que tuvo un 7,5; los partidos de La Liga, con un 7 en el presente año; o el ciclo de James Bond, con una media del 4,8 en el total de sus quince emisiones. Con lo cual, no estamos tan mal como usted dice, señor Padilla. Muchas gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="20404" />
+          <seg>Muchas gracias, señor Sánchez. Tiene la palabra el señor Padilla.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u12">
+          <pb n="20404" />
+          <seg>Es que la audiencia de Telemadrid es baja, es que si uno mira la cantidad de cuota de pantalla que tenía Telemadrid en 2022, era mayor que en 2023, y era mayor que en 2024. Po lo tanto, usted ha llegado y se ha dedicado a tirar las audiencias de Telemadrid por los suelos. Hablaremos de los informativos, que me parece bien, cuando usted deje de atar en corto y le permita al jefe de informativos venir aquí a comparecer, y podremos hablar de informativos. Lo que pasa es que usted impide que el jefe de informativos venga aquí a comparecer. Será muy bueno para dirigir los informativos, pero al parecer usted no confía en él como para que venga aquí a dar explicaciones.</seg>
+          <seg>Mire, la audiencia de TV3 es de 13,7 por ciento; de Aragón Televisión, 11,6; de la televisión gallega, 8,6; de Canal Sur, 8,5; de ETB2, 8,4; de la televisión de Castilla-La Mancha, 6,6 por ciento; la de Baleares, un 5,2; y la de Telemadrid es el 5,5 por ciento. Usted tiene 80 millones al año y solo consigue un mísero 5,5 por ciento de audiencia. Si va a decir que usted hace maravillas con el dinero, mire el presupuesto que tiene Aragón y mire la cuota de pantalla que tiene. Entonces, por favor, explíquenos qué va a hacer para mejorar la audiencia de Telemadrid o si, como parece usted decir, está orgulloso, está contento y considera que su salario y los 80 millones de euros que dedicamos a Telemadrid solo merecen un 5,5 por ciento de audiencia. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="20404" />
+          <seg>Gracias. Señor Sánchez, tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u14">
+          <pb n="20404" />
+          <seg>Muchas gracias, señor presidente. Bueno, en cualquier caso, teniendo en cuenta todas las anteriores intervenciones a lo largo de mis comparecencias aquí, si fuera cierto que desde que estoy yo cada vez se ve menos Telemadrid, debería de ser para usted un motivo de alegría, y no lo contrario, porque va a estar en los Diarios de Sesiones de sus intervenciones; debería estar contento con eso, pero, en fin, parece ser que no, y yo me alegro. Mire usted, este mismo sábado, sin ir más lejos, a dos cadenas nacionales como es Cuatro y La Sexta, les hemos ganado en audiencia. ¿Qué le parece eso, señor Padilla? Aparte de la risa. Gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="20404" />
+          <seg>Gracias, señor Sánchez. Pasamos al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-6531/2024 RGEP.25244. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Horacio Díez Contreras, diputado del Grupo Parlamentario Socialista, al Director General de Radio Televisión Madrid, con el siguiente objeto: cómo valora las retransmisiones de festejos taurinos por Radio Televisión Madrid en la actual legislatura. Para formular la pregunta, tiene la palabra el señor Horacio Díez.</head>
+        <u who="#diez-contreras" ana="#regular #turno.intervencion" xml:id="u16">
+          <pb n="20405" />
+          <seg>Gracias, presidente. Gracias, señor José Antonio Sánchez, por acudir de nuevo a esta comisión. Hoy le preguntamos cómo valora las retransmisiones de festejos taurinos por Radio Televisión Madrid en la actual legislatura. Telemadrid ha decidido que este año va a emitir, entre marzo y junio de este año, 42 festejos taurinos, algo sin precedentes y algo que también han anunciado a bombo y platillo en varios medios digitales. Yo entiendo que quieran emitir toros; en un BOE de 2013 incluso se señala el carácter cultural de la tauromaquia, pero, por qué tantos festejos. Yo tengo algunas preguntas concretas, por ser ordenados en la comisión y que nos dé tiempo; son datos que debería tener como director general, que yo supongo que ya los tiene, porque las retransmisiones empiezan en cuestión de días: primero, ¿qué contratos hay firmados para estas retransmisiones? Segundo, ¿cuál es el plan de ingresos publicitarios vinculado a estos festejos? Tercero, nos gustaría saber cuál es el coste total de todas las retransmisiones, contando San Isidro, la Copa Chenel, las productoras o productora, la Fundación Toro de Lidia o cualquier otro contrato que tengan. Cuarto, si da tiempo, ¿qué criterios justifican la emisión de los 42 festejos taurinos en cuatro meses? Y, por último, ¿por qué destinan tanto recurso público a un negocio que el sector privado ha abandonado.</seg>
+          <seg>Mire, yo, en un cálculo rápido de lo que cuestan 42 retransmisiones de festejos taurinos, por veces anteriores, que son entre 70.000 y 90.000 euros por festejo, andaremos cerca de los 4 millones de euros. Entonces, por favor, denos cifras concretas y, bueno, las preguntas que le he dicho. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="20405" />
+          <seg>Muchas gracias, señor Horacio. Tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.intervencion" xml:id="u18">
+          <pb n="20405" />
+          <seg>Gracias, señor presidente. Muchas gracias, señor Díez. Bueno, yo esos datos así concretos que usted me pide ahora aquí... Yo venía preparado para su pregunta, que es una valoración general de las retransmisiones. Voy a intentar darle todos los datos que pueda, pero no era eso lo que me preguntaba. Bien, como usted sabe -yo le contesto a su pregunta-, hombre, la tauromaquia es una manifestación histórica, artística, cultural y turística, y posee una gran importancia socioeconómica en la Comunidad de Madrid, y más concretamente la feria taurina de San Isidro, considerada la feria más importante del mundo. Además, la fiesta de los toros ha sido declarada por el Gobierno de la comunidad como bien de interés cultural mediante el decreto de 2011. Entonces, precisamente por eso me veo obligado a cumplir las normas que dicta el Gobierno y esta Asamblea de la comunidad, y se recoge la obligación -le leo textualmente- de prestar especial atención a las retransmisiones de festejos taurinos y programas relacionados con la tauromaquia -aquí cierro las comillas-. Dando cumplimiento a todo ello, Telemadrid se ha convertido en un referente del mundo de la tauromaquia, con las retransmisiones de distintos festejos taurinos, como es la Copa Chenel, el Certamen de Novilladas, la corrida goyesca del 2 de mayo,</seg>
+          <seg>la Feria de San Isidro, así como otras corridas que se celebran en distintos municipios de nuestra comunidad.</seg>
+          <seg>Todas estas retransmisiones obtienen importantes índices de audiencia, evidenciando así que cuentan con el respaldo de los madrileños. En total, la pasada feria de San Isidro, más la goyesca del 2 de mayo, registraron una media del 10,9 de share y 112.000 espectadores, siendo tres de las corridas, la del 24 de mayo y 7 y 8 de junio, los eventos de mayor audiencia de 2024; además, la del 24 de mayo y el 8 de junio fueron líderes en su franja, con una cuota del 14,5 y del 17,1 respectivamente, y una media de 137.000 y 162.000 espectadores cada una de ellas. Gracias, señor presidente. Muchas gracias, señor Díez.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="20406" />
+          <seg>Muchas gracias. Tiene la palabra el señor Horacio Díez.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u20">
+          <pb n="20406" />
+          <seg>Sí, gracias, presidente. Gracias, señor Sánchez. Mire, Movistar dejó de emitir toros en 2023 porque tenían poca audiencia y no le era rentable; empezó a emitirlos OneToro el año pasado y aquella experiencia salió mal, casi que quebró la empresa. Mire lo bueno de una televisión pública -se lo decimos mucho en esta comisión- es que puede tener un criterio de emisión basado en audiencia o basado en el interés público, porque está financiada con dinero público. Esa es la suerte de una televisión pública, que incluso puede tener ambos criterios a la vez, audiencia e interés público; pero ¿qué sucede si no hay interés ni audiencia?, al menos tanto interés ni tanta audiencia como para -repito- 42 festejos taurinos, que se podían haber hecho 3, 6, pero 42... ¿Qué otro evento cultural recibe el mismo trato en Telemadrid?, ¿van a retransmitir 42 conciertos en directo este año?, ¿van a hacer 42 obras de teatro?, ¿42 espectáculos de danza?</seg>
+          <seg>Mire, Madrid no es solo cañas y bares, cuenta con unos creadores y con una oferta cultural envidiable, salas de música en directo, que también debemos conservar, como la Sala Clamores, en Libertad, 8, el templo de la canción de autor, o el Café Central; tenemos unos músicos y unos grupos de música estupendos, que también podrían potenciarse gracias a Telemadrid. ¿Han pensado, por ejemplo, en retransmitir conciertos de la Banda Sinfónica Municipal? En Madrid hay producciones teatrales de primer nivel, producciones de danza de primer nivel, que tampoco le vendría nada mal algo de financiación, ¿por qué no televisarlas? En definitiva, en Madrid hay cientos de eventos que reflejan riqueza y diversidad cultural de la región, pero ninguno de ellos tiene la misma cobertura que los toros en Telemadrid. Por tanto, creo que no estamos ante una decisión basada medios culturales ni de interés general. Entonces, señor Sánchez, cómo vería si le dijera que podríamos estar ante una financiación encubierta de un negocio de unos pocos con dinero de todos. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="20406" />
+          <seg>Muchas gracias, señor Díez. Tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u22">
+          <pb n="20406" />
+          <seg>Muchas gracias, señor presidente. Bueno, vamos a ver, oyéndole a usted parece que, si yo hubiera comprado los derechos del Real Madrid, me lo estaría también reprochando y diciéndome que por qué no televiso a la orquesta municipal en vez de dar el partido del Real Madrid-Barça. Dice usted que no hay interés social en esto. Oiga, el año pasado, según me han informado, porque yo no he ido nunca a</seg>
+          <seg>la plaza, no había billetes, que se colgaba el cartel todos los días de San Isidro; o sea, la plaza abarrotada, no cabía nadie, estaba todo vendido. Con lo cual, decir que no tiene interés social, cuando todo el acontecimiento se llena, hombre, parece un poco...</seg>
+          <seg>Ya lo de que se está haciendo una financiación encubierta y tal, yo no estoy financiando a nadie, ¡qué más quisiera yo!, tener capacidad de financiar a elementos culturales y tal, pero no tengo capacidad; me tienen que financiar a mí, como usted bien sabe. Mire, en la pasada temporada taurina -le informo- Telemadrid emitió al completo la cuarta edición de la Copa Chenel y la fase final del Circuito de Novilladas. El objetivo de Telemadrid es retransmitir esos torneos taurinos organizados por la Fundación Toro de Lidia y es dar visibilidad a los toreros y novilleros que están empezando. Yo le podría decir la cantidad de municipios que nos llaman pidiéndonos que retransmitamos sus corridas, y muchos de ellos gobernados por su partido. Además, Telemadrid emitió 15 corridas de la Feria de San Isidro, más la corrida goyesca del 2 de mayo, y en octubre ofreció en directo una corrida de toros benéfica desde la Plaza de Toros de Torrejón de Ardoz. Este evento solidario tuvo como objetivo recaudar fondos para la Fundación La Sonrisa de María, que lucha contra el cáncer infantil y proporciona apoyo a las familias afectadas por esta enfermedad. Por último, y de manera excepcional, por lo sucedido en la DANA, el domingo 1 de diciembre del 24 se emitió en directo desde el Palacio de Vistalegre el Festival Taurino Madrid Torea por Valencia, una cita solidaria que reunió a grandes figuras del toreo en una jornada comprometida con los damnificados por la tragedia de la DANA que azotó con dureza a la Comunidad Valenciana; con lo cual, aquí financiación encubierta, señor Díez, perdóneme, pero no lo veo.</seg>
+          <seg>La temporada actual, la del 25, que acaba de comenzar con la quinta edición de la Copa Chenel, que va a recorrer una docena de localidades de la región, está previsto emitir 13 festejos; del Certamen de Novilladas de la Comunidad de Madrid se van a emitir 3; y en cuanto a la Feria de San Isidro, empezaremos el 2 de mayo con la tradicional y popular corrida goyesca, a la que seguirá la feria completa de San Isidro con sus 28 festejos, que van desde el 9 de mayo al 15 de junio. Eso es lo que tenemos previsto de acontecimientos taurinos en Telemadrid. Muchas gracias, señor presidente. Mucha gracias, don Horacio.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="20407" />
+          <seg>Muchas gracias. Tiene la palabra el señor Díez.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="20407" />
+          <seg>Gracias, presidente. Gracias de nuevo, señor Sánchez. No me responde a las preguntas que le he hecho de presupuestos, de qué nos dejamos en la productora, qué nos dejamos en la emisión, etcétera. Usted ha comentado los derechos del Madrid-Barça; es que el verano pasado, de urgencia, se aprobó un presupuesto de más de 600.000 euros para pagar fútbol. O sea, que esa parte también parece que no le salió muy bien.</seg>
+          <seg>Mire, la Copa Chenel no tiene ni un solo novillero de la Comunidad de Madrid; a la primera novillada, que es dentro de nada, viene alguien de México, alguien de Portugal, de Trujillo, ni uno solo. O sea, que ni se promueve la cultura ni se promueve la tauromaquia de Madrid. En esa parte tampoco cumplimos. ¿Usted de verdad ha pensado a quién beneficia todo esto? Lo que estamos viendo no es</seg>
+          <seg>una política de contenido, sino una estrategia de financiación encubierta de una fundación, con dinero de los madrileños, que es la gran beneficiada de estas 42 retransmisiones, la Fundación Toro de Lidia, un grupo de presión que defiende intereses privados, un nuevo mecanismo de saltarse controles administrativos. En su propia web lo dicen claramente, su objetivo es luchar contra el avance de la ideología animalista, y ha llegado incluso a emprender acciones legales contra alcaldes que intentan limitar las corridas de toros. Entonces, ¿este es ahora el papel de la televisión pública de Madrid?, ¿ser altavoz o financiador de lobbies antianimalistas o de grupos de presión antianimalistas? Si la Comunidad de Madrid quiere invertir en toros, que sea valiente y que lo pongan en los presupuestos, pero que no utilice Telemadrid para desviar dinero público. Esto no es una apuesta cultural, es un abuso de dinero público sin justificación. Yo una vez más le digo que el uso interesado de Telemadrid en beneficio de unos pocos es malo para todos, y eso es lo que los madrileños tienen derecho a conocer y a cuestionar, porque esto ya no es una cuestión de cultura ni es una cuestión de audiencia; es una cuestión de ver dónde va a parar el dinero público de manera injustificada. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="20408" />
+          <seg>Muchas gracias, señor Díez. Tiene la palabra para contestar el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u26">
+          <pb n="20408" />
+          <seg>Muchas gracias, señor Díez. Mire, don Horacio, yo no le voy a preguntar a usted cuántos jugadores del Real Madrid son de Madrid, ¡no se lo voy a preguntar!, lo que sí observo es que, bueno, no le gustan a usted los toros (Rumores.), que parece bien.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="20408" />
+          <seg>Ruego silencio, por favor.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u28">
+          <pb n="20408" />
+          <seg>Le informo de los datos concretos que me pregunta. Mire usted, en el 24 se emitieron 26 corridas, un precio de 1.458.000 euros; cada corrida de la Feria de San Isidro costó 77.000, la de la Copa Chenel 13.500 y las novilladas 9.000. Este año está previsto, a esta fecha, emitir un total de 45 corridas, 29 festejos del 2 de mayo al 28, de San Isidro; 16 de la Copa Chenel y las novilladas. El presupuesto es de 3.102.500 euros.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="20408" />
+          <seg>Señor Sánchez, tiene que terminar.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u30">
+          <pb n="20408" />
+          <seg>Cada corrida de la Feria de San Isidro cuesta 100.000, 23.000 más que el año pasado; la Copa Chenel, 13.500 y las novilladas 9.000, lo mismo que el año pasado. Muchas gracias, señor presidente; no tengo más tiempo. Muchas gracias, señor Díez.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="20408" />
+          <seg>Muchas gracias, señor Sánchez. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-308/2025 RGEP.906. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Horacio Díez Contreras, diputado del Grupo Parlamentario Socialista, al Director General de Radio Televisión Madrid, con el siguiente objeto: ¿Qué criterios está utilizando Radio Televisión Madrid para decidir qué eventos cubren en sus programas de radio y televisión en la presente Legislatura? Para formular la pregunta tiene la palabra el señor Horacio Díez.</head>
+        <u who="#diez-contreras" ana="#regular #turno.intervencion" xml:id="u32">
+          <pb n="20409" />
+          <seg>Gracias, presidente. Gracias, señor Sánchez. Mire, señor director general, la televisión pública de Madrid tiene el deber de informar con objetividad, con pluralidad; sin embargo, en esta legislatura ya le hemos demostrado en varias -en demasiadas- ocasiones que Telemadrid está siguiendo instrucciones políticas en lugar de criterios periodísticos y por eso le pregunto qué criterios está utilizando Telemadrid para decidir qué eventos o qué noticias cubre y cuáles no, y quién toma estas decisiones. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="20409" />
+          <seg>Muchas gracias. Tiene la palabra para contestar el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.intervencion" xml:id="u34">
+          <pb n="20409" />
+          <seg>Muchas gracias, señor presidente. Muchas gracias, señor Díez. No, no me lo han demostrado jamás, señor Díez, lo que sí es verdad es que me lo han dicho muchas veces, pero demostrado no, ¡no me lo ha demostrado nunca!, porque no me lo puede demostrar, porque es imposible. Mire, los criterios de selección de eventos para la cobertura de Radio Televisión Madrid son los previstos en la ley, en el artículo 4 de la ley de 2015. Les recuerdo que dicha normativa crea un modelo de radio televisión pública basado en la universalidad en el acceso, independencia, diversidad, igualdad, innovación, excelencia, responsabilidad, trasparencia, pluralidad y buenas prácticas, promoviendo la representación de la sociedad madrileña en su diversidad, sin discriminación por motivo ideológicos, políticos o de otra índole. Esos son los criterios en los que nos basamos para hacer los programas en Telemadrid, como me pregunta su señoría. Muchas gracias, señor presidente. Muchas gracias, señor Díez.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="20409" />
+          <seg>Muchas gracias, señor Sánchez. Señor Díez, tiene la palabra.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="20409" />
+          <seg>Gracias, presidente. Señor Sánchez, las fantasías de siempre; en esta comisión varios grupos parlamentarios le han demostrado de varias formas que sí, que hay un alineamiento político de un partido determinado con Telemadrid. Yo le digo: mire, ¿le parece que los criterios informativos de Telemadrid sean los mismos para todo? Yo le pongo algunos ejemplos recientes: cada jueves tenemos manifestaciones en la puerta de la Asamblea de Madrid, estudiantes, trabajadoras de ayuda a domicilio, plataformas en defensa de los servicios públicos, y en muchos casos Telemadrid apenas les dedica unos segundos, si es que acaban apareciendo en pantalla, que a veces ni va la unidad. Sin embargo, cuando el Partido Popular convoca una manifestación, la cobertura es en directo durante horas. También se lo hemos demostrado en esta comisión; es el recurso además acostumbrado de los avances informativos para estar dos horas en ese gran plató que es la calle. Luego, por ejemplo, el desfile del 12 de octubre, por buscar un ejemplo -todos se acuerdan-, que se convirtió en una retransmisión centrada exclusivamente en la figura de la presidenta Ayuso. “Telemadrid rinde</seg>
+          <seg>pleitesía a Ayuso”, dijo algún titular de la prensa seria. Sumado a esta tradición de secuestro ideológico de Telemadrid, le recuerdo que ya ha habido dos briefings, que llaman los periodistas, y dos ruedas de prensa del secretario general del Partido Socialista en Madrid que ustedes no han cubierto. Yo le digo: ¿qué problema hay? Y le reitero la pregunta: ¿existen instrucciones políticas que condicionen la cobertura informativa de Telemadrid? Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="20410" />
+          <seg>Muchas gracias, señor Díez. Tiene la palabra para contestar el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u38">
+          <pb n="20410" />
+          <seg>Muchas gracias, señor presidente. Obviamente, no existe ninguna; a mí jamás nadie me ha dado nunca ninguna instrucción, no solamente en Telemadrid, ni a lo largo de mis años al frente de medios de comunicación, y he estado muchísimos años al frente de ellos. Jamás he recibido ninguna instrucción política de nada ni de nadie. Y lo del 12 de octubre, me extraña mucho lo que usted dice, porque eso es una retransmisión en directo de las Fuerzas Armadas, del Día Nacional de España, y ahí los protagonistas son los reyes, los miembros del Gobierno, en fin, y el desfile de las Fuerzas Armadas, que se hace todo todos los años; con lo cual, no sé a qué se refiere con lo de que era un programa dedicado solamente a la señora Ayuso. Yo no sé si salía la señora Ayuso en el desfile del 12 de octubre.</seg>
+          <seg>Bueno, mire usted, el interés público y la relevancia informativa es lo que se prioriza; se priorizan los eventos de gran impacto social, político, económico, cultural, noticias de última hora, crisis, elecciones, grandes acontecimientos deportivos, pues son los que reciben la mayor cobertura, como en todos los medios de comunicación; eventos con alto impacto mediático, como debates políticos, conciertos masivos, pues suelen recibir más atención. También la proximidad y la cercanía; no es igual una noticia -no sé- de una catástrofe en un barrio de Madrid que en un barrio de Manila; siempre hace mucho lo cercano. Lo próximo conecta siempre con el interés público, cuanto más cerca de la sociedad ocurre un hecho, pues más noticiable resulta y, por lo tanto, es más susceptible de cubrirse como evento. Las noticias nacionales pesan más que las internacionales, en líneas generales, y las locales son más relevantes que las nacionales cuando afectan al gran número de personas que tiene como consecuencia nuestra comunidad.</seg>
+          <seg>En cuanto a la agenda política y social, primamos los eventos oficiales, las conferencias de prensa, reuniones gubernamentales, por su importancia institucional. También movimientos sociales y protestas entran en la agenda, dependiendo de su impacto; claro, si es una cosa muy menor, tampoco podemos tener ahí el interés. En cuanto al interés general y de servicio público, los eventos que afectan a muchas personas y a muchos ámbitos geográficos se priorizan, para ser abordados después en programa.</seg>
+          <seg>Hay un interés social, económico, deportivo, cultural, ¿y a qué me refiero? Pues a la Semana Santa, a los carnavales, a Fitur, ARCO, Salón Gourmets, la Semana de la Moda, San Silvestre Vallecana, los premios Iris, entre otros muchos, que son ejemplos de eventos programados que se producen cada año en nuestra comunidad, que se cubren con los programas y se ofrecen como contenido en la</seg>
+          <seg>programación de Telemadrid. Después también está, por supuesto, la oportunidad, ya sea porque el evento se produce de manera única en esta región o porque tengamos la posibilidad de ofrecer este contenido específico y relevante en nuestro ámbito geográfico, como es el caso que hablábamos antes de la Feria de San Isidro. Todo eso es lo que le puedo decir, señor Díez. Muchas gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="20411" />
+          <seg>(Palabras que no se perciben al no estar encendido el micrófono).</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u40">
+          <pb n="20411" />
+          <seg>Gracias, presidente. Mire, señor director general, más allá de sus respuestas, los hechos hablan por sí solos. Si un madrileño se quiere informar de una manifestación de universidad, de educación o de sanidad pública, en Telemadrid lo va a tener muy difícil; si busca información sobre la imputación de Ana Millán, la número tres del PP en Madrid, se va a encontrar con que solo le han dedicado, en año y medio de emisión, veintiséis segundos, que usted ahora tiene un sistema digital fabuloso para poder encontrar esta referencia que le doy, y si alguien quiere ver una manifestación del Partido Popular, como le he dicho, la va a tener durante horas a base de avance informativos. Por cierto, ahora que se celebra la pieza separada de la Gürtel en Arganda, veinte años después, en los pocos segundos que ustedes informan, no aparece ni una sola referencia al Partido Popular, ¡ni una sola! Si lo buscan en la web, no aparece; hablan de políticos, pero las dos palabras “Partido Popular” no van a aparecer, cuando la Gürtel ha sido uno de los casos más graves de corrupción del Partido Popular y que tras veinte años se sigue juzgando. El colmo de la sátira en Telemadrid fue el 24 de febrero de este año 2025: a quien los medios llaman el novio o la pareja de Isabel Díaz Ayuso, el ciudadano particular Alberto González Amador, va ese día a los jugadores de Plaza de Castilla a decir que no iba a declarar como imputado, tal y cual, y en las imágenes se vieron hasta micros de Aragón TV, que, por cierto, ya les está comiendo en calidad, en audiencia, en ideas, que se les están comiendo a pasos de gigante, Aragón TV. Pero lo mejor es que mientras toda la prensa regional y toda la prensa nacional estaba en Plaza de Castilla, detrás de la pareja de la presidenta Ayuso, en Telemadrid pudimos ver en directo cómo se desbrozaba una carretera entre Arganda y Morata de Tajuña. Para eso quieren los directos de Telemadrid, para noticias de máxima actualidad. Entiendan la ironía. Mire, en Telemadrid se emitió tan solo unos segundos en el Telenoticias y a las 11:06 horas de la mañana en el Buenos días, Madrid. Por cierto, para el Telenoticias el titular -la noticia- fue que este señor sufrió un golpe con una cámara, ¡esa fue toda la noticia!, mensaje que más tarde reiteró la propia presidenta Ayuso en rueda de prensa institucional. ¡Qué casualidad, de nuevo el mensaje de Telemadrid, el mensaje del Partido Popular y la presidenta Ayuso coinciden a la perfección, en relato y en enfoque! ¿Ve cómo está alineado? ¡Otra demostración!</seg>
+          <seg>Mire, esto no es normal en una televisión pública, no es profesional y, desde luego, no es neutral. No podemos permitir que Telemadrid siga siendo un aparato de propaganda del Partido Popular de la Comunidad de Madrid, y entiendo que ese es su trabajo, que usted está ahí para eso, y además lo hace muy bien, que ya se lo he dicho varias veces, pero es que se están cargando Telemadrid, se están cargando la audiencia, la publicidad y, de paso, a todas las personas trabajadoras de Telemadrid, que son excelentes profesionales. No me voy a cansar; el resultado visible y hasta risible es que en Telemadrid hay una dirección política en la cobertura informativa. Así que, tomen medidas, por favor,</seg>
+          <seg>para corregirlo, porque Madrid merece una televisión pública de calidad, no la televisión de un partido político. Y, para terminar, le recuerdo que la ciudadanía responde con lo que tiene a mano, que es el mando a distancia; Telemadrid, por su mala gestión y por su secuestro ideológico, se ve cada vez menos. Gracias, presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="20412" />
+          <seg>Muchas gracias, señor Díez. Para contestar tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u42">
+          <pb n="20412" />
+          <seg>Muchas gracias, señor presidente. Muchas gracias, señor Díez. Bueno, ha tenido usted ahí su pequeño mitin, pero es que la mayoría de las cosas que ha dicho no son verdad; simplemente es que no es verdad. Mire usted, sobre sanidad, sobre el tema de Arganda, de todo eso yo estoy perfectamente informado y nada más que veo Telemadrid, y le puedo decir que si quiere hacemos un debate, un mano a mano usted y yo, para que vea que no está usted más informado que yo, y usted ve otros medios y yo veo Telemadrid. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="20412" />
+          <seg>Silencio, por favor.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u44">
+          <pb n="20412" />
+          <seg>Le digo que eso no es así. Mire usted, eso no es verdad. Bueno, lo de Aragón, me alegro mucho por mi compañera Raquel, que, por cierto, no pudo tomar posesión cuando fue elegida porque el PSOE la vetó y tuvieron que ir a los tribunales. (Rumores.) ¡Cómo que no! Sí, hombre, sí, tuvieron que ir al Supremo y, después, como vieron que perdían, tuvieron que retirar la demanda para que pudiera ser la directora. ¡Hombre, que sé de lo que estoy hablando!, si no, no lo diría aquí, ante un Diario de Sesiones. Ustedes vetaron su nombramiento, sí.</seg>
+          <seg>Vamos a ver, después la noticia, señor Díaz, no fue que le dieron con una cámara un golpe a la pareja de Ayuso, no; la noticia es que no le dieron seguridad y protección a la pareja de Ayuso como sí se las habían dado a la pareja de otro. ¡Esa es la diferencia! Esa era la noticia, que nadie le dio protección ni nadie le puso seguridad a la pareja de Ayuso, como tenían que haberle puesto. (Protestas).</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="20412" />
+          <seg>Ruego silencio, por favor. Por favor, señor Díez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u46">
+          <pb n="20412" />
+          <seg>Esa fue la noticia y, por eso, como consecuencia de que no le pusieron la seguridad, que sí pusieron a otro, pues por eso el golpe de la cámara y esas cosas, pero esa era la noticia, no era la otra; lo siento mucho. Gracias, señor presidente. Muchas gracias, señor Díez.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="20412" />
+          <seg>Muchas gracias, señor Sánchez. Pasamos al siguiente punto... Diga.</seg>
+        </u>
+        <u who="#de-las-heras-tundidor" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="20412" />
+          <seg>Sí, por el 114.1, por falta de decoro a este grupo parlamentario.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="20412" />
+          <seg>Adelante.</seg>
+        </u>
+        <u who="#de-las-heras-tundidor" ana="#regular #turno.replica" xml:id="u50">
+          <pb n="20413" />
+          <seg>Yo les tengo que recordar que nuestro grupo parlamentario no va a aceptar ningún tipo de lección del sanchismo, porque, para hablar de imputados y para hablar de personas que deberían estar respondiendo en tribunales, está su grupo parlamentario. Así que, por favor, tápense, guárdense un poco y lecciones a este grupo parlamentario y menos... (Protestas.) Sí tiene que ver porque han mencionado a diputados de este grupo parlamentario... (Protestas).</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="20413" />
+          <seg>Silencio, por favor, señor Marcano.</seg>
+        </u>
+        <u who="#de-las-heras-tundidor" ana="#regular #turno.replica" xml:id="u52">
+          <pb n="20413" />
+          <seg>¡A mí qué me está contando! ¿Va a faltarle al respeto a una mujer?, ¿va a faltar usted, señor, el respeto a una mujer?, ¿que no hubiera nacido yo?, ¿en serio?, ¿en serio estamos en esas?</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="20413" />
+          <seg>Señora De las Heras, finalice, por favor.</seg>
+        </u>
+        <u who="#de-las-heras-tundidor" ana="#regular #turno.replica" xml:id="u54">
+          <pb n="20413" />
+          <seg>¡Vaya tela!, ¡vaya tela de Partido Socialista!, ¡a lo que hemos llegado con ustedes! La vergüenza parlamentaria, vamos, son ustedes.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="20413" />
+          <seg>Ya está, señora de las Heras. Gracias. (Palabras que no se perciben al no estar encendido el micrófono.) En contestación a la alusión que ha hecho usted al Grupo Parlamentario Popular; entonces, le contesta a la alusión que ha hecho.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u56">
+          <pb n="20413" />
+          <seg>Sí, pero quiero decir que se ha hecho una referencia a mi grupo parlamentario.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="20413" />
+          <seg>Y usted la ha hecho previamente a su grupo parlamentario y ellos han pedido la palabra. (Protestas).</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="20413" />
+          <seg>Sí, pero vamos, no he menoscabado la dignidad de ningún grupo parlamentario, creo.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="20413" />
+          <seg>Usted ha hecho unas acusaciones al Grupo Popular y la portavoz del Grupo Popular ha contestado. (Protestas.) Pasamos al siguiente punto.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u60">
+          <pb n="20413" />
+          <seg>Pero, presidente, es que quiero aclarar esto; yo no he menoscabado la dignidad de ningún grupo parlamentario... (Palabras que no se perciben al no estar encendido el micrófono.) He hablado del juicio de la Gürtel, que efectivamente se está celebrando ahora y, vamos, creo que no he menoscabado la dignidad ni el honor de ningún grupo parlamentario.</seg>
+        </u>
+        <u who="#de-las-heras-tundidor" ana="#regular #turno.replica" xml:id="u61">
+          <pb n="20413" />
+          <seg>Sí, por supuesto, porque es una mentira y hay contrastes periodísticos que dicen que no, que es una mentira y los tribunales dicen que no...</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u62">
+          <pb n="20413" />
+          <seg>De acuerdo, ha quedado aclarado.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u63">
+          <pb n="20414" />
+          <seg>No, ella ha hablado de la noticia que se ha publicado en Telemadrid...</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u64">
+          <pb n="20414" />
+          <seg>Queda aclarado. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-817/2025 RGEP.2358. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Velasco Vidal-Abarca, diputada del Grupo Parlamentario Vox en Madrid, al Director General de Radio Televisión Madrid, con el siguiente objeto: ¿Qué requisitos deben cumplir las productoras que colaboran con Telemadrid en la elaboración de contenidos? Para formular la pregunta tiene la palabra la señora Velasco.</head>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u65">
+          <pb n="20414" />
+          <seg>Muchas gracias, señor presidente. Muchas gracias, señor Sánchez, por acudir hoy aquí. No sé si esto estará permitido o no, pero todo lo que ha dicho usted, señor Contreras, se lo podría aplicar a Televisión Española. En fin, yo lo que quería comentar, señor Sánchez, es que usted ha afirmado que los servicios de producción externa de programas de Radio Televisión Madrid alcanzan los 21 millones de euros de facturación, y ustedes consideran que este es un importe contenido, que mantiene el volumen del ejercicio anterior, pero que es necesario para la emisión en directo de determinados programas producidos en los platós de Telemadrid con recursos mixtos, internos y externos. Bueno, puede ser una cifra contenida, pero son 21 millones de euros. Yo le agradecería mucho que nos especificase qué criterios y protocolos tienen ustedes para seleccionar las producciones que adquieren, si hacen solicitudes específicas a las productoras de los programas que les gustaría emitir para que les hagan propuestas concretas entre las que poder elegir, siguiendo una estrategia de programación predefinida por parte de Telemadrid, o si simplemente seleccionan entre aquello que les ofrecen.</seg>
+          <seg>También le agradecería que nos dijera quién se ocupa de hacer dicha selección y si hacen algún seguimiento de cumplimiento de servicio público de estos programas, además del seguimiento de las audiencias, porque, al igual que existe una mesa de valoración de los proyectos que apoya y subvenciona Telemadrid para fomentar la creatividad y la producción audiovisual, que esa mesa de valoración lo que pretende es garantizar la imparcialidad y transparencia del sistema y su sometimiento a los principios de publicidad y concurrencia establecidos en la normativa vigente, que los miembros de dicha mesa -corríjanme usted si me equivoco- son acordados entre el consejo de administración y el director general, me gustaría saber si hacen ustedes lo mismo con respecto a la contratación de programas con las productoras; es decir, cómo las seleccionan y qué requisitos deben cumplir. Porque la carta básica dice que la contratación y adquisición de derechos en formatos de talento, idea, guion y dirección, así como la contratación artística, se pueden establecer bajo la fórmula jurídica de coproducción o producción ajena, y que para la firma de contratos con las empresas de servicios y de producción audiovisual, Telemadrid se dotará de un procedimiento interno que determine las</seg>
+          <seg>responsabilidades, el alcance, la ejecución y el control del cumplimiento de los contratos. Yo le pediría que nos explicara usted cuál es ese procedimiento.</seg>
+          <seg>Por otra parte, según el artículo 33 sobre contratación de producciones, Radio Televisión Madrid también se compromete a lo siguiente: observar, siempre dentro de las disponibilidades financieras, el objetivo estratégico de alcanzar unos niveles de audiencia homologables a los de la media del canal en el que se emitan estas producciones, sin menoscabo de otros criterios como el coste por impacto, interés social de dichas producciones, etcétera. Me gustaría también saber, si es posible, cómo calculan ustedes el retorno de la inversión de los programas contratados con productoras. Y puesto que, después de que modificaran ustedes la ley, vamos que esta Asamblea modificara la ley, ya no es competencia del consejo de administración aprobar el plan anual de actividades, ¿me podría decir quién lo aprueba y lo supervisa?</seg>
+          <seg>Por último, vamos a ver, la modificación del punto dos, artículo 17, de la Ley de Radio Televisión Madrid, permite que los miembros del consejo de administración tengan intereses en empresas de producción de programas. ¿Eso es así? ¿Están ustedes encargando a terceros la producción de algún programa informativo? En fin, en definitiva, señor Sánchez, ¿nos podría usted informar de qué requisitos deben cumplir las productoras que colaboran con Telemadrid en la elaboración de contenidos? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u66">
+          <pb n="20415" />
+          <seg>Muchas gracias, señora Velasco. Tiene la palabra para contestar el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.intervencion" xml:id="u67">
+          <pb n="20415" />
+          <seg>Muchas gracias, señor presidente. Muchas gracias, señora Velasco. Lo intentaré, porque me ha hecho un cúmulo de... Yo venía preparado para esto. Usted me pregunta qué requisitos deben de cumplir las productoras que colaboran con Telemadrid para la elaboración de contenidos, y voy a intentar ampliarle un poco más lo que usted me ha preguntado en su intervención. Mire usted, los requisitos mínimos y habituales que deben cumplir las empresas productoras que colaboran con Telemadrid en la elaboración de contenidos son: experiencia en el sector de la producción de programas de televisión o contenidos audiovisuales, acreditación de la titularidad de la empresa mediante escritura de constitución o modificación, en su caso, debidamente inscrita en el Registro Mercantil, acreditación de la representación de la empresa mediante escritura, documento o poder notarial, a efectos de que acredite la representación compulsada de su DNI, de la persona que representa a la sociedad, y después acreditación de estar al corriente de las obligaciones tributarias, tanto en la Agencia Tributaria como en la Dirección General de Tributos de la Comunidad de Madrid y con la Seguridad Social mediante la aportación de los certificados que así lo acrediten.</seg>
+          <seg>El director de contenido de Radio Televisión Madrid recibe diariamente a distintas productoras que le presentan proyectos audiovisuales, que posteriormente analiza con su equipo; la mayoría, vamos, todos ellos, grandes profesionales, y la mayoría de ellos, personas ya con cierta veteranía en Radio Televisión Madrid. Analizan en función de su género, su contenido, su adecuación a la parrilla y al</seg>
+          <seg>servicio público, así como el presupuesto, y son los que hacen que después se seleccionen aquellos que más se ajusten a estas necesidades. Una vez seleccionado, el responsable de producción de contenido se pone en contacto con las productoras, negocia los presupuestos finales y solicita la documentación que le he detallado anteriormente. Entonces, a esas preguntas, sobre quién se ocupa, pues el equipo de dirección de contenido, que son grandes profesionales que están en Telemadrid.</seg>
+          <seg>Me pregunta usted, que yo esto no lo sé, pero supongo que no, que si hay algún miembro o si los miembros del consejo de administración tienen intereses en productoras. No me consta, pero la verdad es que yo no podría jugarme la vida; a mí no me consta. Yo casi seguro que diría que ninguno tiene intereses en productoras, y si los tienen, a mí no me ha llegado eso ni hay ninguna productora relacionada con ningún consejero que trabaje para Telemadrid, eso sí se lo puedo garantizar. Yo no sé, pero yo creo que no.</seg>
+          <seg>Después, que si estamos encargando programas informativos a productoras. No, entre otras cosas, porque los informativos es una soberanía de Radio Televisión Madrid y no lo podemos ceder a nadie. Nuestros Telenoticias son todos de producción interna y es personal de la casa de plantilla quién lo hace. Muchas gracias, señor presidente. Muchas gracias, señoría.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u68">
+          <pb n="20416" />
+          <seg>Muchas gracias, señor Sánchez. Señora Velasco, le doy la palabra; le quedan veinte segundos, para que lo sepa.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u69">
+          <pb n="20416" />
+          <seg>Gracias, señor Sánchez. No tienen intereses, ¿pero legalmente podrían tener intereses? Me gustaría saber esa cuestión.</seg>
+          <seg>Por otra parte, hacen ustedes algún tipo de concurso para que se presenten productoras, concurso de ideas para programas específicos, y analizan de alguna manera la rentabilidad de los programas de las productoras. Bueno, la verdad es que esa cuestión considero que es relevante y, si en otra ocasión puede detallarnos un poco más estas cuestiones, se lo agradecería.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u70">
+          <pb n="20416" />
+          <seg>Muchas gracias, señora Velasco. Para contestar, tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u71">
+          <pb n="20416" />
+          <seg>Vamos a ver, según la ley, los miembros del consejo de administración no pueden tener intereses en productoras que trabajen con Telemadrid, o incluso que no trabajen; yo creo que con productoras de televisión la ley prohíbe eso. No sé la segunda pregunta cuál ha sido... (La Sra. VELASCO VIDAL- ABARCA: Si hacen concursos.) Ah, bueno, verá eso cómo funciona. Normalmente llega una productora con un proyecto, lo presenta, lo analizamos y, si interesa, pues se adquiere, y si no, no. Cuando se trata de proyectos que son propiedad de Telemadrid, como Madrid Directo o Madrileños por el Mundo, claro, no lo adjudicamos a dedo, porque son productoras todas para la Comunidad de Madrid, son todas contribuyentes y todas tienen derecho; entonces, lo que se hace es que se convoca un concurso, se publicita, para que las productoras que se quieran presentar a hacer ese programa presenten sus</seg>
+          <seg>proyectos, a ver cuánto nos cuesta, los medios que ponen y tal. Eso se analiza y después se elige a la mejor. Así es como funciona en Telemadrid. Muchas gracias, señor presidente. Muchas gracias, señoría.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u72">
+          <pb n="20417" />
+          <seg>Muchas gracias, señor Sánchez. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-1409/2025 RGEP.4724. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo José Padilla Estrada, diputado del Grupo Parlamentario Más Madrid, al Director General de Radio Televisión Madrid, con el siguiente objeto: ¿Qué criterios utiliza para el diseño de los programas de debate político de Radio Televisión Madrid? Para formular la pregunta tiene la palabra el señor Padilla.</head>
+        <u who="#padilla-estrada" ana="#regular #turno.intervencion" xml:id="u73">
+          <pb n="20417" />
+          <seg>Muchas gracias, presidente. Quería aprovechar para decir que antes decía que se sorprendía de que yo no me alegrara porque las cifras de audiencia de Telemadrid estuvieran por los suelos gracias a su gestión. Mire, yo creo que usted y todo el mundo en esta sala sabe mi valoración personal sobre usted, que yo creo que usted no tiene ningún mérito para estar ahí más allá que ser militante del Partido Popular, pero...</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u74">
+          <pb n="20417" />
+          <seg>Le ruego, por favor, se ciña a la pregunta. Formule la pregunta.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u75">
+          <pb n="20417" />
+          <seg>A ver, si aquí todo el mundo puede hacer las preguntas, las introducciones, como le apetece, ¿por qué en mi caso no puedo?</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u76">
+          <pb n="20417" />
+          <seg>Le estoy diciendo que se ciña a la pregunta; está hablando de su afiliación, que la desconocemos ni tengo interés en conocerla, y quiero conocer la pregunta para que el compareciente le pueda contestar.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u77">
+          <pb n="20417" />
+          <seg>¿Tengo cinco minutos en tres turnos?</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u78">
+          <pb n="20417" />
+          <seg>Sí.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u79">
+          <pb n="20417" />
+          <seg>Él ha hecho también valoraciones sobre mi persona; creo que, si usted quiere ser un poquito ecuánime, me debería dejar continuar la pregunta.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u80">
+          <pb n="20417" />
+          <seg>Continúe y cíñase a la pregunta, a la cuestión.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u81">
+          <pb n="20417" />
+          <seg>Bueno, la diferencia entre usted y yo es que yo quiero que a Telemadrid le vaya bien, y si usted no gobernara la Comunidad de Madrid y no le hubieran puesto ahí, quizá no. Esa es la diferencia. Yo, aunque ustedes gobiernen, quiero que a Telemadrid le vaya bien.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u82">
+          <pb n="20417" />
+          <seg>Le insisto en que se ciña a la cuestión.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u83">
+          <pb n="20418" />
+          <seg>Ya, ya, si usted me vuelve a decir muchas cosas. Mire, hoy es 11 de marzo, ¿de acuerdo? Hoy es el aniversario de un brutal atentado yihadista que hubo en esta región, que se cobró 192 vidas, que dejó 2.000 heridos y que dejó una huella en nuestra Comunidad de Madrid. ¿A usted le parece bien que en un debate político de Telemadrid haya una persona que ha sido el ideólogo de la teoría de la conspiración, que ha negado el carácter yihadista de estos atentados, que ha dicho que el 11M fue la mayor operación de manipulación mediática y que atacó a los familiares y a las víctimas? Se lo pregunto porque Telemadrid ha anunciado que Jiménez Losantos va a participar en un programa de debate de Telemadrid. Entonces, necesito saber cuáles son los criterios que ustedes utilizan para decidir quiénes van y quiénes no van a los debates políticos y si a usted le parece bien y razonable que una persona que ha mancillado la memoria de las víctimas del mayor atentado que ha sufrido nuestra región vaya a sentarse en un plató para debatir políticamente en la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u84">
+          <pb n="20418" />
+          <seg>Muchas gracias, señor Padilla. Tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.intervencion" xml:id="u85">
+          <pb n="20418" />
+          <seg>Muchas gracias, señor presidente. En primer lugar, decepcionarle, señor Padilla, yo no soy militante del PP. Lamento decepcionarle, no he militado nunca jamás en ningún partido. No sé usted, pero yo no. Así que ahí le tengo que decepcionar mucho. (Rumores.) Bueno, mire usted, me pregunta qué criterios se utilizan para el diseño de los programas de debate.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u86">
+          <pb n="20418" />
+          <seg>Señor Padilla, deje que conteste el compareciente, por favor. No le oigo; le oigo a usted en estos momentos, cuando está contestando el compareciente. (Protestas.) Le pido respeto a esta presidencia y a esta comisión, ¿vale? Puede seguir, señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u87">
+          <pb n="20418" />
+          <seg>Bueno, le decía que yo jamás he militado en ningún partido político y que entre los principios inspiradores que tiene Telemadrid para estas cosas está estimular la participación democrática de la ciudadanía, así como la contribución a la formación de una opinión pública plural. De esta manera, Radio Televisión Madrid fomenta la participación democrática y el intercambio de ideas en los distintos debates que se efectúan en sus programas, incluyendo en los mismos una representación equitativa de las diversas fuerzas políticas y sociales, garantizando así una cobertura equilibrada y objetiva. Este compromiso con la pluralidad y la transparencia es fundamental para ofrecer a la audiencia una visión completa y diversa del panorama político.</seg>
+          <seg>Y ya en concreto a la pregunta, aparte de la pregunta general que me ha formulado, yo creo que el señor Jiménez Losantos es un exponente de buen periodismo y es un punto de referencia del periodismo español; por lo tanto, no es que merezca estar en Telemadrid, es que sería un lujo que estuviera en Telemadrid, como está en otras televisiones y en otros medios. Me parece que es uno de los grandes periodistas que existen en España, entre otros muchos. Muchas gracias, señor presidente. Muchas gracias, señor Padilla.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u88">
+          <pb n="20418" />
+          <seg>Muchas gracias, señor Sánchez. Puede contestar, señor Padilla.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u89">
+          <pb n="20419" />
+          <seg>Bueno, usted acaba de poner un granito de arena más a la vergüenza y a la falta de profesionalidad de alguien que, le insisto, fue el ideólogo de la teoría de la conspiración sobre el mayor atentado que ha sufrido la Comunidad de Madrid. Hablaba usted de equilibrio y objetividad en los programas de debate político de Radio Televisión Madrid. Ayer se dio el pistoletazo de salida a un nuevo programa, dirigido por Mónica Martínez y Antonio Naranjo. No tuve la ocasión de verlo, porque tuve una prueba médica a esas horas; sin embargo, he podido ver la página web. Vamos a ver si esto es objetividad y equilibrio, ¿vale?, porque las noticias destacadas o los momentos destacados de ese programa son el desencanto del 8M por los escándalos de la izquierda, el pacto secreto del PSOE y Ciudadanos contra Ayuso, la anatomía del chollo inmobiliario de la familia de Begoña Gómez y bandas latinas, un problema en auge en Madrid. ¿Usted cree que eso es objetividad y equilibrio? En la mesa estaba sentado Antonio Naranjo, trabajador de El Debate, el director de El Independiente, una extrabajadora de La Razón, un analista independiente que se apellidaba Carrillo, que rápidamente fueron a decir “oigan, nada que ver con el Carrillo malo”, y Ana Iris Simón, que entiendo que es su cuota de lo que ustedes consideran que es izquierda. ¿Eso es equilibrio?, ¿eso es objetividad? Yo se lo pregunto porque, mire, ustedes tienen mayoría absoluta, a usted le han puesto ahí sin ningún tipo de concurso público; lo menos que podrían hacer es ser un poco sinceros y decir “hacemos los programas de partido porque nos da la gana”. Pero es que usted viene aquí, sesión tras sesión, a intentar decirnos que lo que usted hace es televisión plural y televisión objetiva. Yo creo que lo de la pluralidad sería bastante sencillo; sería tener periodistas y analistas de diferente opinión política, diferentes planteamientos, pero es que ustedes hacen siempre lo mismo, es que ha puesto a un trabajador de El Debate a dirigir un debate de Telemadrid al que seguramente vayan más tertulianos de El Debate. Entonces, le insisto: ¿usted cree que en El Análisis de Diario de la Noche vamos a poder asistir a un debate plural, transparente y objetivo? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u90">
+          <pb n="20419" />
+          <seg>Muchas gracias. Tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u91">
+          <pb n="20419" />
+          <seg>Muchas gracias, señor presidente. Vamos a ver, claro, aquí cada uno tira de la cuerda para sí. ¿Por qué cita usted que el señor Naranjo colabora en El Debate y no cita que colabora en otros medios?, ¿por qué no cita a los otros medios donde también colabora? Porque no le viene bien citarlo, y viene bien citar El Debate, pero no citar otros medios donde también está, que, por cierto, son los presentadores, no son los directores.</seg>
+          <seg>Mire usted, yo no sé de dónde se saca usted esa afirmación, pero, si se coge la sentencia del 11M del juez Bermúdez, verá que en esa sentencia se dice que los informativos de Telemadrid calificaron el 11M como un atentado yihadista. No sé de dónde se saca usted lo contrario. Y después, le tengo que decir, señor Padilla, que discrepar de una sentencia no inhabilita a un periodista para participar en tertulia, ¡faltaría más! Las sentencias se acatan, pero no se comparten. Se está de acuerdo o no se está de acuerdo; lo que sí hay que hacer es acatarla, porque eso es la ley, eso es el Estado de derecho y esas son las normas por las que la sociedad se rige, pero de ahí a compartirla, no, acatarla sí. Gracias, señor presidente. Muchas gracias, señor Padilla.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u92">
+          <pb n="20420" />
+          <seg>Muchas gracias, señor Sánchez. Tiene la palabra para contestar; treinta segundos.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u93">
+          <pb n="20420" />
+          <seg>Gracias. Mire, pues yo destaco que Antonio Naranjo trabaja en El Debate porque es lo que pone en su biografía de Twitter, que trabaja en COPE, en El Debate y en televisión, y como no especifica los programas, pues yo no lo especifico. Mire, ustedes han puesto a dirigir un programa a alguien que insulta en directo, que vincula a determinadas religiones con delincuencia, que forma parte de la cacería a Mónica Oltra, que tapa a Mazón intentando repartir responsabilidades, que dice que el cambio climático ha existido siempre y que está condenado por la vulneración del honor. Si a usted esto le parecen unos buenos galones para estar en un programa de Telemadrid, dice más de Telemadrid que del señor Naranjo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u94">
+          <pb n="20420" />
+          <seg>Muchas gracias. Para cerrar este turno tiene la palabra el señor Sánchez.</seg>
+        </u>
+        <u who="#director-general-de-radio-television-madrid-sanchez-dominguez" ana="#guest #turno.duplica" xml:id="u95">
+          <pb n="20420" />
+          <seg>Gracias, señor presidente. Mire, señor Padilla, el cambio climático es un asunto del que yo no tengo ni la menor idea, una ignorancia total, sin laguna de ningún tipo, pero muchos expertos y científicos dicen que el cambio climático ha existido siempre. O sea, que no lo dice solamente la persona que usted dice; si tiramos de hemeroteca, salen ahí científicos por todos lados.</seg>
+          <seg>Después dice usted algo así como que aquí a dedo, sin pasar por ningún concurso ni nada. ¡Pero, hombre, si me sometí a la votación y a la idoneidad de esta comisión, en la que usted activamente participó! ¿Cómo me reprocha que no, si usted estuvo en esa comisión y me estuvo interrogando? (Rumores.) Hombre, sí, ¡claro que sí! Y no sé, no tengo nada más que decirle. Le vuelvo a decir lo mismo: usted no estará de acuerdo, y yo eso lo entiendo perfectamente, que no esté de acuerdo con la línea editorial de Telemadrid, pero todos los profesionales que actúan en Telemadrid son grandísimos profesionales, han acreditado su profesionalidad a lo largo de muchísimos años... (Rumores.) Bueno, usted dice que no, pues yo digo que sí. Entonces, por eso están en Telemadrid, porque soy yo el que decide y no lo decide usted, evidentemente. Pero, en fin, que mi criterio es solamente la profesionalidad de los profesionales -valga la redundancia- que acuden a Telemadrid, que seguirán acudiendo y, por lo tanto, lo seguirán haciendo igual de bien que hasta ahora. Muchas gracias, señor presidente. Muchas gracias, señor Padilla.</seg>
+        </u>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u96">
+          <pb n="20420" />
+          <seg>Muchas gracias, señor Sánchez; gracias por comparecer. Pasamos al último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-radio-television-madrid" ana="#chair #turno.intervencion" xml:id="u97">
+          <pb n="20420" />
+          <seg>(Pausa.) Pues damos por finalizada la sesión. Muchas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 29 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

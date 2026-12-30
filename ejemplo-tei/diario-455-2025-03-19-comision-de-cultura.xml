@@ -1,0 +1,426 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-03-19-comision-de-cultura-455" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 455, Comisión de Cultura, 2025-03-19 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Cultura</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Cultura, 2025-03-19</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="66" xml:lang="es">66 intervenciones</measure>
+        <measure unit="words" quantity="10430" xml:lang="es">10430 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 455</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-03-19">2025-03-19</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="7">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="7">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="62">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="104">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="66">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Cultura</name>
+          <date when="2025-03-19">2025-03-19</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 16 horas).</note>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenas tardes, señorías. Son las cuatro en punto y se abre la sesión de la Comisión de Cultura. De conformidad con el artículo 64.2 del Reglamento de la Asamblea, como siempre, se ruega a los portavoces de los grupos parlamentarios que comuniquen las sustituciones que se hayan producido. ¿Por parte del Grupo Parlamentario Vox? (Pausa.) Ninguna. ¿Por parte del Grupo Parlamentario Socialista? (Pausa.) Ninguna. ¿Por parte del Grupo Más Madrid? (Pausa.) Tampoco. ¿Por parte del Grupo Popular? (Pausa.) Tampoco. Estupendo, estamos todos.</seg>
+          <seg>Para empezar con el primer punto del orden del día, que se trata de una pregunta dirigida al Gobierno, invito, antes de dar paso al primer punto, al director general de Cultura e Industrias Creativas, don Gonzalo Cabrera, a que ocupe su lugar en la mesa de la comisión. (Pausa.) Bienvenido, señor director general, como siempre, una semana más a esta comisión.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-1222/2025 RGEP.3863. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Diana Carol Paredes Choquehuanca, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué medidas va a llevar a cabo para implementar el Plan Estratégico 2022-2028 del ICOM (Consejo Internacional de Museos) en la Comunidad de Madrid? La pregunta le corresponde al Grupo Parlamentario Más Madrid y le doy la palabra a la señora Paredes para la formulación de la misma; cuando usted pueda.</head>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Gracias, señor presidente. Bienvenido, señor director, una comisión más a esta sede parlamentaria. El plan estratégico 2022-2028 del Consejo Internacional de Museos, ICOM, marca unas líneas de actuación esenciales para el futuro de nuestros museos. Este documento no solamente impulsa la modernización, sostenibilidad y gobernanza de los museos a nivel global, sino que también exige a las Administraciones locales su adaptación a los nuevos retos del sector. La Comunidad de Madrid posee un patrimonio de museos de primera categoría que va desde entidades emblemáticas, como el Museo Arqueológico y Paleontológico Regional hasta diminutos tesoros como el Museo Ulpiano Checa o el museo de Horcajuelo; no obstante, la implementación de este plan del ICOM en nuestros museos aún no se ha materializado en acciones definidas. Le pregunto por las medidas que va a llevar a cabo en la Comunidad de Madrid.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Muchas gracias, señoría. Señor director general, tiene la palabra para responder.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-cabrera-martin" ana="#guest #turno.intervencion" xml:id="u4">
+          <seg>Muchísimas gracias, presidente. Señoría, el plan estratégico del Consejo Internacional de Museos fue aprobado en el año 22 como un documento de la propia organización y, en este sentido, es a sus órganos de gobierno, la junta directiva, comité y demás a quienes corresponde su implementación.</seg>
+          <seg>Desde la Subdirección General de Bellas Artes se escuchan las conclusiones y recomendaciones del ICOM, se sigue con atención la actualidad del consejo y, en la medida de lo posible, se participa en las consultas que se plantean. En este sentido, una persona de nuestro equipo se ha registrado en el webinar sobre la cuarta consulta de la revisión del código ético del ICOM que próximamente tendrá lugar y esperaremos a conocer cuáles son esas conclusiones para tomar las medidas necesarias. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u5">
+          <pb n="20927" />
+          <seg>Muchas gracias, señor director general. Señoría, tiene la palabra de réplica.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u6">
+          <pb n="20927" />
+          <seg>El plan del ICOM plantea la necesidad de una gobernanza más eficiente y transparente donde los museos funcionen como espacios de conocimiento, inclusión y sostenibilidad, pero en la Comunidad de Madrid no existe todavía un reglamento especifico de museos ni una hoja de ruta clara que asegure la implementación de estas directrices. El ICOM también ha fijado objetivos claros de sostenibilidad e inclusión, digitalización e inversión equitativa, pero la realidad de los museos nos dice otra cosa. Sabe perfectamente que tal y como está gestionada la situación administrativa de los museos de nuestra región no facilitan ni fomentan que se camine hacia la consecución de un reglamento común que establezca un marco común también hacia el que deban caminar los museos de nuestra región. Siempre me repite lo mismo, pero es la percepción que tenemos en todas las consejerías; me refiero a la inexistencia de planes específicos y estrategias que nos hagan saber cuáles son sus objetivos tanto a largo como a corto plazo. No sé si ustedes han valorado esta idea, si piensan elaborar algún reglamento específico.</seg>
+          <seg>Otro punto que también identificamos es la enorme desigualdad en la financiación de nuestros museos. El ICOM ha puesto el foco en la sostenibilidad financiera de los museos y en garantizar una inversión adecuada que refleje su impacto social y cultural; sin embargo, en la Comunidad de Madrid seguimos viendo una enorme desigualdad en la financiación, donde unos museos reciben amplios recursos y otros apenas sobreviven con presupuestos mínimos. El ICOM también establece que los museos deben ser espacios sostenibles y modernizados digitalmente; sin embargo, todavía carecemos de planes específicos para convertir los museos en espacios sostenibles y de eficiencia energética, a pesar de que el propio plan de ahorro y eficiencia energética en edificios públicos establece estos objetivos, y una de nuestras propuestas en los últimos presupuestos iba enfocada en este camino.</seg>
+          <seg>Y, por último, pero no menos importante -tranquilas, señorías del PP, no se pongan nerviosos y nerviosas, que sé que esto les molesta-, el ICOM sostiene que la descolonización no implica suprimir contenido ni reescribir la historia, sino identificar el contexto en el que se obtuvieron numerosas colecciones y fomentar un debate más extenso e inclusivo acerca del pasado. Este no es un debate exclusivo de España, en otros países europeos ha comenzado, y hace ya tiempo; por ejemplo, en Francia, Alemania, Reino Unido y otros países europeos están implementando estrategias para mejorar la representación de otras culturas en los museos, así como para revisar y examinar de manera crítica el origen de ciertas colecciones. No es una cuestión de borrar la historia, sino de contarla completa y desde todas sus aristas. Y sabemos que, cuando hablamos de esto, las señorías del Partido Popular y</seg>
+          <seg>de Vox se revuelven en el máximo nivel de alarmismo por un debate al que llegamos ya tarde. Son ustedes como esa piedra que no para de hacernos tropezar una y otra vez. Señorías, la cultura no está para contar la historia única, sino para invitarnos a ponerla en cuestión permanentemente. La historia no desaparece cuando se revisa con un enfoque más amplio, lo que desaparece es el discurso único y excluyente que durante décadas ha marginado las voces de comunidades enteras. Y lo que seguro que tampoco forma parte de la estrategia del ICOM es la censura que estamos viviendo bajo el Gobierno del ayusismo, del “¡viva la libertad, carajo!”, desde la cancelación de obras como Orlando hasta la censura de exposiciones feministas en municipios madrileños y ciclos de cine latinoamericanos al más estilo machista -podríamos decir- y colonialista. Las mujeres y los pueblos hace tiempo avanzamos y dejamos la tutela de aquellos que tampoco quieren que se sepa la verdad de lo que cuentan documentales como 7.291. En conclusión, el plan del ICOM no es una amenaza, sino una oportunidad para que los museos sean espacios más ricos, diversos y representativos de la realidad que tenemos y que tiene Madrid. Seguimos sin ver una estrategia real de implementación que asegure su aplicación. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="20928" />
+          <seg>Muchas gracias, señoría. Señor director general, tiene la palabra en réplica.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-cabrera-martin" ana="#guest #turno.duplica" xml:id="u8">
+          <pb n="20928" />
+          <seg>Muchísimas gracias. Como he dicho, este proceso está abierto; este proceso está en búsqueda de... Hay un encuentro precisamente con nuestro equipo, formamos parte del ICOM y, por lo tanto, en ese encuentro pondremos claras las cosas y estableceremos los criterios a seguir.</seg>
+          <seg>En cuestiones de financiación, como usted dice, creo que la Comunidad de Madrid ha hecho un esfuerzo importante, sobre todo por visibilizar, como usted ha dicho -y además estoy de acuerdo-, los pequeños museos que existen en la región. Y de ahí el incremento, que se ha duplicado prácticamente la nominativa del Ulpiano Checa, o el desarrollo que estamos haciendo del Museo Picasso, en Buitrago de Lozoya, que hay una inversión muy importante por parte de la Comunidad de Madrid y que podremos ver en breve. Ya hay una pequeña maqueta hecha y hay una museografía; creo que va a ser un museo extraordinario. Más allá de eso, nuestros museos siguen estando muy bien en el sentido de que tienen un número de visitas muy amplio y cada uno de ellos está focalizado en una temática concreta.</seg>
+          <seg>Habla usted también de las cuestiones de las buenas prácticas. Pues mire, le diré que nos congratula que el Museo Centro de Arte Dos de Mayo, de Móstoles, precisamente en el año 21 recibió la mención especial de las buenas prácticas en tiempos de crisis concedida por el Comité Internacional para Museos y Colecciones de Arte Moderno del ICOM, por el proyecto “Baja institucionalidad para adaptarnos a la convivencia en tiempos de covid”. Y es que he de decir que la Comunidad de Madrid en tiempos de covid fue prácticamente la única región que en el ámbito cultural tuvo todos sus espacios abiertos, permitiendo que los artistas y los creadores pudieran no solamente ofrecer su arte al público, sino también contratar, o sea, permitir la contratación de todas estas personas, algo que ayudó muchísimo a que el tejido cultural en la región de Madrid fuese bastante fortalecido y también es lo que</seg>
+          <seg>ha permitido que hoy en día Madrid esté posicionada indiscutiblemente como la región más prospera del ámbito de la cultura en nuestra región y también a nivel europeo. Por eso quiero decir que algo se hizo bien -ya que usted mencionó la época del covid- en la época del covid dentro de la Comunidad de Madrid, y una de ellas fue precisamente este reconocimiento por parte de esta institución que usted menciona, el ICOM, a “Baja institucionalidad para adaptarnos a la convivencia en tiempos de covid”. Fue un premio, la verdad, muy merecido.</seg>
+          <seg>Más allá de eso, usted siempre viene a hablar de la descolonización de los museos y yo lo que creo es que, cuanta menos injerencia política exista dentro de las instituciones públicas y de los discursos que existan dentro del ámbito museístico, muchísimo mejor. En este sentido, por supuesto creo que es necesario que, de vez en cuando, aparezcan una serie de artistas que a lo mejor de alguna manera no han estado tan visibilizados, y esto ha pasado a lo largo de la historia; Van Gogh, por ejemplo, fue uno de ellos. Pero esto prefiero que quede en manos de los historiadores del arte y no de los políticos, sinceramente. Esa es la pauta que nosotros seguimos, dejar trabajar a nuestros profesionales para poder crear las mejores exposiciones y los mejores proyectos expositivos, y es por eso que nuestros museos son prácticamente líderes de visitas dentro de su ámbito. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="20929" />
+          <seg>Muchas gracias, señor director general. Señora Paredes, le quedaban treinta segundos. ¿Quiere hacer uso de ellos? (Pausa.) Pues adelante, tiene treinta segundos.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u10">
+          <pb n="20929" />
+          <seg>Me parece muy bien lo que comenta usted de las buenas prácticas, de las buenas estrategias, lo que pasa es que esto espero que me comprenda que no puede quedar a la discrecionalidad de un buen o buena director o directora en los museos, sino que para eso se establecen los planes -lo que le comentaba en mi pregunta-, para saber cuál es su objetivo, cuál es la política común de los museos.</seg>
+          <seg>Luego, el tema que me comenta de la injerencia y de los historiadores del arte, claro que sí; usted mismo lo sabe. No le voy a comentar aquí el caso que pasó con Sandra Gamarra en una clara injerencia por parte de ustedes hacia la obra de una artista.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="20929" />
+          <seg>Tiene que ir concluyendo, señoría.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u12">
+          <pb n="20929" />
+          <seg>O expresiones del consejero diciendo “pregúntame a mí, que yo soy el jefe de Ruperto” tampoco colaboran mucho a deconstruir, por así decirlo, todas estas cosas de injerencia política; creo yo, no lo sé.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="20929" />
+          <seg>Muchas gracias, señoría. Señor director general, le queda un minuto si quiere hacer uso de su palabra.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-cabrera-martin" ana="#guest #turno.duplica" xml:id="u14">
+          <pb n="20929" />
+          <seg>Pues, mire, voy a volver a sacar el tema de Sandra Gamarra, porque creo que llevo cuatro años hablando de este tema, no sé si con usted solamente o con otros. Gracias a la Sala Alcalá 31, Sandra Gamarra tuvo una oportunidad que no había tenido nunca dentro del ámbito del arte contemporáneo. Existe un</seg>
+          <seg>catálogo en el que puede usted leer todas las veces que quiera -no sé si lo tiene, que me imagino que lo tendrá, y si no, se lo traigo-, Buen gobierno, para que vea todo lo que censura la Comunidad de Madrid, de arriba a abajo, porque ahí tiene un texto de Agustín Pérez Rubio, de su comisario, de más de quince o veinte páginas -creo que es el comisario que más texto ha escrito en una exposición-, en las que íntegramente están absolutamente todas las cuestiones, que le parecerá bien o le parecerá mal, ahí están, con total libertad y transparencia. Es que no ha existido en el ámbito de la Comunidad de Madrid, desde que está la presidenta Ayuso gobernando, dentro de las programaciones de la Comunidad de Madrid, ningún acto de censura en ningún momento, por más que usted quiera mirarlo, ¡no lo ha habido!, y de repente hay muchísimas cosas que pueden ser de artistas con los que podemos compartir pensamiento y otros que no, pero eso no importa. Aquí estamos abogando todo el tiempo por la libertad creativa, y es así.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="20930" />
+          <seg>Muchas gracias, señor director general, ha concluido su tiempo. Concluidos los turnos y los tiempos de la señora diputada y del director general, pasamos al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-6881/2024 RGEP.27867. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Velasco Vidal-Abarca, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Cómo valora la efectividad de la Red Itiner en el acceso al arte, la cultura y la descentralización cultural en la Comunidad de Madrid? En este caso se trata de otra pregunta, también nos acompaña el director general de Cultura e Industrias Creativas, y corresponde al Grupo Parlamentario Vox en Madrid la formulación de la misma; le doy la palabra a la señora Velasco.</head>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u16">
+          <pb n="20930" />
+          <seg>Muchas gracias, señor presidente. Quisiera decir, en primer lugar, a la señoría de Más Madrid que lo que ella defiende de que no puede haber una historia única, que tiene que haber un enfoque más amplio y que no tiene que haber censura lo puede aplicar perfectamente a la dictatorial ley de memoria democrática. Bueno, me voy a centrar en nuestra cuestión. Señor Cabrera, yo le voy a hacer una pregunta que contestó usted en la última Comisión de Cultura, en la que dijo, entre otras cosas, que la Comunidad de Madrid asume la producción de las exposiciones y la contratación de los comisarios; que la asume, que es su responsabilidad. Me gustaría profundizar en esta cuestión, la de la producción de exposiciones y contratación de los comisarios. Usted ha dicho en esta comisión que llevan a cabo una cuidada selección de los proyectos expositivos y que la programación se diseña teniendo distintos criterios de temáticas, artes plásticas, patrimonio histórico, conmemoraciones, música, etcétera, y además que la red Itiner presta servicios como visitas taller dirigidas a grupos escolares. Esas son sus palabras.</seg>
+          <seg>Este año, en concreto, tiene programadas 10 exposiciones, con una previsión de 60.000 visitantes. No voy a entrar a juzgar si eso es mucho o es poco, de las 10 exposiciones le voy a mencionar</seg>
+          <seg>2, de las que me gustaría muchísimo saber cuál ha sido el proceso de selección de comisarios y de contenido. Empiezo por la que ustedes denominan una exposición de creación contemporánea, que se llama Un cuento de hadas. Arte y activismo en la era de la basura. Y ya en la propia presentación de esta exposición, en la página web, dicen ustedes que en esta exposición utilizan la simbología para crear obras con un enfoque político. Acaba usted de decir hace cinco minutos que, cuanta menos injerencia política en el arte y en la cultura, mejor. Bueno, pues esto es lo que pone en la página web. Su comisario, que no sé si ha elegido usted o alguien de su confianza, que se llama Tomás Valdivieso, dice cosas como que le gusta analizar el comportamiento sociopolítico de la sociedad actual; también dice que cuestiona la masculinidad, que el sistema nos manipula, que tiene proyectos muy controvertidos -él mismo lo reconoce-, tanto a nivel político como religioso y que investiga historias de abuso sexual cometidos por la Iglesia. ¿No les importa a ustedes que las iniciativas que subvencionan estén tantas veces trufadas de activismo político?, ¿o es que es lo que realmente quieren? Porque dicen una cosa, pero luego hacen lo contrario.</seg>
+          <seg>En fin, la otra exposición por la que le quiero preguntar es esa que se llama 1975 Cambio de tercio. Es muy curioso que critiquen ustedes tanto al Gobierno por organizar cien actos con motivo de la muerte de Franco, que se burlen incluso hablando del “francomodín”, y resulta que montan ustedes una exposición que se llama 1975 Cambio de tercio, en la que, utilizando como excusa a un fotógrafo taurino, hablan de la dictadura, de la libertad sexual, de la despenalización del aborto, que consideran que fue un derecho -lo pone en la presentación de la exposición-, de la cultura gay, de la censura, en fin, que es una exposición sobre el franquismo, que se suma a las del Gobierno. Así que, probablemente, el Gobierno de España y el Ministerio de Cultura estarán encantados de que se adhieran ustedes al programa de festejos y actos conmemorativos por la muerte de Franco. Bueno, le voy a hacer ya la pregunta: ¿cómo valora la efectividad de la Red Itiner en el acceso al arte, la cultura y la descentralización cultural de la Comunidad de Madrid? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="20931" />
+          <seg>Muchas gracias, señoría. Señor director general, tiene la palabra para responder.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-cabrera-martin" ana="#guest #turno.intervencion" xml:id="u18">
+          <pb n="20931" />
+          <seg>Muchísimas gracias. Yo sabía que por algún lado iba a salir; o sea, me lo imaginaba. Yo, cuando vine aquí, dije: no creo que quiera que hable de las bondades de la Red Itiner. Ya me imaginaba que alguna cosa habría encontrado usted por algún sitio, que era lo que me iba a sacar, porque es lo habitual. También me gusta mucho que tengamos un enunciado de una pregunta y que luego se haga otra completamente distinta, ¿no? Porque yo vengo con un enunciado de una pregunta... Yo ahora mismo podría empezar a leer ese enunciado de la pregunta que usted me hace y no responderle a lo que me ha dicho, porque realmente yo aquí vengo a contestar una cosa y no otra. Pero, bueno, como de lo que se trata es de que todos pongamos en común las cuestiones y de que podamos cooperar y avanzar, bueno, a mí me gustaba saber de dónde saca usted todas esas conclusiones que saca de cada una de las exposiciones y dónde busca esas sinopsis, que yo no encuentro, porque, mire, yo le voy a leer la sinopsis, porque seguro que no va a la página web de la Comunidad de Madrid, no sé por dónde irá.</seg>
+          <seg>Luego, particularmente nosotros, cuando hacemos la selección de las exposiciones y de los comisarios, que se hace a través de una convocatoria abierta, hay un jurado profesional que selecciona y, por lo tanto, es una convocatoria abierta, no es una selección que nosotros hacemos ad hoc, sino que vienen proyectos y elegimos los que consideramos los mejores proyectos, no solamente por su calidad artística, sino también por la diferenciación de unos con otros. En realidad, no hacemos una radiografía de la persona de arriba a abajo para saber cuáles son sus orientaciones sexuales o cuáles son sus criterios de pensamiento; nosotros lo que valoramos es un proyecto, que es lo que viene a valorarse en el momento. Es que imagínese usted que nosotros hacemos eso con todas las solicitudes de subvenciones que tenemos; nosotros tenemos más de 3.000 solicitudes de subvenciones. Imagínese que hacemos una radiografía y un escáner de cada una de las personas a ver si opinan o no opinan lo mismo que nosotros, pues realmente no lo hacemos. Pero usted, como viene aquí a hacer esas radiografías, que además le gusta hacerlas, le diré que la exposición 1975 Cambio de tercio es una exposición que se centra en el año 75, un año clave en la historia -ahí estaremos de acuerdo-, a través de fotografías del archivo del reportero gráfico taurino Santos Trullo, y contemplar estas imágenes nos permite asistir al momento que certifica el final de una época y el principio de otra, que no sé qué hay de malo en eso, con sus conflictos, contradicciones, esperanzas, en un contexto, el del mundo taurino -además lo ponemos de relieve-, en el que esas fricciones se muestran de manera intensa. En ese año, El Ruedo, la revista taurina de referencia, deja de ser una publicación temática para convertirse en una moderna, que hace eco de los estilos presentes tanto en el diseño como en los contenidos de otras revistas, y trata temas de la crónica rosa o sobre la forma de consumo y opinión de la intelectualidad. Entre sus páginas podemos revisar el ocaso de la dictadura; el auge del papel público de las mujeres, que también me parece relevante; el fenómeno del destape, que podemos hablar del destape y no me parece nada grave. La exposición ofrece el retrato social de una época que estaba llamada a protagonizar cambios trascendentales en nuestra reciente historia, a la vez que relata la crónica sentimental de toda una generación.</seg>
+          <seg>Y sobre Un cuento de hadas. Arte y activismo en la era de la basura, esta exposición rinde homenaje al poder transformador del arte a través del reciclaje y de la técnica del collage. Todas las piezas exhibidas están hechas exclusivamente de basura o materiales desechados, invitándonos a reflexionar sobre cómo el arte puede dar nueva vida y significado a lo que consideramos sin valor, algo que se lleva haciendo toda la vida, porque el art povera existe desde la segunda mitad del siglo XX, aunque el collage suele asociarse con simples recortes de papel, es una técnica que ha evolucionado desde su origen del siglo XX, con artistas como Picasso y Braque, hasta incluir una amplia variedad de materiales y enfoques. En esta muestra quince artistas presentan sus obras únicas, cada una con un mensaje propio; algunos rescatan objetos olvidados, otros collages, y todas las obras comparten una temática común, la reutilización y revalorización. Al emplear la basura como material, los artistas critican una cultura de consumo, proponiendo una nueva perspectiva en la que los desechos se ven como el comienzo de algo creativo. ¿Es que no sé qué hay de malo en esto? ¡Es que no lo sé! O sea, quiero decir que usted viene aquí y, primero, no ha visto las exposiciones, me juego el cuello; pero viene aquí, y me viene siempre a contar unas historias.... Pues, mire, si quiere, vayamos juntos, veamos la exposición, llevemos al comisario, que nos la explique y luego hablamos. A lo mejor, evidentemente, es</seg>
+          <seg>un desastre y hemos tenido un colapso ahí y qué es lo que ha pasado. Pero, de verdad, la Red Itiner funciona como un tiro, que tiene casi 60.000 espectadores en todos los municipios, que están todos los municipios encantados, y es que venimos aquí a buscarle las tres patas al gato. Es que me parece increíble, de verdad.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="20933" />
+          <seg>Muchas gracias, señor director general. Señoría, le queda un minuto, si quiere hacer uso de la palabra. (Pausa.) Tiene la palabra.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u20">
+          <pb n="20933" />
+          <seg>Bueno, usted se puede burlar de mí, desacreditarme, lo que le dé la gana; no me importa, de verdad que no me ofende, pero usted sabe perfectamente que esas dos exposiciones tienen una connotación política, y lo sabe perfectamente, por mucho que me lo intente negar. Además, yo sí he sacado toda la documentación de las páginas web de la Comunidad de Madrid, que además tienen ustedes los folletos, los PDF explicativos de cada exposición, muy detallados; la información le aseguro que no me la he inventado, no me la he inventado. Entonces, no entiendo que usted diga que, cuanta menos injerencia política en la cultura, mejor, que su compañera... Vamos a ver, voy a repetir exactamente lo que dijo ella, la señora Samboal, que dijo que buscan la excelencia y la creatividad frente a la propaganda, que se oponen a los que hacen ingeniería social con la cultura, a los que quieren ideologizar y politizarlo todo. ¡Pues es que eso no es lo que aparece en muchas de las obras que programan ustedes! Yo lo siento, pero es así. Entonces, no digan esto, ¡no lo digan! Cállense, no digan nada y programen lo que les dé la gana...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="20933" />
+          <seg>Tiene que ir concluyendo.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u22">
+          <pb n="20933" />
+          <seg>¡Pero no engañen a la gente! Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="20933" />
+          <seg>Muchas gracias, señoría. Señor director general, le quedan cuarenta segundos, si quiere responder; adelante.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-cabrera-martin" ana="#guest #turno.duplica" xml:id="u24">
+          <pb n="20933" />
+          <seg>Es que no estamos de acuerdo en el sentido de que nosotros aprobamos más de 4.000 actividades al año y aquí es que se ponen de manifiesto una, dos, tres; o sea, de vez en cuando. Yo únicamente quiero aprovechar este momento para, si usted se ha sentido de alguna manera burlada por mi parte o algo así, desde luego, yo siento profundo respeto hacia usted y en ningún momento he pretendido que eso fuera así. Si ha parecido que es así, lo siento, de verdad, porque yo respeto muchísimo a todas las señorías que están aquí e intento hablar con el mayor de los respetos a todo el mundo, pero, claro, hablo desde la convicción de que creo que estamos haciendo un muy buen trabajo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="20933" />
+          <seg>Muchas gracias, señor director general. Y concluidos los turnos de esta pregunta y también los tiempos, pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-4408/2024 RGEP.17764. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª María Luisa Escalante Miragaya, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cuáles son las medidas previstas por el gobierno de la Comunidad de Madrid para el impulso de la descentralización de la cultura en la región? En este caso le corresponde la pregunta de nuevo al Grupo Más Madrid, sigue con nosotros el director general de Cultura e Industrias Creativas y le doy la palabra a la señora Escalante para la formulación de la misma.</head>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u26">
+          <pb n="20934" />
+          <seg>Gracias, señor presidente. Buenas tardes. Seguimos con la descentralización, señor Cabrera: ¿cuáles son las medidas previstas por el Gobierno de la Comunidad de Madrid para el impulso de la descentralización de la cultura en la región?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="20934" />
+          <seg>Muchas gracias, señoría. Señor director general, tiene la palabra para responder.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-cabrera-martin" ana="#guest #turno.intervencion" xml:id="u28">
+          <pb n="20934" />
+          <seg>Muchísimas gracias. Señoría, la descentralización es uno de los objetivos estratégicos de la Dirección General de Cultura e Industrias Creativas y, en ese sentido, los presupuestos generales de la Comunidad de Madrid lo demuestran de esa forma. En el Programa 334A, de promoción y difusión de cultura, dedicamos este año más de 300.000 euros a la ayuda para actividad cultural en municipios de menos de 10.000 habitantes y hemos recibido 113 solicitudes en este sentido. Otro de los grandes ejes lo encontramos en la Red de Teatros, que son 71 municipios, en una clara apuesta por la danza, y 9 municipios que forman parte del programa de compañías residentes. Apoyamos también recurrentemente a las tres ciudades patrimonio mundial de la Unesco: Alcalá de Henares, con su festival de cine, con el corral de comedias, con el Festival Iberoamericano del Siglo de Oro, que se presentará en breve; también Aranjuez y San Lorenzo de El Escorial, con el Real Coliseo Carlos III, con la programación del Auditorio. También Ópera a quemarropa, que es este ciclo de ópera de cámara que hemos iniciado en principio también en los tres municipios patrimonio de la Unesco.</seg>
+          <seg>Me gustaría destacar también acciones como, por ejemplo, El Invernadero, el PDCirco; apoyamos el Invernadero en Alcobendas; la actividad cultural en la Sierra Norte, a través de La Cabrera; así como el Festival de Cine de Daganzo o también con el festival de Galapajazz de Galapagar. En cuanto a los festivales, el gran símbolo de la política descentralizadora es Escenas de verano, que prácticamente llega a los 800.000 euros de presupuesto. Estamos trabajando en estos momentos para mejorar el alcance y para intentar cubrir prácticamente todos los municipios. Quizás el ejemplo más reciente también de descentralización lo tenemos en la sexta edición de Sesión Vermú, cuya programación presentamos hace unos pocos días y es un reflejo de acuerdo entre consejerías, también entre Cultura y Juventud.</seg>
+          <seg>En cuanto al programa de museos, la red Itiner que he mencionado hace un momento, el Museo Centro de Arte Dos de Mayo, que creo que es una grandísima labor, tanto en Móstoles como en su entorno, tanto como a nivel nacional; el Museo Casa Natal de Cervantes, que está en Alcalá de Henares; el mencionado museo de Buitrago de Lozoya, el Museo Picasso; Nuevo Baztán; el Museo</seg>
+          <seg>Etnográfico de Horcajuelo de la Sierra, en el que también colaboramos; Ulpiano Checa que yo soy un gran defensor de este museo, la verdad; el programa Arte vivo en las villas, que es un programa de artes plásticas, de artes vivas y de performance que se desarrolla en los municipios. En general creo que estamos haciendo una labor, que es compleja, pero la verdad que es muy enriquecedora en todos los municipios. Creo que hay mucho campo todavía de recorrido por trabajar, pero, bueno, estamos en ello y creo que cada vez más podemos decir que la cultura llega a todos los rincones de la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="20935" />
+          <seg>Muchas gracias, señor director general. Señora Escalante, tiene la palabra para réplica.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="20935" />
+          <seg>Muchas gracias, señor director general. La Comunidad de Madrid tiene competencias en materia de cultura y debe velar por que un derecho básico, recogido en el artículo 34 de la Constitución española, como es la participación y el acceso a la cultura, llegue a todos los municipios de la región. Recientemente les hemos visto en La Cabrera en una foto, en la que, como viene siendo habitual, la paridad brilla por su ausencia, presentando una guía de servicios en materia cultural, patrimonial, turística y deportiva, con el objetivo de contribuir al desarrollo de políticas públicas en estas materias en todas las localidades de la región. Todo bien hasta que abrimos esta guía y nos encontramos con un panfleto publicitario, con una cortina de humo para tapar sus carencias en materia de cultura en los municipios de la región. Yo le pregunto, señor Cabrera: ¿qué significa para ustedes las palabras “reequilibrio territorial” y qué significa para ustedes la palabra “municipalismo”, si no son capaces de abordar de forma seria y rigurosa la descentralización de la cultura? ¿Qué significa para ustedes la palabra “descentralización cultural”? ¿Conoce usted los 179 municipios de la Comunidad de Madrid?, ¿conoce usted a los 179 concejales y concejalas de cultura de los municipios de la Comunidad de Madrid?, ¿se ha reunido con todos ellos al menos una vez, en una ocasión? Si no lo ha hecho, le lanzo hoy esta propuesta: hágalo, seguro que le resulta muy enriquecedor lo que le van a contar.</seg>
+          <seg>Mire, el Gobierno de la señora Ayuso -y usted lo sabe bien- ha recortado los presupuestos de cultura para este año 2025 un 6 por ciento. Destinan solo el 0,54 por ciento del presupuesto total a la cultura, una cifra muy por debajo del 2 por ciento recomendado por el Parlamento Europeo. Y con esas cifras irrisorias vienen a vendernos una guía de servicios y ayudas para impulsar la descentralización de la cultura en Madrid. Yo le voy a decir lo que se les da a ustedes muy bien descentralizar; a ustedes se les da muy bien descentralizar la tauromaquia, con 49 concursos de recortes, 351 encierros y 407 sueltas, a pesar de ser un negocio en decadencia, que solo sobrevive gracias a las subvenciones públicas, y con cifras cada vez más pobres de asistentes. Han destinado más dinero para torturar animales en 2025 que a toda la inversión real del programa de bibliotecas y patrimonio bibliográfico de la región. A ustedes también se les da muy bien descentralizar la censura. Decía usted antes que ya no hay casos de censura con la señora Ayuso. Mire, llámelo como quieran, pero se les da muy bien cancelar eventos culturales, se les da muy bien limitar la libertad de expresión y poner trabas a quienes no comulgan con ustedes; disfrazan la censura de burocracia y desprogramación, como ha hecho la alcaldesa Judith Piquet en Alcalá de Henares con la obra de teatro Tindaya, por reflejar la represión de</seg>
+          <seg>las personas LGTBIQ+ durante la dictadura, o como han hecho ustedes mismos con el Bionic Festival, en los Teatros del Canal, o como hicieron con la obra de teatro La Tarara, en Moralzarzal; o como ha hecho la señora Ayuso y el señor Almeida en la Casa de América; o como hicieron en Móstoles con la exposición fotográfica de Olga Barra, conocida como Dhikena, porque ustedes consideran que atenta contra la moral; o como ocurrió recientemente también en Móstoles, donde alguien cortó los cables de un centro cultural para que no pudiese ser proyectado el documental 7.291, el de sus protocolos de la vergüenza, que acabó con la vida de 7.291 personas mayores sin asistencia médica en las residencias durante la pandemia y que posteriormente este mismo documental alcanzó cifras récord de audiencia en la televisión pública española con 1.300.000 espectadores.</seg>
+          <seg>¿Quieren ustedes de verdad descentralizar la cultura? Pues desde Más Madrid ya les presentamos una serie de medidas en forma de enmiendas a sus presupuestos a las que ustedes votaron en contra, y se las vuelvo a recordar hoy aquí, miren: pueden recuperar las líneas de ayuda para escuelas municipales de música y danza y conservatorios municipales de la Comunidad de Madrid, que tienen a las familias, a los niños y a las niñas que quieren estudiar música y danza en los pueblos de Madrid abandonados desde el año 2012; financien de forma directa y rigurosa las actividades culturales de los municipios; formen un equipo de personal técnico itinerante para los espacios culturales de los municipios; adelántense a las olas de calor y creen una red de refugios climáticos en las bibliotecas públicas y espacios culturales de la Comunidad de Madrid; creen un registro único cultural que centralice las licencias para espectáculos públicos en los municipios de la Comunidad de Madrid; financien a los ayuntamientos para que puedan construir bibliotecas municipales donde no las hay; amplíen las líneas de ayuda para que todos y cada uno de los municipios rurales pueda tener un centro de lectura, sin que nadie se quede fuera...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="20936" />
+          <seg>Tiene que ir concluyendo, señoría.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u32">
+          <pb n="20936" />
+          <seg>Disculpe, ya termino. Creen centros comarcales de arte contemporáneo de referencia, uno en cada comarca, para promocionar, difundir, conservar e investigar el patrimonio de las artes plásticas y visuales; amplíen los periodos de programación y convocatorias de la red de teatros de la Comunidad de Madrid o creen una red menor de salas escénicas en la Comunidad de Madrid. En Más Madrid...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="20936" />
+          <seg>Señoría, ha pasado sobradamente...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u34">
+          <pb n="20936" />
+          <seg>Ya termino. Les exigimos algo más que un panfleto publicitario; les exigimos políticas culturales reales...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="20936" />
+          <seg>Estupendo, muchas gracias, señoría.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="20936" />
+          <seg>Porque la cultura es un derecho para todos.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="20936" />
+          <seg>Muchas gracias, señoría, es que lleva medio minuto más del tiempo. Yo soy flexible con los tiempos, y lo sabe; de hecho, lleva cuarenta segundos y, en este caso, le digo que</seg>
+          <seg>ya ha agotado su tiempo. Así que, señor director general, pasamos a su turno de réplica. En este caso, como la señora diputada ha agotado su tiempo, le quedan dos minutos y medio para concluir esta pregunta; tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-cabrera-martin" ana="#guest #turno.duplica" xml:id="u38">
+          <pb n="20937" />
+          <seg>Muchas gracias, presidente. Señoría, bueno, creo que seguimos en la misma tónica. El otro día usted me hablaba de la inteligencia artificial, como que estábamos dejando a los artistas a un lado, cuando la implementación de la normativa de la inteligencia artificial le compete al Ministerio de Cultura; es una ley nacional e incluso, cuando no, europea. Usted es que todo lo lleva al mismo término; para usted todo lo que pasa en el universo, todo lo que pasa que no le gusta, es una cuestión de la presidenta Ayuso y de su Gobierno. Es decir, que los centros municipales, da igual del color que sean, que sea de cuál sea, pero si hay algo que no está funcionando, eso es culpa del Gobierno de Ayuso; que se corta un cable en no sé dónde, eso es culpa de la presidenta Ayuso; que hay un municipio en el que un programador de repente decide retirar, por las razones que sean, lo que sea, eso da igual, que da igual que sea en un municipio o que sea un tal, ¡esto es una cuestión de la presidenta de Ayuso y de su equipo! O sea, quiero decir que yo no sé por qué no acota usted. Yo le he dicho que, en la programación que desarrolla la Comunidad de Madrid... O sea, yo es que me atengo a las cuestiones que nosotros desarrollamos. Usted me habla y yo no creo que usted conozca a todos los alcaldes y que se haya recorrido los 179 municipios; lo dudo. (Rumores.) Bueno, el suyo también lo sería; no digo yo que no. Pero mire, le digo que yo trabajé con la anterior consejera, con Marta Rivera de la Cruz, y junto a ella recorrimos los 179 municipios. Ha sido la única consejera de Cultura que ha recorrido 179 municipios, y estuvimos distribuyéndonos absolutamente todo el trabajo que había de esos 179 municipios, porque los reconocimos, sí, los 179 municipios, y ahí estuvimos aplicando políticas de mejora. Gracias a eso, hoy en día hemos implementado muchísimas mejoras, y hay mucho campo por resolver todavía, por supuesto que sí, y eso fue dentro del Gobierno de la presidenta Isabel Díaz Ayuso, porque era una consejera de la presidenta Isabel Díaz Ayuso. Así que, bueno, yo lo único que le digo es que por qué no habla usted de las cuestiones que hace el Gobierno de la presidenta y deja usted a un margen todo lo que hacen los demás, sean de donde sean, vengan de donde vengan, sean cuestiones del Ministerio de Cultura, de Europa o de la Conchinchina. O sea, realmente se lo digo: hablemos de eso. Yo creo que, a lo mejor, a usted lo que le molesta es que, con este Gobierno, dentro del ámbito cultural, que es mi competencia, somos líderes, y líderes absolutos e indiscutibles a nivel nacional y también somos una de las grandes potencias culturales a nivel europeo; y diría más: estamos muy cerca de ser una gran potencia cultural a nivel internacional fuera de Europa. En eso es en lo que estamos trabajando, ese es nuestro trabajo y, por supuesto, la descentralización también; por eso estamos trabajando...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="20937" />
+          <seg>Tiene que ir concluyendo, señor director.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-cabrera-martin" ana="#guest #turno.duplica" xml:id="u40">
+          <pb n="20937" />
+          <seg>Por ejemplo, para que el Ministerio de Cultura permita que las ayudas a municipios lleguen a municipios de menos de 10.000 habitantes, y no solamente a aquellos municipios de menos de 5.000, que es lo que quiere el ministro de Cultura. Es importante que se amplíe, porque en realidad en los municipios hay una mayor densidad de población desde hace bastante tiempo...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="20938" />
+          <seg>Tiene que ir concluyendo, señor director general.</seg>
+        </u>
+        <u who="#director-general-de-cultura-e-industrias-creativas-cabrera-martin" ana="#guest #turno.duplica" xml:id="u42">
+          <pb n="20938" />
+          <seg>O sea, que estas son las cuestiones que hay, pero seguiremos en esta línea.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="20938" />
+          <seg>Muchas gracias, señor director general. En este caso, ya la próxima pregunta corresponde a otro director general, así que le agradecemos una vez más todos sus aportes a esta comisión y seguro que nos vemos el mes que viene. Muchas gracias. Ahora damos paso a la siguiente pregunta.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-5250/2024 RGEP.20710. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Alicia Torija López, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: planes que tiene previstos la Consejería para integrar la Agenda 2030 en el sector de cultura. Invitamos al director general de Patrimonio Cultural y Oficina del Español a que ocupe su lugar en la mesa de la comisión. (Pausa.) Bienvenido, señor director general, una semana más. En este caso la pregunta también corresponde al Grupo Parlamentario Más Madrid y le doy la palabra a la señora Torija para plantear la pregunta; adelante.</head>
+        <u who="#torija-lopez" ana="#regular #turno.intervencion" xml:id="u44">
+          <pb n="20938" />
+          <seg>Gracias, presidente. Buenas tardes. Bienvenido, señor director general. Le pregunto por los planes que tiene previstos la consejería para integrar la Agenda 2030 en el sector de la cultura. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="20938" />
+          <seg>Muchas gracias, señoría. Señor director general, tiene la palabra para responder.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u46">
+          <pb n="20938" />
+          <seg>Muchas gracias, señor presidente. Señorías, muy buenas tardes. Señora Torija, me va a permitir que, antes de entrar a desgranarle el objeto de su pregunta, yo creo que hoy es un día importante y quiero compartir con esta comisión que ya se ha iniciado esa subasta de la casa de Velintonia y que por fin tendrá comprador, porque ya la Comunidad de Madrid, cumpliendo su compromiso y la palabra del consejero, ha hecho esa puja, por lo que dentro de veinte días, en un sentido o en otro, ya veremos resuelta una de las reivindicaciones históricas de la cultura madrileña. Yo creo que, aunque no vaya con la pregunta, es una noticia importante para compartir con esta comisión.</seg>
+          <seg>En cuanto al objeto de la pregunta, voy a leerle textualmente lo que se ha hecho, hasta donde llegue, porque voy a empezar por el área de Cultura de mi compañero Gonzalo y voy a continuar por el Libro hasta que el señor presidente me diga “hasta aquí”, y el resto se lo contaré. Desde la Subdirección General de Bellas Artes está previsto iniciar un proyecto de huella de carbono en la Casa Museo Lope de Vega, después de haberlo desarrollado en el Museo Casa Natal de Cervantes entre el año 2019 y el año 2022. La huella de carbono como indicador de sostenibilidad ambiental está directamente</seg>
+          <seg>relacionada con el ODS 13, Acción por el clima. Nuestro objetivo es no solo la reducción de emisiones de gases de efecto invernadero, sino también la reducción de los consumos energéticos que se producen en el desarrollo de las actividades, y también la sensibilización de los grupos de interés, como son los visitantes y proveedores; por lo que medir este indicador de sostenibilidad permite incidir en otros ODS. ODS 4, Educación de calidad, ya que la función de los museos es transmitir conocimiento, y este puede ser desde la sostenibilidad. ODS 12, Producción y consumo responsable, con la incorporación de requisitos sostenibles en los pliegos técnicos. ODS 17, Alianzas para lograr los objetivos, con búsqueda constante de oportunidades para crear alianzas con otras organizaciones. ODS 11, Ciudades y comunidades sostenibles, fomentando un transporte sostenible.</seg>
+          <seg>Desde la Subdirección General de Programación e Industrias Culturales se trabajan los siguientes objetivos de desarrollo sostenible: ODS 7, Energía asequible y no contaminante. Dentro del Festival de la Hispanidad contaremos con generadores eléctricos Stage V con diésel renovable. Además, contaremos con dos escenarios en formato camión-escenario que en parte funcionan con placas solares instaladas en la parte superior del mismo. Por último, las carrozas de la cabalgata de la Hispanidad usarán biodiesel renovable. ODS 12, Producción y consumo responsable. En los pliegos se requiere el uso de generadores Stage V de última generación y combustible biodiesel renovable.</seg>
+          <seg>También voy a comentarle algunos de los planes previstos en torno a la Subdirección General del Libro, considerándolo como pilar fundamental de la cultura. Las bibliotecas son esenciales para alcanzar los ODS, especialmente aquellos relacionados con la alfabetización universal -objetivo 11- y acceso público a la información -objetivo 16-. Además de estos ODS transversales, presentes en todas las actividades culturales y de fomento de la lectura que se realizan en las bibliotecas, hay campañas y programas muy vinculados a otros ODS concretos. ODS 3, Salud y bienestar. Lee Madrid + 60 incluye talleres, clubes de lectura e itinerarios culturales para mayores de 60 años. Esta iniciativa está directamente relacionada con la meta 3.4, ya que promueve la salud mental, el envejecimiento activo y saludable y la prevención de enfermedades. Lee Madrid sin límites, en las bibliotecas Rafael Alberti, Luis Rosales y Miguel Hernández. Se desarrolla este programa destinado a personas con discapacidad intelectual, tanto menores como adultos. Incluye actividades como cuentacuentos, talleres o clubes de lectura fácil y se realiza en colaboración con diferentes instituciones que se sitúan en los distritos atendidos por estas bibliotecas. La campaña tiene un impacto positivo en el bienestar emocional y mental de las personas con discapacidad y contribuye a reducir su aislamiento y a mejorar su autoestima. Este programa también está muy relacionado con el ODS 10, Reducción de las desigualdades, ya que se promueve la inclusión social y la reducción de las barreras que enfrentan las personas con discapacidad. Lee Madrid en positivo, de próxima implantación, que se dirigirá a personas con sufrimiento emocional y problemas de salud mental, con talleres de prevención de adicciones para jóvenes que abordan la prevención del consumo de drogas, del juego patológico y el uso inadecuado de las TIC. Clubes de lectura temáticos; dentro de los clubes de lectura que se ofertan hay uno monográfico sobre salud mental en la literatura. Libros humanos, que es una campaña que se desarrolla en la biblioteca de Carabanchel Luis Rosales, en la que diversas personas comparten sus experiencias de vida. Es una iniciativa poderosa para promover la salud mental y el bienestar, contribuyendo al mismo tiempo al fortalecimiento comunitario. Lecturas compasivas en un club de lectura que se</seg>
+          <seg>desarrolla en las bibliotecas María Moliner y Luis Rosales, en colaboración con Comunidades Compasivas y Madrid Salud, en el que se trabajan textos sobre el proceso del duelo y el acompañamiento al final de la vida en un formato distendido como es la tertulia. Teatro de la salud, que es una actividad de promoción de la salud que tiene como objetivo fomentar hábitos saludables en la programación infantil mediante el teatro de guiñol como herramienta de difusión. Este trabajo común de instituciones de cultura y sanidad tiene lugar en la biblioteca Miguel Hernández.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="20940" />
+          <seg>Tiene que ir concluyendo, señor director general.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u48">
+          <pb n="20940" />
+          <seg>Iba a seguir con el ODS 4, Educación de calidad, pero aquí acabo y le facilito la información.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="20940" />
+          <seg>Muchísimas gracias, señor director general. Como sabe, ha agotado todo su tiempo; así que, señoría, tiene cuatro minutos y cincuenta segundos en un turno, y le doy la palabra.</seg>
+        </u>
+        <u who="#torija-lopez" ana="#regular #turno.replica" xml:id="u50">
+          <pb n="20940" />
+          <seg>Gracias. Los ODS no incluyen apenas la cultura; la Agenda 2030 casi no contempla la cultura en sus objetivos y sus metas, lo que no quiere decir que no esté presente precisamente desde su transversalidad. Esa visión amplia de la cultura que incluye el papel de la cultura en el desarrollo sostenible a través del patrimonio cultural, de las industrias creativas, de la cultura de los productos locales, de la creatividad, de la innovación, de las comunidades locales, está clara; se puede demostrar que la cultura es una gran aportación al desarrollo sostenible. Lo es la contribución que hace al producto interior bruto, la aportación que hace a la convivencia ciudadana, a la cohesión social, a la incidencia en el bienestar de la comunidad, pero cuando yo les oigo hablar de sostenibilidad y desarrollo sostenible, en realidad me parece que escucho palabras huecas, porque realmente no están siendo acompañadas de un posicionamiento claro y profundo por parte del Gobierno a esa transición sostenible de nuestro modelo cultural. ¿Por qué le digo eso? Porque la relatora de Naciones Unidas en el 2022 dice que ese modelo de desarrollo sostenible en cultura está vinculado a los derechos culturales, esos de los que ustedes han renegado aquí por activa y por pasiva. Uno teclea en la web de la Comunidad de Madrid planes que tengan que ver con los ODS o con la Agenda 2030 y lo que aparece todo es información anterior al 2023, es decir, a la legislatura anterior.</seg>
+          <seg>Voy a concretar alguna cosa a propósito del patrimonio, aprovechando que es usted el que me contesta, a propósito de esa guía que tienen sobre la sostenibilidad en el patrimonio cultural, esa guía de criterios: ¿la cuestión de los paneles solares usted cree que está resuelta? Hablan en la guía de los gemelos digitales, ¿tiene algún proyecto la Comunidad de Madrid de gemelo digital? Hablan de la metodología BIM, ¿me puede decir cuáles son los proyectos de la Comunidad de Madrid con la metodología BIM? En los presupuestos de 2025, desde luego, no hay ninguno. Habla la guía de promover desplazamientos sostenibles, promoviendo, por ejemplo, los carriles bici; o usar la reducción de plásticos y fomentar la economía circular. Yo la verdad es que me quedo estupefacta, ¡pero si votan en contra de todas las iniciativas que traemos en este sentido! Cuando la línea 11 de metro, esta que tiene que ver con la movilidad, destruye el patrimonio cultural, que es objeto de desarrollo sostenible,</seg>
+          <seg>precisamente además en una infraestructura hidráulica como el Real Canal de Manzanares, ¿estamos implementando los ODS? Hablan en esa guía también de implementar medidas para proteger el patrimonio de la masificación turística, y dicen que la medida es limitar y controlar los aforos. Cuando yo les traigo iniciativas que tienen que ver con las capacidades de carga, me dicen que eso no va con ustedes. Hablan en los objetivos, en su guía, de informar a los grupos de interés, puesto que la participación ciudadana, especialmente en cuestiones que tienen que ver con las intervenciones en patrimonio, son muy importantes, la inclusión, la participación. Cuando las asociaciones de Hortaleza le escriben solicitando la incoación como bien de interés patrimonial de la finca de Los Almendros y su respuesta es que inadmiten su solicitud porque no son sujetos de información pública, ¿eso favorece la participación, el compromiso, la toma de posiciones participativas que señala la Agenda 2030? En cuanto a identificar los riesgos asociados al cambio climático, que también lo pone en la guía y usted lo acaba de decir, ¿me puede decir cuáles son las acciones directas de su dirección general en este sentido? Porque nosotros hemos traído algunas relacionadas, por ejemplo, con los festivales, y no han sido bien recibidas, porque no eran tenidas en cuenta, o los objetivos de carbono o el uso de los plásticos. Sobre las instalaciones de climatización existentes, que también aparecen en la guía, ¿esto es para no aplicar o para aplicar el régimen sancionador, cuando se incumplen los BIC, como en la Plaza Mayor, que está llena de artefactos que tienen que ver con la climatización, que son ilegales? ¿O cuando habla la guía de la implementación de un sistema de iluminación artificial más eficiente se refiere a la iluminación modelo discoteca que tenemos en Madrid Río? ¿Dónde está todo lo que usted me ha contado en los presupuestos de 2025? En el 2021 les hicimos esta pregunta por escrito y nos contestaron parte de lo que usted me está diciendo; por ejemplo, esto que tiene que ver con la Dirección General del Libro. Venían varios enlaces y yo no sé si sabe que esos enlaces ya no existen. O sea, ahora mismo -insisto-, todos los enlaces que la Comunidad de Madrid nos ha proporcionado que tengan que ver con desarrollo sostenible están rotos. ¿Usted sabe que el órgano creado a tal efecto, un consejo asesor para el desarrollo de la Agenda 2030, no se ha reunido nunca, que no tiene un acta, no tiene una web? ¿A quién quieren engañar con esto? A ver si va a resultar que ustedes son más trumpistas que Trump. ¿Ustedes han visto la lista que ha publicado el Gobierno de Trump a propósito de las palabras y las líneas de trabajo en las que no se debe interferir, por ejemplo, patrimonio cultural; por ejemplo, sostenibilidad; por ejemplo, Agenda 2030? Me lo va a permitir, pero creo que cualquier conexión entre cultura y desarrollo sostenible pasa por entender la propia política cultural de un modo más sostenible y que, a nuestro juicio, pasa por poner en el centro cuestiones como la descentralización, la democracia cultural, la participación cultural, la cooperación, la inclusión y el ejercicio de los derechos culturales, que parece que les importa mucho.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="20941" />
+          <seg>Tiene que ir concluyendo, señoría.</seg>
+        </u>
+        <u who="#torija-lopez" ana="#regular #turno.replica" xml:id="u52">
+          <pb n="20941" />
+          <seg>Perfecto, acabo. Lo sostenible no es otra cosa que una apuesta por la igualdad, por la democracia y por la calidad de vida, que solo se entiende con la cultura. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="20941" />
+          <seg>Muchas gracias, señoría. Han agotado todos sus tiempos. Continúa con nosotros el director general de Patrimonio Cultural y Oficina del Español para la última pregunta del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-6481/2024 RGEP.24866. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª María del Mar Espinar Mesa-Moles, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Cómo va a proteger la Comunidad de Madrid los restos arqueológicos existentes en el Palacio del Monesterio? Se trata de una iniciativa del Grupo Parlamentario Socialista, de la señora Mar Espinar Mesa- Moles, pero, por el artículo 112.7 del Reglamento, tendrá la palabra otro diputado de su grupo parlamentario; en este caso, le doy la palabra al señor Rivero para formular la pregunta.</head>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u54">
+          <pb n="20942" />
+          <seg>Muchas gracias, presidente. Gracias, director general, por venir a responder a la pregunta. La pregunta trata sobre el yacimiento arqueológico que se encuentra en la finca de Monesterio que, como usted sabe, cubre unas 12 hectáreas a lo largo del río Guadarrama y que Carlos Caballero, que excavó allí en el año 97, descubrió una gran extensión de ruinas y de restos como, por ejemplo, una habitación calefactada. También Jesús Rodríguez Morales, que es un experto en calzada romana, sostiene que Monesterio es el asentamiento de Miaccum, y también, como usted sabe, está allí el palacio de Monesterio, que está totalmente en ruinas. Mi pregunta es qué van a hacer ustedes con los restos arqueológicos y también con el palacio. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="20942" />
+          <seg>Muchas gracias, señoría. Señor director general, tiene la palabra para exponer.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u56">
+          <pb n="20942" />
+          <seg>Muchas gracias, señor presidente. Señoría, yo pensaba sinceramente que la pregunta la iban a retirar, porque, en el momento que doña Mar Espinar la formuló, quizá tenía sentido, porque había algún movimiento, algún riesgo sobre aquel yacimiento en el que, afortunadamente, gracias a la intervención de la Administración, cumpliendo los mandatos que la ley le da, pues el yacimiento está en perfecto estado de conservación y bajo la atenta protección. Hay que decirle que, el que esa empresa haya decidido no actuar allí, no es por casualidad, entre otras cosas es por la negativa que desde la Dirección General de Patrimonio ha habido. Por eso yo entendía que esta pregunta ya estaba fuera de lugar; no obstante, encantado de contestarle, porque ahí una vez más se ha visto la fuerza, como este verano, que tuvimos la oportunidad en otro proyecto en Boadilla del Monte, de cómo la Dirección General de Patrimonio ejerce sus competencias, que son, entre otras, proteger el patrimonio, en este caso el patrimonio arqueológico.</seg>
+          <seg>Las nuevas clases de patrimonio han ampliado cuantitativa y cualitativamente los bienes que los ciudadanos reconocen como culturales: arqueología, fortificaciones de la Guerra Civil, patrimonio etnográfico, industrial, itinerarios históricos, caminos históricos, paisajes culturales, arquitectura contemporánea. A fecha de hoy existen en la Comunidad de Madrid 7.275 yacimientos arqueológicos y paleontológicos, 5.967 se incluyen dentro de la periodización tradicional y 1.308 son exclusivos del periodo de la Guerra Civil. La Dirección General de Patrimonio Cultural y Oficina del Español lleva años haciendo un considerable esfuerzo técnico y económico para inventariar -y con ello conocer- y proteger un patrimonio tan frágil como es el arqueológico y paleontológico, y este esfuerzo queda patente con los 7.275 yacimientos debidamente documentados, cuyo número excede con mucho los cómputos por</seg>
+          <seg>provincia de las demás comunidades autónomas. Como usted sabe, este inventario es necesario para que, en el caso de programarse cualquier otra obra particular o de infraestructura sobre cualquiera de estos yacimientos documentados, sea necesario, según recoge la Ley 8/2023 de Patrimonio Cultural, obtener un permiso que se otorga tras analizar el proyecto presentado a la Dirección General de Patrimonio Cultural. En dicho proyecto se especifican tanto las obras a realizar como las medidas necesarias para la conservación y puesta en valor de los restos excavados.</seg>
+          <seg>La finca Monesterio es uno de esos yacimientos documentados. En estos momentos no existe ningún proyecto en esos terrenos que ponga en peligro el yacimiento. No es necesario explicarle que la mejor arqueología preventiva es la programación de los proyectos de investigación y la no realización de excavaciones arqueológicas en los espacios naturales, sin presión urbanística, dejando los yacimientos conocidos como reserva arqueológica. Como dice la jefa del servicio, hay que dejar algo a los arqueólogos del futuro, porque tras las técnicas de hoy posiblemente vendrán nuevas técnicas que aporten otros datos que hoy, si explotáramos todos los yacimientos, pues posiblemente dejaríamos y perderíamos mucha de la información que nos pueden arrojar en un futuro.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="20943" />
+          <seg>Muchas gracias, señor director general. Señor Rivero, tiene la palabra.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="20943" />
+          <seg>Gracias, presidente. Claro, diciendo que hay que dejarles a los arqueólogos del futuro excavaciones, lo que hacen ustedes es eximirse de la responsabilidad que tienen de hacerlo ahora. Yo no sé si al director general le parece que el palacio en este estado está en perfecta conservación, como ha dicho usted. Le voy a enseñar más fotos. Supongo que usted habrá estado en la zona, no lo dudo, y que conoce bien la zona. Está plagado de nidos de aves, porque es una zona muy rica en fauna, pero es verdad que un palacio como este quizá debería estar mejor conservado por parte de la Comunidad de Madrid, porque es un palacio que se construye en el año 1503, que originariamente sirve de residencia de Isabel la Católica; Felipe II lo compra y además despobló el terreno -usted lo sabe; lo digo por si los ciudadanos nos están viendo-; a partir del 1612 se hace una reforma que deja el palacio como está; y en 2006 se declara como bien de interés.</seg>
+          <seg>Yo no sé, ahora que ha resaltado usted que van a pujar por la casa de Vicente Aleixandre, si también piensan comprar el terreno para restaurar el palacio y protegerlo, y así que no haya ningún otro proyecto futuro que amenace esta riqueza que tenemos en la Comunidad de Madrid. Ha mencionado usted la Ley de Patrimonio y yo se la voy a mencionar también, porque la Ley de Patrimonio exige a los propietarios, donde haya patrimonio, que mantengan esas propiedades en buen estado de conservación. Está claro que el palacio no lo está, y además la Ley de Patrimonio -Ley de Patrimonio que aprobaron ustedes en el año 2023-, en el artículo 101, en el punto 2, habla de la ejecución forzosa y de la ejecución subsidiaria. Es decir, ustedes pueden restaurar el palacio y luego pasarle la factura al propietario, ya que no hace absolutamente nada. ¿Pero qué hacen ustedes? Ya que habla de la Dirección General de Patrimonio, vamos a ver qué hacen ustedes desde la Comunidad de Madrid al respecto. Miren, mientras se presenta este macroproyecto, ahora, casualmente, la semana en la que activamos esta pregunta, casualmente, ¡es una equivocación del gerente de empresa!, después de que tienen hechos hasta los renders del proyecto. Esto no hay quien se lo crea, y le parecerá a usted, igual que a mí, irrisorio. Pero ustedes aprueban el año pasado una ley ómnibus en la que se contempla una reforma</seg>
+          <seg>de la ley del suelo, mientras este proyecto se está presentando; proyecto que se está presentando en un suelo en el que no se podía edificar, hasta la reforma suya, de su Gobierno, de la ley ómnibus. ¿Por qué? Porque la ley ómnibus establece que en este tipo de terreno sí se podría edificar si el proyecto se declara de interés regional. Es decir, hacen ustedes una reforma ad hoc para sus amiguetes los empresarios -esto ya nos suena- y encima, al final, gracias, no a la Dirección General de Patrimonio, señor director general, sino gracias a la presión vecinal y gracias a la presión de los grupos de la oposición, incluso de los ayuntamientos que ustedes gobiernan, que no estaban de acuerdo con ese proyecto, el proyecto se paraliza.</seg>
+          <seg>Miren, al final esto es lo de siempre: tienen ustedes un empresario amigo, el empresario tiene un macroproyecto, de hacer viviendas, de hacer hoteles, etcétera, que destruye el medio natural y el patrimonio, que es propiedad de todos los madrileños y de todas las madrileñas, ustedes cambian la ley para hacerle un favor a su amigo empresario, para que pueda hacer negocio, y al final quedan ustedes hasta mal, porque el empresario decide retirar ese macroproyecto, como he dicho, gracias a la presión vecinal. Miren, ustedes, en vez de obligar al empresario a que cumpla con la Ley de Patrimonio, o hacer ustedes la ejecución forzosa, lo que hacen es cambiar la ley del suelo, y ahora que ya han hecho el ridículo, después de ese cambio de la ley del suelo, a mí me gustaría saber si más allá de la actuación que hicieron para consolidar una ruina, tienen ustedes algún proyecto para recuperar el palacio y para que este espacio pueda ser del disfrute de los vecinos y de las vecinas de esta región y de todos los turistas que quieran venir a visitarnos en un entorno de turismo sostenible y de turismo de calidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="20944" />
+          <seg>Muchas gracias, señor Rivero; ha agotado todo su tiempo. Así que le queda al señor director general un último turno de dos minutos; tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u60">
+          <pb n="20944" />
+          <seg>Muchas gracias, señor presidente. Señor Rivero, bienvenido al mundo del patrimonio. Quizá esa bisoñez le hace usted caer en algunos errores tan así, tan gruesos, como decir que por qué no compramos Monesterio. ¿Y por qué no compramos los 7.274 que quedan, solamente de yacimientos arqueológicos? O sea, ¿por qué para usted es prioritario Monesterio y no los demás? O sea, entendemos que, si usted pone en duda y cuestiona lo de Velintonia, Velintonia es algo especial, por eso apostamos por Velintonia y no podemos apostar por el resto de yacimientos. Creo que ha sido una reivindicación histórica de personas de su grupo y no sé qué pensarán cuando usted viene hoy a comparar Velintonia con el resto de patrimonio. Yo creo que no estaría cómodo hoy aquí. Pero mire usted, ustedes que hablan mucho de la lista del patrimonio, de la lista roja del patrimonio... (Rumores.) Pero usted ya lo ha mencionado... ¿Hoy no? Pues qué casualidad que este aparece en verde, que Hispania Nostra no lo considera de patrimonio. ¿Por qué? Porque se ha actuado correctamente, y el hecho de que haya flora y que haya fauna, eso no quiere decir que el bien no esté protegido. Quizá la flora y la fauna es una forma de proteger ese bien. Entonces, ¿usted qué pretende?, ¿que quitemos a los cernícalos primilla que hay allí, especie protegida?, ¿que quitemos algunas especies autóctonas que han crecido y que están sirviendo para proteger ese bien? Quizá esa bisoñez que yo le achaco es la que le hace cometer estos errores, porque el tema de patrimonio no es cuestión de proteger, rehabilitar y poner en valor; hay muchas formas de proteger el patrimonio que no pasan exclusivamente por</seg>
+          <seg>comprar, sino obligar al que tiene la responsabilidad de hacerlo, y en este caso la Comunidad de Madrid lo está haciendo con el propietario de Monesterio. Usted se arroga hoy que, gracias a su pregunta, el empresario da marcha atrás; ¡enhorabuena!</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="20945" />
+          <seg>Muchas gracias, señor director general, ha cumplido perfectamente con su tiempo y le agradecemos una vez más su presencia en esta comisión, y seguramente nos volveremos a ver en la próxima. Muchas gracias. Pasamos al último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u62">
+          <pb n="20945" />
+          <seg>¿Algún ruego? (Pausa.) Señora Torija.</seg>
+        </u>
+        <u who="#torija-lopez" ana="#regular #turno.intervencion" xml:id="u63">
+          <pb n="20945" />
+          <seg>Sí, yo tengo un ruego. Creo que en alguna otra ocasión he expresado que estaría bien que en la Comisión de Cultura hiciésemos salidas culturales. Me hago eco aquí de las cosas que hacemos a veces en la Comisión de Turismo y nos acaba de llegar, supongo que a todos, esa apertura de visitas que se hace al yacimiento de los Neandertales, que yo creo que es una de las joyas que tenemos en la Comunidad de Madrid. En el periodo de sesiones anterior tuvimos aquí al director del proyecto, Enrique Baquedano; yo creo que es mucho mejor que en vez de que Enrique Baquedano viniese aquí a contarnos las novedades de proyecto, sería que pudiésemos organizar desde esta comisión una visita. Entonces, me gustaría que lo valoren, que lo promuevan y que cristalicemos esa visita. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u64">
+          <pb n="20945" />
+          <seg>Me parece estupendo el ruego. En concreto, en este tema, si quiere, pues lo coordinamos desde la Mesa de la comisión, nos ponemos en contacto con Baquedano para concertar una posible visita al valle.</seg>
+        </u>
+        <u who="#torija-lopez" ana="#regular #turno.intervencion" xml:id="u65">
+          <pb n="20945" />
+          <seg>Bueno, al valle y al propio yacimiento. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u66">
+          <pb n="20945" />
+          <seg>Lo hablamos y lo comentamos, que mejor sabrá Baquedano qué podemos ver y qué no podemos ver, pero a mí me parece bien. Lo hablamos con él y lo expongo, si quieren, en el grupo de los portavoces y la Mesa de la Asamblea para que podamos coordinar una fecha, y lo que nos conteste. Cualquier ruego de este tipo, no hay ningún problema y me parece que es necesario, que aporta a la comisión y es un aporte muy positivo. ¿Algún ruego más?, ¿alguna pregunta? (Pausa.) Pues levantamos sesión. Muchas gracias, señorías.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 16 horas y 59 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
