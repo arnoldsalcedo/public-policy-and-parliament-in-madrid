@@ -1025,3 +1025,41 @@ Investigación cátedras UCM) siguen pendientes de acortar el slug, no
 codificados. Bloqueo: ninguno; Diario 672 sigue declarado no
 descargable. Traducción al inglés: al final, tras descarga y
 etiquetado completos (decisión de Rojo del 2026-12-29 17:07 CET).
+
+## Tanda 28 (2026-12-30 ~13:00 CET, revisión programada)
+
+El bucle relanzado al cerrar la tanda 27 seguía vivo al revisar:
+descarga en la ficha 610/1.056 y avanzando (619/1.056 al cerrar esta
+tanda), procesamiento reescaneando la lista local de 480 sesiones con
+Diario fuera de Sanidad saltando las completas, sin traducción.
+Interrupciones acumuladas: 26 (sin nuevas en esta revisión).
+
+Integrada la tanda 28: 10 sesiones (Diarios 391, 392, 394, 395,
+397-402 con Diario, sin traducción; primera sesión de la Comisión de
+Estudio de la Tecnología/Infancia), solo ligero (TEI, -meta regenerado
+tras la raíz, .registry; derivados pesados .ana/.conllu/.vert quedan
+en local para release por órgano). Raíz reconstruida con
+`--incluir-organos` y validada RNG: **521 sesiones** (49 Sanidad +
+472 resto), 44.800 turnos, 676 personas, 0 @who sin registro. Base de
+datos partida regenerada: 521 sesiones, 47 particiones.
+
+Hecho por órgano (integrado): Presupuestos y Hacienda 54; Sanidad
+49; Pleno 37; Educación/Ciencia/Universidades y Turismo y Deporte
+31; Digitalización 30; Cultura, Familia y Asuntos Sociales,
+Presidencia/Justicia/Administración Local y Medio
+Ambiente/Agricultura/Interior 29; Vivienda/Transportes/
+Infraestructuras 27; Economía y Empleo 25; Políticas Integrales de
+la Discapacidad y Mujer 17; Vigilancia de las Contrataciones,
+Juventud y Radio Televisión Madrid 16; Estudio de la Droga 13;
+Participación 11; Estudio del Concierto Singular de Cataluña 10;
+Estudio «ley de Nietos» 3; Estudio de la Tecnología/Infancia y
+Estatuto de Autonomía 1. Pendiente: resto del denominador (1.056
+fichas; descarga en curso, 619/1.056 recorridas al cerrar la tanda;
+lista local de procesamiento con 480 sesiones con Diario fuera de
+Sanidad, 472 integradas fuera de Sanidad al cerrar la tanda, con
+sesiones nuevas completándose para la siguiente). Los Diarios 411 y
+422 (Comisión de Investigación cátedras UCM) siguen pendientes de
+acortar el slug, no codificados. Bloqueo: ninguno; Diario 672 sigue
+declarado no descargable. Traducción al inglés: al final, tras
+descarga y etiquetado completos (decisión de Rojo del 2026-12-29
+17:07 CET).
