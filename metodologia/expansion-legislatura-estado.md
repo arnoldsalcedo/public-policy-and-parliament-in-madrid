@@ -1335,3 +1335,38 @@ el slug, no codificados. Bloqueo: ninguno; sesiones no descargables
 declaradas en la tanda 30. Traducción al inglés: al final, tras
 descarga y etiquetado completos (decisión de Rojo del 2026-12-29
 17:07 CET).
+
+## Tanda 35 y trigesimoprimera interrupción (2026-12-30 ~17:35 CET, revisión programada)
+
+El bucle vivo en la tanda 34 murió de nuevo: descarga ya completa
+(1.056/1.056 fichas, 974 PDF, 80 sin transcripción, 2 errores
+declarados) y procesamiento parado tras el Diario 88 (el 89 quedó a
+medias), sin procesos vivos al revisar a las 17:27 CET. Relanzado de
+forma reanudable y sin traducción: bucle vivo, las completas se saltan
+y el Diario 89 se completó en esta pasada. Interrupciones acumuladas:
+31.
+
+Integrada la tanda 35: 22 sesiones (Diarios 67-74, 76-89, sin
+traducción), solo ligero en `ejemplo-tei/<organo>/<año>/` (TEI,
+-meta, .registry; derivados pesados .ana/.conllu/.vert en local para
+release por órgano). Raíz reconstruida con `--incluir-organos` y
+validada RNG: **678 sesiones** (49 Sanidad + 629 resto), 57.774
+turnos, 809 personas, 0 @who sin registro. Base de datos partida
+regenerada: 678 sesiones, 80 particiones.
+
+Hecho por órgano (integrado): Presupuestos y Hacienda 74; Pleno 57;
+Sanidad 49; Familia y Asuntos Sociales, Educación/Ciencia/
+Universidades, Medio Ambiente/Agricultura/Interior y Turismo y
+Deporte 40-41; Digitalización 39; Presidencia/Justicia/
+Administración Local y Cultura 38; Vivienda/Transportes/
+Infraestructuras 36; Economía y Empleo 33; Políticas Integrales de
+la Discapacidad 23; Mujer, Juventud, Vigilancia de las Contrataciones
+y Radio Televisión Madrid 21; Participación 15; Estudio de la Droga
+13; Estudio del Concierto Singular de Cataluña 10; Estudio «ley de
+Nietos» y Estatuto de Autonomía 3; Estudio de la Tecnología/Infancia
+2. Pendiente: 204 sesiones del denominador cerrado de 882 con Diario.
+Bloqueo: ninguno; sesiones no descargables declaradas en la tanda 30
+y Diarios de la Comisión de Investigación cátedras UCM con slug
+demasiado largo pendientes de acortar. Traducción al inglés: al final,
+tras descarga y etiquetado completos (73 sesiones con `-en.xml` ya
+existente; decisión de Rojo del 2026-12-29 17:07 CET).
