@@ -1432,3 +1432,27 @@ Comisión de Investigación cátedras UCM con slug demasiado largo
 pendientes de acortar. Traducción al inglés: al final, tras descarga
 y etiquetado completos (73 sesiones con `-en.xml` ya existente;
 decisión de Rojo del 2026-12-29 17:07 CET).
+
+## Tanda 38 (2026-12-30 19:46 CET, revisión programada)
+
+El bucle relanzado en la tanda 37 murió de nuevo nada más arrancar
+(solo llegó a saltar la primera sesión completa, Diario 1), sin
+procesos vivos al revisar a las 19:42 CET; descarga ya completa
+(1.056/1.056 fichas, 974 PDF, 80 sin transcripción, 2 errores
+declarados). Relanzado de forma reanudable y sin traducción a las
+19:43 CET (`setsid nohup`): bucle vivo, saltando las completas.
+Interrupciones acumuladas: 34.
+
+Sin sesiones nuevas que integrar en esta revisión (`integrar_tanda.py
+--dry-run`: 0 nuevas): se mantiene lo integrado en la tanda 37,
+**705 sesiones** (49 Sanidad + 656 resto), 60.341 turnos, 835
+personas, raíz RNG válida de la tanda 37, base de datos partida de
+705 sesiones / 80 particiones.
+
+Pendiente: 177 sesiones del denominador cerrado de 882 con Diario
+(705 procesadas e integradas contando Sanidad). Bloqueo: ninguno;
+sesiones no descargables declaradas en la tanda 30 y Diarios de la
+Comisión de Investigación cátedras UCM con slug demasiado largo
+pendientes de acortar. Traducción al inglés: al final, tras descarga
+y etiquetado completos (73 sesiones con `-en.xml` ya existente;
+decisión de Rojo del 2026-12-29 17:07 CET).
