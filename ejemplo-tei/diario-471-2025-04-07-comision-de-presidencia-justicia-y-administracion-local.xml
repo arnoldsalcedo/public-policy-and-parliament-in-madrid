@@ -1,0 +1,536 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-04-07-comision-de-presidencia-justicia-y-administracion-local-471" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 471, Comisión de Presidencia, Justicia y Administración Local, 2025-04-07 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Presidencia, Justicia y Administración Local</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Presidencia, Justicia y Administración Local, 2025-04-07</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="85" xml:lang="es">85 intervenciones</measure>
+        <measure unit="words" quantity="10773" xml:lang="es">10773 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 471</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-04-07">2025-04-07</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="8">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="8">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="75">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="160">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="85">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Presidencia, Justicia y Administración Local</name>
+          <date when="2025-04-07">2025-04-07</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 15 horas y 33 minutos).</note>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenas tardes, señorías. Se abre la sesión, de conformidad con el artículo 64.2 del Reglamento, se ruega a los portavoces de los grupos parlamentarios que comuniquen las sustituciones que se hayan producido. ¿En el Grupo Parlamentario Vox?</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Ninguna. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>¿En el Grupo Parlamentario Socialista?</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Buenas tardes, ninguna sustitución. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>¿Por el Grupo Parlamentario Más Madrid?</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Doña Alicia Torija sustituye a Pablo Padilla.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Muchas gracias. ¿Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#menendez-medrano" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Buenas tardes. Ninguna.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Vamos a pasar al primer punto del orden del día. Como siempre, he de recordar que el tiempo máximo de tramitación de la pregunta es de diez minutos a repartir entre el diputado autor de la pregunta y el representante del Gobierno que contesta. Les recuerdo que tanto el diputado como el representante del Gobierno tienen cinco minutos a repartir en tres turnos. Ruego al ilustrísimo señor don Ángel San Gregorio Marinas, director general de Atención al Ciudadano y Transparencia, que suba a la mesa. (Pausa.) Buenas tardes, director, bienvenido.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-685/2025 RGEP.2015. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Hugo Martínez Abarca, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo valora el Gobierno la presentación del organigrama de altos cargos de la Comunidad de Madrid que aparece en el Portal de Transparencia? Tiene la palabra el ilustrísimo señor don Hugo Martínez Abarca, diputado del Grupo Parlamentario Popular, cuando quiera, señoría. (Pausa).</head>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u10">
+          <seg>Bueno, de Más Madrid. (Pausa.) Da igual, porque como mi pregunta es con tanto guante blanco que se entiende la confusión. Precisamente, en un momento de polarización, de falta de consensos en una Asamblea en la que muchas discutimos de forma agria, la pregunta sobre cómo valora la presentación del organigrama de los altos cargos de la Comunidad de Madrid que aparece en el Portal de Transparencia va con infinita bondad, porque seguro que usted me dice que está bien y yo le voy a decir que está bien. Pero mi pregunta va sobre si todas las personas que aparecen en el Portal de Transparencia como altos cargos son altos cargos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="21624" />
+          <seg>Muchas gracias, señoría. Para contestación tiene la palabra en representación del Gobierno el ilustrísimo señor don Ángel San Gregorio Marinas, director general de Atención al Ciudadano y Transparencia; cuando quiera, director.</seg>
+        </u>
+        <u who="#director-general-de-atencion-al-ciudadano-y-transparencia-san-gregorio-marinas" ana="#guest #turno.intervencion" xml:id="u12">
+          <pb n="21624" />
+          <seg>Buenas tardes, señora presidenta. Señorías. Señor Martínez Abarca, en relación con su pregunta sobre la presentación del organigrama de la Comunidad de Madrid en el Portal de Transparencia y centrándome exclusivamente en las competencias de esta Dirección General, le indico que valoro muy positivamente la información que se ofrece sobre esta materia.</seg>
+          <seg>Este portal publica datos detallados y actualizados sobre la organización autonómica y los altos cargos de la Administración regional, utilizando diferentes recursos para que la información sea accesible, o sea que cualquiera pueda llegar a ella y fácil de entender, es decir que una vez llegues a ella, obviamente, comprendas la información que estás viendo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="21624" />
+          <seg>Muchas gracias. Tiene la palabra el señor Martínez Abarca en su turno de réplica.</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="21624" />
+          <seg>Pues sí, la verdad es que muchas veces está bien ordenada y es fácil de comprender. Por ejemplo, yo estoy viendo el perfil que aparece de Miguel Ángel Rodríguez Bajón y pone: altos cargos. Entonces, a mí, que soy una persona que tiene sus dificultades de comprensión, esto me parece muy sencillo de comprender. Si aparece así debe ser que Miguel Ángel Rodríguez Bajón es un alto cargo, incluso aparece cuál es su alto cargo, jefe de Gabinete de la presidenta de la Comunidad de Madrid. Entonces, uno ve, además, que cumple todos los requisitos de la Ley de Transparencia de los Altos Cargos, vienen aquí sus gastos protocolarios en dietas y gastos de viaje, que son bastantes. No viene ningún evento ningún día de abril, entiendo que no hace nada, lo que no se entiende luego es cómo gasta tanto en dietas viajes, restaurantes y tal, pero, bueno.</seg>
+          <seg>Claro, uno llega a la conclusión de que, efectivamente es un alto cargo; repito, un alto cargo que se denomina jefe de Gabinete de la presidenta de la Comunidad de Madrid y, por lo tanto, fue nombrado mediante un decreto del Gobierno, no se saltó la legalidad. Pero ¿saben lo que nos pasa luego a nosotros? Que nosotros hemos pedido que comparezca en esta misma comisión Miguel Ángel Rodríguez, y la Mesa de la Asamblea nos dice que no, que no es un alto cargo, y nuestra sorpresa es alta porque, efectivamente, los datos vienen ordenados y fáciles de comprender. Es más, si es un alto cargo está sometido -y esa es una virtud lingüística de la normativa de la Comunidad de Madrid- al código ético de los altos cargos de la Administración de la Comunidad de Madrid, y, por lo tanto, nosotros deberíamos poder traerle aquí para que nos explique su grado de cumplimiento del código ético, que incluye entre sus valores, en el artículo 3, letra c, la ejemplaridad, evitando cualquier acción u omisión que vaya en menoscabo del prestigio de la Administración. Este código ético de los altos cargos, como Miguel Ángel Rodríguez, incluye entre sus principios el respeto a los derechos fundamentales, a las libertades públicas y el trato respetuoso y directo con los ciudadanos y sus organizaciones representativas. Es decir, que, por ejemplo, cuando en un programa de televisión una ciudadana cuenta</seg>
+          <seg>cómo su madre murió en una residencia, un alto cargo de la Comunidad de Madrid no saldría diciendo que esa señora miente y que su madre no estuvo nunca en una residencia, porque se le aplicaría el código de altos cargos y se le cesaría.</seg>
+          <seg>Un alto cargo de la Comunidad de Madrid tampoco amenazaría a los periodistas de elDiario.es, por sacar un caso de corrupción de la presidenta diciendo: “Os vamos a triturar, vais a tener que cerrar, que os den. Idiotas”. Que ha sido censurado por la Federación de Asociaciones de Periodistas de España, la asociación de la prensa de Madrid, Reporteros sin Fronteras y Sindicato de Periodistas. Y nosotros, como control al Gobierno, podríamos traerle aquí a comparecer o podríamos traer una proposición no de ley para pedir que el Gobierno, que tiene competencias para su nombramiento y cese, como alto cargo que es, pudiera destituirle.</seg>
+          <seg>Ya le digo que estoy de acuerdo con usted. Aquí pone que es un alto cargo, y lo pone porque es un alto cargo, lo que no se entiende es una Mesa, que parece del Parlamento de Hungría, censurándonos preguntas para poder controlar a los altos cargos de la Administración de la Comunidad de Madrid.</seg>
+          <seg>Ya le digo que parecería una pregunta del Grupo Parlamentario Popular, porque estoy completamente de acuerdo con usted, está bien ordenado, fácil de comprender, pone alto cargo, ergo es un alto cargo. Lo que no es fácil de comprender es el funcionamiento autoritario de esta Asamblea de Madrid.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="21625" />
+          <seg>Muchas gracias. (Pausa).</seg>
+        </u>
+        <u who="#menendez-medrano" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="21625" />
+          <seg>Presidenta, por el artículo 114, sobre la dignidad de nuestro grupo, ¿puedo hacer una intervención? (Pausa.) Ha dicho textualmente el señor Martínez Abarca, por sacar un caso de corrupción de la presidenta, le ruego que lo rectifique porque no hay ningún caso de corrupción de la presidenta. (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="21625" />
+          <seg>Es la que encabeza el grupo parlamentario.</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="21625" />
+          <seg>Perdón, separación de poderes, presidenta de la Comunidad de Madrid. Grupo parlamentario, separación de poderes, por favor.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="21625" />
+          <seg>Pero no pierde, señoría, su condición de diputada por ser la presidenta de la Comunidad de Madrid, no pierde su condición.</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.replica" xml:id="u20">
+          <pb n="21625" />
+          <seg>Pero el diputado se ha referido a alusiones al grupo parlamentario, y está hablando de la presidenta de la comunidad.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="21625" />
+          <seg>Y a cada uno de sus miembros.</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.replica" xml:id="u22">
+          <pb n="21625" />
+          <seg>No lleva razón. No lleva razón.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="21626" />
+          <seg>¿Señor Martínez Abarca, va a retirar las palabras de los casos de corrupción de la presidenta?</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="21626" />
+          <seg>Si en el Congreso de los Diputados al Partido Popular le pidieran que retirara cada cosa que dice de ese tenor. Sabemos que hay delitos fiscales que ella ha protegido, que ha utilizado a este señor, que es un alto cargo de la Comunidad de Madrid y, por lo tanto, lo ha utilizado como presidenta de la Comunidad de Madrid para proteger de...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="21626" />
+          <seg>¿Retira sus palabras o no las retira?</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u26">
+          <pb n="21626" />
+          <seg>¡Obviamente no! ¡Obviamente no!</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="21626" />
+          <seg>Señor San Gregorio, tiene la palabra en turno de dúplica.</seg>
+        </u>
+        <u who="#director-general-de-atencion-al-ciudadano-y-transparencia-san-gregorio-marinas" ana="#guest #turno.duplica" xml:id="u28">
+          <pb n="21626" />
+          <seg>Usted conoce mejor que yo la tramitación parlamentaria. Le recuerdo que la Mesa de la Asamblea, de la que ustedes forman parte, es la encargada de admitir a trámite las preguntas de respuesta oral en comisión que presentan sus señorías. Después el Gobierno, a través de los viceconsejeros o directores generales competentes por razón de la materia acude a las comisiones a dar cuenta de la información requerida. Otra cuestión, que deduzco por su intervención, es que el trabajo que se realiza en esta Dirección General, en mi Dirección General, no despierte mucho interés. Pero por respeto a todo el esfuerzo que hay detrás, y ya que me ha citado yo voy a informar de algunas iniciativas que hemos puesto en marcha para seguir mejorando los servicios públicos.</seg>
+          <seg>Acabamos de iniciar la tramitación del nuevo decreto del Sistema Integral de Información y Atención al Ciudadano, que reforzará y modernizará la paleta de canales y servicios. Por cierto, a ella se puede acceder para el tratamiento y consulta y, desde hoy mismo, hacer las aportaciones que se considere a través del Portal de Participación de la Comunidad de Madrid. Y, además, le recuerdo que puede realizar el seguimiento de su tramitación en el apartado de huella normativa del Portal de Transparencia, un hecho que nos dio un premio, una distinción de la Red Académica de Gobierno Abierto, y que no todas las Administraciones tienen en marcha.</seg>
+          <seg>También hemos ampliado el Servicio de Oficina Móvil de Atención al Ciudadano, desde el 2 de diciembre, llegando a todos los municipios de menos de 20.000 habitantes, incluido el Ayuntamiento de Casarrubuelos, acudimos por primera vez a los cincuenta municipios menos poblados de la región, le puedo ampliar toda la información cuando lo considere, o si lo prefiere, pregunte directamente a los ayuntamientos que disfrutan de este recurso. Y así podríamos seguir con muchísimas iniciativas que creo que son de mucho interés para poder discutir o comentar en esta comisión. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="21626" />
+          <seg>Muchas gracias. Tiene la palabra, en su segundo turno de réplica, el ilustrísimo señor Martínez Abarca; le informo de que le resta un minuto.</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="21626" />
+          <seg>Muy brevemente. Me despierta muchísimo interés, precisamente, por eso, nosotros hemos hecho todo lo posible para que los organismos de transparencia</seg>
+          <seg>de la Comunidad de Madrid fueran independientes del Gobierno, porque nos parece interesantísima la labor de transparencia que tiene que hacer un Gobierno. Nos parece fundamental para una labor democrática. Fíjese si nos despierta interés que hemos traído esta pregunta, precisamente, porque nos apoyamos en lo que ustedes publican, por suponer que está bien publicado y que llevan ustedes razón. Precisamente, estamos diciendo que su portal nos parece la evidencia de que en esta Asamblea se nos trata de una forma autoritaria para impedir el control al Gobierno.</seg>
+          <seg>Por cierto, con lo que he dicho de Miguel Ángel Rodríguez parece que no le he faltado el decoro a nadie. Con lo que estoy totalmente de acuerdo, porque he dicho obviedades. Nada más. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="21627" />
+          <seg>Para finalizar y contestando a su señoría, en su tercer turno de réplica, tiene la palabra el director general.</seg>
+        </u>
+        <u who="#director-general-de-atencion-al-ciudadano-y-transparencia-san-gregorio-marinas" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="21627" />
+          <seg>Bueno, pues nada más que aportar. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="21627" />
+          <seg>Muchas gracias. Para sustanciar la segunda de las preguntas del orden del día, ruego a la Ilustrísima señora doña Alejandra Alonso Bernal, directora general de Recursos Humanos y Relaciones con la Administración de Justicia, que suba a la mesa y ocupe el lugar del compareciente. (Pausa.) Buenas tardes, directora, bienvenida. Sustanciamos la segunda de las preguntas del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-840/2025 RGEP.2494. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Raquel Barrero Alba, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: informar sobre las medidas que la Comunidad de Madrid toma para el cumplimiento de la cadena de custodia de las muestras tomadas por los médicos forenses del Instituto de Medicina Legal. Señoría, tiene la palabra para formular su pregunta.</head>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u34">
+          <pb n="21627" />
+          <seg>Muchas gracias, presidenta. Buenas tardes, doña Alejandra, muchas gracias, nuevamente, por venir. Mi pregunta va a hacer referencia a la cadena de custodia, y permítanme que antes de que conteste, haga un poco hincapié en qué es la cadena de custodia y la importancia de esta. Está recogida en la Ley de Enjuiciamiento Criminal, como sabrán, y determina las directrices que tienen que seguir para la recogida, traslado y envío a los laboratorios las evidencias de las escenas o de las muestras que se tomen sobre un sujeto. Es un conjunto de actos que tienen que estar documentados y lo que intentan es determinar la trazabilidad de la integridad y de la fiabilidad de todas esas muestras que se han recogido.</seg>
+          <seg>En los procesos penales, la mayoría de las muestras en escena las recogen las Fuerzas y Cuerpos de Seguridad, es decir, la Policía Nacional o la Guardia Civil. Ellos tienen unos protocolos muy</seg>
+          <seg>claros y tienen una cadena de custodia muy estricta, porque de ello va a depender que esa prueba después sea válida en el procedimiento penal. Pero hay otro grupo de funcionarios que recogen estas muestras, que son los médicos forenses, que, como sabe, pues, dependen de la Comunidad de Madrid y en este caso es la Comunidad de Madrid la que tiene que determinar, pues, los medios, las infraestructuras y los protocolos que deben seguir estos profesionales, que están transferidos a la Comunidad.</seg>
+          <seg>¿Qué tipo de muestras recogen los forenses? Pues, quizás, las más frecuentes son las biológicas, es decir, semen, saliva y células epiteliales, para determinar el ADN, o sea, los perfiles genéticos, y compararlo bien con una muestra indubitada de una víctima o de un agresor o agresores o bien para formar parte de un banco de datos que está recogido en la Ley Orgánica 10, de 2007 -creo- . Estas muestras cada vez son más frecuentes, porque, como sabe se está aplicando un protocolo sanitario denominado Código Visem, en justicia, y cada vez se recoge mayor cantidad de muestras en casos de agresiones sexuales. También pueden ser recogidas muestras químico, toxicológicas, de orina o de cabello que son trasladadas a los laboratorios.</seg>
+          <seg>Pues, bien, estas muestras, que recogen los médicos forenses, son embaladas, son recogidas siguiendo un protocolo del Instituto de Medicina Legal. Pero mi pregunta es sobre ese traslado o almacenamiento para posterior traslado a los laboratorios, bien al Instituto Nacional de Toxicología o bien a los laboratorios de la Policía o de la Guardia Civil. Ahora intervienen muchas más personas, además, existe el problema de que estas muestras casi nunca son trasladadas por los funcionarios de los juzgados ni por las fuerzas de seguridad, sea Policía o Guardia Civil, que ya no acuden a los centros hospitalarios, porque no hace falta que medie denuncia para recoger estas muestras, y como no hace falta que medie denuncia, son recogidas por los médicos forenses y llevadas al juzgado.</seg>
+          <seg>Por tanto, mi pregunta es la siguiente: ¿con qué recursos y condiciones de almacenamiento seguro cuentan las dependencias de las distintas clínicas médicos forenses de los juzgados de guardia y si existe un transporte seguro que garantice que estas muestras llegan intactas al laboratorio y si existe, como antes existía, un registro e identificación de las personas que recogen las muestras y que realizan el transporte? Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="21628" />
+          <seg>Muchas gracias, señoría. Para su contestación, en representación del Gobierno, tiene la palabra la Ilustrísima señora Doña Alejandra Alonso Bernal. Directora general, cuando quiera.</seg>
+        </u>
+        <u who="#directora-general-de-recursos-humanos-y-relaciones-con-la-administracion-de-justicia-alonso-bernal" ana="#guest #turno.intervencion" xml:id="u36">
+          <pb n="21628" />
+          <seg>Muchas gracias, señora presidenta. Buenas tardes, señorías. Señora Barrero, me acaba de hacer una pregunta totalmente distinta a la que me han formulado en el orden del día de hoy; si nos acogemos al tenor literal de la pregunta parlamentaria, por la que ustedes me citan hoy, es informar sobre las medidas que la Comunidad de Madrid toma para el cumplimiento de la cadena de custodia de las muestras tomadas. Y, efectivamente, y dado como usted debería de saber, en tanto en cuanto ha prestado servicios durante muchos años en el Instituto de</seg>
+          <seg>Medicina Legal y Ciencias Forenses de Madrid, la Comunidad de Madrid no es la responsable del cumplimiento de la cadena de custodia de esas muestras tomadas por los médicos forenses, el órgano responsable del seguimiento y del cumplimiento de esa cadena de custodia es el Instituto de Medicina Legal y Ciencias Forenses de Madrid. En cuanto a órgano técnico, que es el propio que dicta y elabora esos protocolos e instrucciones.</seg>
+          <seg>En ese sentido, le puedo relatar -creo que usted lo sabe- que hay distintos protocolos, que se encarga de dar cumplimiento el IML, por ejemplo, el procedimiento a seguir en el Instituto de Medicina Legal y Ciencias Forenses en casos de asistencia médico forense a víctimas de delitos contra la libertad e integridad sexual. De fecha 29 de junio de 2022. El protocolo de instrucción de la dirección del IML relativa al envío de muestras de objetos de análisis por parte del Instituto Nacional de Toxicología, que data del 18 de julio de 2022, o bien la comunicación de la dirección del Instituto de Medicina Legal relativa a la gestión centralizada del traslado de muestras del Servicio de Clínica Médico Forense y de patología forense, de fecha 20 de julio de 2022. Muchas gracias, señoría.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="21629" />
+          <seg>Muchísimas gracias, señora Alonso Bernal. En turno de réplica, tiene la palabra la Ilustrísima señora doña Raquel Barrero; le informo, señoría, de que le resta un minuto.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.replica" xml:id="u38">
+          <pb n="21629" />
+          <seg>Un minuto, nada muy, muy rápido. Evidentemente, existen los protocolos a los que me he referido respecto a la recogida, embalaje y envío, pero el almacenamiento, lugar donde se almacenan las muestras, dependerá de las infraestructuras de las que se haya dotado al Instituto de Medicina Legal por parte de la Comunidad de Madrid. A mí me parece alarmante que pueda ser un almacenamiento vulnerable de estas muestras y, sobre todo, el traslado, el tipo de transporte. Porque entiendo que es la Comunidad de Madrid quien ha tenido que determinar en qué transporte se realiza el traslado de estas muestras, y no depende de un Instituto de Medicina Legal, o bien si el Instituto le ha trasladado a la Comunidad de Madrid qué tipo de transporte se puede realizar, si es un transporte externalizado, si es una empresa y qué requisitos deben cumplir estas empresas. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="21629" />
+          <seg>Muchas gracias. En dúplica interviene la señora directora general de Recursos Humanos y Relaciones con la Administración de Justicia; cuando quiera.</seg>
+        </u>
+        <u who="#directora-general-de-recursos-humanos-y-relaciones-con-la-administracion-de-justicia-alonso-bernal" ana="#guest #turno.duplica" xml:id="u40">
+          <pb n="21629" />
+          <seg>Muchas gracias, presidenta. Señora Barrero, le voy a explicar lo que yo creo que usted debería saber, pero, bueno, en lo relacionado con la cadena de custodia no se preocupe que se lo cuento. Las muestras, como usted me decía, se obtienen por parte del médico forense o bien del técnico especialista de autopsias, en este caso en presencia del médico forense, en el caso de las muestras biológicas y no biológicas obtenidas en el curso de agresiones sexuales, el embalaje y formularios, así como la custodia de las mismas en condiciones óptimas de temperatura, se realiza de acuerdo con los procedimientos e instrucciones que les he señalado anteriormente. Las muestras obtenidas en el curso de la realización de la autopsia judicial se relacionan en un documento específico firmado por el médico forense que la práctica y también por el técnico</seg>
+          <seg>especialista. Las muestras obtenidas en el curso de la autopsia judicial, en caso de estar incluidas en formol, se remiten acompañadas de los respectivos cuestionarios dinámicos para su análisis, quedando en custodia en el propio servicio de patología hasta su salida.</seg>
+          <seg>En el caso de obtención de muestras en el curso de la autopsia judicial para estudios comparativos e incluso criminalísticos, se le hace entrega personalmente a policía científica, firmando el correspondiente documento de recepción por parte de sus componentes. La entrega de las muestras a la empresa habilitada para su transporte al Instituto Nacional de Toxicología se realiza cumplimentando el documento correspondiente de cadena de custodia y el transporte de las muestras se realiza todos los días en la semana, en virtud de un contrato que tenemos elaborado en la Dirección General de tres anualidades desde el año 2024 hasta el próximo 2026 por un importe total de 145.479 euros, se realiza en los 21 partidos judiciales este traslado de muestras, además, con la especificidad que aparece en el portal de contratación, que ustedes lo pueden contemplar de ser envases terciarios, neveras para el transporte de las muestras en cada una de las sedes señaladas en el pliego, junto con toda la documentación acreditativa de la cadena de custodia. El método del embalaje consiste en un contenedor biológico de plástico rígido con clasificaciones cumpliendo normativas de la Unión Europea, y en los envases terciarios, neveras llevarán frigolines, esto es, acumulaciones de frío cuando sean necesarios, a juicio del Instituto de Medicina Legal y Ciencias forenses de Madrid.</seg>
+          <seg>En cuanto a lo que usted me refería de la falta de espacio, claro, señoría, con esto volvemos a lo de siempre, la ley del “sí es sí”, pues bueno, hemos vuelto a topar con la ley del sí es sí, y el Ministerio no previó en el momento en que elaboró esta ley de que, claro, las mujeres tienen muchos años para poder, evidentemente denunciar. Y ¿qué han hecho las Fuerzas de Cuerpos de Seguridad del Estado, pues han comunicado a las comunidades autónomas con competencias transferidas que ellos ya no recogen más muestras porque evidentemente no tienen espacio, soltando la patata caliente, de nuevo, a las comunidades autónomas, nosotros hemos modificado nuestros protocolos y nos hemos adaptado a esa nueva circunstancia. Por lo tanto, señoría, cumplimos todas las normas europeas, y nuestros profesionales y la empresa que lo realiza cumplen con todas las medidas de seguridad necesarias para garantizar esa cadena. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="21630" />
+          <seg>Muchas gracias, directora general. Para sustanciar la siguiente pregunta, ruego a ilustrísimo señor don José Tortosa de la Iglesia, director general de Inversiones y Desarrollo Local, que suba a la mesa. (Pausa.) Buenas tardes, director, bienvenido. Pasamos a sustanciar la siguiente pregunta.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-1104/2025 RGEP.3602. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Alicia Torija López, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cuál es la situación actual de las obras de "Consolidación estructural del pabellón IDM" en el municipio de Velilla de San Antonio que se enmarcan dentro del Plan Prisma 2002-2011? Señoría, cuando quiera, para formular la pregunta, tiene la palabra.</head>
+        <u who="#torija-lopez" ana="#regular #turno.intervencion" xml:id="u42">
+          <pb n="21631" />
+          <seg>Buenas tardes, muchas gracias. Para evitar que cuente usted aquí hoy su versión de los antecedentes de esta obra los voy a exponer yo de manera muy breve. Estamos hablando del Prisma 2008/2011, que, luego, después de una malversación manifiesta de muchas de sus intervenciones y externalizaciones, ha devengado en el actual PIR. En 2018, muchos años después de esto, la Comunidad de Madrid sacó a concurso esta actuación, pero la empresa adjudicataria renunció a llevar a cabo las obras. El Ayuntamiento realizó todas las peticiones solicitadas por la Comunidad de Madrid con el coste que eso supuso, la Comunidad se comprometió a adjudicar la actuación a una nueva empresa, pero eso no fue así. Así que volvemos al día de la marmota. Años de conversaciones y reuniones en las que se ha insistido en encontrar una solución para poder acometer las obras, que suponían un importe de 333.000 euros. Pasan los años y esto no es gratis en una estructura deteriorada, la falta de resistencia del terreno y la heterogeneidad del mismo llevaba provocando durante años asientos diferenciales con la consecuente aparición de fisuras y desplomes en pilares y fachadas. Es decir, una situación crítica.</seg>
+          <seg>Ante la importancia de los daños en el edificio y la dejadez de la Comunidad de Madrid, en lo referente a estas obras que, tras 15 años seguían sin ejecutarse, el Gobierno municipal de un municipio de menos de 20.000 habitantes. Es decir, de esos de los que ustedes se llenan la boca en decir que les ayudan, tuvo que invertir casi 800.000 euros para llevar a cabo esta actuación. Así que pasamos de un presupuesto de algo más de 300.000 euros a uno de casi 800.000 euros por el abandono de la Comunidad de Madrid, porque los precios no eran los mismos en el 2011, que podían ser a partir del 23, ya que se había producido un incremento de los costes, pero también porque el deterioro del edificio había llegado a un punto que casi podemos decir que era dramático en el sentido de irreversibilidad si no se actuaba con urgencia.</seg>
+          <seg>Entonces nuestra concejala de Gobierno que hoy nos acompaña, se reúne con el viceconsejero de Administración Local y en esa reunión se le explica la situación que sin duda no debía resultarle ajena dadas sus anteriores competencias. Fruto de aquella reunión, don José Antonio Sánchez comentó que se comprometía a encontrar una solución y que él venía a hacer bien las cosas. Reconoció en aquella reunión que debía hacerse cargo al menos de la cantidad que recogía el proyecto inicial. Desde entonces ha pasado más de un año. El Gobierno de Velilla no ha tenido ninguna propuesta ni alternativa para poder recuperar al menos parte del presupuesto municipal que se tuvo que invertir para poder acceder con seguridad al único pabellón municipal con el que cuentan los vecinos y vecinas de Velilla.</seg>
+          <seg>No se trata ya de reembolsar un importe, Ustedes saben que el pabellón sigue necesitando muchas mejoras y que podrían acometerse con el importe de esa actuación pendiente. Sin embargo, después de más de quince años desde que se dio de alta, no tenemos noticias de la Comunidad de Madrid. Les pido que no me cuenten, que intentaron sacar la licitación y que ya no se puede hacer nada porque la obra se ha ejecutado desde el ayuntamiento. ¿A cuánto está hoy la palabra de viceconsejero?</seg>
+          <seg>La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, aseguró del pasado mes de octubre que en su Gobierno van a hacer un esfuerzo ímprobo para mejorar y innovar en las instalaciones deportivas de la región, algo que lleva en su programa electoral. Pero la realidad es que es difícil cuando no existe ni siquiera un inventario, cuando esa parte no está presupuestada dentro de la Consejería de Turismo y Deporte. Yo lo comprendo, tienen que llevárselo todo al PIR para llegar a esos 1.000 millones de anuncios que nos machacan repetidamente. Tuvieron que sacar hace poco esta guía para explicarnos cómo funcionan las inversiones en instalaciones deportivas, la verdad es que en infraestructuras deportivas ni hay un plan ni hay un mapa.</seg>
+          <seg>Me gusta también otro anuncio de 2024, la Comunidad de Madrid ha invertido casi 30 millones para construir y mejorar infraestructuras deportivas en 58 municipios, sale en la foto el consejero de esta comisión, pero casualidad lo hace en un ayuntamiento del Partido Popular. Nosotras les hemos pedido por escrito ese listado de inversiones y no hemos obtenido respuesta. ¿A cuánto se vende el anuncio publicitario o el folleto de lo que no es verdad en inversiones? ¿Dónde está todo eso reflejado en los presupuestos de 2025?</seg>
+          <seg>La realidad es que la Comunidad de Madrid tiene abandonados en muchos aspectos a los vecinos de Velilla, como municipio tienen los mismos derechos que el resto de los municipios de la Comunidad de Madrid, no son vecinos de segunda, desde las cuatro actuaciones del Prisma a las que no se referían. Se han ejecutado solo dos, no solamente esta, también está pendiente la de la piscina municipal. Por favor, no nos digan que es imposible hacer esto, porque les recuerdo que hay otro problema en la iglesia de Pinto, de las mismas fechas, que también tenía que ver con el Prisma, es decir, de un programa que tenía 15 años de antigüedad. Y ahí sí, como el ayuntamiento es suyo, sí han encontrado una solución. Les pregunto: ¿las ayudas o la gestión de su insolvencia y sus posibles errores se resuelven igual para todos los ayuntamientos, o es mejor para los ayuntamientos del PP que para el resto? Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="21632" />
+          <seg>Muchas gracias, señoría. Ha consumido sus cinco minutos en la formulación, no sé si lo sabe. (Pausa.) Bien, pues para la contestación tiene la palabra, en representación del Gobierno, el ilustrísimo señor don José Tortosa de la Iglesia, director general de Inversiones y Desarrollo Local; cuando quiera.</seg>
+        </u>
+        <u who="#director-general-de-inversiones-y-desarrollo-local-tortosa-de-la-iglesia" ana="#guest #turno.intervencion" xml:id="u44">
+          <pb n="21632" />
+          <seg>Gracias, presidenta. Entiendo que es un solo turno, entonces ¿no? Gracias, señoría. Buenas tardes a todos. Bueno, en primer lugar, le agradezco que me diga usted lo que yo tengo que contestar, se lo agradezco, pero yo contestaré lo que me corresponda, como usted pregunta lo que lo corresponda. Yo creo que es una cuestión de cortesía parlamentaria, que estoy seguro de que usted respetará, como es lógico, nos conocemos hace mucho tiempo y ya nos hemos visto en muchos foros.</seg>
+          <seg>Preguntaba usted en su pregunta, cuál es la situación actual de las obras de consolidación estructural del pabellón IDM en el municipio de Velilla San Antonio, comienza diciendo que las ha ejecutado el ayuntamiento y luego termina diciendo que la actuación está pendiente. No, mire usted,</seg>
+          <seg>señoría, es muy sencillo. El objeto de la actuación consolidación estructural del pabellón IDM perteneciente al Prisma 8-11 se encuentra ejecutada por el Ayuntamiento de Velilla de San Antonio. Según consta en Dirección General, el Ayuntamiento de Velilla de San Antonio licitó la ejecución de la obra con un proyecto de ejecución redactado por el técnico José Luis Gutiérrez Málaga.</seg>
+          <seg>Mire, el edificio es municipal, es una infraestructura municipal, y como usted muy bien conoce, porque me consta, las obligaciones de conservación y mantenimiento de las infraestructuras le corresponden a los ayuntamientos, en este caso como titular, y usted lo sabe muy bien, porque hemos discutido sobre estos temas muchas veces; este es un edificio de unos veinte años, donde las últimas actuaciones que a nosotros nos consten son del año 99 y del año 2001, mientras que se pidió el alta en el 2011, que la tuvo en el 2012 y tan solo pretendía esta actuación recalzar la cimentación dados los vencimientos de la infraestructura municipal que construyó el ayuntamiento, que hizo el ayuntamiento y que mantiene y conserva el ayuntamiento.</seg>
+          <seg>Como usted ha dicho, esta actuación se llegó a licitar, se llegó a adjudicar, pero la empresa constructora decidió no proseguir y se tuvo que resolver. El contrato de la ejecución de la obra, por lo tanto, se decidió encargar el nuevo proyecto a Tragsatec, través de un encargo medio propio, resultando que el técnico José Luis Gutiérrez Málaga redacta el proyecto, proyecto que luego coge el ayuntamiento y decide bajo su riesgo y ventura, licitar y ejecutar la obra sin comunicación a la Comunidad de Madrid, ni del inicio, ni del final de la obra.</seg>
+          <seg>A nosotros no nos consta ni que esté terminada, ni cómo se ha terminado ni en que ha consistido. Hemos tenido que hacer un estudio de la situación y hemos comprobado que el proyecto tiene el mismo objeto, lo ha redactado el mismo técnico, si bien han incorporado una serie de cuestiones eléctricas, de baja tensión, etcétera, que no vienen al caso ahora mismo.</seg>
+          <seg>Por lo tanto, la actuación tal y como la dio de alta, solicitada por el ayuntamiento, no se puede ejecutar, pues, ya está ejecutada. ¿Qué es lo que hacemos en estas situaciones, porque casualmente Velilla de San Antonio tiene tres actuaciones en esta situación? Hemos modificado, como usted conocerá también el decreto, en julio del año pasado y hemos habilitado la posibilidad de estos supuestos en los que ahora es imposible la ejecución, porque ya está ejecutado el objeto del contrato y, por lo tanto, nos estamos sentando con los municipios, son pocos, uno de ellos, por ejemplo, es Velilla de San Antonio, con otra actuación que ya usted ha comentado, que ya está cerrada con ellos, porque lo que vamos a hacer es coger la asignación de esta actuación y hacer lo que el Ayuntamiento considere y estime necesario y conveniente en el mismo ámbito y siempre con la misma finalidad.</seg>
+          <seg>Por lo tanto, ni tratamos distinto a los vecinos de Velilla de San Antonio ni de ningún otro municipio. La casuística ha llevado a esta situación. Bueno, es lo que hay, y hemos puesto todos los medios posibles desde la dirección general, incluyendo la modificación del decreto para Velilla de San Antonio, y están ayudando tanto a nivel técnico como a nivel político a que el ayuntamiento pueda con ese importe hacer una actuación en el pabellón PDMI. Nada más, gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="21634" />
+          <seg>Muchas gracias, señor Tortosa de la Iglesia. Para sustanciar la siguiente pregunta, ruego a la ilustrísima señora doña Cristina Menéndez Álvarez, directora general de Cooperación con el Estado y la Unión Europea, que suba a la mesa y ocupe el lugar del compareciente. (Pausa.) Buenas tardes, directora, bienvenida. Pasamos a la siguiente pregunta.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-1403/2025 RGEP.4703. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª María Tatiana Jiménez Liébana, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: valoración que hace el Gobierno de su presencia en el 164º Pleno del Comité Europeo de las Regiones los días 19 y 20 de febrero de 2025. Cuando quiera, puede formular la pregunta.</head>
+        <u who="#jimenez-liebana" ana="#regular #turno.intervencion" xml:id="u46">
+          <pb n="21634" />
+          <seg>Gracias, presidenta. Buenas tardes, señora directora general, bienvenida, gracias por comparecer. Le preguntamos hoy por la sesión plenaria 164 del Comité Europeo de las Regiones de febrero del 25. Somos conscientes de que la semana pasada ha habido una nueva sesión, la 165. Sabemos que usted ha asistido, hemos visto alguna publicación en redes sociales, lo cual nos parece positivo porque es importante que se conozca lo que hace la Comunidad de Madrid en este órgano de representación. Lo que ocurre es que no aparece en su agenda de trabajo, su agenda pública, y le recuerdo que como alto cargo de la Comunidad de Madrid está obligada a publicar su agenda de trabajo. Y, bueno, pues, hemos tenido dificultad, porque debe haber algún error en la conexión de su agenda con la agenda pública, que no aparece su participación en el Comité de las Regiones ni el de abril, ni el de febrero, ni alguna otra de sus reuniones institucionales.</seg>
+          <seg>La pregunta, por tanto, sobre el pleno de febrero podría aparecer anacrónica. Pero, bueno, como usted sabe, estaba prevista para una comisión en el mes de marzo a la que no le fue posible asistir por estar en un viaje institucional. Intuimos que para acompañar a la presidenta en su viaje institucional a Londres, aunque tampoco nos consta, y, en cualquier caso, nos interesa mucho esta reunión de febrero por su carácter simbólico, ya que marca el origen de este nuevo mandato correspondiente a los próximos cinco años, establece el nuevo buró, las comisiones de trabajo y las líneas de actuación, aunque si quiere introducir algún elemento que venga a cuento y que esté relacionado con la reunión de la semana pasada, pues también estaremos encantados de escucharla.</seg>
+          <seg>También le adelanto que desde este grupo parlamentario nos gustaría que, de forma en cierto modo periódica, pueda venir a compartir en esta comisión la actividad de la Comunidad de Madrid en este órgano de representación. A veces por las dinámicas parlamentarias y por los tiempos es difícil concretar que sean pura actualidad, pero vamos a intentarlo. Y, en este caso vamos a lo concreto, sabemos que en esta primera sesión constitutiva la presidenta Ayuso no estuvo, y nos gustaría conocer su valoración sobre las nuevas líneas de trabajo en general y en concreto de las comisiones SEDEC y CIVEX de las que la Comunidad de Madrid, si no me equivoco, forma parte y cuáles son nuestros objetivos en este órgano para este nuevo mandato. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="21635" />
+          <seg>Muchas gracias, señoría. Para su contestación, en representación del Gobierno, tiene la palabra la Ilustrísima señora doña Cristina Menéndez Álvarez, cuando quiera.</seg>
+        </u>
+        <u who="#directora-general-de-cooperacion-con-el-estado-y-la-union-europea-menendez-alvarez" ana="#guest #turno.intervencion" xml:id="u48">
+          <pb n="21635" />
+          <seg>Gracias, presidenta. Buenas tardes, señorías. En primer lugar, quiero agradecer al Grupo Parlamentario Socialista por invitarme a dar traslado ante esta comisión del pleno del Comité Europeo de las Regiones que tuvo lugar en Bruselas los días 19 y 20 de febrero. Un pleno, como saben, especialmente significativo para los que formamos parte de esta institución ya que se constituya el octavo mandato del Comité Europeo de las Regiones para el periodo 2025-2030, un nuevo mandato muy relevante ante el momento tan crítico que estamos viviendo a nivel internacional, lo cual constituye una gran oportunidad para los que formamos parte de las instituciones europeas para demostrar y para reafirmar la unidad y utilidad del proyecto europeo. Pero este nuevo mandato, además, se enmarca en el proceso de renovación de las instituciones europeas a raíz del nuevo periodo legislativo de la Comisión Europea y del Parlamento Europeo. Y, al igual que estas dos instituciones, el Comité Europeo de las Regiones será también por un periodo de cinco años de mandato, hasta el año 2030.</seg>
+          <seg>En relación con este nuevo mandato, permítanme informarles brevemente de las principales líneas de su nueva estructura. Fruto del gran ejemplo de entendimiento entre las dos principales fuerzas políticas de la institución, la concejala del Ayuntamiento de Budapest y candidata por el Grupo Socialista Europeo, la señora Kata Tutto, y el presidente de Andalucía y candidato por el Grupo Popular Europeo, don Juan Manuel Moreno Bonilla, han sido designados, como saben, los nuevos presidentes del Comité Europeo de las Regiones para el periodo 2025-2030.</seg>
+          <seg>Como novedad, y desde un gran sentido de la responsabilidad y para darle continuidad al mandato de cinco años, independientemente de quién presida en cada momento el Comité, los dos presidentes electos tienen la intención de desarrollar una copresidencia de facto, aunque formalmente se alternarán así durante el primer periodo de legislatura -señala- será la señora Kata Tutto la presidenta formal del Comité Europeo de las Regiones mientras que el señor Moreno Bonilla será el vicepresidente primero de la institución en los dos años y medio, estos se alternarán siendo el señor Moreno Bonilla presidente del Comité Europeo de las Regiones y la señora Kata Tutto la vicepresidenta primera.</seg>
+          <seg>Por último, permítanme informarles que durante esta sesión constitutiva se designaron también los nuevos miembros de la Mesa y se constituyeron las nuevas comisiones que vuelven a ser las mismas que las seis comisiones del mandato anterior. Es decir, la Comisión CIVEX, la Comisión SEDEC, la Comisión ENVE, la Comisión NAT y la Comisión ECOM, la Comisión COTER. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="21635" />
+          <seg>Muchas gracias, directora. Le comunico que ha gastado cinco minutos en la contestación, no tendría tiempo para la duplica. Por lo tanto, la señora Jiménez Liébana tiene cuatro minutos para su turno de réplica. (Rumores.) Ah, perdón, es al contrario, los cuatro eran los que ha gastado, le quedan cincuenta y seis segundos. (Rumores).</seg>
+        </u>
+        <u who="#directora-general-de-cooperacion-con-el-estado-y-la-union-europea-menendez-alvarez" ana="#guest #turno.duplica" xml:id="u50">
+          <pb n="21636" />
+          <seg>Perdone, presidenta, yo creo que no he gastado los cinco minutos.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="21636" />
+          <seg>Voy a comprobarlo. (Pausa).</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.replica" xml:id="u52">
+          <pb n="21636" />
+          <seg>Por mi parte, señora presidenta, si la directora general lo ha contado, no hay problema, prefiero que pueda contestar.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="21636" />
+          <seg>Muy bien. Gracias, señoría, es su turno. Igual se sumaron los dos turnos. En cualquier caso, le resta un minuto, señora Jiménez.</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.replica" xml:id="u54">
+          <pb n="21636" />
+          <seg>Gracias, directora general, por la explicación. Coincidimos en la importancia de participar en este órgano que cobra más importancia que nunca en el refuerzo del proyecto europeo. Por eso nos hubiera gustado que la presidenta hubiera asistido a esta sesión constitutiva, como estaban los presidentes autonómicos de Andalucía, Castilla-La Mancha, Extremadura, Murcia, Galicia, Cantabria, Aragón, y que apoyara la nueva Presidencia compartida. Lo que no sabemos es qué hubiera pasado si hubiera asistido, ya que su historial de participación es, o poco relevante o en ocasiones suele utilizarlo como altavoz partidista para su confrontación nacional, que llega a ser incluso cuestionada por eurodiputados del propio Partido Popular Europeo, como puede ser en materia de cohesión social y fiscal.</seg>
+          <seg>También nos preocupa que la Comunidad de Madrid se aleje bastante de los objetivos de la Unión Europea en algunos casos, como, por ejemplo, y ya terminó presidenta, en materia del Pacto Verde Europeo, que es una prioridad también en el Comité de las Regiones. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="21636" />
+          <seg>Muchas gracias, señoría. En turno de dúplica interviene doña Cristina Menéndez Álvarez.</seg>
+        </u>
+        <u who="#directora-general-de-cooperacion-con-el-estado-y-la-union-europea-menendez-alvarez" ana="#guest #turno.duplica" xml:id="u56">
+          <pb n="21636" />
+          <seg>Gracias, señoría. Bueno, como sabe, la Comunidad de Madrid está perfectamente representada en el Comité Europeo de las Regiones por la directora general de Asuntos Europeos y Cooperación con el Estado.</seg>
+          <seg>Permítame contarle que, además del nuevo mandato que constituimos en los días 19, 20 de febrero, aprobamos una serie de dictámenes. En concreto, el dictamen sobre cómo la programación del desarrollo local participativo después de 2027 podría contribuir a una mejor aplicación de la visión a largo plazo para las zonas rurales de la Unión Europea. Un dictamen relativo a una industria europea de la defensa fuerte. Y un dictamen relativo al apoyo a las pymes en las cadenas de valor regionales para fomentar la economía de proximidad. A este dictamen la Comunidad de Madrid presentó una enmienda que fue aprobada, en la que instábamos a la Comisión Europea a adoptar medidas de fomento de la economía de proximidad sin que constituya esto un coste adicional para las pymes o regulación excesiva.</seg>
+          <seg>Asimismo, tuvimos un debate con el presidente del Consejo, Antonio Costa, con el vicepresidente de la Comisión Europea y comisario de Cohesión y Reforma, Rafael Fito, y con el comisario de Energía y Vivienda, Dan Jorgensen. Además, tuvo lugar la ceremonia de entrega del premio alcalde Pawel Adamowicz, que este año se otorgó al alcalde de Kiev, Vitali Klitschko, por su compromiso con la libertad y el Estado de derecho en tiempos de guerra. Durante esta ceremonia contamos además con la participación de la Comisaria de ampliación, Marta Cos, y con la diputada del Partido Popular Europeo, Magdalena Adamowich.</seg>
+          <seg>Y ya que estamos, y como decía usted anteriormente, aprovecho para informarles de que la semana pasada tuvo lugar el nuevo pleno del Comité Europeo de las Regiones, en concreto el 2 y 3 de abril, en el que la Comunidad de Madrid, como usted sabe, tuvo la oportunidad de intervenir para instar a la Comisión Europea una mayor firmeza a la hora de situar el sector agroalimentario como sector estratégico en el pilar de la competitividad europea. Además, se aprobaron varios dictámenes y tuvimos un interesante debate con el vicepresidente de la Comisión Europea y Comisario de Cohesión y Reformas, Rafael Fito, así como con el antiguo primer ministro Enrico Letta.</seg>
+          <seg>No sé si me queda más tiempo. Pero, en definitiva, señorías, esta nueva legislatura, como saben, constituye un contexto sumamente importante para las regiones y entidades locales para que alcemos la voz e influyamos en el nuevo proceso legislativo europeo que acaba de comenzar. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="21637" />
+          <seg>Muchas gracias, directora. Para las dos siguientes preguntas ruego al señor Carazo Gil, director general de Reequilibrio Territorial, que suba a la mesa. (Pausa.) Buenas tardes, director. Pasamos a la siguiente pregunta.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-1696/2025 RGEP.5849. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Juan Ignacio Varela-Portas Orduña, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: se pregunta por los proyectos que se van a llevar a cabo a través de los Grupos de Acción Local de la Comunidad de Madrid. Cuando quiera, señoría.</head>
+        <u who="#varela-portas-orduna" ana="#regular #turno.intervencion" xml:id="u58">
+          <pb n="21637" />
+          <seg>Gracias, presidenta. Gracias, señor Carazo. En el periodo 23-27 se han asignado de los Fondos Leader algo más de 3 millones para Galsinma, algo más de 3,5 y medio para el ADI Sierra Oeste y 2 millones para ARACOVE. Son cantidades considerables y nos gustaría saber el estado de elaboración y desarrollo de las diferentes estrategias de desarrollo local participativo de cada uno de los grupos de acción local, así como de las convocatorias derivadas.</seg>
+          <seg>También nos gustaría saber si hay algún estudio o informe de impacto real de los proyectos del periodo 2014-2022, porque nuestra sensación es la de que son fondos cuyo impacto real sobre el</seg>
+          <seg>territorio es muy difícil de medir, y si tienen alguna intención o solicitud de ampliar el número de grupos de acción local existentes en la actualidad.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="21638" />
+          <seg>Muchas gracias. Para contestar, en representación del Gobierno, tiene la palabra el director general de Reequilibrio Territorial; cuando quiera, director.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorial-carazo-gil" ana="#guest #turno.intervencion" xml:id="u60">
+          <pb n="21638" />
+          <seg>Buenas tardes a todos. En primer lugar, quiero agradecer la pregunta porque es bueno dar a conocer los grupos de acción local. Quiero expresarle también que se ha hecho alusión por su grupo al señor viceconsejero, que no está aquí, haciéndole una crítica. Pues le voy a coger el guante y le voy a decir que gracias al señor viceconsejero y a la entrada del señor viceconsejero, en su día, como director general, y al desarrollo que ha habido desde entonces, se han creado dos direcciones y hemos batido el récord en ejecución presupuestaria en Administración Local.</seg>
+          <seg>Otra de las cosas que hemos logrado es, efectivamente, atraer a la Administración Local, a la Dirección General de Reequilibrio Territorial y los grupos de acción local, lo que creemos que es un acierto. Y, además, estamos bastante satisfechos con la nueva Estrategia que vamos a llevar, que es, en definitiva, cumplir el objetivo que quiere la Unión Europea, y que, además, es en el que cree la Comunidad de Madrid, que es apostar por el desarrollo económico y por el ámbito privado, es decir, en hacer que estos Fondos sirvan para el objetivo claro del desarrollo económico del tejido empresarial del ámbito rural. Ese es el objetivo de esta nueva Estrategia y así se han marcado por parte de la dirección esas exigencias de mínimos que tienen que ir al ámbito privado. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="21638" />
+          <seg>Muchas gracias, director. En turno de réplica interviene el señor Varela-Portas.</seg>
+        </u>
+        <u who="#varela-portas-orduna" ana="#regular #turno.replica" xml:id="u62">
+          <pb n="21638" />
+          <seg>Gracias. Para empezar, hay que señalar que mientras ARACOVE tiene muy bien publicada y explicada su estrategia en la web, ADI Sierra Norte y Galsinma no tienen ninguna información sobre el período 23-27, y en los convenios suscritos con la Comunidad de Madrid se establece la obligatoriedad de tener una web con toda la información actualizada.</seg>
+          <seg>Sabemos que este 14 de abril hay una reunión en Zarzalejo, un acto en el que se supone que se va a presentar esa Estrategia, y hay un documento, que es muy poco asequible, que tiene 162 páginas, pero dicha estrategia no está expuesta ni explicada y, dicho sea de paso, tiene unos objetivos muy poco innovadores.</seg>
+          <seg>En cuanto a Galsinma, sabemos que la estrategia está parada en la Consejería, y nos gustaría que nos precisara a qué se debe esa demora, estamos ya a mitad del segundo año del programa y no sabemos qué es lo que no convence a la Dirección General de esa estrategia.</seg>
+          <seg>Estas preguntas son muy pertinentes porque son célebres algunos de los proyectos frustrados que han generado pérdida de fondos y deudas a los GAL, los grupos de acción local, desde aquel famoso tren turístico de Lozoya, el Translozoya, creo que se llamaba, hace más de quince años, y que aún están</seg>
+          <seg>pagado los ayuntamientos de la Sierra Norte, pasando por el bluf del campo de golf del Molar, hasta llegar a la planta de compostaje de Cabanillas de la Sierra, que está teniendo a día de hoy serios problemas para ejecutar y justificar la subvención. O el popular Cicla Madrid, del que no ha quedado ni rastro en la Sierra Oeste, como ha quedado muy poco de toda la millonada que se invirtió en establecimientos de turismo rural en el Programa 713, o por volver al presente, la renuncia del Ayuntamiento de Zarzalejo a los fondos otorgados para instalar un punto limpio.</seg>
+          <seg>Por tanto, yo le pediría que fuese un poquito más concreto en sus informaciones. ¿Con qué criterios asigna los Fondos la Dirección General del Programa? ¿Hay algún procedimiento para ir revisando cantidades según el éxito de las convocatorias y proyectos? ¿Cuáles han sido los proyectos con cargo al presupuesto de 2024 para los tres GAL? ¿Cuál ha sido el grado de ejecución de los recursos asignados para los grupos de acción local? ¿Qué proyectos están operativos para 2025? En suma, ¿qué seguimiento hace la Dirección General -real no teórico- para la correcta utilización de los Fondos que provienen de la Unión Europea?</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="21639" />
+          <seg>Muchas gracias, señoría. Tiene la palabra el señor Carazo Gil.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorail-carazo-gil" ana="#guest #turno.duplica" xml:id="u64">
+          <pb n="21639" />
+          <seg>En primer lugar, ya sabe usted que yo no tengo problema en hablar de la Comunidad de Madrid, pero, para empezar, por hacerle espóiler, he de decir que la nueva estrategia la empezamos nosotros ahora; es decir, todavía no hemos hecho ningún control ni desarrollo de ningún proyecto, porque no existen todavía; acabamos de aprobar las tres estrategias, ¡las tres! En lo que estamos ahora es en empezar a desarrollar la autorización de los nuevos proyectos.</seg>
+          <seg>Yo le cuento. Lo que se ha hecho desde la Dirección General de Reequilibrio Territorial es tomar la decisión de ir a máximos para dar el destino al tejido empresarial. Es decir, 65 por ciento de financiación en proyectos de productivo, proyectos para las empresas, e ir a máximos, si es posible, que no nos permiten más del 60 por ciento, que luego se puede ir a máximos, para el desarrollo de productivos. Qué quiero decir con esto, que como mínimo, tenemos que ir al 60 por ciento, y si podemos ir a más, iremos a más. El control es continuo, pero es que todavía no estamos desarrollando los proyectos, cuando empecemos a hacer las líneas de subvención, ahí lo controlaremos.</seg>
+          <seg>Usted me está hablando de una mala gestión o de que no le han gustado determinados proyectos. Y le digo que los grupos de acción local son independientes de la Comunidad de Madrid, yo lo siento, a lo mejor, usted no lleva muy bien la independencia, pero está desarrollado por entes públicos que son ayuntamientos y, por otro lado, por entidades privadas que son las empresas. Lo que nosotros hacemos es, en función de que cumplan lo que se ha tasado en las estrategias, se les abona el dinero, como no podía ser de otra manera, y si no se puede no se lo damos, eso es lo que hace la Comunidad de Madrid, porque cumple la ley, y, sobre todo, las subvenciones.</seg>
+          <seg>Vuelve usted a cuestionarse, que no es la primera vez que lo dice, y no va a ser la última que yo se lo repita, a todas las subvenciones y a que el reparto de ellas no se hace bajo criterios objetivos, y yo le digo que sí, y que están publicados, población, PIB, desarrollo del tejido empresarial. Eso es lo</seg>
+          <seg>que se ha hecho y usted ha relatado, y por eso no lo voy a hacer, que son alrededor de 12 millones en los tres grupos de acción local, pero como le he dicho una y otra vez -usted me lo dice y yo se lo repito- , nosotros no somos el Gobierno de Sánchez, nosotros lo hacemos todos bajo criterios de legalidad, que están publicados, criterios, además, taxativamente objetivos.</seg>
+          <seg>Dicho esto, y para darle más detalle, ya que usted me ha preguntado, le digo que son tres grupos de acción local, porque es lo que nos permite la legislación de la Unión Europea, y lo que hemos hecho, que se puede ver aquí en el mapa, se lo enseño, es ampliar al máximo los municipios que pueden entrar para participar en los grupos de acción local.</seg>
+          <seg>El objetivo de la Comunidad de Madrid, en este caso de nuestra Dirección es llegar al mayor tejido empresarial y hacer que el mundo rural crezca y sobre las zonas donde mayor problemática hay de PIB, la Comunidad de Madrid está en ello en sus 179 municipios. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="21640" />
+          <seg>Muchas gracias, director. Tiene la palabra en su segundo turno de réplica el ilustrísimo señor Varela-Portas.</seg>
+        </u>
+        <u who="#varela-portas-orduna" ana="#regular #turno.replica" xml:id="u66">
+          <pb n="21640" />
+          <seg>Gracias, presidenta. En principio el sistema de aplicación de los Fondos Leader, a través de los GAL, no nos parece mal; parece correcto partir de estrategias que se elaboran en el propio territorio de manera más o menos participativas, y que sea en el propio territorio donde se autogestionen los Fondos. Sin embargo, el método tiene varios riesgos. El primero, que la Dirección General, como acabamos de ver, eche balones fuera de su responsabilidad in vigilando, porque la lluvia de mucho dinero en territorios de poca población puede hacer que quien lo canalice se convierta en un poder local que, sin la exigible rigurosidad en las convocatorias, transparencia y rendición de cuentas, termine convirtiéndose en un poder caciquil.</seg>
+          <seg>Y nos parece que los grupos de acción local tienen déficit de gobernanza, que hacen que todo dependa de los presidentes y de los gerentes. ¿Se ha pensado, por ejemplo, en exigir que las juntas directivas se reúnan al menos cada dos meses con actas públicas e informes de gestión de presidentes y gerentes y que las asambleas sea semestrales? ¿Se han pensado medidas para evitar la excesiva politización de estas juntas directivas, que es una crítica que se hace comúnmente?</seg>
+          <seg>Esta naturaleza hibrida que tienen los grupos de acción local, que mueven, por un lado, dinero público y están regidos por cargos públicos, pero que como son una entidad privada, por ejemplo, en contratación, tienen métodos de entidad privada, hace especialmente necesaria una estrecha vigilancia y, por supuesto, que hay que buscar fórmulas para que los responsables, tanto públicos como privados, me da igual, de los proyectos frustrados, asuman responsabilidades personales, y no recaiga en los ayuntamientos, es decir, en el bolsillo de todos, la devolución de los fondos malgastados, mientras las entidades privadas se van de rositas, en todos estos proyectos de los que he hablado.</seg>
+          <seg>No hay que olvidar que los proyectos subvencionados desde los diferentes grupos de acción local deben gozar, como el resto de cualquier actividad pública, de los correspondientes criterios de libre acceso, igualdad de trato y transparencia. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="21641" />
+          <seg>Muchas gracias. Se ha ceñido exactamente a cinco minutos, cinco minutos y cero, cero, exacto. Muchas gracias. (Risas.) Señor director general, le restan quince segundos.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorial-carazo-gil" ana="#guest #turno.duplica" xml:id="u68">
+          <pb n="21641" />
+          <seg>No me va a dar tiempo. En primer lugar, he de decirle que no es que yo eche balones fuera, es que creo en la independencia de los órganos. Por tanto, si la competencia no es mía, tendré que defender que mientras cumplan la legalidad... Porque ¿sabe lo que va a pasar? Que un día, porque yo creo en la democracia, costará, porque, de momento, es muy complicado, gobernarán ustedes, entonces tendrán que hacer lo que el pueblo les ha encargado con sus votos. (Risas.) Yo creo en eso, no sé usted, por tanto, no tengo que controlar lo que la ley no me dice que controle.</seg>
+          <seg>Por otro lado...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="21641" />
+          <seg>Señor director, eran quince segundos.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorial-carazo-gil" ana="#guest #turno.duplica" xml:id="u70">
+          <pb n="21641" />
+          <seg>Concluyo. Sí, pues va a ser veinte, déjeme dos. (Rumores.) Quiero decirle que, evidentemente, todas las actas y las reuniones de los grupos de acción local son públicas y que, por supuesto, esto no es el Comité de la COVID, que no existía.</seg>
+          <seg>Le cojo el guante y le digo que estoy de acuerdo, toda acción pública que no sirva debe tener repercusiones, como puede ser la web que creó Irene Montero contra el machismo. Muchas gracias. (Risas).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="21641" />
+          <seg>Gracias. Pasamos a la siguiente pregunta.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>PCOC-1920/2025 RGEP.6852. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Rafael Martínez Pérez, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Creen que con una inversión de 15 millones de euros se soluciona el problema de vivienda en la Comunidad de Madrid en los pequeños municipios? Señoría, cuando quiera, tiene la palabra para formular la pregunta.</head>
+        <u who="#martinez-perez" ana="#regular #turno.intervencion" xml:id="u72">
+          <pb n="21641" />
+          <seg>Muchas gracias, presidenta. Buenas tardes de nuevo, señor Carazo. La Comunidad de Madrid anunció que invertirá 15 millones de euros este año en ayudas para aumentar las viviendas en régimen de alquiler social o de precio asequible en municipios de menos de 20.000 habitantes. La previsión es que esta iniciativa permita la construcción de un centenar de pisos, según datos del Gobierno, y teniendo en cuenta estos 15 millones de euros para 144 municipios susceptibles de recibir esta subvención, me gustaría preguntarle si cree que con una inversión de 15 millones de euros se soluciona el problema de la vivienda, sobre todo en los pequeños municipios de la Comunidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="21642" />
+          <seg>Muchas gracias, señoría. Para su contestación, en representación del Gobierno, tiene la palabra ilustrísimo señor don Javier Carazo Gil; cuando quiera, señor director.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorial-carazo-gil" ana="#guest #turno.intervencion" xml:id="u74">
+          <pb n="21642" />
+          <seg>Buenas tardes. En primer lugar, quiero agradecer la pregunta y la contestación a su pregunta es muy breve. A problemas difíciles no hay soluciones fáciles. Eso es el populismo. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="21642" />
+          <seg>Muchas gracias. Tiene la palabra, en su turno de réplica, el ilustrísimo señor don Rafael Martínez Pérez.</seg>
+        </u>
+        <u who="#martinez-perez" ana="#regular #turno.replica" xml:id="u76">
+          <pb n="21642" />
+          <seg>Pues, sinceramente, su contestación, señor Carazo, y teniendo en cuenta que el Gobierno de la Comunidad de Madrid ha calificado esta legislatura como la legislatura de la vivienda, me sorprende mucho. Lo de decir que a problemas difíciles no hay soluciones fáciles me sorprende.</seg>
+          <seg>¿Por qué le hago esta pregunta? Es verdad que cada vez que hablamos de reequilibrio y de ayudas a municipios de menos de 20.000 habitantes ustedes meten en el mismo saco muchísimas iniciativas para luego decir que los municipios crecen gracias a 20 o 30 iniciativas que ustedes no dotan en condiciones. Pero oye, si luego hay algún municipio que crece en dos vecinos, pues, habrá sido gracias a que dan subvenciones a nuevos negocios; gracias a que van a construir viviendas en pequeños municipios, etcétera. La verdad no sé si es que han querido arañar algo a Vivienda, porque, realmente si la vivienda pertenece a otra Consejería, no sé por qué se hace desde la revitalización de pequeños municipios, porque si los 15 millones de euros los repartimos entre los 144 pequeños municipios, y algún municipio quisiera acogerse, a mí me salen 46 millones de euros y ustedes invierten únicamente 15 millones. Alguien se queda fuera, señor Carazo. Para mí esto es una subvención de querer y no poder, y decir que ustedes están haciendo algo por la vivienda en estos pequeños municipios e indiscutiblemente no lo están haciendo. Como presumen tanto de este Plan Vive en la Comisión de Vivienda no sé por qué no invierten ustedes este dinero en ese Plan Vive en estos pequeños municipios.</seg>
+          <seg>La verdad, como le decía, es que me sorprende mucho, porque la despoblación de estos municipios no se debe principalmente a un problema de vivienda. Precisamente en los pequeños municipios se queda mucha vivienda vacía y el problema de las zonas rurales no es que haya una demanda de vivienda. Cuando se habla de despoblación tenemos que ser realistas y los jóvenes huyen a las grandes ciudades y a los grandes municipios buscando empleo, no buscando solo vivienda asequible, buscan empleo y buscan otras cuestiones; es decir, buscan servicios y empleos. Y que ustedes hagan 1 o 2 viviendas en la Acebeda con todo el respeto a este municipio, o a cualquier otro de los 144 municipios con menos de 20.000 habitantes no parece una política de vivienda, es un parche dentro de su dirección general. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="21642" />
+          <seg>Muchas gracias. En dúplica, tiene la palabra el director general, ilustrísimo señor don Javier Carazo Gil.</seg>
+          <seg>El Sr DIRECTOR GENERAL DE REEQUILIBRIO TERRITORIAL (Carazo Gil): Bueno, en primer lugar, le iba a contestar ahora; quería ser breve como para resumir la problemática que evidentemente no puede ser solo una acción para solventar el problema de la vivienda cuando es un problema básico de todos los españoles, y cuando digo todos los españoles es bueno saber quién gobierna en España.</seg>
+          <seg>Me ha sorprendido mucho que usted esté diciendo, y además en sede parlamentaria, prácticamente, que la gente no quiere vivir en los pueblos, que usted no cree que la gente vaya a ir. Bueno, entiendo que gobiernan en 21 de 142. Pues, efectivamente, nosotros sí creemos que tienen que ir a vivir a los pueblos. Nosotros creemos que tiene que ser el ciudadano libremente el que tiene que elegir dónde vivir, y vamos a seguir empeñándonos, en construir, en poner los mejores servicios, en hacer que el transporte sea cercano para poder trabajar en Madrid y, efectivamente, en buscar que puedan tener trabajo en los 179 municipios de la Comunidad de Madrid. Yo no creo que tengan que vivir en la capital o en la corona metropolitana, si usted como partido lo defiende, pues entiendo los datos de las urnas.</seg>
+          <seg>Ahora sí que me gustaría explicarle, efectivamente, la problemática que hay en vivienda. Como le digo a problemas difíciles, no hay soluciones fáciles. ¿Qué se está haciendo desde la Comunidad de Madrid? Pues se ha modificado la Ley de Suelo para poner más suelo para poder construir -que es en lo que creemos-; se han flexibilizado las normas para poner el suelo en el mercado para flexibilizar que el alquiler pueda ser más más sencillo a la hora de poder acceder a él y con medidas fiscales, por ejemplo, para los jóvenes para que puedan acceder, por ejemplo, al mundo rural; estamos incentivando que puedan adquirirse viviendas en el mundo rural, en lo que nosotros sí creemos. Y, por otro lado, tenemos el plan Vive, dotado con 1.250 millones para la construcción de viviendas. Esta es una iniciativa de pueblos con vida que hace desarrollar más si cabe esa potenciación del mundo rural como foco.</seg>
+          <seg>Es bueno hacer ver, en cuanto a la competencia nacional, que lleva haciendo refritos el Gobierno de España que dice que va a crear vivienda y han construido cero, miren los datos del Plan Vive o miren la ejecución del primer año de la subvención de reequilibrio territorial, se ha ejecutado el cien por cien, por lo tanto, estamos en el buen camino. Los municipios la solicitan. En lo que no creemos es en la no defensa de la propiedad privada. En lo que no creemos es potenciar la okupación. En lo que no creemos es en hacer a la gente dependiente del Estado. En lo que creemos, efectivamente, y estamos en ello, es en que la gente pueda tener una vivienda, pero dentro del respeto a los derechos del propietario y de las leyes del mercado. Ese es el objetivo y en ello estamos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u78">
+          <pb n="21643" />
+          <seg>Muchas gracias, director. Tiene la palabra, en su segundo turno de réplica, el ilustrísimo señor Martínez Pérez; cuando quiera.</seg>
+        </u>
+        <u who="#martinez-perez" ana="#regular #turno.replica" xml:id="u79">
+          <pb n="21643" />
+          <seg>Muchas gracias, presidenta. Lo que sí le voy a pedir, por favor, señor director general, es que no me ponga palabras que yo no he dicho, y vengo de un pueblo muy pequeño que ha ido creciendo poco a poco -y a orgulloso de pueblo no me gana nadie-. Lo que yo he dicho es que los jóvenes, además de una vivienda, lo que están buscando son empleos y servicios en</seg>
+          <seg>los municipios donde residen. Por lo tanto, yo no he dicho que no quieran irse a vivir a un pueblo. No, no he dicho eso. Por lo tanto, le ruego que revise -si quiere- mi intervención, pero ha dado con un defensor del municipalismo y de los pequeños pueblos. Por lo tanto, no he podido decir eso en mi intervención.</seg>
+          <seg>Mire, usted defiende y presume hoy aquí, en una comisión de reequilibrio territorial, del plan Vive cuando cada legislatura el Gobierno de la Comunidad de Madrid ha ido bajando las unidades de pisos que iba a entregar y cuando los pisos que se están entregando se están inundando, en el caso de Alcorcón, incluso están cayéndose muros. Pues, le digo que plan Vive más que vive es desvive. Entiendo que esto lo tenga que escuchar en la Comisión de Vivienda, a la cual también pertenezco, pero en este caso estamos hablando de 15 millones de euros que ustedes han metido como parche dentro de su programa, que como digo es un saco y un parche para decir posteriormente que los municipios crecen gracias, en este caso, a las inversiones de la Comunidad de Madrid, y habrá que preguntarse si los municipios crecen y refuerzan su población gracias a los ayuntamientos y a los Gobiernos locales, no es solo cuestión de la Comunidad de Madrid, aquí los alcaldes y alcaldesas, independientemente de su color político, tienen mucho que decir por sus municipios. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u80">
+          <pb n="21644" />
+          <seg>Muchas gracias. Para su segundo turno o para finalizar, contestando a lo solicitado, tiene la palabra ilustrísimo señor don Javier Carazo Gil.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorial-carazo-gil" ana="#guest #turno.duplica" xml:id="u81">
+          <pb n="21644" />
+          <seg>Señora presidenta, me quedan aproximadamente dos minutos, ¿no? Para cumplir fielmente. (Pausa.) Vale.</seg>
+          <seg>En primer lugar, quiero decirle que espero que se haya equivocado, porque de corazón pienso que le ha podido el subconsciente, pero lo ha dicho, lo ha dicho y me he quedado yo también helado. Pero, bueno, no pasa nada.</seg>
+          <seg>He de decirle que, efectivamente, como resumen, estamos muy orgullosos de esta subvención, que damos un cien por cien para la construcción de vivienda en los municipios de menos de 5.000 habitantes y el 80 por ciento para los demás municipios. El objetivo es dar ese apoyo extra junto con el resto de las medidas que le he relatado y con el plan Vive. Nosotros sí ejecutamos el año pasado el cien por cien. El objetivo de estos 15 millones de este año y de los que vengan el año que viene es llegar al cien por cien. Estamos ya en los primeros impases, creo que vamos a llegar y por ello el éxito de la medida. El Gobierno de España, cero viviendas, y nosotros las tenemos en el mercado, hay que seguir, porque, como digo, es un problema difícil, hay que seguir modificando la legislación, hay que seguir poniendo suelo a disposición de los ciudadanos.</seg>
+          <seg>Le voy a decir dos cosas, no he querido hacer sangre, pero es mi obligación, porque es un dato objetivo. Creo que debe hacer la reflexión con los municipios de su partido, de 142 ustedes gobiernan en 21 -el PSOE-, no son muchos, ya le dije que gobiernan en pocos, porque así lo decidieron los ciudadanos, pero, oye, son 21. ¿Sabe usted cuántos solicitaron la ayuda de vivienda en el año 2024? 4 de 21. Y en el año 2025, de momento, 3. Yo le invito a que lo que usted dice que es poco se lo transfiera a ellos, porque están a tiempo de pedirla, no será tan poco si no la piden. Le pido que haga</seg>
+          <seg>la reflexión, si de 21 la piden 4, y en el año 2025 la piden 3. A lo mejor no es tan poca la ayuda - pregunto-.</seg>
+          <seg>Dicho esto, estoy de acuerdo con usted, no todo depende de la Comunidad de Madrid, es muy importante la labor de los municipios.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u82">
+          <pb n="21645" />
+          <seg>Director, vaya concluyendo.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorial-carazo-gil" ana="#guest #turno.duplica" xml:id="u83">
+          <pb n="21645" />
+          <seg>Ya concluyo. Es tan así que los datos poblacionales en el arco sur, en todos los municipios tanto medianos como grandes, crecen y en Fuenlabrada, en los últimos diez años, la población ha decrecido un 10 por ciento. Estoy de acuerdo con usted con que la política municipal es muy importante en los municipios. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u84">
+          <pb n="21645" />
+          <seg>Muchas gracias, director. Pasamos al último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="21645" />
+          <seg>¿Algún ruego o alguna pregunta? (Pausa.) Se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 16 horas y 42 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

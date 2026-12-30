@@ -866,3 +866,38 @@ cerrar la tanda, con sesiones nuevas completándose para la
 siguiente). Bloqueo: ninguno; Diario 672 sigue declarado no
 descargable. Traducción al inglés: al final, tras descarga y
 etiquetado completos (decisión de Rojo del 2026-12-29 17:07 CET).
+
+## Tanda 24 y vigesimosegunda interrupción (2026-12-30 ~11:00 CET)
+
+Rojo autorizó expresamente el 2026-12-30 10:56 CET seguir ejecutando
+los scripts y el git del repo como en las tandas anteriores. El bucle
+había muerto de nuevo (descarga en la ficha 528/1.056, sin procesos
+vivos); relanzado de forma reanudable y sin traducción: descarga y
+procesamiento vivos (descarga en la ficha 558/1.056 y lista local con
+416 sesiones con Diario fuera de Sanidad al cerrar la tanda; las
+completas se saltan). Interrupciones acumuladas: 22.
+
+Integrada la tanda 24: 23 sesiones (Diarios 459-469, 471, 476-479,
+481-485, 499 y 500 con Diario, sin traducción), solo ligero (TEI,
+-meta, .registry; derivados pesados .ana/.conllu/.vert quedan en local
+para release por órgano). Raíz reconstruida con `--incluir-organos` y
+validada RNG: **436 sesiones** (49 Sanidad + 387 resto), 36.781
+turnos, 628 personas, 0 @who sin registro. Base de datos partida
+regenerada: 436 sesiones, 44 particiones.
+
+Hecho por órgano (integrado): Sanidad 49; Presupuestos y Hacienda
+49; Turismo y Deporte y Pleno 27; Educación/Ciencia/Universidades y
+Digitalización 25; Medio Ambiente/Agricultura/Interior y Cultura 23;
+Vivienda/Transportes/Infraestructuras, Familia y Asuntos Sociales y
+Presidencia/Justicia/Administración Local 22; Economía y Empleo 19;
+Políticas Integrales de la Discapacidad 15; Radio Televisión Madrid,
+Vigilancia de las Contrataciones y Juventud 14; Mujer 13; Estudio de
+la Droga 12; Estudio del Concierto Singular de Cataluña 9;
+Participación 8; Estudio «ley de Nietos» 3; Estatuto de Autonomía 1.
+Pendiente: resto del denominador (1.056 fichas; descarga en curso en
+558/1.056 al cerrar la tanda; 416 sesiones con Diario en la lista
+local de procesamiento fuera de Sanidad, 387 integradas fuera de
+Sanidad al cerrar la tanda, con sesiones nuevas completándose para la
+siguiente). Bloqueo: ninguno; Diario 672 sigue declarado no
+descargable. Traducción al inglés: al final, tras descarga y
+etiquetado completos (decisión de Rojo del 2026-12-29 17:07 CET).
