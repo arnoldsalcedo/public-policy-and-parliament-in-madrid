@@ -901,3 +901,46 @@ Sanidad al cerrar la tanda, con sesiones nuevas completándose para la
 siguiente). Bloqueo: ninguno; Diario 672 sigue declarado no
 descargable. Traducción al inglés: al final, tras descarga y
 etiquetado completos (decisión de Rojo del 2026-12-29 17:07 CET).
+
+## Tanda 25 y vigesimotercera y vigesimocuarta interrupción (2026-12-30 ~11:50 CET)
+
+Rojo confirmó el 2026-12-30 11:45 CET seguir con los scripts y el git
+del repo como en las tandas anteriores para cerrar la tanda 25, cuya
+integración había quedado a medias (Diarios 502 y 517 copiados a
+`ejemplo-tei/`, sin raíz ni commit). El bucle relanzado en la revisión
+de las 11:27 CET (vigesimotercera interrupción) había muerto de nuevo
+al comprobarlo: descarga parada en la ficha 564/1.056 y procesamiento
+tras el Diario 439, sin procesos vivos; relanzado de forma reanudable
+y sin traducción: descarga y procesamiento vivos (la descarga
+reescanea las fichas ya conservadas sin red antes de seguir con las
+nuevas; las sesiones completas se saltan). Interrupciones
+acumuladas: 24.
+
+Integrada la tanda 25: 12 sesiones (Diarios 430-439, 502 y 517 con
+Diario, sin traducción), solo ligero (TEI, -meta regenerado tras la
+raíz, .registry; derivados pesados .ana/.conllu/.vert quedan en local
+para release por órgano). Raíz reconstruida con `--incluir-organos` y
+validada RNG: **448 sesiones** (49 Sanidad + 399 resto), 37.799
+turnos, 636 personas, 0 @who sin registro. Base de datos partida
+regenerada: 448 sesiones, 44 particiones.
+
+Hecho por órgano (integrado): Presupuestos y Hacienda 50; Sanidad 49;
+Turismo y Deporte y Pleno 28; Educación/Ciencia/Universidades y
+Digitalización 26; Medio Ambiente/Agricultura/Interior 25; Cultura
+24; Presidencia/Justicia/Administración Local y
+Vivienda/Transportes/Infraestructuras 23; Familia y Asuntos Sociales
+22; Economía y Empleo 21; Políticas Integrales de la Discapacidad 15;
+Radio Televisión Madrid, Vigilancia de las Contrataciones y Juventud
+14; Mujer 13; Estudio de la Droga 12; Estudio del Concierto Singular
+de Cataluña 9; Participación 8; Estudio «ley de Nietos» 3; Estatuto
+de Autonomía 1. Pendiente: resto del denominador (1.056 fichas;
+descarga en curso, 564/1.056 recorridas antes de la última
+interrupción; lista local de procesamiento con 446 sesiones con
+Diario fuera de Sanidad, 399 integradas fuera de Sanidad al cerrar la
+tanda, con sesiones nuevas completándose para la siguiente). El
+Diario 422 (Comisión de Investigación cátedras UCM) falla al procesar
+por nombre de fichero demasiado largo (`File name too long`); queda
+pendiente de acortar el slug, no codificado. Bloqueo: ninguno; Diario
+672 sigue declarado no descargable. Traducción al inglés: al final,
+tras descarga y etiquetado completos (decisión de Rojo del 2026-12-29
+17:07 CET).
