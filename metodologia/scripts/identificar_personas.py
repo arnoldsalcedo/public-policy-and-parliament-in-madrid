@@ -302,7 +302,7 @@ def auditar(root):
                                  f"{aff.get('ref')}")
     who = Counter()
     sesiones = 0
-    for f in sorted(glob.glob(str(HERE / "diario-*.xml"))):
+    for f in sorted(glob.glob(str(HERE / "*" / "*" / "diario-*.xml"))):
         if ".ana." in f or f.endswith("-en.xml"):
             continue
         sesiones += 1

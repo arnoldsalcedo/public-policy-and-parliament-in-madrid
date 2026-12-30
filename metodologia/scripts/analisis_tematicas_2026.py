@@ -43,7 +43,7 @@ for p in root.findall('.//t:listPerson/t:person',NS):
     personas[pid]={'nombre':nombre,'grupo':grupo,'cargo':p.findtext('t:occupation',default='',namespaces=NS)}
 iniciativas=[]; palabras=collections.Counter(); turnos=collections.Counter()
 pal_grupo_tema=collections.Counter(); comparecientes=collections.Counter()
-for f in sorted(glob.glob(f'{BASE}/diario-*-comision-sanidad.xml')):
+for f in sorted(glob.glob(f'{BASE}/comision-sanidad/*/diario-*-comision-sanidad.xml')):
     if '-en' in f or '.ana' in f: continue
     m=re.search(r'diario-(\d+)-(\d{4})-(\d{2})-(\d{2})',f); diario,fecha=m.group(1),f"{m.group(2)}-{m.group(3)}-{m.group(4)}"
     r=etree.parse(f).getroot()

@@ -55,7 +55,7 @@ for per in root.findall('.//t:listPerson/t:person', NS):
 
 iniciativas = []; palabras = collections.Counter(); turnos = collections.Counter()
 comparecientes = collections.Counter(); sesiones = 0
-for f in sorted(glob.glob(f'{BASE}/diario-*-comision-sanidad.xml')):
+for f in sorted(glob.glob(f'{BASE}/comision-sanidad/*/diario-*-comision-sanidad.xml')):
     if '-en' in f or '.ana' in f: continue
     sesiones += 1
     m = re.search(r'diario-(\d+)-(\d{4})-(\d{2})-(\d{2})', f)

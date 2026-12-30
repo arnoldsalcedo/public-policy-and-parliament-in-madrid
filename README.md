@@ -72,6 +72,12 @@ registros de persona y ningún `@who` sin registro, válida contra
 [`ejemplo-tei/SESIONES-SANIDAD-LEGISLATURA.md`](ejemplo-tei/SESIONES-SANIDAD-LEGISLATURA.md)
 y en los documentos `SESIONES-SANIDAD-2023/2024/2025/2026.md`.
 
+Los ficheros de sesión del corpus viven en
+`ejemplo-tei/<organo>/<año>/` (mismo slug que la base de datos
+particionada; reorganización del 2026-12-30 porque GitHub trunca la
+lista web a 1.000 ficheros por carpeta), con raíz, esquemas, scripts e
+informes en la raíz de `ejemplo-tei/`.
+
 Informes derivados del corpus, en `ejemplo-tei/` (PDF y DOCX editable,
 con CSV de codificación auditable cuando aplica):
 

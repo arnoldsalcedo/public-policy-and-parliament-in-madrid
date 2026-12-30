@@ -50,7 +50,7 @@ FUNCION = {('561', 'Vox'): 'Introduce y defiende el concepto',
            ('814', 'Socialista'): 'Reapropiación: lo atribuye a la práctica del PP (DASE)'}
 
 rows = []
-for f in sorted(glob.glob(f'{BASE}/diario-*-comision-sanidad.xml')):
+for f in sorted(glob.glob(f'{BASE}/comision-sanidad/*/diario-*-comision-sanidad.xml')):
     m = re.search(r'diario-(\d+)-(\d{4}-\d{2}-\d{2})', f)
     diario, fecha = m.group(1), m.group(2)
     for u in ET.parse(f).getroot().iter(T + 'u'):

@@ -89,7 +89,7 @@ CHAIR = {'presidenta', 'presidente', 'vicepresidenta'}
 
 rows = []
 words = collections.Counter(); turns = collections.Counter(); sents = collections.Counter()
-for f in sorted(glob.glob(f'{BASE}/diario-*-comision-sanidad.xml')):
+for f in sorted(glob.glob(f'{BASE}/comision-sanidad/*/diario-*-comision-sanidad.xml')):
     m = re.search(r'diario-(\d+)-(\d{4}-\d{2}-\d{2})', f)
     diario, fecha = m.group(1), m.group(2)
     r = ET.parse(f).getroot()

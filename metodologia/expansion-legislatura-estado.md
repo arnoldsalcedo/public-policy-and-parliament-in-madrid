@@ -1272,3 +1272,28 @@ demasiado largo siguen pendientes de acortar el slug, no codificados.
 Bloqueo: ninguno; sesiones no descargables declaradas en la tanda
 30. Traducción al inglés: al final, tras descarga y etiquetado
 completos (decisión de Rojo del 2026-12-29 17:07 CET).
+
+## Reorganización ejemplo-tei por órgano y año (2026-12-30 ~16:38 CET)
+
+Decisión de Rojo: GitHub truncaba la lista web de `ejemplo-tei/` a
+1.000 ficheros (2.139 en plano, 1.139 omitidos de la lista). Los
+ficheros de sesión se movieron con `git mv` a
+`ejemplo-tei/<organo>/<año>/` (mismo slug de órgano que la base de
+datos particionada; hermanos `-en`/`.ana`/`.conllu`/`.vert`/`-meta`/
+`.registry` con su sesión, incluidos los derivados de Sanidad en git).
+En la raíz de `ejemplo-tei/` quedan solo no-sesión: raíz
+`ParlaMint-ES-MAD.xml`, RNG, scripts, informes y CSV. Sin cambio de
+contenido: raíz reconstruida y validada RNG con 633 sesiones, 53.077
+turnos, 778 personas, 0 @who sin registro; base particionada
+regenerada (80 particiones, `sesiones.tsv` con rutas nuevas).
+
+**Para la revisión programada y las próximas tandas:** integrar ya en
+la estructura nueva, nunca en plano en `ejemplo-tei/`. Usar
+`metodologia/scripts/integrar_tanda.py --salida <salida local>` (copia
+ligeros a `<organo>/<año>/`, reconstruye raíz con `--incluir-organos`
+y regenera particiones; el -meta de sesiones nuevas se sigue
+regenerando desde la raíz como hasta ahora) o copiar a mano a
+`ejemplo-tei/<slug_organo>/<año>/` y seguir el mismo orden
+convertir → raíz → derivados/meta → base de datos. Los scripts de
+análisis y `particionar_base_datos.py` ya buscan en
+`<organo>/<año>/`. Traducción al inglés: al final, sin cambio.

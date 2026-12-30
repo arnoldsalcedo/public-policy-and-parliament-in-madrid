@@ -1,5 +1,20 @@
 # Primer ejemplo TEI Parla-CLARIN
 
+## Estructura de la carpeta (desde 2026-12-30)
+
+Los ficheros de sesión viven en `ejemplo-tei/<organo>/<año>/`, con el
+mismo slug de órgano que la base de datos particionada
+(`comision-sanidad`, `pleno`, `comision-de-presupuestos-y-hacienda`…):
+p. ej. `comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.xml`
+y sus hermanos `-en.xml`, `.ana.xml`, `.conllu`, `.vert`, `-meta.tsv` y
+`.registry` en la misma subcarpeta. Motivo: GitHub trunca la lista web
+a 1.000 ficheros por carpeta (había 2.139 en plano y omitía 1.139).
+En la raíz de `ejemplo-tei/` quedan solo los ficheros no-sesión: raíz
+`ParlaMint-ES-MAD.xml` (XInclude relativos `<organo>/<año>/…`),
+esquemas RNG, scripts, informes, CSV de codificación y documentos de
+sesiones de Sanidad. Las tandas nuevas se integran ya en esta
+estructura con `metodologia/scripts/integrar_tanda.py`.
+
 ## Sesión
 
 Enlace de mediateca pedido el 2026-12-28:
@@ -14,7 +29,7 @@ Enlace de mediateca pedido el 2026-12-28:
   (`enlace2_XIII-DS-737.pdf`); la página de la mediateca no se pudo leer de
   nuevo con la lectura de texto disponible, y no hizo falta: el documento
   constaba descargado y verificado.
-- **Resultado:** `diario-737-2026-04-06-comision-sanidad.xml` — componente
+- **Resultado:** `comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.xml` — componente
   TEI de sesión con 88 turnos (`u`), 14 oradores, 10 `debateSection`
   (apertura + 8 preguntas PCOC + ruegos y preguntas) y 15.334 palabras habladas
   en los `seg` (sin encabezados de orador, pie editorial ni
@@ -132,8 +147,8 @@ esquemas oficiales `ParlaMint-TEI.rng`, `ParlaMint.rng` y
 <https://github.com/clarin-eric/ParlaMint/tree/main/Schema>, CC BY 4.0):
 
 ```bash
-python3 validar_tei.py diario-737-2026-04-06-comision-sanidad.xml
-# XML bien formado: diario-737-2026-04-06-comision-sanidad.xml (raíz <TEI>)
+python3 validar_tei.py comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.xml
+# XML bien formado: comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.xml (raíz <TEI>)
 # Esquema: ParlaMint-TEI.rng -> VÁLIDO
 python3 validar_tei.py ParlaMint-ES-MAD.xml ParlaMint-teiCorpus.rng
 # XML bien formado: ParlaMint-ES-MAD.xml (raíz <teiCorpus>)
@@ -198,21 +213,21 @@ Etapa ParlaMint por defecto, generada con `convertir_tei_derivados.py`:
 
 ```bash
 python3 convertir_tei_derivados.py \
-  diario-737-2026-04-06-comision-sanidad.xml \
+  comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.xml \
   --raiz ParlaMint-ES-MAD.xml --registro
 ```
 
-- [`diario-737-2026-04-06-comision-sanidad.conllu`](diario-737-2026-04-06-comision-sanidad.conllu):
+- [`comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.conllu`](comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.conllu):
   CoNLL-U con comentarios por frase (`sent_id`, `text`, documento,
   sección, turno, orador, grupo, rol, tipo de turno y `@corresp`).
-- [`diario-737-2026-04-06-comision-sanidad.vert`](diario-737-2026-04-06-comision-sanidad.vert):
+- [`comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.vert`](comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.vert):
   vertical CWB/noSketch Engine con estructuras `text`/`speech`/`s`/
   `incident` y columnas forma, lema, UPOS, MSD, rasgos y entidad (IOB).
-- [`diario-737-2026-04-06-comision-sanidad-meta.tsv`](diario-737-2026-04-06-comision-sanidad-meta.tsv):
+- [`comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad-meta.tsv`](comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad-meta.tsv):
   metadatos por turno (88 filas): sección y su `head`, orador, sexo,
   grupo, rol, tipo de turno, `@corresp`, frases, tokens, palabras e
   incidentes.
-- [`diario-737-2026-04-06-comision-sanidad.registry`](diario-737-2026-04-06-comision-sanidad.registry):
+- [`comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.registry`](comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.registry):
   registro CWB/noSketch con atributos y estructuras; ajustar
   `HOME`/`INFO` a la ruta de indexación antes de compilar.
 
@@ -273,7 +288,7 @@ segmentación en frases, lematización, categorías gramaticales, rasgos
 morfológicos UD, sintaxis Universal Dependencies (`linkGrp` UD-SYN) y
 entidades nombradas (`name` PER/LOC/ORG/MISC), codificados como en los
 corpus ParlaMint publicados (`seg > s > w/pc` con `@lemma @pos @msd`).
-Salida: `diario-737-2026-04-06-comision-sanidad.ana.xml`, **válida
+Salida: `comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.ana.xml`, **válida
 contra `ParlaMint-TEI.ana.rng`** (esquema oficial CC BY 4.0 en la
 carpeta). Sin capas propias nuevas.
 
@@ -291,12 +306,12 @@ del transcriptor (`desc` de incidentes), como en ParlaMint-en.
 ```bash
 pip install ctranslate2 sentencepiece lxml
 python3 traducir_diario_tei_en.py \
-  diario-737-2026-04-06-comision-sanidad.xml \
-  diario-737-2026-04-06-comision-sanidad-en.xml --download
-python3 validar_tei.py diario-737-2026-04-06-comision-sanidad-en.xml
+  comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad.xml \
+  comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad-en.xml --download
+python3 validar_tei.py comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad-en.xml
 ```
 
-Salida: `diario-737-2026-04-06-comision-sanidad-en.xml` — 88 turnos,
+Salida: `comision-sanidad/2026/diario-737-2026-04-06-comision-sanidad-en.xml` — 88 turnos,
 544 frases traducidas (454 únicas), 15.096 palabras en `seg`,
 **válida contra `ParlaMint-TEI.rng`**. Estructura y `xml:id` de turno
 y sección se conservan: la versión inglesa queda alineada con la

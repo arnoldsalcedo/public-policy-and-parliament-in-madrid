@@ -58,7 +58,7 @@ for a in anot.findall('.//t:annotation', NS):
     ver = a.find('t:note[@type="veredicto"]', NS)
     afirmaciones[turno].append(f"{a.get(XMLID)}:{(ver.get('ana') or '').replace('#veredicto.','') if ver is not None else ''}")
 
-files = sorted(f for f in glob.glob(os.path.join(TEI, 'diario-*-comision-sanidad.xml'))
+files = sorted(f for f in glob.glob(os.path.join(TEI, 'comision-sanidad', '*', 'diario-*-comision-sanidad.xml'))
                if not f.endswith(('-en.xml', '.ana.xml')))
 rows = []
 for path in files:

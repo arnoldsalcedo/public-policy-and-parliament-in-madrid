@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Base de datos de turnos partida por órgano/año (repo ligero, consulta
-abierta por agentes). Lee todo el TEI base de ejemplo-tei/ y escribe:
+abierta por agentes). Lee todo el TEI base de ejemplo-tei/<organo>/<año>/
+(estructura por órgano y año desde 2026-12-30) y escribe:
   base-datos/indice.tsv            índice maestro de particiones
   base-datos/sesiones.tsv          una fila por sesión integrada
   base-datos/<organo>/turnos-<año>.tsv
@@ -62,7 +63,7 @@ FIELDS = ['clave', 'organo', 'fecha', 'diario', 'sesion', 'seccion', 'expediente
           'responde_a', 'palabras', 'texto', 'etiquetas_frase',
           'afirmaciones_veredictos_737']
 particiones, sesiones = defaultdict(list), []
-files = sorted(f for f in glob.glob(os.path.join(TEI, 'diario-*.xml'))
+files = sorted(f for f in glob.glob(os.path.join(TEI, '*', '*', 'diario-*.xml'))
                if not f.endswith(('-en.xml', '.ana.xml')))
 for path in files:
     m = re.search(r'diario-(\d+)-(\d{4})-(\d{2}-\d{2})-(.+)\.xml$', os.path.basename(path))
@@ -102,8 +103,8 @@ for path in files:
             n_turnos += 1; n_palabras += row['palabras']
     sesiones.append({'organo': organo, 'fecha': fecha, 'diario': diario,
                      'turnos': n_turnos, 'palabras': n_palabras,
-                     'tei': f"ejemplo-tei/{os.path.basename(path)}",
-                     'tei_en': f"ejemplo-tei/{os.path.basename(path)[:-4]}-en.xml",
+                     'tei': os.path.relpath(path, ROOT),
+                     'tei_en': os.path.relpath(path, ROOT)[:-4] + '-en.xml',
                      'particion': f"base-datos/{organo}/turnos-{anio}.tsv"})
 
 indice = []
@@ -119,6 +120,7 @@ for (organo, anio), rows in sorted(particiones.items()):
                    'sesiones': len({r['diario'] for r in rows}),
                    'turnos': len(rows),
                    'palabras': sum(r['palabras'] for r in rows)})
+sesiones.sort(key=lambda r: (r['fecha'], int(r['diario'])))
 for name, rows in [('indice.tsv', indice), ('sesiones.tsv', sesiones)]:
     with open(os.path.join(OUT, name), 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter='\t')
