@@ -1,0 +1,500 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-06-09-comision-de-juventud-538" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 538, Comisión de Juventud, 2025-06-09 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Juventud</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Juventud, 2025-06-09</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="77" xml:lang="es">77 intervenciones</measure>
+        <measure unit="words" quantity="9882" xml:lang="es">9882 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 538</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-06-09">2025-06-09</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="7">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="7">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="65">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="153">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="77">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Juventud</name>
+          <date when="2025-06-09">2025-06-09</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 15 horas y 31 minutos).</note>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenas tardes, señorías. Se abre la sesión y, antes de comenzar con los puntos del orden del día, de acuerdo con lo dispuesto en el artículo 64.2 del Reglamento de la Cámara, pueden trasladar a esta Mesa las sustituciones que realicen en la presente sesión de la Comisión de Juventud. ¿Por el partido Vox?</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Sí, yo, Javier Pérez Gallardo, sustituiré a Isabel Pérez Moñino.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Muchas gracias. ¿Señora Bonmati?</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>La pregunta sobre los centros UFIL la hará el diputado Esteban.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Ya lo tenemos todo controlado; muchísimas gracias. Pero no hay sustituciones, ¿no? (Pausa.) ¿Señora Borrás?</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Ninguna; gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>¿Señora Pasarón?</seg>
+        </u>
+        <u who="#pasaron-gonzalez" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Sí, la señora Esther Platero sustituirá a Mónica Lavín.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Muchas gracias. Antes de comenzar con el orden del día, le pido a la directora general, la señora Castilla, que se acomode (Pausa.) y que haga suyo el sillón de comparecencia, como siempre. (Pausa.) Cuando esté preparada, empezamos. (Pausa.) Comenzamos con el primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-1037/2025 RGEP.3198. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Samuel Escudero León, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué medidas va a implementar el Gobierno de la Comunidad de Madrid para la promoción del ocio y tiempo libre entre la juventud? Señor Escudero, toma la palabra.</head>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u10">
+          <seg>Gracias, presidente. Gracias, señora directora general; buenas tardes. Gracias por comparecer en la última Comisión de Juventud de este periodo de sesiones. Le vengo a preguntar qué medidas va a realizar para la promoción del ocio y el tiempo libre entre la juventud, ahora que se terminan los exámenes y que viene el buen tiempo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u11">
+          <seg>Gracias, señor Escudero. Señora directora general, tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u12">
+          <seg>Muchas gracias, presidente. Gracias, señoría. Las medidas para la promoción del ocio y tiempo libre de la Dirección</seg>
+          <seg>General de Juventud se dan en diferentes direcciones: a través de las ayudas a las entidades juveniles para que puedan llevar a cabo sus proyectos; a los municipios, para dar alternativas, sobre todo dando un mayor apoyo a aquellos de menor población; también fomentamos la formación no reglada en el tiempo libre a través de la Escuela de Animación; se dan oportunidades de ocio, como bien dice usted, en las vacaciones de verano a los más pequeños con los campamentos y a los mayores, en los campos de voluntariado, además, por supuesto, de colaborar con el ocio que ya se da en una región con tantas alternativas a través de las ventajas del Carné Joven y del nuevo programa de actividades gratuitas para fomentar diferentes aficiones. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="24426" />
+          <seg>Muchas gracias, directora general. Señor Escudero, tome la palabra.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="24426" />
+          <seg>Bueno, me alegro. Me ha hablado de los campamentos de verano, de los campamentos de voluntariado, del Carné Joven... Está muy bien como complemento, pero creo que no constituyen una estrategia integral, sostenible, en la promoción del ocio juvenil. Por ejemplo, en Sesión Vermú -que no lo ha mencionado y ha acabado ya-, pasando por alto la apología del alcohol típica del Partido Popular, si vamos a los datos, en 2023, 90 actuaciones, 24 municipios; en 2024, 67 actuaciones, 17 municipios; en 2025, creo que ha cerrado con 82 actuaciones en 23 municipios, lo que supone que ha cubierto un 13,5 por ciento de los 179 municipios de la Comunidad de Madrid. En esos 23 municipios viven unas 430.000 personas que representan el 6,2 por ciento de la población total de Madrid; si miramos el dato de las personas jóvenes que se encuentran en esos municipios, sería un dato aún más pequeño. Si para usted esto es un programa de éxito y deja clara la eficiencia de sus programas, no me imagino cuando digan que algo les ha salido mal.</seg>
+          <seg>O ha hablado también del Carné Joven. Le quería preguntar cuántas empresas son las colaboradoras, ya que van aumentando y ustedes pretenden aumentar -entiendo- el número de entidades colaboradoras. También hemos visto anunciado este aumento en varias webs y noticias. Pero ¿y si nos vamos a los requisitos que necesita cada entidad colaboradora para estar dentro del Carné Joven? Si vas ahí, pone ser empresario, profesional o autónomo, justificar los datos de la empresa y ofrecer un logo. Quería saber si es usted o su equipo el que revisa qué entidad o qué empresa entra como colaboradora y de qué manera forma parte del Carné Joven, pues es normal que usted no conozca la totalidad de los servicios que ofrece dentro del Carné Joven. Así quedó demostrado hace dos comisiones, cuando no sabían si ofrecían cursos de criptomonedas o no.</seg>
+          <seg>Para más inri, creo que, en el Carné Joven, la oferta cultural no se financia directamente desde la Administración, sino que las empresas son las que asumen los descuentos. A ver si me lo puede aclarar. Entonces, ¿qué hace el Gobierno regional dentro de la oferta cultural del Carné Joven, del ocio que ofrece la propia Comunidad de Madrid?</seg>
+          <seg>Pongamos que hay 1.000 entidades colaboradoras, que creo que son unas cuantas más. Dentro de esas ventajas permanentes para ocio y cultura por parte de la Comunidad de Madrid, dentro de la web -y estoy dentro de ella-, si la vemos, pone que hay cuatro, cuatro de ellas que ofrece, dentro de ocio y cultura, la Comunidad de Madrid. Pero si vamos a las categorías en todos los municipios por</seg>
+          <seg>parte de la Comunidad de Madrid, en la sección “tipo”, y poniendo en todo lo demás “cualquiera”, son seis los servicios que aparecen, y esa es la implicación de la Comunidad de Madrid. Esto lo tengo aquí delante. Sin embargo, si ponemos “salud y bienestar” y en todas las demás opciones ponemos “cualquiera”, en total salen 18 ofertas por cada página y un total de once páginas, con un total de 198 descuentos y promociones. Entre ellos, en la primera página sale una clínica -no voy a decir el nombre- muy especial donde pone: “¡Ojo!, ¡60 euros!, descuento en cirugía ocular, corrección de miopía, hipermetropía y astigmatismo. Antes 1.050 cada ojo, con Carné Joven 990 cada ojo”. El Carné Joven promocionando la seguridad privada ¡a un ojo de la cara! Para invertir, por ejemplo, en mejoras de atención en la sanidad pública en la Comunidad de Madrid, mejor descuentos para los jóvenes para solo pagar 1.980 euros para poder ver. Porque yo puedo entender que, si quieres hacerte las uñas, un tratamiento de pelo o un tratamiento facial, lo tendrás que pagar. ¿Que ustedes dan un descuento para comprar champús? Pues muy bien. Pero que la Comunidad de Madrid, en vez de invertir en que la sanidad pública tenga más servicios y calidad, se dedique a promocionar clínicas privadas a través de su Carné Joven, creo que es un poco sinsentido.</seg>
+          <seg>Mire, señora directora, el ocio juvenil debe ser una política pública prioritaria, no un simple escaparate. No se trata de ampliar el número de actividades puntuales sino de construir una red sólida de espacios, programas y recursos estables, accesibles y participativos. Queremos un ocio en el que se fomente la creatividad, la convivencia, el bienestar emocional, el sentido de la comunidad, que llegue a todo el territorio y que cuente con la voz de las y los jóvenes en su diseño. Les animo a abrir un verdadero diálogo entre las entidades juveniles y los colectivos culturales y los ayuntamientos para cocrear esta estrategia, poniendo a la juventud en el centro, con capacidad propositiva y participativa, que es necesaria para el éxito de estas políticas. Y sé que a usted, que ha demostrado su compromiso con la participación juvenil consintiendo la eliminación del mayor órgano de participación de la juventud de la Comunidad de Madrid, le estoy pidiendo a lo mejor el cielo o que vaya contra sus valores o los valores de su partido, pero la participación de la juventud en materia de ocio y tiempo libre, entre otras materias, es imprescindible.</seg>
+          <seg>Y ya termino. La juventud de todos los territorios es la que más conoce de primera mano sus necesidades e inquietudes. Sin esa perspectiva, la Comunidad de Madrid no estará ofreciendo a la juventud la altura que merece realmente en ocio y tiempo libre. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="24427" />
+          <seg>Muchas gracias, señor Escudero. Tome la palabra, señora Castilla.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u16">
+          <pb n="24427" />
+          <seg>Muchas gracias, señor presidente. Gracias, señoría. Usted se ha situado únicamente en varios programas de los muchos que componen la Dirección General de Juventud, entiendo que en aquellos en los que usted pretende ver ciertas mejoras, pero que no son la realidad de lo que usted ha explicado.</seg>
+          <seg>Hablaba de Sesión Vermú. Evidentemente, no se trata de ofrecer música solo para el municipio donde se realiza el concierto. De lo que se trata es de hacerlo en municipios que no tienen a lo mejor esa oferta cultural como tienen los municipios mayores, y de que los jóvenes se puedan desplazar a</seg>
+          <seg>esos otros municipios para escuchar, primero, música de calidad, conciertos de jóvenes en muchos casos emergentes, y dar más vida a esos pueblos pequeños, que lo necesitan.</seg>
+          <seg>Por otra parte, evidentemente, claro que aumentamos el número de ventajas y de empresas y fundaciones, organizaciones adscritas al Carné Joven. El Carné Joven es un programa que no solo está en la Comunidad de Madrid sino en todas las comunidades autónomas de España y también en 32 países de la Unión Europea; por lo tanto, es una red muy amplia no solo de ocio y tiempo libre, sino también de otras muchas cosas, que a lo mejor también les podemos llamar ocio y tiempo libre, como es lo cultural, el viaje, los deportes, servicios, ir de restaurantes, comer y beber; y si usted solo se pone en el ocio y tiempo libre, hay algunos descuentos que a lo mejor no se pueden situar en el resto de categorías del Carné Joven. Según los datos con los que contamos ahora mismo, en Carné Joven en estos años se ha incrementado en un 13 por ciento, pasando de 970 colaboradores a 1.097, y seguimos incrementando. También forman parte del Carné Joven museos tanto nacionales como regionales, gratuitos o con grandes descuentos; de hecho, ahora estamos intentando a ver si el Museo del Prado nos incrementa ese 50 por ciento de descuento, que esperemos que pueda ser gratuito. A lo mejor el ministro nos puede echar una mano.</seg>
+          <seg>Además de todas las ofertas del Carné Joven que se pueden adscribir de forma libre... que, efectivamente, es el equipo de Carné Joven de la dirección general y mi posterior validación de las empresas que entran, con unos requisitos previos, a formar parte del Carné Joven. Y, evidentemente, claro que sabemos todas las empresas que entran. Si dentro de una empresa que oferta cursos tecnológicos hay uno de criptomonedas, evidentemente, está bien, esta es su función; pero no solo da cursos de criptomonedas, sino muchos otros cursos dentro de esa misma empresa.</seg>
+          <seg>Además, dentro del propio programa de Carné Joven, no solo tenemos estas empresas adscritas, que se adscriben, evidentemente, con el descuento; o sea, lo que ellos ganan es la promoción y el uso que se les da por los casi 700.000 jóvenes que tiene el Carné Joven, y a esas empresas les es beneficiosa la promoción que nosotros hacemos desde la Comunidad de Madrid para ofertar esos descuentos.</seg>
+          <seg>Y, además, lo que le iba a decir es que este año hemos hecho un nuevo programa de actividades a través del Carné Joven, que son actividades gratuitas que lo que quieren es ofrecer alternativas y despertar nuevas aficiones entre los jóvenes gracias a los colaboradores, como, por ejemplo, la actividad de “Un libro y un cruasán” por Carné Joven, que es en las librerías de la red de Carné Joven; los talleres como el de revelado y positivado analógico de fotografía, que ha comenzado el finde pasado, el de cocina, el de iniciación a la pintura acrílica o el de programación en el museo Oxo, o clases de DJ.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="24428" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u18">
+          <pb n="24428" />
+          <seg>Estas son muchas de las actividades gratuitas que ofertamos también desde Carné Joven a través de las ventajas, así como otros muchos programas, como la campaña de verano, que empieza este 23 de junio. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="24429" />
+          <seg>Muchas gracias, señora Castilla. Veinte segundos, ¿quiere utilizar su tiempo?</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u20">
+          <pb n="24429" />
+          <seg>Sí.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="24429" />
+          <seg>Puede dar comienzo.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u22">
+          <pb n="24429" />
+          <seg>Uno y rápido. Lo de los municipios pequeños, totalmente a favor de que se vaya a municipios pequeños. Creo que de los 179 municipios de la Comunidad de Madrid, hay muchísimos más municipios pequeños a los que debería llegar este programa y a los que por ahora no está llegando.</seg>
+          <seg>Segundo: respecto a lo del Carné Joven y los 1.097 colaboradores..., y me ha explicado que sirven como promoción, que a ellos les llega.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="24429" />
+          <seg>Termine.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="24429" />
+          <seg>Creo que debería ser una oferta cultural real y no una lista de escaparates o una revista para coger promociones. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="24429" />
+          <seg>Muchas gracias, señor Escudero. Pasamos al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-1042/2025 RGEP.3203. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Samuel Escudero León, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué políticas públicas y programas ha implementado el Gobierno de la Comunidad de Madrid con el fin de facilitar y mejorar el desarrollo económico entre la juventud? Señora Borrás, tome la palabra, por favor.</head>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u26">
+          <pb n="24429" />
+          <seg>Gracias, presidente. Buenas tardes, directora general. Mire, un tema en el que yo creo que podemos estar de acuerdo es en que la juventud necesita un mayor desarrollo económico para poder formar su propio proyecto de vida. Sé que estamos en desacuerdo en por qué se producen determinadas desigualdades o situaciones injustas que viven muchos jóvenes, como, por ejemplo, ser falsos becarios durante años, tener sueldos bajos, trabajos temporales o parciales de manera involuntaria o trabajar horas extra que no están remuneradas.</seg>
+          <seg>Ya sabiendo que no coincidimos en las causas de por qué se produce esto, pero creyendo y queriendo pensar que sí que coincidimos en que es necesario que este tipo de cosas dejen de suceder, le pregunto por las políticas públicas que ha implementado el Gobierno de la Comunidad de Madrid con</seg>
+          <seg>el fin de facilitar y mejorar el desarrollo económico entre la juventud. Y me gustaría que me citase cuáles son esas políticas y qué impacto han tenido. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="24430" />
+          <seg>Muchas gracias, señora Borrás. Directora general, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u28">
+          <pb n="24430" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Primero hay que puntualizar que la mejora del desarrollo económico es la capacidad de un país o, en este caso, de una región para prosperar. Cuando una región prospera, lo hace con efecto a todas las generaciones y no solo a los jóvenes. Y ahí, lo primero que cabe decir es que la Comunidad de Madrid es la primera economía española, aportando el 19,6 por ciento del PIB nacional en 2023. También tenemos el mayor PIB per cápita de España, con 42.198 euros, y es un 36,3 por ciento superior a la media nacional, superior también a la media de la Unión Europea, y ocupamos el puesto 42 entre las 244 regiones con el mayor PIB per cápita.</seg>
+          <seg>Además de ser, por tanto, la región más próspera, estamos al servicio del resto de España, abriendo nuestra región a todos pero, en concreto, a muchos jóvenes que vienen aquí a estudiar, a formar una familia o a buscar oportunidades de trabajo, y por eso somos la comunidad autónoma que más jóvenes atrae: 11.000 decidieron moverse a Madrid frente a la siguiente región donde más jóvenes han recibido, que es Cataluña, con 2.000.</seg>
+          <seg>Pero también debemos ser conscientes de que, a pesar de encontrarnos en la región más próspera, debemos trabajar para que aquellos jóvenes que más lo necesiten puedan tener oportunidades para encontrar un empleo -para ello se ha puesto en marcha el Plan de Empleo Joven-, puedan alquilar de manera más asequible o comprarse una casa sin necesidad de tener ahorros -como el plan Vive Solución Joven y el plan Mi Primera Vivienda-, puedan decidir ser padres siendo jóvenes si así lo quieren, o tengan una Formación Profesional con una gran calidad, que ofrece grandes oportunidades laborales. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="24430" />
+          <seg>Muchas gracias, señora Castilla. Tome la palabra, señora Borrás.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="24430" />
+          <seg>Gracias, presidente. Gracias, directora general. Yo le voy a hablar primero en general. Me daba datos de la región, de la Comunidad de Madrid, en España y en Europa. Yo creo que, a nivel histórico, no hay mucho de lo que presumir, por lo menos en cuanto a desarrollo económico de la juventud. Mire, con el Gobierno de Mariano Rajoy, llegamos a superar el 50 por ciento de paro juvenil en España y en Madrid. Desde entonces, las políticas en materia laboral han cambiado mucho en España y en Madrid. Eso se está notando. De hecho, desde el covid, la tasa de desempleo juvenil ha mejorado tanto en España como en la Comunidad de Madrid. Aquí, el problema que tenemos es que, mientras que en España ha mejorado un 14 por ciento -algo que está muy bien-, en la Comunidad de Madrid también ha mejorado -muy bien-, pero ha mejorado menos: ha mejorado solo en 11 puntos; es decir, que, habiendo mejorado en todas las comunidades autónomas en estos años, en Madrid lo hacemos también, pero lo hacemos mucho más lento que en el resto de España. En este sentido, me gustaría saber qué van a hacer en la Comunidad de Madrid para que podamos reducir la tasa de desempleo juvenil, como mínimo, al mismo ritmo al que la está reduciendo el resto de España.</seg>
+          <seg>Y, además, en concreto, me gustaría preguntarle, porque estaba diciendo que en el Plan de Empleo Joven había medidas para los jóvenes que más lo necesitan. Me gustaría preguntarle cuáles son porque no las veo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="24431" />
+          <seg>Muchas gracias, señora Borrás. Tome la palabra, directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="24431" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Es asombrosa su manera de ver los datos, cuando la tasa de paro juvenil va disminuyendo. Tenemos la tasa de paro juvenil más baja de España en 2024, un 17,8 por ciento, frente al 24,9 por ciento en España, señoría. Tenemos un gran problema con la tasa de paro juvenil en España -somos los últimos de la Unión Europea-, pero no venga usted a decir aquí que deberíamos disminuir el paro con más rapidez, cuando tenemos la mayor cantidad de jóvenes empleados. De hecho, el paro baja en mayo un 2,7 por ciento respecto al mes anterior y desciende interanualmente un 4 por ciento; y por tramos, la edad que más baja de todos es la edad de los menores de 30, con un 5 por ciento menos. Entonces, creo que debemos situarnos y saber que la Comunidad de Madrid es la región más próspera. Y soy totalmente consciente de que la tasa de paro juvenil, incluso la de la Comunidad de Madrid, siendo la más baja, debe reducirse aún más, pero estamos en una situación muy buena, y por eso tantos jóvenes quieren venir aquí a estudiar y luego a buscar un trabajo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="24431" />
+          <seg>Gracias, directora general. Tres minutos y trece segundos, señora Borrás.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u34">
+          <pb n="24431" />
+          <seg>Gracias, presidente. Bueno, directora general, a ver..., vayamos por partes. ¿Usted se ha leído la última EPA? Porque creo que los datos que tiene son incorrectos; eso, para empezar. En cualquier caso, creo que es importante escuchar cuando uno le interpela. A mí me parece que la Comunidad de Madrid tiene una tasa de desempleo -me parece no; es que los datos son así- menor que la de muchas comunidades autónomas. Eso es así. Yo le estaba hablando del ritmo al que se está reduciendo ese desempleo, y se lo he dicho al principio; o sea que no intente, de alguna manera, desviar el foco o intentar atribuirme a mí palabras que no he dicho, porque de lo que estoy hablando es del ritmo al que se está, de alguna manera, creando empleo o reduciendo la tasa de desempleo en la Comunidad de Madrid. Creo que hay que entender un poco los términos antes de venir aquí con ese tono chulesco. Pero bueno.</seg>
+          <seg>En cualquier caso, desde que se aprobó el Plan de Empleo Joven en la Comunidad de Madrid, que fue un plan, por cierto, que se elaboró sin tener en cuenta a las entidades juveniles -nada sorprendente, sabiendo lo que han hecho con el Consejo de la Juventud en esta región-, que finalmente no incluyó las recomendaciones que hicieron los sindicatos... bueno, ese plan se aprobó hace un año, y lo que podemos ver en la última EPA -que es lo que le decía al principio- es básicamente que, ya pudiendo ver un poco esos resultados de ese Plan de Empleo Joven suyo, estrella, el paro juvenil aumenta en Madrid en el primer trimestre de 2025; es decir, que mientras en el resto de comunidades en el primer trimestre de 2025 el paro juvenil estaba bajando, aquí aumentó en 6.000 personas. Pero bueno.</seg>
+          <seg>En cualquier caso -ahora estamos en torno a un 20 por ciento, por si quiere actualizarse-, a mí lo que me parece sangrante -y no me ha respondido- es que, más allá de ese 20 por ciento de desempleo juvenil, en algunos barrios y municipios del sur llegamos al 40 por ciento de desempleo juvenil. Yo le preguntaba por las medidas específicas para las personas que tienen más dificultad para encontrar un empleo; no me ha contestado y me gustaría que lo hiciese en su siguiente intervención.</seg>
+          <seg>Además, llegamos al 60 por ciento de desempleo juvenil en los colectivos vulnerables, como son los jóvenes con discapacidad, los jóvenes migrantes o los jóvenes extutelados.</seg>
+          <seg>Pero, además, tenemos unas cifras que, más allá del desempleo, también son bastante catastróficas si, por ejemplo, lo vemos desde una perspectiva de género. Mire, los jóvenes menores de 25 años en Madrid tienen un salario medio anual de 13.167 euros; las mujeres menores de 25 años ganan un 14 por ciento menos que sus compañeros por el mismo trabajo, y eso a pesar de que tienen más estudios superiores que ellos, es decir, que en general están mejor formadas pero cobran menos. Pero es que, además, esta desigualdad también se ve en los contratos parciales involuntarios: el 53 por ciento de las mujeres jóvenes en Madrid tienen un contrato a tiempo parcial, a pesar de que querrían tenerlo a tiempo completo. ¡El 53! ¿Sabe cuántos hombres? Solo el 36. 53 versus 36, directora general. Luego díganos que somos nosotros los que nos inventamos batallas que no existen, o que nos diga Vox que la brecha entre hombres y mujeres solo se produce cuando tienen hijos.</seg>
+          <seg>Mire, yo sé que a usted no le gusta la palabra “colectivo” pero, de verdad, yo le insto a que se lo haga mirar. Entender las cifras, entender quién tiene y por qué tiene más dificultades es, en nuestra opinión, la única manera de poder aportar soluciones específicas a quienes sufren esta desigualdad clara, evidente y estructural; y por ello me gustaría saber, de nuevo, qué van a hacer para revertir estas injusticias, cuando tienen un plan de Empleo Joven que está generando más desempleo y que no tiene ni una sola medida específica para los colectivos más vulnerables. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="24432" />
+          <seg>Gracias, señora Borrás. Directora general, dos minutos y cuatro segundos.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u36">
+          <pb n="24432" />
+          <seg>Muchas gracias, presidente. Lo primero, puntualizar que, si el paro es más bajo porcentualmente, baja más despacio, evidentemente, pero por cifra; o sea, baja menos porque es más bajo el porcentaje total. Son números, ¿no? (Rumores).</seg>
+          <seg>Por otro lado, el Plan de Empleo Joven tiene un apartado específico que se llama “Apoyo a los jóvenes con mayores dificultades”, para garantizar que el plan aborda las disparidades en el empleo brindando oportunidades específicas para la inserción laboral, con unas becas específicas, con unos bonos, con una formación para aquellos jóvenes que llevan mucho tiempo en desempleo y que se puedan formar en aquellas formaciones que más salidas laborales tienen. Entonces, a lo mejor se debería revisar el Plan de Empleo Joven. Son 2 millones de euros, tiene muchas medidas y una específica para jóvenes... (Rumores.) 200 millones, 100 cada año, efectivamente. Y hay una específica para esos jóvenes con más dificultades, evidentemente.</seg>
+          <seg>Pero vamos a continuar, porque no solo con el Plan de Empleo Joven se favorece la prosperidad en una región, sino con otras muchas medidas. También se consigue a través de un gasto comedido, porque, si pensamos en los jóvenes de ahora, también debemos pensar en los que vendrán. Y por ello somos la comunidad autónoma sin régimen especial con la deuda más baja, un 12 por ciento, lo que supone 9,1 puntos por debajo de la media de las comunidades autónomas, que se sitúa en el 21 por ciento; algo que, por desgracia, usted no ha comentado, porque el Gobierno central parece no tener muy claro que está creando un monstruo de deuda, que en marzo de 2025 ha vuelto a subir hasta el 104 por ciento, y que lastrará a las próximas generaciones, que, además, deberán sostener las pensiones de una población cada vez más envejecida. Ustedes para eso no tienen respuesta.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="24433" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u38">
+          <pb n="24433" />
+          <seg>Sí. Y, además, a todo esto también se le suma nuestra política de rebajas de impuestos -llevamos 32-, que ha supuesto un ahorro de 40.000 millones de euros, frente a las 100 subidas de impuestos del Gobierno central.</seg>
+          <seg>Solo termino con este dato. Además, tenemos la inflación. Desde 2023, los sueldos subieron un 11 por ciento ¿y sabe cuánto porcentaje subió la inflación? Un 15 por ciento en España. Tenemos sueldos muy bajos gracias a un Gobierno con una ministra al frente que deja mucho que desear. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="24433" />
+          <seg>Muchas gracias, directora general. Pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-2615/2025 RGEP.9725. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Horacio Díez Contreras, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: qué medidas tiene previstas el Gobierno de la Comunidad de Madrid para reforzar la identidad europea en la juventud de nuestra región. Señor Díez, tome la palabra, por favor.</head>
+        <u who="#diez-contreras" ana="#regular #turno.intervencion" xml:id="u40">
+          <pb n="24433" />
+          <seg>Gracias, presidente. Gracias, señora Castilla. Mire, el 11 de mayo, dos días después del Día de Europa, que es el 9 de mayo, hubo una concentración en Madrid que partía de la sociedad civil, apoyada por varias instituciones europeas como el Parlamento Europeo, periodistas, asociaciones, etcétera, que reivindicaba más Europa frente a los ultranacionalismos y los imperialismos, y todavía muchos no sabemos por qué no se sumó nadie del Gobierno regional.</seg>
+          <seg>La Unión Europea es democracia -yo creo que en eso estamos todos y todas de acuerdo-; es un proyecto civilizatorio que ha conseguido las mayores cotas de paz, de libertad, de bienestar en la historia del ser humano. Creo que, si queremos seguir cimentando el proyecto europeo, todo esto no puede ser ajeno a nuestros jóvenes, así que le pregunto qué medidas tiene previstas el Gobierno de la Comunidad de Madrid para reforzar la identidad europea en la juventud de nuestra región. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="24434" />
+          <seg>Muchas gracias, señor Díez. Señora Castilla, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u42">
+          <pb n="24434" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Caer en la trampa de lo identitario nos compartimenta y nos enfrenta. Termina llevándonos a lo identitario regionalista, que tanto daño está haciendo en España, y lo mismo en Europa, con el mal llamado federalismo europeo, por lo que desde el Gobierno de la Comunidad de Madrid se propone que entender qué es España, nuestra realidad y nuestra historia nos hará entender qué es Europa, pues se es europeo siendo español, italiano, alemán o sueco. No existe tal identidad europea de la que usted habla. Europa no sería europea sin la riqueza y variedad de sus formas o el tesoro acumulado de sus lenguas; pero Europa tampoco sería Europa sin sus orígenes, el proceso de su formación, los elementos que la integran y sus vicisitudes históricas. Y es que Europa es Occidente y todos los valores y la herencia que eso significa: Grecia, Roma, lo judeocristiano y lo germano. Esta realidad es nuestra razón de ser y una inspiración para que los jóvenes vean en nuestras raíces quiénes somos y podamos proyectarnos hacia el futuro, siempre de la mano de nuestro gran legado cultural. Esto lo conseguimos a través del programa Erasmus+, del Cuerpo Europeo de Solidaridad, de Eryica, de EYCA, del Carné Joven Europeo, de la Unión Europea y el gran trabajo que lleva a cabo también con los jóvenes, y de las campañas publicitarias. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="24434" />
+          <seg>Muchas gracias, señora Castilla. Señor Díez, tome la palabra.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u44">
+          <pb n="24434" />
+          <seg>Gracias, presidente. Gracias, señora Castilla. Ha vuelto a salir el gran nombre del Carné Joven como iniciativa en esta comisión. Yo le voy a preguntar, ya que hablamos de política europea: si ustedes no son plurinacionales y no son federalistas, ¿qué es lo que son? Definan un modelo, porque estamos todos un poco perdidos.</seg>
+          <seg>Mire, el mundo se vuelve a polarizar; resurgen discursos nacionalistas excluyentes, lo que algunos autores llamaron el veneno de los pueblos. En fin, Europa creemos que debe ser la referencia del liderazgo pacífico, del liderazgo democrático. Y si hablamos de promover la identidad, los valores de Europa, también hablamos de promover el progreso científico, también hablamos de respetar la diversidad cultural, la lingüística, de proteger el medio ambiente, de fomentar la justicia, la protección social... todo ese largo etcétera, que no me lo invento yo: está en los tratados fundacionales de la Unión Europea, en los tratados de la Unión y en los documentos de la Comisión Europea.</seg>
+          <seg>Vemos con preocupación la actitud de este Gobierno autonómico del que usted forma parte, porque, en muchas ocasiones, sus políticas, sus declaraciones, parecen estar más cerca de este repliegue nacionalista y excluyente que del proyecto común europeo. Por ejemplo, cuando la presidenta Ayuso abandona un acto institucional porque se está hablando euskera, no solo falta al respeto a una lengua oficial del Estado: se está despreciando la diversidad lingüística que Europa protege y que Europa promueve.</seg>
+          <seg>Alejarse de la identidad europea también es reducir la financiación de las universidades públicas -¡claro que sí!- siguiendo el patrón antiintelectualista y autoritario de la Administración de Donald Trump en Estados Unidos, que, por cierto, le informo que es totalmente opuesta a los valores</seg>
+          <seg>europeos. Donald Trump le ha dicho a la Universidad de Harvard que se esté calladita; La presidenta Ayuso les ha dicho a las universidades públicas que estén calladitas y, además, está haciendo una ley para amordazarlas del todo. Trump ha retirado la financiación a las universidades; Ayuso ha reducido financiación a las universidades. Son patrones que se repiten allí donde parece que se cultiva el virus del autoritarismo: en Estados Unidos, en Hungría y parece que ahora, en la Comunidad de Madrid, aquello que llamaban Madrid DF, distrito federal. ¡Aclárense!</seg>
+          <seg>También nos alejamos de los valores europeos cuando en la Comunidad de Madrid se pasa de 4.740 acciones de sensibilización contra la violencia de género o contra la violencia machista a solo 30 acciones en 2025. Ese es otro estacazo a los valores europeos.</seg>
+          <seg>Otro: cuando se financian medios que difunden bulos y desinformación, se está atentando contra pilares básicos del Estado de derecho que la propia Comisión Europea defiende frente al autoritarismo comunicativo de países como Hungría. Y hay una directiva europea para luchar contra prácticas que en Madrid son, por desgracia, recurrentes. Y todo esto no refuerza la identidad europea sino que la erosiona.</seg>
+          <seg>Sin embargo, si este Gobierno de verdad cree en el proyecto europeo, tiene obligación de actuar y hacer más actividades. Bastaría con mirar a otras comunidades autónomas, como Euskadi y Navarra, para ver buenas prácticas. (Risas.) Yo voy a dejar aquí algunas ideas por si les sirve. La bancada del PP parece que se ríe mucho con estos temas. Yo les decía que estaban despistados, pero ahora veo que mucho más. (Rumores.) Mire... Presidente, si me dejan seguir, yo sigo. Les decía, les voy a dar algunas sugerencias, algunas ideas. Desde la educación, por ejemplo, promover programas como el de Escuelas Embajadoras del Parlamento Europeo; pueden animar a más centros a que participen, incluso crear una red propia de escuelas embajadoras en la Comunidad de Madrid sobre temas europeos, y además, así, eliminan el oprobio de tener que publicarlo en su web quitando la parte de Parlamento Europeo y anotándose el tanto, que a veces es un poco ridículo. De hecho, pueden clonar el proyecto entero, traerlo íntegro a decenas de centros en la red de la Comunidad de Madrid, y que no solo haya 14 centros como ahora del Parlamento Europeo sino meter cientos. Pueden incentivar, por ejemplo, docentes que sean responsables de proyectos eTwinning, de proyectos internacionales.</seg>
+          <seg>Más ideas: desde la cultura y el ocio, se pueden apoyar proyectos juveniles que conecten Europa con la juventud a través de la cultura, el cine, la música o también memoria histórica, voluntariado... Todas tienen sus líneas de financiación en la Unión Europea, aunque, bueno, no estaría mal tampoco que la Comunidad de Madrid invirtiera un poquito en este aspecto. Faltan voluntad e ideas.</seg>
+          <seg>También -lo decía antes-, desde la información veraz se pueden fomentar campañas contra la desinformación y contra el discurso del odio y trabajar con el tejido asociativo. Sobre todo, se puede cooperar con más asociaciones y entidades, empezando por el Consejo Federal Español del Movimiento Europeo, que existe desde 1949; JEF, los Jóvenes Europeístas y Federalistas de España; ESN -Erasmus Student Network-, que conocerá de sobra; Europa en Suma, Equipo Europa, la agrupación europeísta del Ateneo...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="24436" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#diez-contreras" ana="#regular #turno.replica" xml:id="u46">
+          <pb n="24436" />
+          <seg>Sí, ya termino. Centros juveniles, universidades... En fin, incluso desde todas las consejerías se podría hacer este trabajo, porque la Unión Europea es transversal. Incluso la propia presidenta puede liderar con sus políticas y con el ejemplo y promover valores europeos como parte de nuestra identidad.</seg>
+          <seg>Termino, presidente. Nuestros jóvenes son el futuro de España, son el futuro de Europa y creo que la juventud madrileña merece conocer, disfrutar y construir este proyecto colectivo que es la Unión Europea. Gracias, presidente; gracias, señora Castilla.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="24436" />
+          <seg>Gracias, señor Díez. Señora Castilla, tres minutos y cuarenta y cuatro segundos; tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u48">
+          <pb n="24436" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Usted es el portavoz de universidades. Alude a Harvard. Le recuerdo que Harvard es privada y ustedes, desde el Gobierno central, están haciendo una ley que está dinamitando muchas de las universidades privadas aquí, en la Comunidad de Madrid, frente a una ley que va a poner la universidad pública de mayor prestigio en toda España en el sitio donde tiene que estar.</seg>
+          <seg>Además, ustedes no entienden absolutamente nada. Están a favor de aquellas regiones que quieren acabar con España, de todo aquello que quiere dinamitar nuestra nación de comunidades autónomas, como son Cataluña o el País Vasco, que van en contra de España y de los españoles, y gracias a ellos ustedes se mantienen en el poder.</seg>
+          <seg>Al igual que se mantiene en el poder el fiscal general, que hoy ha sido procesado por un juez. ¡A ver dónde terminamos! A lo mejor estaría bien que las instituciones independientes se mantuvieran independientes y que ustedes dejaran de dinamitar el Estado de derecho y la separación de poderes, porque ¡basta ya! Y eso es lo que se merecen los jóvenes en una comunidad autónoma y en un país que es un Estado de derecho, como en el que vivimos, hasta que ustedes se lo terminen de cargar.</seg>
+          <seg>Así que, si a usted le importa realmente lo que se está haciendo y no esta llamada memoria histórica, sino una historia y un legado de siglos de historia que conforman lo que es Occidente y lo que nos lleva a la Unión Europea... Lo que sí que hacemos desde la Comunidad de Madrid es conocer la historia de España y de Occidente a través de una asignatura que se imparte en 113 centros y que reciben un total de 3.700 alumnos de 3º y 4º de la ESO, y que está siendo referente para el resto de regiones y también para otros países de la Unión Europea.</seg>
+          <seg>Además, también contamos con el programa Erasmus+, que usted no ha nombrado. Si quiere le explico que es un programa de la Comisión Europea que ofrece alternativas a más de cuatro millones de jóvenes europeos, y que somos la comunidad autónoma que más proyectos valida y que tiene una gran red de entidades juveniles con las que colaboramos constantemente para fomentar, por un lado, el programa Erasmus+, que promueve los intercambios juveniles. Se han valorado 130 y se han</seg>
+          <seg>aprobado 74, donde han participado 4.600 jóvenes de 390 entidades. También tenemos el Cuerpo Europeo de Solidaridad, que pone a los jóvenes al servicio del voluntariado internacional para aprender de los desafíos sociales y humanos y que así puedan involucrarse mejor en la vida de otras personas, en el patrimonio natural y cultural. Y, evidentemente, todo esto es gracias a la integración de Eryica, donde la Comunidad de Madrid forma parte. Ahora mismo, uno de nuestros técnicos está dentro de la junta directiva y fortalece la información juvenil en Europa. De hecho, nos acaban de otorgar el Sello Europeo de Calidad de Información Juvenil, de una información juvenil veraz y clara, no contra esos seudomedios, como ustedes los tachan constantemente o que pretenden hacer una campaña de bulos, fango, cuando la verdad y la realidad está por conocer y ustedes no hacen más que mancharla.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="24437" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u50">
+          <pb n="24437" />
+          <seg>Y, evidentemente, ¡claro que tenemos el Carné Joven Europeo!, porque el Carné Joven Europeo lleva muchos años en la Unión Europea, une a muchos jóvenes no solo a través de las ofertas sino de distintos programas... Puede venir a un youth panel aquí, con los chavales que van a venir a España de diferentes países. A lo mejor ahí se deja usted de reír del Carné Joven y de todo lo bueno que tiene, aquí en España y en el resto de Europa. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="24437" />
+          <seg>Muchas gracias, señora Castilla. Pasamos al cuarto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-3019/2025 RGEP.11277. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas de coordinación está llevando a cabo la Dirección General de Juventud junto al resto de Consejerías competentes para mejorar la calidad de los centros UFIL? Señor Álvarez León, tome la palabra cuando pueda.</head>
+        <u who="#alvarez-leon" ana="#regular #turno.intervencion" xml:id="u52">
+          <pb n="24437" />
+          <seg>Buenas tardes, directora general. Le quería preguntar por las UFIL, por las unidades de formación y empleo.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="24437" />
+          <seg>Muchas gracias, señor Álvarez. Señora Castilla, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u54">
+          <pb n="24437" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Como usted sabrá, las unidades de formación e inserción laboral fueron creadas en España ya en 1986 con el propósito de ofrecer una alternativa educativa y profesional a jóvenes que no han logrado completar la ESO. Estos centros, de gran calidad, continúan estando a la altura de los tiempos y permiten dar nuevas oportunidades a los jóvenes que más lo necesitan. Su objetivo principal es prevenir la exclusión social y facilitar la reinserción educativa, pero no solo eso, sino también la social y la laboral de los jóvenes que participan. Algunos jóvenes que entran a formar</seg>
+          <seg>parte de las UFIL son jóvenes que están en la ARRMI o aquellos jóvenes que están en una situación más compleja, en residencias de menores de la Dirección General del Menor.</seg>
+          <seg>Desde la Dirección General de Juventud colaboramos con las UFIL desde el fomento de las aficiones, de la cultura y de conocer el patrimonio natural para fomentar esa integración social que es tan esencial dentro de las UFIL, a través de visitas a teatros, de danza, de cine, de fotografía y también de actividades deportivas en los parques o rutas culturales. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="24438" />
+          <seg>Gracias, señora Castilla. Señor Álvarez, tome la palabra.</seg>
+        </u>
+        <u who="#alvarez-leon" ana="#regular #turno.replica" xml:id="u56">
+          <pb n="24438" />
+          <seg>Gracias. Como las cosas está bien contarlas, participé en la creación, en la puesta en funcionamiento de este asunto. Entonces, desde ese punto de vista, desde el punto de vista de quien ha estado a pie de obra -o a pie de despacho, para ser más exactos-, le quería plantear: mire, son jóvenes entre 16 y 19 años. Esto seguro que usted lo conoce. Estamos hablando de entre 600 y 900; no tengo el dato exacto, con las cifras de la comunidad.</seg>
+          <seg>Sin embargo, fíjese: según datos del Observatorio de la Juventud, solo el 12 por ciento -solo el 12 por ciento- acude o utiliza, accede a los recursos de su dirección general. Esto es algo que ya venía ocurriendo hace tiempo y ha sido siempre un problema. No existe un protocolo estable de colaboración -y ahí es donde voy- entre Educación y Juventud. No hay derivación directa desde las UFIL a los programas -sobre todo, esto me parece lo más interesante, lo que se puede mejorar bastante- de garantía juvenil. Los programas de garantía juvenil, como bien sabe, son financiados con fondos europeos. Están pensados para jóvenes que no estudian ni trabajan, jóvenes como los de las UFIL; y eso implica que estos jóvenes, que son quienes más los necesitan, se encuentren con una carencia que además, al final, acabamos pagando todos, por una cuestión meramente social en la que no hay que insistir.</seg>
+          <seg>Tampoco hay prioridad en cuanto a las oportunidades de movilidad que ofrece la Unión Europea a partir del Cuerpo Europeo de Solidaridad, en el que, como usted sabe, muchos de estos jóvenes podrían participar -es voluntariado- y, sin embargo, no hay una estrategia elaborada, estructurada que fomente la participación; ni siquiera convenios -o que yo sepa, no los hay; usted me dirá ahora- con entidades acreditadas que operan estos programas en su territorio.</seg>
+          <seg>Tampoco hay prioridad en cuanto al acceso a casas de la juventud. Ya le digo que, si no es así, si estoy equivocado, estaré encantado de que me cuente cómo funciona. Tampoco en cuanto a los recursos municipales de ocio educativo.</seg>
+          <seg>Y las consecuencias son graves, porque estamos hablando de personas que quedan desconectadas.</seg>
+          <seg>Yo le voy a plantear cinco propuestas, y a ver si conseguimos superar esto de “tú lo dices, yo me opongo”. A mí eso, como comprenderá -y el que me conoce lo sabe-, ya me da un poco igual. Yo le planteo las propuestas, si usted las asume, suyas son, y si le parece bien, claro, por supuesto.</seg>
+          <seg>Primero, establezca un protocolo de coordinación entre su dirección y la Dirección General de Secundaria. Es muy sencillo. Hacerlo sería fácil. La Consejería de Educación estaría de acuerdo; estoy seguro, en lo que conozco a la gente de Educación. Se trataría de elaborar un documento que recogiera de una forma estable los recursos, la orientación y el apoyo que podemos dar desde ambas direcciones generales a estos chicos y chicas de las UFIL.</seg>
+          <seg>Segundo, reserve una partida finalista en su presupuesto para programas específicos en las UFIL. Es bastante sencillo. Se podrían financiar educadores sociales compartidos, actividades extraescolares, apoyo emocional... Incluso participación en programas europeos, que el coste es bastante reducido, pero creo que sería bastante efectivo.</seg>
+          <seg>En tercer lugar, priorice el acceso de los jóvenes a los recursos de la juventud ya existentes. Es que no existe esa prioridad. Y ya sé que, cómo no, lo van a tener en cuenta; pero este tipo de personas, por sus circunstancias socioeconómicas, digamos que se mantienen bastante al margen de los recursos que están disponibles. Entonces, acceder a ellos sería fundamental.</seg>
+          <seg>Y, en último lugar, impulse campañas de dignificación del alumnado UFIL, que, como sabe, lo peor no es su situación sino la percepción social que hay de estos alumnos. Entre unas cosas y otras, el problema ya no es tanto cómo comenzó, sino que tenemos ahí una situación en la que ni ellos tiran adelante ni hay campañas activas para propiciar eso. Estamos hablando de jóvenes que necesitan una segunda oportunidad, como usted bien sabe, y si no es por estas medidas de la Administración no la van a tener. Su dirección tiene herramientas, tiene competencias, tiene fondos para invertir, incluso muchos de ellos no propios; se trata simplemente de utilizar los fondos que ya existen.</seg>
+          <seg>Por eso, lo que me gustaría -ya sé que aquí, sobre la marcha, es mucho- es que se planteara la posibilidad de un compromiso concreto. Es decir, podemos hablar más adelante: a partir de esta situación que tenemos, ¿qué plan de trabajo tenemos para mejorar esta cuestión?</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="24439" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#alvarez-leon" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="24439" />
+          <seg>Si no hay estos programas, tenga en cuenta que quienes quedan fuera, al final, son quienes más lo necesitan y son estos chicos. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="24439" />
+          <seg>Gracias, señor Álvarez. Señora directora general, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u60">
+          <pb n="24439" />
+          <seg>Muchas gracias, presidente. Gracias, señoría, por sus propuestas. Quiero puntualizar algunas de ellas. En el CES se valoran los proyectos de las entidades que se presentan. O sea, nosotros no podemos poner el criterio de los jóvenes, pero sí hay criterios para que se fomenten proyectos de jóvenes en situación de riesgo y de exclusión. No se puede garantizar específicamente que sean de las UFIL porque eso lo procesa la propia entidad que gana el proyecto.</seg>
+          <seg>Luego, decirle que la coordinación con la Dirección General de Secundaria y Formación Profesional es bastante constante. De hecho, en las actividades que ofertamos a los centros educativos,</seg>
+          <seg>antes había un lote específico para jóvenes por la integración. Dentro de ese lote estaban los de las UFIL y, luego, los de centros de discapacidad, y vimos que era mucho mejor y llegábamos a mucha más gente si sacábamos el de las UFIL, lo difundíamos en el genérico -que podían llegar a optar a más actividades- y dábamos prioridad a las UFIL en la distribución de las actividades para la integración en la cultura, en el ocio... o sea que sí que se tiene en cuenta ese criterio.</seg>
+          <seg>Y una de las cosas que me gustaría puntualizar: creo que, por un lado, el trabajo que se hace desde las UFIL de la Comunidad de Madrid es excelente; que respecto a esas segundas oportunidades que se les ofrecen a estos chicos, no solo para integrarse en la sociedad, para tener una posibilidad de inserción laboral, sino para reengancharse en una formación posterior -que muchas veces es a través de la Formación Profesional, porque gracias a la UFIL han encontrado su vocación y les entran ganas de continuar los estudios, cosa que me parece esencial-, nos encontramos ahora en un momento bastante catastrófico, diría yo, porque desde que se introdujo la disposición adicional 52 en la Ley General de Seguridad Social en enero de 2024, los alumnos quedan asimilados a trabajadores por cuenta ajena -como ustedes saben- durante el periodo de realización de las prácticas, y se exige el alta en el régimen general. ¿Qué ocurre entonces cuando los alumnos extranjeros en situación regular quieren entrar a hacer las prácticas? Que no consiguen el título. Tenemos a gente, extranjeros en concreto en situación irregular, que no pueden acceder a las prácticas porque su situación administrativa no se lo permite gracias a su disposición 52 segunda. Después de infinitos avisos de esta aberración jurídica que es estar cotizando por formarse, después de infinitos avisos por parte del consejero de Educación de la Comunidad de Madrid advirtiendo de esta locura, hasta el defensor del pueblo les ha tenido que recordar que deben salvaguardar el derecho fundamental a la educación consagrado en la Constitución española, con independencia de la situación administrativa en que se encuentren los jóvenes. ¿Y cuál ha sido la respuesta del ministerio frente a esta barbaridad, insisto, de cotizar por formarse, que es común a todos los jóvenes pero específica para estos chavales que necesitan una integración mayor? Pues ha mandado una circular, sin ninguna validez jurídica, que dice que las administraciones competentes podrán acogerse a fórmulas semejantes a las que se contemplaban con carácter previo a la entrada en vigor de la citada disposición adicional 52, contradiciendo de facto lo que dice una ley orgánica que el propio ministerio ha escrito. O sea, es tremendo.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="24440" />
+          <seg>Vaya terminando, por favor.</seg>
+          <seg>La Sra. DIRECTORA GENERAL DE JUVENTUD (Castilla Rodríguez): Así que, evidentemente, las empresas no van a aceptar, desgraciadamente, a ningún estudiante que no esté dado de alta en la Seguridad Social, porque así lo dice una ley orgánica y, además, hay una campaña de inspección de becarios y prácticas no laborales y se pueden enfrentar a grandes multas; por lo que, señorías, si ustedes quieren mejorar la calidad de las UFIL, pidan al Gobierno central que derogue la disposición 52 para que prime el interés superior de la educación. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u62">
+          <pb n="24440" />
+          <seg>Gracias, señora Castilla. (Pausa.) Muchas gracias. Pasamos al quinto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-3130/2025 RGEP.11665. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué acciones de coordinación ha desarrollado la Dirección General de Juventud con el resto de Consejerías competentes para prevenir el consumo de drogas entre la población joven de la región? Señora Bonmati, tome la palabra.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u63">
+          <pb n="24441" />
+          <seg>Muchas gracias, presidente. Buenas tardes, señora Castilla. Me gustaría preguntarle qué acciones está desarrollando la Dirección General de Juventud, junto con el resto de consejerías, para prevenir el consumo de drogas en la población juvenil.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u64">
+          <pb n="24441" />
+          <seg>Gracias, señora Bonmati. Tome la palabra, señora Castilla.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u65">
+          <pb n="24441" />
+          <seg>Muchas gracias, presidente. Gracias, señoría, por la pregunta. Las drogas, con su capacidad devastadora para destruir vidas, familias y naciones enteras, son la mayor amenaza para la libertad y la prosperidad en el mundo de hoy. Por eso debemos combatirlas en todos los frentes. En total, son 75 medidas diseñadas del Plan Regional contra las Drogas para hacer frente a un desafío mundial que atenta de manera frontal contra todos los principios y valores que tenemos que preservar: la defensa de la vida y de la libertad. Estas palabras de la presidenta Isabel Díaz Ayuso son esenciales para entender que se nos debe ir la vida en la lucha contra las drogas. Por ello, es un plan en el que estamos involucradas todas y cada una de las consejerías, porque no solo se puede trabajar en la prevención y en el tratamiento sino en dar alternativas a nuestros jóvenes.</seg>
+          <seg>Desde la Dirección General de Juventud se ha llevado a cabo una guía de prevención de consumo de cannabis en colaboración con la FAD, con la que se imparten talleres de prevención dirigidos a estudiantes de 2º y 3º de la ESO y 1º de FP Básica, y que además incluyen actividades complementarias para involucrar a las familias en la prevención del consumo del cannabis. Llegó en su primera edición, de 2024, a 21.000 adolescentes, con 700 talleres, y este septiembre comienza de nuevo con la impartición de 1.000 talleres que llegarán a 30.000 alumnos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u66">
+          <pb n="24441" />
+          <seg>Gracias, señora Castilla. Señora Bonmati, tome la palabra.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u67">
+          <pb n="24441" />
+          <seg>Bueno, pues hablemos un poquito sobre ese Plan Regional contra las Drogas que ha mencionado, ya que existen algunas cuestiones que nos llaman profundamente la atención; un plan contra las drogas en el que no aparece ni una sola vez la palabra alcohol ni la palabra tabaco, cuando son las dos drogas más consumidas por la juventud. Con independencia de que sean o no sustancias legalizadas, estaremos de acuerdo en que su consumo continuado es potencialmente perjudicial para la salud, así que me gustaría preguntarle por qué motivo han decidido obviarlo de este plan regional. Y lo mismo podemos decir de otras sustancias como las anfetaminas, hipnosedantes, alucinógenos, éxtasis o las denominadas nuevas sustancias psicoactivas, que o no aparecen o aparecen de una forma casi anecdótica a lo largo de este plan.</seg>
+          <seg>El consumo de cannabis, efectivamente, es algo que nos preocupa, pero parece que a ustedes solo les preocupa esta sustancia.</seg>
+          <seg>Otra de las cuestiones llamativas es que dedican un pequeño capítulo a exponer datos de consumo, obviando las sustancias anteriormente mencionadas, pero echamos en falta un análisis sobre por qué se realiza ese consumo y con qué finalidad se produce, así que me gustaría conocer cuál es su valoración desde el Gobierno a este respecto.</seg>
+          <seg>Por otro lado, hemos tenido conocimiento de que han empezado a buzonear la campaña informativa, pero solo lo están haciendo en los pisos vinculados a la Agencia de Vivienda Social. ¿Existe algún motivo para que no lo hagan en otros lugares y en otras viviendas o simplemente es su forma de deslindar que la gente que se droga es aquella más humilde, pero que otra gente en barrios bien no?</seg>
+          <seg>También me gustaría preguntarle sobre el buzón que han ordenado instalar en los centros educativos para recoger denuncias anónimas. ¿Puede decirme cómo se gestiona esto? ¿Cómo se averigua si estos mensajes son ciertos o no? Incluso en el caso de que así sea y que se dé un chivatazo sobre tal alumno o tal otro, ¿qué se hace después?</seg>
+          <seg>Da la sensación de que ustedes improvisan sus acciones de gobierno. Una que me ha gustado mucho es una iniciativa que ha impulsado usted desde su dirección general para la realización de un taller sobre salud mental y prevención de adicciones a través del ocio y el tiempo libre. Sería una gran idea si no fuera porque este taller dura un día y tiene 25 plazas. ¿Para qué? ¿Para más de un millón de jóvenes en la Comunidad de Madrid? Este es un ejemplo más de esa acción improvisada. A ustedes les encanta sacar una notita de prensa pero que no va realmente a ningún sitio. De las acciones que ha dicho usted con FAD, nos alegramos, pero ya veremos posteriormente cuál es su plazo de realización. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u68">
+          <pb n="24442" />
+          <seg>Gracias, señora Bonmati. Señora Castilla, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u69">
+          <pb n="24442" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. El taller del que usted habla entiendo que es el de la Escuela de Animación de Ocio y Tiempo Libre, en el que no se pretende hacer una prevención genérica a todos los jóvenes de la Comunidad de Madrid sino enfocada a los monitores de ocio y tiempo libre. No es lo mismo una cosa que otra y, evidentemente, los talleres de prevención este año van a llegar a 30.000 alumnos, que es una cantidad bastante relevante para un segundo año de implantación.</seg>
+          <seg>Usted hablaba de los buzones que se instalan en los colegios. Pues hay una serie de protocolos que se pueden abrir a instancias de cualquier persona -su compañero el señor Álvarez lo sabe- y se tienen unas garantías para resolver el problema que exista; y en el caso de que sea necesario, en ese protocolo habrá asuntos que habrá que seguir elevando y llevar a la Fiscalía, y allí hacer la instrucción que corresponda. Estos protocolos están en la Consejería de Educación colgados y bien descritos.</seg>
+          <seg>Entiendo que la prevención del alcohol y el tabaco, de hecho, se realiza. Hay programas de prevención de consumo de alcohol en exclusivo, Menores sin una Gota, que se realizan en gran cantidad de centros educativos, y lo hacemos de manera consciente del problema que es que los menores consuman alcohol; pero lo hacemos de manera independiente, porque una de las trampas en las que caemos es mezclar todas las drogas, como si todas fueran iguales y como si todas hicieran los mismos efectos en la vida de cada uno. Evidentemente, no es lo mismo el consumo de alcohol que el consumo de cannabis en la vida de uno y en lo que puede producir.</seg>
+          <seg>De ahí se derivan 75 medidas con especial foco en el cannabis porque es la droga más consumida entre los adolescentes y porque ahora mismo estamos ante un blanqueamiento o una normalización del consumo de cannabis, en especial, también, gracias al Ministerio de Sanidad, que, como caballo de Troya, intenta introducir ese mal llamado cannabis medicinal en los hospitales para blanquear aún más el cannabis como algo bueno, y así, de hecho, lo están percibiendo los jóvenes de la región. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u70">
+          <pb n="24443" />
+          <seg>Muchas gracias, señora Castilla. Señora Bonmati, dos minutos y treinta y seis segundos.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u71">
+          <pb n="24443" />
+          <seg>Bueno. Aquí el señor Álvarez, que algo sabe de educación, mantiene que no existe ningún tipo de garantías en este tipo de protocolos.</seg>
+          <seg>Ha citado el programa Menores sin una Gota, ¿no? Muy bien. Está hecho por el Ayuntamiento de Madrid pero, desde luego, ustedes, desde la Comunidad de Madrid, no lo hacen.</seg>
+          <seg>Este fin de semana le he escuchado en una entrevista que dio -otra diferente a aquella a la que hice alusión en la última comisión- en la que decía: “tú, como partido político, estás utilizando la marihuana medicinal y la quieres legalizar dentro de los hospitales como caballo de Troya para blanquear el cannabis”, que ha sido un poco la línea que ha continuado usted. Haciendo una analogía de esto, ¿usted cree que el uso de morfina o de codeína en hospitales supone blanquear y fomentar el consumo de heroína en las calles? A mí la verdad es que me parece una pregunta francamente estúpida. Sin embargo, esto es exactamente lo que ustedes están diciendo. Y son capaces de hacer estas aseveraciones absolutamente absurdas por la confrontación perpetua en la que viven instalados.</seg>
+          <seg>Lo triste es que, en realidad, a ustedes les dan igual las personas enfermas que se pueden beneficiar del uso de cannabinoides para combatir dolores neuropáticos u oncológicos y, por supuesto, les dan igual las personas también enfermas que tienen problemas con las drogas. ¿Dónde se han dejado, si es que alguna vez lo tuvieron, su sentido de servicio público y de humanidad?</seg>
+          <seg>El hecho de que usted misma haga reiteradas declaraciones en las que llama cobardes a las personas drogodependientes, ello pese a ser enfermera especializada en salud mental y proviniendo de Proyecto Hombre, la verdad es que demuestra que ha cambiado el rigor y la empatía por el puro fanatismo. Eso sí, dese golpes muy fuertes con la palabra libertad en el pecho.</seg>
+          <seg>Cuando dice que estas personas son cobardes por no querer enfrentarse a los problemas de sus vidas, ¿se ha parado a pensar qué problemas son y cómo, desde el ámbito público, se puede contribuir a reducir su malestar? Entiendo que no, porque es mucho más fácil tirar de adjetivo calificativo que ahondar en los problemas sociales y plantear soluciones, y ello pese a que a ustedes les encanta ir dando lecciones con la política del esfuerzo.</seg>
+          <seg>Usted decía en esta misma entrevista que esperaba que se le entendiera bien. Se puso, de hecho, un poco nerviosa. Si esa es su preocupación, quédese tranquila, porque se le entiende perfectamente; tristemente, ese es el problema: que se le entiende perfectamente.</seg>
+          <seg>Visto lo visto, es un alivio que no le hayan ofrecido la Dirección General de Salud Pública y simplemente le hayan dejado gestionar el Carné Joven. Muchas gracias y que pasen ustedes un muy buen verano.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u72">
+          <pb n="24444" />
+          <seg>Muchas gracias, señora Bonmati. Señora directora general, cincuenta y ocho segundos.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u73">
+          <pb n="24444" />
+          <seg>Se nota que usted no entiende que la morfina y la codeína fueron antes un medicamento y salieron a la calle, y el cannabis fue primero una droga y ha entrado en los hospitales, cosa totalmente diferente en el orden de cosas.</seg>
+          <seg>Usted también cae en un absoluto reduccionismo cuando dice que la adicción a las drogas - me decía el otro día- es solo una enfermedad, igualándola a cualquier otra. Su argumento es una pura corriente biologicista, que explica las adicciones únicamente desde la química del cerebro y eliminando cualquier otro aspecto de la vida de una persona. El consumo de drogas va mucho más allá. E insisto en que va mucho más allá porque las drogas, y en especial los porros, son la mayor renuncia a la libertad, la mayor amenaza personal y social y la mayor renuncia a vivir lúcido o a vivir a la luz de la razón. Y esto es lo que nos importa a nosotros. Por eso, con todo el respeto y cariño del mundo, cuando me refiero a que el consumo de drogas es una cobardía es porque la intención última del consumo es huir de la realidad, rechazar la lucidez necesaria para enfrentarse a las dificultades de la vida.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u74">
+          <pb n="24444" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u75">
+          <pb n="24444" />
+          <seg>Y lo digo desde el mayor respeto. Porque cuando a una realidad se la llama por su nombre, se hace porque te importan esas personas, y a los jóvenes hay que hablarles con la verdad; y la verdad es que las drogas destrozan la vida de uno, la de tu familia, y destrozan absolutamente todo. Tratarlo de otra manera es absolutamente dañino, igual que el blanqueamiento que, insisto, se está haciendo desde el Ministerio de Sanidad. Así que le pediría un poco más de rigor, de respeto y de cariño cuando estamos intentando prevenir todo el daño y el mal que producen las drogas en nuestros jóvenes. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u76">
+          <pb n="24445" />
+          <seg>Muchas gracias, señora Castilla. Hemos terminado los puntos de las preguntas; por lo tanto, le doy las gracias por estar aquí con nosotros y contestar las preguntas de la oposición. Pasamos al sexto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="24445" />
+          <seg>(Pausa.) Y antes de levantar la sesión, en nombre de la Mesa y de los compañeros de la Comisión de Juventud, le damos la enhorabuena a la señora Mónica Lavín, que ha sido mamá; nos alegramos de que haya ido todo bien y deseamos que su recuperación sea pronta. A ustedes, agradecerles su trabajo y su labor. Nos veremos en otras comisiones y los jueves en el pleno, así que levantamos la sesión. Feliz verano.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 16 horas y 33 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
