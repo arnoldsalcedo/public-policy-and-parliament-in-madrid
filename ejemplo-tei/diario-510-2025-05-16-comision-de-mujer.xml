@@ -1,0 +1,634 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-05-16-comision-de-mujer-510" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 510, Comisión de Mujer, 2025-05-16 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Mujer</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Mujer, 2025-05-16</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="111" xml:lang="es">111 intervenciones</measure>
+        <measure unit="words" quantity="15220" xml:lang="es">15220 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 510</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-05-16">2025-05-16</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="6">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="6">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="99">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="188">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="111">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Mujer</name>
+          <date when="2025-05-16">2025-05-16</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 4 minutos).</note>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Señorías, se abre la sesión de la Comisión de Mujer del día16 de mayo de 2025. Antes de cumplimentar el orden del día previsto, ruego, por favor, a los portavoces de los grupos parlamentarios, que, de conformidad con lo dispuesto en el artículo 64.2 del Reglamento de la Asamblea, comuniquen, en su caso, las sustituciones existentes. ¿Por el Grupo Parlamentario Vox? (Pausa.) Ninguna. Gracias. ¿Por el Grupo Parlamentario Socialista? (Pausa.) Ninguna. Gracias. ¿Grupo Parlamentario Más Madrid? (Pausa.) Ninguna. Gracias, señoría. ¿Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#gomez-rodriguez" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Sí, la diputada Ainhoa García sustituye a David Parra.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Muchas gracias. Como cuestión preliminar, por el Grupo Parlamentario Socialista se va a proponer una alteración del orden del día, para la cual doy la palabra a la portavoz con el único objeto de señalar cuál es la alteración propuesta.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Gracias, señora presidenta. Nosotros, el Grupo Socialista, proponemos la eliminación de la comparecencia de la entidad Anavid. Creemos que no caben en la Asamblea de Madrid, que es un espacio democrático y la representación de esta región, discursos que justifiquen...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Señoría, muchas gracias.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>No, perdone...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Sí, sí. Ha propuesto ya cuál es la alteración que propone...</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Usted y yo quedamos en que me iba a dar la palabra para que pudiera explicar la motivación.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>No lo prevé el Reglamento así; es únicamente proponer la alteración y, después, ya se debatirá, en su caso...</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u10">
+          <seg>Pues, de nuevo, asistimos a cómo la presidencia de esta comisión permite estas comisiones y, encima, no nos deja hablar a las portavoces, porque, claro, tiene mucho que taparse hoy usted, señora presidenta.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u11">
+          <seg>Señoría, ya no tiene la palabra. Gracias.</seg>
+          <seg>Vista la alteración propuesta, ¿acepta la comisión esta modificación? (Pausa.) ¿La aceptan todos los grupos?</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u12">
+          <seg>Señora presidenta, perdone, es que no sé cuál es la alteración que han propuesto; disculpe.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="23255" />
+          <seg>La retirada de la comparecencia, el punto tercero: la comparecencia de don Miguel Vázquez, por Anavid. ¿No están de acuerdo? (Pausa.) Eso les estoy preguntando. ¿Hay oposición a retirarla? (Rumores.) Bien. De conformidad con lo dispuesto en el artículo 107.3 del Reglamento de la Asamblea, la alteración del orden del día requiere la unanimidad, salvo cuando se trata de retirada de iniciativas propias. Existiendo oposición por el Grupo Parlamentario Vox, de conformidad con lo previsto en el artículo 123, se somete a votación ordinaria. (Pausa.) Queda rechazada la modificación del orden del día. No habiéndose aprobado la modificación, procedemos a cumplimentar el orden del día previsto.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-1666/2025 RGEP.5617. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Lorena Morales Porro, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas van a impulsar para mejorar los mecanismos de respuesta frente a la violencia de género? Comparece para dar contestación a la pregunta, en representación del Gobierno, la señora directora general de la Mujer de la Comunidad de Madrid, doña Patricia Reyes, a quien invitamos a pasar al estrado y tomar asiento en la tribuna. Les recuerdo que, de conformidad con lo dispuesto en el artículo 186 del Reglamento, el tiempo de tramitación de la pregunta no podrá exceder de diez minutos, disponiendo la diputada de cinco minutos y otros cinco minutos la representante del Gobierno, repartido el tiempo de intervención de cada uno en tres turnos. Para formular la pregunta, tiene la palabra doña Lorena Morales Porro, diputada del Grupo Parlamentario Socialista.</head>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u14">
+          <pb n="23255" />
+          <seg>Buenos días, señora Reyes, por decir algo, porque hoy vamos a traspasar en esta comisión todos los límites permitiendo que comparezcan entidades que hacen apología de la violencia hacia las mujeres gracias a la presidenta de la comisión.</seg>
+          <seg>Señora Reyes, tienen ustedes unas cifras que son para que reflexionen seriamente. La tasa de mujeres víctimas de violencia de género, por cada 10.000 mujeres, ha aumentado en Madrid significativamente en los últimos años: hemos pasado del 71,8 por ciento en 2019, al 75,8 en 2022, llegando al 78 en 2024, siempre por encima de la media de España. Son datos del Consejo General del Poder Judicial: que somos la segunda región de España con más número de denuncias, solo por detrás de Andalucía. Mientras que en el resto de España han bajado estas denuncias, en Madrid aumentan: hemos pasado de 30.000 en 2023 a 32.000 en 2024 y el aumento es aún mayor si lo comparamos con años previos, como 2019, en el que se produjeron 26.000 denuncias. Así que me gustaría que nos diera una explicación.</seg>
+          <seg>Ustedes llevan gobernando aquí treinta años, esta es una competencia principalmente regional, y la violencia hacia las mujeres en Madrid es cada vez peor. Quizá sea porque la estrategia de violencia de género lleva caducada desde el año 2021, y me gustaría saber si tiene usted una fecha prevista para abordar una nueva; o también pudiera ser porque son capaces hasta de votar en contra de la aplicación de la renovación del Pacto de Estado, y también me gustaría que me explicara por qué</seg>
+          <seg>votaron en contra. Lo que pasa es que destinan los fondos para ahorrar en lo que ya hacían o a temas que nada tienen que ver con la lucha contra la violencia de género. Acaban de adjudicarse 6 millones para los Centros de Apoyo a la Familia, que se dedican a mantener el vínculo con el progenitor no conviviente en casos de ruptura conflictiva -vamos, con el padre maltratador- y, como nos temíamos, y a pesar de que el ministerio acaba de sacar un informe demoledor, ustedes les han dado estos centros a entidades defensoras del síndrome de alienación parental y de figuras como el coordinador parental. De verdad, están usando los fondos, en lugar de en ayudar a las mujeres, para favorecer a los enemigos.</seg>
+          <seg>Las supervivientes y sus criaturas necesitan de su apoyo, pero ustedes están denegándoles las ayudas. Es que ni pagándoselas el Gobierno de España son capaces de concederlas, y todo porque tienen que tramitarlas y adelantar el crédito. En 2024, de 546 solicitudes, solo concedieron 151; con 32.000 denuncias, 151 ayudas. Y, encima, cuando lo denunciamos en prensa, tuvieron el morro de salir en Junta de Gobierno a anunciarlas, como si fueran suyas y fueran nuevas, pero, sin poner un euro más, porque ya han previsto que para 2025 van a adelantar el mismo miserable millón que para 2024. Y parecida situación vivimos con sus ayudas para las mujeres que salen de los centros, porque conceden poco más de un tercio, la ayuda es de solo 3.000 euros, en una región donde la vivienda es carísima y está imposible, lo que las aboca a acabar viviendo debajo de un puente o a tener que volver con el agresor. Y tampoco parece que haya mucha compasión con los menores huérfanos, porque, de 11 ayudas, autorizaron solo 7. Es, de verdad, para que se lo hagan mirar. Pero, lo que ya me ha dejado helada han sido unas cifras que acabo de recibir, que son las de negaciones de acceso a sus centros de acogida. De 167 mujeres con sus criaturas que solicitaron entrar en estos centros, con la desesperación que se tiene cuando se pide esta medida, ustedes rechazaron a 74, cuando se supone que el único requisito es ser víctima de violencia de género. Las abandonaron a su suerte, y me gustaría que nos diera una explicación. Creo que tiene que dar explicaciones, y muchas, sobre su gestión, porque, mientras ustedes se están dejando arrastrar por el negacionismo de su jefa Ayuso -hoy lo estamos viendo en esta comisión con la permisividad de la presidenta-, están poniendo en grave riesgo a las mujeres y a sus criaturas en Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="23256" />
+          <seg>Muchas gracias, señoría. Para contestar a la pregunta, en representación del Gobierno, tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u16">
+          <pb n="23256" />
+          <seg>Muchas gracias, presidenta. Señoría, entiendo que ustedes estén nerviosos por todo lo que está pasando en su partido, pero es inadmisible que diga usted mentira tras mentira. Lo hace aquí, lo hace a través de los medios de comunicación, lo hace a través de las redes sociales, y esto es muy grave y peligroso por el mensaje que lanza. Y, respecto a las ayudas, le voy a responder después, porque también es falso todo lo que está diciendo.</seg>
+          <seg>Lo que hay son más denuncias y menos víctimas. Las mujeres están más concienciadas, la sociedad madrileña está más concienciada; por eso, hay más denuncias y más órdenes de alejamiento -son datos que tenemos del CGPJ-; además, como usted sabe, la Comunidad de Madrid cuenta con la red más amplia de atención a las víctimas de violencia contra la mujer, red que ha ido aumentando, y</seg>
+          <seg>también con múltiples mecanismos de respuesta, en función del tipo de recurso del que se trate y la forma de violencia que han sufrido las víctimas. Efectivamente, treinta años lleva gobernando el Partido Popular y, durante esos treinta años, ha constituido la red más amplia y especializada para víctimas. Esa red ha ido aumentando, en especial en esta última legislatura, en la que se han puesto en marcha: un nuevo recurso para mujeres víctimas de violencia con discapacidad; otro de atención integral, que es pionero en España, para mujeres que están en situación de prostitución y, sin ser víctimas de trata, quieren abandonarla, y el segundo Centro de Crisis 24 horas, también pionero, con plazas residenciales. Y a lo siguiente ya sigo respondiendo después. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="23257" />
+          <seg>Muchas gracias, señora directora. En turno de réplica, tiene la palabra doña Lorena Morales; le queda un minuto y diecisiete segundos.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="23257" />
+          <seg>Señora Reyes, son sus propios datos los que yo he facilitado; yo no he dado un dato que no sea oficial, que no me hayan pasado oficialmente la Comunidad de Madrid, el Consejo General del Poder judicial o el Ministerio del Interior, entonces, deben ser unos mentirosos, porque está diciendo que los datos que me han pasado ustedes oficialmente son falsos.</seg>
+          <seg>Están ustedes para sacar poco pecho de las órdenes de alejamiento, puesto que somos la región donde más órdenes de alejamiento se deniegan. Al contrario de lo que ocurre en el resto de España, donde se aprueban un 67 por ciento, en Madrid se deniegan más de la mitad, y esto ocurre porque ustedes fueron la última comunidad en incorporar las unidades de valoración forense, que eran y son su responsabilidad. Y yo no estoy nerviosa, yo estoy preocupada por las mujeres y por la deriva que ustedes llevan.</seg>
+          <seg>Se le ha olvidado decir, respecto a las ayudas, como ya pasó el otro día, que ese centro de trata pionero lo están pagando con los fondos del Gobierno de España, como casi todo lo que ustedes están haciendo en la Comunidad de Madrid, porque nos han recortado el presupuesto. Si están sobreviviendo, es gracias a los muchos fondos que les está dando el Gobierno de España. Por cierto, les van a aumentar ahora mismo un 60 por ciento la transferencia de los fondos del Pacto de Estado, ese cuya renovación no quieren ni aplicar en Madrid.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="23257" />
+          <seg>Tiene la palabra la señora directora, por un tiempo de tres minutos y veintitrés segundos.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="23257" />
+          <seg>Me sorprende cómo hablan ustedes del dinero público, como si fuera patrimonio de Pedro Sánchez; incluso, así lo han puesto hace poco en un tuit. También hay fondos que pone la Comunidad de Madrid, y que le quede a usted claro que ese dinero del Pacto de Estado contra la Violencia de Género se aprobó con un Gobierno del Partido Popular, el de Mariano Rajoy, tras lo cual, el Gobierno tiene la obligación de darlo a todas las comunidades autónomas. Por cierto, estamos discutiendo en Conferencia Sectorial los criterios de distribución, porque, como siempre, Madrid es la que sale peor parada en cuanto a esos criterios de distribución.</seg>
+          <seg>En cualquier caso, en lo que respecta a la atención integral y acompañamiento de las víctimas, le diré que estamos realizando las siguientes mejoras: hemos incremento las jornadas y el número de profesionales de la red de puntos municipales del Observatorio Regional de Violencia de Género; hemos puesto en marcha, como le decía, nuevos recursos, en función del tipo de violencia y atendiendo a las particularidades de la víctima, con especial interés en los centros que se han puesto en marcha para víctimas en mayor situación de vulnerabilidad; se han mejorado los centros de emergencia y acogida de Móstoles y Alcorcón; estamos trabajando en la mejora de concesión de ayudas, porque somos conscientes de que juegan un papel muy importante para que esa mujer pueda recuperarse y tener su independencia. La Comunidad de Madrid ha pasado de conceder ayudas por un importe de 239.000 euros, en 2022, a 871.740 en 2024. Este año tenemos un presupuesto de 1.600.000 euros, y solo en los tres primeros meses se han dado 600.000 euros, lo que supone 57 ayudas en solo tres meses. ¿Sabe cuántas ayudas ha dado, por ejemplo, un Gobierno del Partido Socialista, como Cataluña? Ni siquiera lo dicen; una falta de transparencia absoluta. Dan los datos de 2024... (Rumores.) Espere un momento, por favor, estoy hablando yo. De 2023 son los últimos datos que ha dado, ¿y sabe cuántas ayudas concedieron? ¡Ocho! Y con el dinero que viene del Estado; que usted lo sepa. Y, así, Castilla-La Mancha y otras comunidades autónomas gobernadas por el Partido Socialista. Además, la Comunidad de Madrid cuenta con unas ayudas específicas para las mujeres que están alojadas en nuestros centros. Cuando salen de ellos, cuando han finalizado el proceso de recuperación, salen con ayudas, con fondos de la Comunidad de Madrid; ayudas con las que no cuentan otras comunidades autónomas.</seg>
+          <seg>Por otra parte, las mujeres que entran en nuestros centros tienen que cumplir unos requisitos: ser víctimas de violencia de género, estar en una situación de riesgo, que conste VioGén, etcétera, etcétera. Hay una Comisión de Valoración, y le aseguro que las profesionales hacen un trabajo que hasta ahora no ha supuesto ningún problema. Lo que pasa es que usted sigue diciendo que en la Comunidad de Madrid todo mal, que no hay ayudas para las víctimas de violencia de género, ¿y usted sabe lo peligroso que es ese mensaje para las mujeres que están en una situación complicada, sufriendo violencia día a día, que intentan ir a denunciar, si oyen ese tipo de mensaje y piensan que no van a tener la ayuda pública, la ayuda de las Administraciones, cuando no es así, cuando es todo lo contrario? La Comunidad de Madrid está muy por delante de otras comunidades autónomas en ayudas, en recursos, en especialización. Tiene diferentes recursos pioneros, que se han puesto en marcha en esta legislatura.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="23258" />
+          <seg>Señora directora, ya ha concluido su tiempo; tiene que terminar.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u22">
+          <pb n="23258" />
+          <seg>Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="23258" />
+          <seg>Muchísimas gracias. Para cierre de debate, le quedan nueve segundos, si quiere usarlos.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="23258" />
+          <seg>¿Sabe qué es peligroso? Que hoy se permita comparecer a una entidad que justifica los asesinatos preventivos de las mujeres y que los hombres se tomen la justicia por su mano; eso sí que es peligroso.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="23259" />
+          <seg>Doña Lorena, muchísimas gracias. Pasamos al segundo punto del orden del día, a iniciativa también del Grupo Parlamentario Socialista.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-2541/2025 RGEP.9515. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Lorena Morales Porro, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas van a impulsar para mejorar la atención a las víctimas de agresiones/abusos sexuales que se recogen como una forma de violencia de género en la Ley 5/2005, de 20 de diciembre, integral contra la violencia de género de la Comunidad de Madrid? Comparece para dar contestación a la pregunta, en representación del Gobierno, la señora directora general, doña Patricia Reyes. Para formular la pregunta, tiene la palabra doña Lorena Morales Porro.</head>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u26">
+          <pb n="23259" />
+          <seg>Señora Reyes, volvemos otra vez con los datos; datos oficiales, no falsos. Hemos pasado de 2.179 delitos contra la libertad sexual en 2021, 274 de ellos agresiones con penetración, a, en 2024, 2.985, con 664 agresiones sexuales con penetración; un 36,9 por ciento más. Son delitos contra la libertad sexual, y, dentro de estos delitos, las agresiones sexuales con penetración han aumentado un 142 por ciento. ¡Ocho delitos al día en Madrid! Creo que estamos hablando de cifras estremecedoras. ¿Y qué hacen ustedes? Pues, anunciar un centro para la violencia sexual en hombres con el mismo presupuesto que el que se destina para el Cimascam, que es el de las mujeres, aunque el 87 por ciento de las víctimas somos nosotras. Como se lo reprochamos en prensa -y no era para menos-, salieron corriendo a anunciar el nuevo pliego del Cimascam. Me dirá que han aumentado la inversión, y sí, pero porque han mejorado los salarios de las trabajadoras, que, por supuesto; sin embargo, para las usuarias la única mejora es un psicólogo más, es decir, en lugar de cinco psicólogos o psicólogas, vamos a tener seis, algo que es totalmente insuficiente teniendo en cuenta el gran aumento de delitos sexuales que llevamos acumulando durante muchos años en Madrid, y más aun teniendo en cuenta que este contrato va a durar, muy probablemente, hasta el año 2030. Me gustaría que nos explicara cómo es posible que, teniendo durante todo el año 2023 y todo el 2024 una lista de espera de tres meses -son los datos que ustedes mismas nos han facilitado- para recibir atención psicológica en el Cimascam, haya prorrogado usted el contrato en diciembre sin ninguna mejora, porque su propio pliego recogía expresamente que, si se producía una lista de espera superior a un mes, se podría aumentar el número de profesionales para eliminar la lista de espera. Se ve que a usted que las mujeres tengan que esperar tres meses para recibir la atención psicológica, que tanto necesitan después de haber sido agredidas, no le parecía lo suficientemente importante, y me preocupa que en el nuevo pliego ya no se recoja esta opción de que si se produce una lista de espera superior a un mes se pueda mejorar el pliego, teniendo en cuenta que vamos a tener seis psicólogos, hay ocho delitos sexuales al día y que la previsión es de aumento, que esto es solo la punta del iceberg. En fin, qué quiere que le diga, desde luego es para que ese pliego tenga una nueva vuelta.</seg>
+          <seg>Y no es que le alerte yo, es que la Fiscalía de la Comunidad de Madrid -y no es sospechosa de ser del PSOE la señora Lastra- lleva años alertándoles de una escalada muy preocupante, y muy especialmente entre los menores, incluso por debajo de los 18 años. Le voy a leer textualmente lo que dice la Fiscalía: “La carencia de una formación adecuada en materia ético-sexual y el acceso a internet, muchas veces sin control alguno o siendo los controles que existen insuficientes, pudiendo disponer de contenidos poco adecuados para su grado de madurez, como puede ser el material pornográfico, ha supuesto que los menores, a edades cada vez más tempranas, trivialicen su concepto de las relaciones sexuales y las mantengan sin estar debidamente preparados, de forma muy precoz, lo que los lleva a encontrarse en situaciones que en la mayoría de ocasiones no saben gestionar”. Directamente, habla de una adecuada formación en materia ético-sexual. ¿Y qué hacen ustedes? Pues, cargarse la poca formación en igualdad que había, porque hemos pasado de 4.740 acciones de sensibilización en el sistema educativo sobre igualdad, violencia de género -ya no le hablo de afectivo-sexual- en 2022 a 30 para 2025. En esta comunidad es más fácil que te toque la lotería que un poco de formación sobre violencia de género, por no hablar de la afectivo-sexual, sobre lo que les debe explotar el cerebro, porque, cuando le he preguntado sobre educación afectivo-sexual me ha hablado de un programa sobre inclusión deportiva para personas con discapacidad, y yo, de verdad, no entiendo qué tiene que ver una cosa con la otra, y así nos va. Pero es que la única manera de frenar este aumento disparado de violencia sexual, de poner pie en pared a la pornografía, que es una escuela de violencia hacia las mujeres, es con educación. A ver si de una vez les entra en la cabeza y dejan de comprar el discurso a sus señorías de Vox. Así que, les exigimos prevención, impulsando campañas de concienciación, sobre todo dirigidas a los hombres; educación afectivo-sexual en los colegios, todo el apoyo necesario para las víctimas y mejorar las listas de espera, porque las mujeres agredidas no pueden esperar. Déjense de sus batallas para enfrentar hombres con mujeres y de su negacionismo y preocúpense de una vez por nosotras, porque no somos madrileñas de segunda. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="23260" />
+          <seg>Muchas gracias, señoría. Para contestar a la pregunta, tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u28">
+          <pb n="23260" />
+          <seg>Señoría, yo, de verdad, no sé si lo suyo es desconocimiento o mala fe. Si es desconocimiento, es porque no me escucha cada vez que vengo aquí a contarle y porque no ha leído las respuestas a las 800 preguntas que nos ha hecho, que hemos respondido todas por escrito a través de Transparencia. No hay lista de espera en el Cimascam. ¡Ya no hay lista de espera en el Cimascam! Tal cual. Por favor, no lo vuelva a decir, porque es mentira. ¡No diga eso! ¿Quién miente? ¿Las profesionales que están en el Cimascam? No vuelva a decir eso.</seg>
+          <seg>Me alegra que usted cite la Ley 5/2005, de la Comunidad de Madrid, una ley que redactó y puso en marcha el Gobierno Popular; una ley pionera también, que reconoce todas las formas de violencia de la mujer, más allá de lo que sigue haciendo la ley nacional, porque, a día de hoy, el Gobierno socialista no ha modificado la Ley 2004 de Violencia de Género. Desde aquí se lo he pedido varias veces, y, ya que creo que usted tiene cierta influencia, le pido que insista al Gobierno para que, por favor, modifiquen esa ley para que recoja todas las formas de violencia de género. Creo que para ustedes fue</seg>
+          <seg>más importante hacer una nueva ley que ha puesto a violadores en la calle; por eso, la verdad es que es tremendo que venga usted aquí a darnos lecciones sobre la atención a las víctimas de violencia sexual. Lo digo de nuevo, porque, la verdad, me da pena que esté actuando así, ya que está demostrando una y otra vez que lo que le importan las mujeres, lo que le importan las víctimas, es nada.</seg>
+          <seg>Eso sí, le rogaría que deje de hacer declaraciones falsas. Ha ido usted a ciertos medios de comunicación y hemos tenido que desmentirlas después porque son falsas; además, repito, hacen daño.</seg>
+          <seg>En cualquier caso, le diré que en 2009 se creó el Cimascam -mucho antes de la ley del “solo sí es sí”-, que atendía, y atiende, a víctimas de violencia sexual. Tiene un equipo multidisciplinar y en 2024 atendió a 850 mujeres. Pero es que contamos, además -se lo repito, y usted yo creo que lo conoce- , con el Centro de Crisis 24 horas, que es número uno para atender a víctimas de violencia sexual, que abrió sus puertas en 2022 y ha sido tomado como modelo por el propio Ministerio de Igualdad. Este centro atendió a 299 mujeres en 2024, muchas de las cuales siguen en proceso de intervención, porque son procesos largos, además de a las que se han ido incorporando en 2025. Pero, además, en septiembre de 2024 se puso en marcha el segundo Centro de Crisis 24 horas para atender a víctimas de violencia sexual que es el único en España que tiene alojamiento, que tiene ocho plazas residenciales de emergencia. Con la finalidad de dar a conocer todos estos centros, hemos hecho diferentes campañas publicitarias, también dando a conocer el número de atención 24 horas, que, repito desde aquí, es el 900 599 316. Cuando se abrió esta línea, que funciona 24 horas los 365 días del año, en cuestión de muy poco tiempo se recibieron 1.498 llamadas, y se triplicaron las llamadas cuando se empezó a hacer campaña del teléfono.</seg>
+          <seg>Por otro lado, repito, se está licitando el nuevo contrato Cimascam -como usted bien sabe, porque ha mirado todos los pliegos- para, a pesar de que no hay lista de espera -repito, no hay lista de espera-, reforzar la plantilla con una psicóloga más, y, como novedad, se ha presupuestado una partida para sufragar el desplazamiento de aquellas mujeres que no puedan costeárselo. Aparte, contamos son los Centros de Atención a Víctimas de Violencia Sexual del Ayuntamiento de Madrid, con los que estamos perfectamente coordinados. Y ya me voy a dejar un poco para después. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="23261" />
+          <seg>Muchas gracias, señora directora. Señora Lorena, en turno de réplica, le quedan treinta y cuatro segundos.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="23261" />
+          <seg>Insisto, señora Reyes, si todo lo hacen tan estupendamente, ¿cómo es que las cifras se les están disparando? La clave está en la prevención y en la sensibilización, de lo que no ha dicho una sola palabra, porque, claro, tiene que taparse sus vergüenzas por haber pasado de miles de sensibilizaciones en colegios a tener solo treinta.</seg>
+          <seg>De nuevo, me dice lo de los mensajes que yo lanzo en medios de comunicación; el único mensaje demoledor, insisto, es el que se va a dar hoy aquí, al permitir ustedes que se haga apología de la violencia hacia las mujeres, que vergüenza les tenía que dar.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="23262" />
+          <seg>Muchas gracias, señoría. Tiene la palabra la señora Reyes, por cincuenta y siete segundos.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="23262" />
+          <seg>Bueno, yo ni siquiera sé a lo que se refiere. Con esa apología yo no tengo nada que ver; vengo por parte del Gobierno y creo que aquí ha habido una votación y estamos en una democracia.</seg>
+          <seg>Por supuesto, hay cosas que son mejorables, y es lo que intentamos hacer día a día. Nos equivocaremos muchas veces, pero el presupuesto ha crecido, a pesar de que usted siga diciendo que lo hemos disminuido, y gestionamos al cien por cien la ejecución de los fondos del Pacto de Estado, cosa que no hacen otras comunidades autónomas del Partido Socialista. Yo le sugiero a usted que mire en el Portal de Transparencia y que pregunte al Ministerio de Igualdad, de su partido, porque no está publicando los datos en Transparencia, cuando todos los años las comunidades autónomas -al menos la Comunidad de Madrid lo hace- rendimos cuentas de cómo se ejecutan esos fondos, que se ejecutan al cien por cien, por lo menos desde que yo puedo dar cuenta de ello. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="23262" />
+          <seg>Muchas gracias, señora directora general. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>C-479/2025 RGEP.5776. Comparecencia del Sr. D. Miguel Ángel Vázquez de Luca, en calidad de Miembro de la Asociación ANAVID, a petición del Grupo Parlamentario Vox en Madrid, con el siguiente objeto: hablar sobre la situación de las políticas en materia de violencia de género en nuestra región. (Por vía del artículo 211 del Reglamento de la Asamblea). Comparece don Miguel Ángel Vázquez de Lucas, a quien damos la bienvenida a la Asamblea. Cuando usted esté preparado, tiene quince minutos para su exposición.</head>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u34">
+          <pb n="23262" />
+          <seg>Buenos días. Mi nombre es Miguel Ángel Vázquez, tengo 45 años y soy padre de tres hijos, dos niños y una niña, de la misma madre. En primer lugar, dar las gracias a Belén González por su apoyo y por darme la oportunidad de expresar aquí, en nombre de la Asociación Anavid, todo el trabajo que hace ayudando a las víctimas. Yo no vengo aquí a hablarles de condena, de porcentaje de denuncias, de denuncias archivadas, pues, si hacen bien su trabajo, deberían conocer de sobra todo esto. Vengo a exponer un caso que, aunque es el mío propio, podría ser el de otras tantas personas que están pasando por lo mismo. Yo estoy aquí por las leyes que ustedes aprueban, que han consentido y siguen consintiendo que las múltiples mentiras expresadas por una persona, en este caso una mujer, por resentimiento, egoísmo, toneladas de odio, ego y, sobre todo, por amor por el dinero y bienes materiales, a mí me estén causando la ruina. Mis hijos, mis padres, mi hermana, mi pareja y yo mismo llevamos mucho tiempo pasando por un proceso duro en lo personal, asfixiante en lo económico y devastador en lo emocional. Mi drama podría ser el de cualquier otro y comienza el día en el que me niego a firmar un acuerdo de separación. Tras</seg>
+          <seg>esa negativa, comienzan las amenazas de denunciarme por violencia de género, hasta el punto de que un día, en el mes de julio, me tuve que personar en la Comisaría de San Blas para pedir consejo y saber qué podía hacer ante esas amenazas que estaba sufriendo, es decir, la amenaza de que, si me negaba a firmar el convenio, ella me denunciaría. Allí me dicen que nada se puede hacer y lo único que me aconsejan es que proteja a mis hijos todo lo que pueda en esta situación y que grabe todo lo que ocurra en los momentos en que me cruce con mi expareja, algo que también...</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u35">
+          <pb n="23263" />
+          <seg>Disculpe. Presidenta...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u36">
+          <pb n="23263" />
+          <seg>Sí. Dígame.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u37">
+          <pb n="23263" />
+          <seg>Es que creo que viene a comparecer en representación de una asociación, no para un caso particular. Esto parece El diario de Patricia. (Rumores.) Viene como experto, no en calidad de caso particular.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u38">
+          <pb n="23263" />
+          <seg>Muchas gracias. Señor Vázquez, el objeto de la comparecencia es hablar sobre la situación de las políticas en materia de violencia y viene verdaderamente representando a una asociación; quizá, no...</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u39">
+          <pb n="23263" />
+          <seg>Iba a exponer un caso para poder llegar al fondo de la situación; iba a exponer un ejemplo para que se vea lo que les está ocurriendo en realidad a las personas, porque somos personas todos...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u40">
+          <pb n="23263" />
+          <seg>Sí, pero usted viene a hablar...</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u41">
+          <pb n="23263" />
+          <seg>Y gracias a las políticas...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u42">
+          <pb n="23263" />
+          <seg>No tiene la palabra. Por favor, aténgase al objeto de la comparecencia, que es la situación de las políticas de violencia de género en la Comunidad de Madrid.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u43">
+          <pb n="23263" />
+          <seg>Pues a ver cómo retomo la situación para poder encaminarla. Bueno, yo recibo dos denuncias de violencia de género - podría ser yo o cualquier otra persona-, en las cuales, yo...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u44">
+          <pb n="23263" />
+          <seg>Le rogaría que generalizara la situación. ¿Cuál es su opinión sobre las políticas que se están llevando?</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u45">
+          <pb n="23263" />
+          <seg>Vale, generalizo la situación. Por las políticas que se están llevando, hay varios procesos en los que se ha denunciado por violencia de género a gente que ha salido con sobreseimiento libre, que no sé si saben lo que significa. Significa que el delito del que se le acusa o es mentira o no es constitutivo de delito, pero, a esas personas, después de todo esto... (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u46">
+          <pb n="23264" />
+          <seg>Vamos a ver, no tienen la palabra, señorías. Respeten al compareciente.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u47">
+          <pb n="23264" />
+          <seg>Y que no falte a la educación.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u48">
+          <pb n="23264" />
+          <seg>Después tendrán su momento para hablar y discrepar o lo que sea.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u49">
+          <pb n="23264" />
+          <seg>O que busquen en Google. Es lo que es. (La Sra. MORALES PORRO: A mí no me hace falta buscarlo.) (La Sra. ARCE GARCÍA: Somos juristas.) ¿Sí? Pues dígame usted lo que significa...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u50">
+          <pb n="23264" />
+          <seg>Señor compareciente, no haga un diálogo. Usted aténgase a hablar cuando tenga la palabra. Y ustedes, por favor, cállense.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u51">
+          <pb n="23264" />
+          <seg>¿Continúo?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u52">
+          <pb n="23264" />
+          <seg>Sí, puede seguir.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u53">
+          <pb n="23264" />
+          <seg>Después de dos sobreseimientos libres, se pueden dar casos en los que todo esto acabe con que la presunta maltratada obtiene el carné por la Comunidad de Madrid, firmado por doña Patricia Reyes Rivera, de víctima de violencia de género. (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u54">
+          <pb n="23264" />
+          <seg>Vamos a ver, o se callan, o les llamo al orden. Escuchen al compareciente. Después, tendrán su momento para discrepar de todo lo que se diga. Para llamarle al orden ya estoy yo, ya está la presidenta. Tiene la palabra, señor compareciente.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u55">
+          <pb n="23264" />
+          <seg>Esto significa que, por mucho que un juez diga que una persona está libre de cualquier tipo de denuncia... Los gestos sobran, ¿no?... Bueno, lo que quiero decir es que, aunque en los juzgados se diga que una persona es inocente, por la mera palabra de una asistente social o la firma de una política, consigue... (Rumores.) ... consigue dicha acreditación, que ya sabemos la repercusión que tiene en lo económico y en lo social, todo lo que ello conlleva. (Rumores.) No me dejan.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u56">
+          <pb n="23264" />
+          <seg>Señor compareciente, ¿tiene algo más que decir sobre el objeto de la comparecencia? Por otro lado, le recuerdo que no viene aquí, a la Asamblea, a atacar a nadie ni muchísimo menos a la directora general.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u57">
+          <pb n="23264" />
+          <seg>¿Perdón? ¿Atacar?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u58">
+          <pb n="23264" />
+          <seg>Es que usted acaba de atacar a la directora general al nombrarla con su nombre y apellidos. No es este el objeto de la comparecencia.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u59">
+          <pb n="23265" />
+          <seg>Disculpe, pero no es un ataque, son hechos reales.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u60">
+          <pb n="23265" />
+          <seg>Redirija su comparecencia. No puede seguir en estos términos, señor compareciente.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u61">
+          <pb n="23265" />
+          <seg>Bueno, es que no sé cuáles son los términos.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u62">
+          <pb n="23265" />
+          <seg>Los términos son hablar sobre lo que dice el objeto de la comparecencia, que es la situación de las políticas, pero no atacar a personas concretas...</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u63">
+          <pb n="23265" />
+          <seg>Perdone, pero yo no estoy atacando a nadie. Esto es donde llevan las políticas, las políticas que hay ahora mismo de violencia de género, que dan casi a dedo las acreditaciones de víctima de violencia de género. Entiendo que esto es parte de las políticas, que, se supone, son políticas que defienden a las mujeres, pero, por ejemplo, mi madre, que tiene 85 años, es mujer y no ve a su nieta mayor desde hace tres años gracias a las políticas de género. A mi hermana, que se desvive por sus sobrinos, que es mujer también, no la defiende nadie, y por estas políticas está sufriendo lo que está sufriendo. Tengo dos hijas, que son mujeres, y gracias a estas políticas están sufriendo lo que están sufriendo. Mis amigas, mi pareja, gracias a las políticas que se hacen aquí, están sufriendo por todo eso, pero se supone que defienden a las mujeres. Y, si nos ponemos a hablar de lo que dicen siempre, de que lo más importante son los niños, ¿quién defiende a los niños con estas políticas? ¿Cómo puede ser que se den acreditaciones a falsas víctimas de violencia de género? Si alguien me lo puede explicar...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u64">
+          <pb n="23265" />
+          <seg>¿Ha terminado?</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u65">
+          <pb n="23265" />
+          <seg>Bueno, iba a comentar el último punto. Yo, personalmente, he escrito a varias organizaciones de aquí... (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u66">
+          <pb n="23265" />
+          <seg>Señorías...</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u67">
+          <pb n="23265" />
+          <seg>Yo he escrito a doña Patricia Reyes Rivera, con entrada de registro 95, de 2024. He dirigido escrito a la Consejería de Familia, Juventud y Asuntos Sociales a doña Ana Dávila-Ponce de León, a doña Ana Fernández Izquierdo y a don José Fernández Sánchez, y también al Área de Gobierno de Políticas Sociales e Igualdad, al CAASIM Norte y al CAASIM Sur, sin respuesta por ninguna parte.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u68">
+          <pb n="23265" />
+          <seg>Muchas gracias, señor compareciente. Para dar respuesta a las anteriores intervenciones, tiene la palabra, por un tiempo máximo de diez minutos, la representante del Grupo Parlamentario Vox.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u69">
+          <pb n="23265" />
+          <seg>Buenos días a todos. Señora presidenta, a mí me parece una auténtica vergüenza lo que está pasando aquí. Esto es un auténtico boicot al compareciente. Yo no sé</seg>
+          <seg>por qué, señora presidenta, usted no le ha dado el tiempo que corresponde. ¿Por qué cualquier compareciente puede venir y exponer su caso, pero este señor, que ha sufrido una barbaridad, no puede hablar de lo que a él le ha pasado porque la izquierda así lo plantea y usted así lo admite? ¿Me puede explicar por qué no le ha dado su tiempo? ¡Esto es una vergüenza! La Mesa de esta Asamblea ha admitido la comparecencia de este señor y está en el orden del día. ¿Pero por qué este señor no puede exponer su caso con su tiempo, como hacen todos? ¡Me parece una vergüenza!</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u70">
+          <pb n="23266" />
+          <seg>Señora diputada de Vox, se le ha dado el tiempo, y le he preguntado yo misma si tenía algo más que decir.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u71">
+          <pb n="23266" />
+          <seg>Pero, por favor, señora presidenta, ¿a usted le parece que se puede preguntar “ha terminado usted”, “ha terminado usted”? ¡Eso no le pasa a ningún compareciente!</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u72">
+          <pb n="23266" />
+          <seg>Creo que no tenía nada más que aportar.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u73">
+          <pb n="23266" />
+          <seg>¡Tenía mucho más que aportar! Tenía mucho más que aportar. Él, contando su caso, habla de las políticas...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u74">
+          <pb n="23266" />
+          <seg>Doña Belén, aténgase a hacer su intervención.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u75">
+          <pb n="23266" />
+          <seg>Mi intervención tiene que ver con esto, tiene que ver con la situación de las políticas de la Comunidad de Madrid, de las que este señor tenía mucho que decir, y ustedes no le están dejando: la izquierda, porque no le interesa en absoluto su relato, y el Partido Popular, a lo mejor, porque no le interesa que se sepa que la exmujer de este señor tiene el carné de víctima de violencia de género de la Comunidad de Madrid cuando él está absuelto de todo; a lo mejor, es por eso.</seg>
+          <seg>Pues, nada. ¡Buenos días a todos! Hoy sí que podemos decir “a todos”, no como en la anterior sesión, en la que, como supongo sabrá el compareciente, el Grupo Parlamentario Socialista decidió huir. Hoy no sabemos muy bien por qué ha decidido quedarse; bueno, supongo que, porque tenían este boicot en marcha, en colaboración con el Partido Popular. Dieron la espalda a la realidad en la anterior ocasión; se negaron a escuchar las palabras de un hombre que, tras años de mucho sufrimiento y de no poder ver a sus hijos, fue declarado inocente de todo lo que se le había denunciado, como el señor Vázquez. La sensibilidad no se mide solo por quedarse sentado, sino por atreverse a escuchar y a mirar a los ojos a quien ha sido víctima de un sistema profundamente injusto; un sistema del que todos ustedes son culpables.</seg>
+          <seg>Señor Vázquez, no sé si le van a volver a dejar intervenir, porque habrá quien no le quiera escuchar, como ha pasado hoy, aunque permanezcan aquí sentados. Ya sabemos que a la izquierda solo le interesa hablar de denuncias falsas cuando los acusados son ellos. Entonces, sí, se indignan y claman por la presunción de inocencia; en cambio, cuando quien sufre es una persona como usted, un padre corriente, español, sin recursos ni altavoces, de vez en cuando desaparecen, se marchan cobardemente. Hoy se han quedado, pero para montar una bien gorda. Para ellos, ya sabe, los hombres</seg>
+          <seg>solo existen si son agresores; si han sido arruinados por una denuncia falsa, si han separados de sus hijos, si una mujer ha destrozado su vida con total impunidad, entonces, sobran. Dice un viejo dicho militar “el que huye hoy será la vergüenza de mañana”, y en este país hay demasiados cobardes huyendo; mientras, otros van a pagar el precio de decir la verdad.</seg>
+          <seg>Eso es lo cierto, pero, como es mucho más enriquecedor centrarnos en su testimonio, que no le han dejado dar, y yo sé su historia, voy a hablar de ella. Su comparecencia, la que usted quería hacer, sin duda, era el testimonio de un hombre que ha vivido un auténtico infierno. Usted es un padre al que le han arrancado a sus hijos; es un ciudadano al que han tratado como culpable sin juicio, sin pruebas, simplemente por negarse a firmar su propia ruina. Su pecado fue decir no, fue no aceptar un chantaje, fue no arrodillarse. Y su condena ha sido la peor de todas, la de ser apartado de sus propios hijos.</seg>
+          <seg>Con este lío que han armado, ya no sé ni qué decirle, señor Vázquez. No le han dejado exponer un montón de cosas, pero, si a usted le hubieran dejado, habría puesto sobre la mesa dos de los grandes males silenciosos que sufren miles de hombres en España y que la izquierda niega sistemáticamente, que no niega solo por ignorancia, porque de esto se ha tratado y hablado en múltiples ocasiones y en múltiples foros, sino porque reconocerlo desmonta por completo el relato, el relato que alimenta su red clientelar, de la que viven muchos que no son capaces de vivir de otra cosa.</seg>
+          <seg>Estamos hablando de las denuncias falsas y estamos hablando del síndrome de alienación parental. Las denuncias falsas, que, como usted decía, ha sufrido y sufre, por sus durísimas consecuencias, son una realidad dolorosa, silenciada y devastadora. No son un bulo machista, como repite con tanta arrogancia la izquierda, que no tiene la humanidad de escuchar, ni el valor de mirar a los ojos a quien ha vivido el infierno de un hijo arrebatado por el odio en una denuncia falsa, ni la decencia de preguntar sin traer ya de casa la respuesta que necesitan. Qué barbaridad que en este país impere su relato, ese relato frío, ese relato mecánico, ese relato subvencionado, y no la realidad de las personas que tanto sufren; estas historias reales de hombres inocentes señalados, arruinados, separados de sus hijos y marcados de por vida.</seg>
+          <seg>De estas denuncias falsas habló el señor Jesús Muñoz, y la izquierda se levantó, se fueron. ¿Verdad? El señor Muñoz habló el otro día, y creo que conviene recordar lo que dijo, porque a aquel que nos vea, en algún momento, quizá seamos capaces de sacarle del engaño de un estudio del Consejo General del Poder Judicial publicado en el año 2016 sobre las denuncias que llegaron a juicio oral en los años 2012 y 2013, sin tener en cuenta ninguna de las denuncias que fueron archivadas o sobreseídas en el juicio rápido. Según el informe del Consejo General del Poder Judicial, del total de denuncias interpuestas por violencia de género en el año 2012, el 76,5 fue declarado inocente; de las de 2013, el 77,5, y, de las de 2014, el 77,76, pero en ese informe publicado en 2016 se dice que, sobre un total de 380.179 denuncias, de las que resultaron inocentes el 77,25 por ciento, solo son denuncias falsas un 0,01 por ciento. ¡Matemáticas perfectas, vamos! Por otra parte, el Consejo General del Poder Judicial dice en su estudio -no lo digo yo- que extraen una muestra lo suficientemente representativa, y, para ello, cogen 500 sentencias de 2012 a diciembre de 2014; es decir, se escogieron casos judiciales que ya habían terminado con sentencia, por tanto, no se revisaron todas las denuncias, solo lo hicieron con</seg>
+          <seg>una pequeña muestra de casos que ya tenían resolución. Además, de esas 500 resoluciones, 294 eran apelaciones de juicios por delitos más graves, es decir, donde el juzgado de lo penal había juzgado a alguien por un delito grave, y, por tanto, eran recursos de gente que no estaba conforme con el primer juicio; 201 casos eran juicios hechos directamente por audiencias provinciales, es decir, casos claramente más complejos o graves, lo que es importante, porque, cuando un caso llega directamente a la audiencia provincial viene con mayor peso probatorio, son los menos dudosos, y solo dos casos eran de juicios de faltas, y esto también es importante, porque muchas denuncias falsas se dan en este tipo de conflictos leves, que nunca llegan a un juicio penal grave. Es decir, solo analizaron dos, siendo evidente que no se estaba mirando donde más posibilidades hay de que haya denuncias falsas.</seg>
+          <seg>El otro gran tabú, el síndrome de alienación parental, en el que las madres -porque, sí, la mayor parte de los casos son madres- manipulan emocionalmente a sus hijos, como le ha pasado a usted, para convertirlos en peones del odio contra sus padres, también es violencia, es abuso emocional; sin embargo, la izquierda lo niega, lo ridiculiza o, directamente, lo ignora, porque desmonta la imagen de la mujer como víctima perpetua y porque mostrar a un hombre como víctima no forma parte de su ideario, como bien usted sabe.</seg>
+          <seg>Les guste o no, esto está ocurriendo cada día en España, y, cada vez que un hombre es alejado de sus hijos sin motivo, cada vez que un niño es usado como arma emocional y cada vez que una denuncia falsa destroza una vida sin consecuencias para quien la interpone, el Estado está fallando, todos ustedes están fallando. La madre de sus hijos no solo ha falseado denuncias, sino que ha convertido a esos niños en rehenes emocionales. He leído que sus hijos le decían: “Papá, firma, que, si no, no te puedo ver más”. Resulta muy grave que todo esto haya tenido cero consecuencias, y es que, en esta España del consenso progre, ya sabemos que quien manipula, quien miente y quien arruina vidas, si es mujer, se convierte en intocable, y, en el caso de su exmujer, además, ha sido premiado con el carné de víctima de violencia de género de la Comunidad de Madrid.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u76">
+          <pb n="23268" />
+          <seg>Señoría, ha consumido su tiempo y tiene que terminar.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u77">
+          <pb n="23268" />
+          <seg>Sí. Termino. Su caso deja al descubierto una verdad muy incómoda, y es que existe una auténtica industria de la violencia de género. Más pronto que tarde, tendrán que explicarnos cómo se conceden los carnés de víctimas de violencia de género en la Comunidad de Madrid y cuáles son los criterios que se siguen. Muchísimas gracias por venir, señor Vázquez. Siento enormemente el espectáculo que tiene que presenciar. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u78">
+          <pb n="23268" />
+          <seg>Muchas gracias, señoría. Es el turno de la representante del Grupo Parlamentario Socialista, por un tiempo máximo de diez minutos.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u79">
+          <pb n="23268" />
+          <seg>Señor Vázquez, como usted ha venido en calidad de experto y representante de la entidad Anavid, yo voy a hablar sobre esta entidad que usted representa hoy aquí. Anavid es una entidad vinculada a Vox. Su presidenta hubiera podido venir, es María Legaz, una persona afiliada a Vox, que incluso ha sido vocal y portavoz adjunta de esta formación en el municipio del distrito de Chamartín.</seg>
+          <seg>Voy a hablar del posicionamiento que tiene esta entidad. En un comunicado, Anavid justifica el asesinato preventivo de mujeres; sostiene que las decisiones judiciales orientadas a proteger a las mujeres y a sus hijos de sus maltratadores abocan a los hombres a tomarse la justicia por su mano como única forma de obtener reparación. No solo es que esta entidad sea negacionista de la violencia de género, es que promueve mensajes como que las denuncias falsas matan; compara el feminismo con el nazismo, y ataca gravemente a miembros del Gobierno, tanto del Gobierno nacional como de la Comunidad de Madrid, como a la señora Reyes, a la que han señalado, poniendo incluso en sus redes sociales su foto como si fuera una especie de diana.</seg>
+          <seg>Como la señoría de Vox ha hablado de su vicepresidente, Jesús Muñoz, también me voy a referir a las palabras de esta persona, de ideología nazi, que llamó a destruir el feminismo, a odiarlo, como los nazis a los judíos o los blancos a los negros en Estados Unidos en los sesenta; que ha achacado el aumento de las denuncias por violencia de género a la población migrante, y que ha afirmado cosas como que el feminismo induce al suicidio a 2.200 hombres al año.</seg>
+          <seg>Nosotras no tenemos nada en contra de los hombres; todo lo contrario. Yo soy hija, mujer y madre de hombres maravillosísimos, pero estamos luchando en contra de la violencia de género, y lo que hoy se ha permitido en esta comisión ha roto todos los esquemas democráticos. Yo apelo a que esto no vuelva nunca a ocurrir y que la presidencia de la comisión haga su labor y valore los puntos que se incluyen, porque de nada sirve que el PP hoy haya votado a favor de que se retirase el punto del orden del día cuando eran sabedores de que era necesaria la unanimidad y de que íbamos con ella perdida porque Vox, lógicamente, iba a votar que se mantuviera la comparecencia. Yo pedí en reiteradas ocasiones que se convocara de urgencia la Mesa para que se retirara este punto del orden del día y se me negó. No habríamos llegado a esta situación, en la que se ha visto también involucrada la propia directora de Mujer, si usted -se lo he pedido en reiteradas ocasiones- hiciera su trabajo, porque en otras comisiones ustedes no han dudado en utilizar su mayoría en la Mesa para tumbar comparecencias de entidades tan dignas como Pladigmare o de epidemiólogas como Victoria Zunzunegui o médicos; sin embargo, usted está consintiendo día tras día que vengan aquí a comparecer entidades que niegan la violencia de género. Hoy, hemos ido un paso más allá y se ha permitido que comparezca una entidad que hace apología de la violencia hacia las mujeres. Desde luego, el mensaje que hoy se lanza a esas mujeres es aterrador, porque las estamos diciendo que no las vamos a proteger, y a los hombres maltratadores les estamos envalentonando con este discurso de odio. Así que, hágaselo mirar, y a ver si de ahora en adelante hace su trabajo, señora presidenta.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u80">
+          <pb n="23269" />
+          <seg>Muchas gracias, señoría. Tiene la palabra ahora la representante del Grupo Parlamentario Más Madrid, por un tiempo máximo de diez minutos.</seg>
+        </u>
+        <u who="#gonzalez-gomez" ana="#regular #turno.intervencion" xml:id="u81">
+          <pb n="23269" />
+          <seg>Gracias, presidenta. Es la segunda vez que tenemos una comparecencia de Vox de estas características. Nosotras, verdaderamente, pensábamos que la insistencia del Grupo Parlamentario Vox con este tipo de comparecencias se debía a que asumían el error de haber traído al anterior compareciente, que vino aquí, a esta comisión, y dio un espectáculo absolutamente indigno de esta Cámara, y me remito a la intervención que hicimos mi compañera, la</seg>
+          <seg>diputada Marta Carmona, y yo, en esa comparecencia. Para ser breve, pensábamos que en esta ocasión Vox y la señora Belén González ya serían más conscientes de a quién iba a traer a comparecer, qué tipo de comparecencia íbamos a escuchar, y que iba a hacer algo un poco más adecuado y digno para la Cámara en la que estamos, pero, comprobamos que no, que la comparecencia ha ido exactamente en la misma línea.</seg>
+          <seg>Yo, señor Vázquez, de verdad que siento, también por usted, que Vox insista en hacer este tipo de números, porque, evidentemente, quienes le han invitado a comparecer deberían haberle dicho que viene usted aquí a comparecer en calidad de experto, que viene a hablar de lo que supuestamente interesa de la asociación a la que representa, que es la violencia doméstica, los datos sobre violencia doméstica, pero no ha hablado usted absolutamente nada de esto, porque, como ya le dije al anterior compareciente que vino a esta comisión, la violencia doméstica les da exactamente igual. Nosotras, cuando quieran ustedes hablar de violencia doméstica y de violencia de género, no tenemos absolutamente ningún problema, y tampoco tenemos ningún problema en escuchar casos de vida particulares, situaciones específicas de personas concretas; no tenemos ningún problema en escucharlos porque sabemos que no representan una violencia estructural, porque sabemos que no representan una tendencia en nuestra sociedad. Todos los casos particulares, por supuesto, hay que atenderlos, y, por supuesto, el Estado tiene mecanismos, aunque seguramente perfeccionables, para atender todos los casos concretos de todas las personas específicas, pero esto no constituye un tipo de violencia sistemática contra las mujeres, como sí lo constituye la violencia de género, y la violencia de género tiene que tener un tratamiento especial, tiene que tener recursos específicos y tiene que tener un abordaje especializado y diferenciado. Entonces, no tenemos ningún problema en escuchar estos casos y nos hemos quedado aquí, a escuchar lo que ha contado de su caso de vida particular, pero, desde luego, este no es el foro en el que hay que contar estas situaciones. Es que usted viene aquí a comparecer en calidad de experto en el tema que interesa de su asociación, y esto se lo tenía que haber explicado a usted el Grupo Parlamentario Vox, que le ha traído a comparecer.</seg>
+          <seg>Por lo demás, me remito a las intervenciones que hicimos mi compañera Marta Carmona y yo en la anterior comparecencia. Y, como no ha habido ninguna información nueva, solo decirle que, por los datos que hemos conocido hace muy poco sobre violencia doméstica, en 2024, respecto a la violencia en el ámbito del hogar que sufrimos mujeres y hombres -extrayendo, por supuesto, todos los casos de violencia de género que están diferenciados, que se contabilizan por otro lado; incluso, extrayendo todos los casos de violencia de género-, las víctimas seguimos siendo mayoritariamente mujeres, y quienes infringen violencia doméstica siguen siendo mayoritariamente hombres; es decir, que seguimos hablando de la misma tendencia.</seg>
+          <seg>Yo, de verdad, lo animo, y animo a otros muchos hombres en situaciones como la suya, a reflexionar sobre por qué la mayor parte de la violencia contra los hombres la ejercen, de hecho, otros hombres, y cómo podemos trabajar juntos y juntas para abordar el problema mayoritario, de quien mayoritariamente ejerce la violencia, que son los hombres. Desde luego, el feminismo tiene las puertas abiertas a que hagan ustedes esa reflexión cuando quieran. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u82">
+          <pb n="23271" />
+          <seg>Muchas gracias, señoría. Tiene la palabra ahora la representante del Grupo Parlamentario Popular, por un tiempo máximo de diez minutos.</seg>
+        </u>
+        <u who="#lopez-moreno" ana="#regular #turno.intervencion" xml:id="u83">
+          <pb n="23271" />
+          <seg>Gracias, presidenta. Buenos días, señor Vázquez. En primer lugar, queremos explicar nuestro sentido de voto. Desde el Partido Popular hemos votado que se retire el punto del orden del día, ya que esta misma entidad, para este mismo motivo, por este mismo asunto, ya compareció en la última Comisión de Mujer, que fue el mes pasado.</seg>
+          <seg>Señor Vázquez, lamentamos que, pese a todo, no haya aprovechado su intervención, ya que viene en representación de Anavid, y aprovecho para explicarle que esta Cámara es el legislativo, que es diferente del ejecutivo, ya que en su intervención no lo tenía claro, porque estas notas que ha mandado al ejecutivo y a este grupo no tenemos constancia. Por otro lado, también quería decirle que la responsabilidad de que una mujer disponga del carné de víctima a pesar de haber sido sobreseído el proceso en el que puede haber estado incursa no es responsabilidad del PP, del Partido Popular. Nosotros nos limitamos a cumplir la ley, una ley del Partido Socialista.</seg>
+          <seg>Dicho esto, para comenzar, como ya le dijimos a su compañero en la anterior comparecencia, para el Partido Popular es imperativo abordar con claridad el concepto de igualdad que defendemos, que está muy alejado, mucho, del que promueven los partidos de la oposición en esta Cámara. Para nosotros, la igualdad no se construye desde la confrontación ni desde la imposición de ideologías que perpetúan divisiones artificiales; por eso, observamos con preocupación cómo ciertos sectores de la izquierda y de la extrema izquierda insisten en una narrativa de lucha de sexos, herederas de viejas tesis promarxistas. En el otro lado, Vox adopta una postura igualmente polarizadora desde el extremo opuesto. Esta asimetría en la radicalización no aporta soluciones, sino que acerba los conflictos y dificulta el avance hacia una sociedad verdaderamente equitativa. Tanto los partidos de ultraizquierda como Vox parecen haberse convertido, cada uno a su modo, en artífices de una retórica conflictiva, que transforma los debates en batallas ideológicas. Desde el Grupo Popular, rechazamos categóricamente esta dinámica de enfrentamiento. No creemos en dividir a la sociedad entre opresores y oprimidos, entre buenos y malos, en función de su sexo. Apostamos por una igualdad real y efectiva basada en el respeto al individuo, en el mérito, la capacidad y el esfuerzo. Repetimos nuestra creencia en una sociedad donde hombres y mujeres colaboren conjuntamente sin cuotas ni posiciones, sino desde la convicción y la responsabilidad compartida, porque nosotros respetamos al individuo y apostamos por la igualdad efectiva entre hombres y mujeres, sin hacer lucha de sexos, ofreciendo oportunidades a todos. Para nosotros sí que todas, todas, las víctimas son iguales. No apoyamos ideologías feministas, sino a mujeres maltratadas, y mucho menos al transfeminismo que está llegando ahora de la mano de determinados grupos.</seg>
+          <seg>En cuanto a las denuncias falsas, es innegable que existen. Negarlo sería ignorar una realidad que afecta a la credibilidad del propio sistema y al bienestar de las personas involucradas; por ello, es fundamental abordarlo con sensibilidad y cautela, reconociendo que la violencia de género es un problema grave que afecta a muchas personas. Al mismo tiempo, es fundamental que las denuncias sean investigadas de manera justa y objetiva para proteger los derechos de todas las partes</seg>
+          <seg>involucradas. Como ya les hemos dicho, desde nuestro grupo defendemos que toda denuncia falsa debe ser investigada y sancionada con la máxima contundencia, pero sin que ello reste un ápice de gravedad a la violencia que sufren muchas mujeres, independientemente de su formación, profesión, clase social o nacionalidad; mujeres estas para las que desde el Gobierno de la Comunidad de Madrid se viene desarrollando todo un conjunto de programas de atención, que ha dado lugar a la consolidación de una completa red de atención integral, que garantiza una atención global, multidisciplinar y de protección a las víctimas de violencia de género en cualquiera de sus manifestaciones.</seg>
+          <seg>Nuevamente, recordamos a su asociación que la Constitución española en su artículo 14 reconoce el derecho de cualquier persona a no ser discriminada por razón de sexo. Este principio debe guiar nuestras políticas y acciones, garantizando la protección efectiva para todos, hombres y mujeres, sin excepciones; por eso, reiteramos nuestra firme convicción de que para avanzar hacia una sociedad verdaderamente inclusiva y equitativa es fundamental que el análisis de las leyes y las políticas públicas se realice desde una perspectiva que, sin restar importancia a la protección a las mujeres, también identifique y aborde lagunas existentes en la atención a otros colectivos. Es evidente que existen hombres que también son víctimas de violencia, y esta es nuestra responsabilidad, atender sus necesidades; por eso, en la Comunidad de Madrid hemos creado el primer Centro de Atención Integral Especializado en España para Hombres Víctimas de Violencia Sexual, que contará con una inversión de 500.000 euros. Este centro ofrecerá atención gratuita, voluntaria, confidencial y sin necesidad de que haya una denuncia previa, y contará con un equipo multidisciplinar de psicólogos, trabajadores sociales, educadores y abogados. En él se atenderá a hombres que hayan sufrido abusos en la infancia, en contextos como el chemsex, la prostitución masculina o la trata con fines de explotación sexual. Pero la especificidad de su maltrato es distinta a la que tiene la violencia sobre la mujer, que, por supuesto, es un enorme y un gran problema, porque los datos están ahí y se evidencia el hecho de que, aunque la violencia afecta a todos, sigue siendo mayoritariamente ejercida contra las mujeres.</seg>
+          <seg>Como ya les hemos manifestado en la anterior comparecencia, no creemos en el populismo punitivo ni en la introducción de delitos de autor en el ordenamiento jurídico. Creemos que la bondad o la maldad no son patrimonio exclusivo de un género. No es cuestión de hombres o mujeres, sino de personas, y ahí siempre tendrán al Partido Popular persiguiendo la maldad contra cualquier persona, sin negar que la violencia sobre la mujer tiene unas características propias que están perfecta y claramente definidas. Ello refleja nuestro compromiso con una atención integral y equitativa a todas las víctimas de violencia, reconociendo las particularidades de cada caso y evitando enfoques excluyentes o ideologizados. Es fundamental que abandonemos este tipo de posturas y trabajemos juntos en la construcción de una sociedad más justa, donde la igualdad y el respeto sean los pilares de nuestra convivencia. La violencia en cualquiera de sus formas es una lacra que debemos erradicar con compromiso, diálogo y respeto por la dignidad de todas las personas.</seg>
+          <seg>Por último, reiterar una vez más que defender las leyes que protegen a las mujeres víctimas de violencia no pretende desestimar el sufrimiento de los hombres que también padecen violencia, sino que, al contrario, invita a desarrollar respuestas integrales y diferenciadas que atiendan a las particularidades de cada situación. Es absolutamente necesario avanzar en la protección de todas las</seg>
+          <seg>víctimas en cualquiera de sus formas, porque la violencia es una lacra que debe erradicarse con compromiso, diálogo y, sobre todo, respeto a la dignidad de todas las personas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u84">
+          <pb n="23273" />
+          <seg>Muchas gracias, señoría. Para dar respuesta a las anteriores intervenciones, tiene la palabra don Miguel Ángel Vázquez de Lucas, por un tiempo máximo de diez minutos.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u85">
+          <pb n="23273" />
+          <seg>De acuerdo. Quería contestar sobre el SAD. El SAD es la ley de protección de la infancia y la adolescencia, donde no se permite hablar ni sentenciar. Esto no se argumenta con ningún informe psicológico ni psíquico; ningún estudio clínico puede dar sustento a este argumento. Entonces, nos quedamos en que el síndrome de alienación parental no se puede dar, pero la violencia vicaria, que es lo mismo, sí, lo único que cambia el género del infractor. España es firmante del maltrato al menor, recogido por el Tribunal Europeo de los Derechos Humanos, y nuestra Constitución obliga que toda nuestra legislación esté bajo el paraguas de los tratados internacionales de los que España es firmante. También, recordar el artículo 8 del Tratado de Roma, que deja bien claro que nadie puede interferir en la vida familiar de una persona y que es atentado contra los derechos fundamentales del ser humano.</seg>
+          <seg>Quería contestar al Grupo Más Madrid, que dice que la tendencia es que la mujer es la que sufre más violencia. Yo no digo que sí ni que no, ustedes sabrán los datos, pero, imagínese que para todo tipo de delitos hacemos dos baremos, y tenemos un tipo de jurisprudencia para los altos y otra para los bajos, dependiendo de quién haga más una cosa o quién haga la otra; una para los rubios y otra para los morenos, quizás; una para los blancos y otra para los negros; una para los migrantes y otra para los nacionales... (Rumores.) ¿Por qué en un caso sí y en otro caso no? Porque donde más violencia hay, como ustedes bien sabrán, es en las parejas homosexuales femeninas, que es donde el número de violencia por caso es más elevado que en ningún otro. Pueden ver los datos; luego, si quiere, le doy los datos.</seg>
+          <seg>Dicen que nuestra asociación no quiere proteger a las mujeres. Totalmente falso. Se intenta proteger a todas las personas maltratadas, independientemente del sexo y del origen de dicho maltrato, porque todos somos personas iguales, todos podemos ser maltratados. Esto no va ni de hombres ni de mujeres. La Asociación Anavid está a favor de todas las víctimas. Y poco más que decir.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u86">
+          <pb n="23273" />
+          <seg>¿No va a hablar nada más?</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-anavid-vazquez-de-lucas" ana="#regular #turno.intervencion" xml:id="u87">
+          <pb n="23273" />
+          <seg>No.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u88">
+          <pb n="23273" />
+          <seg>Muchísimas gracias. Terminamos la comparecencia; cuando quiera, puede abandonar el estrado. Y pasamos al cuarto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PNL-482/2024 RGEP.29017. Proposición No de Ley del Grupo Parlamentario Más Madrid, con el siguiente objeto: la Asamblea de Madrid insta al Gobierno de la Comunidad de Madrid a: 1. Aumentar el presupuesto de los convenios con entidades locales para incrementar la plantilla que conforma los PMORVG, con el objetivo de reducir los plazos de acceso, reducir los tiempos entre sesiones y garantizar que la atención pueda ser integral y acorde a las necesidades de las mujeres que acuden, así como sus hijos e hijas. 2. Incluir una cláusula en los convenios firmados con las entidades locales para la gestión de los PMORVG dónde se recoja la obligatoriedad de que la contratación del personal que conforma los equipos multidisciplinares de los puntos sea personal laboral contratado por las entidades locales y cuya plantilla, como mínimo en un 90%, tengan jornadas a tiempo completo. 3. Incluir en los convenios firmados con las entidades locales por parte de la Dirección General de Igualdad, un apartado específico dotado presupuestariamente para el desarrollo de acciones de prevención y sensibilización, que sean llevadas a cabo por profesionales especializadas en este tipo de acciones. 4. Se incluirá la obligatoriedad de cumplimiento por parte de las entidades locales de las cláusulas anteriormente indicadas, tras la firma del nuevo convenio, sin que exista la posibilidad de acogerse a ninguno previo que no incluya las modificaciones expuestas. De conformidad con lo establecido en el artículo 207 del Reglamento, corresponde a un representante del grupo parlamentario autor intervenir en primer lugar, por lo que tiene la palabra la representante del Grupo Parlamentario Más Madrid, por un tiempo máximo de siete minutos.</head>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u89">
+          <pb n="23274" />
+          <seg>Muchas gracias, presidenta. Buenos días. Hoy traemos a esta comisión esta PNL para hablar de algo que nos interpela como sociedad, que es la lucha contra la violencia de género, y más después de los discursos negacionistas que acabamos de escuchar en esta comparecencia, por llamarlo de alguna manera, ya que, otra vez, Vox nos ha traído un caso particular disfrazado de comparecencia. Le rogaría a Vox que, cuando traiga un compareciente, le recuerde el asunto de la comparecencia y, también, que no puede dar datos falsos, como acaba de hacer en la última parte. Y al PP también me gustaría mandarle un mensaje: por favor, dígannos si están con las víctimas o con los agresores, porque el mensaje de su comparecencia se ha acercado peligrosamente al mensaje que tiene Vox; de hecho, no sé cuál ha sido más negacionista de los dos. La verdad, me ha parecido bastante contrario, cuando estaban atacando a la directora, a Patricia, que creo que es a quien habría que haber defendido...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u90">
+          <pb n="23274" />
+          <seg>Señoría, le agradecería que se atuviera a la cuestión. Eso ya pasó y ahora la cuestión es esta.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u91">
+          <pb n="23274" />
+          <seg>Tiene razón. Pues ahora nos vamos a centrar de forma específica en el papel que juega el Observatorio Regional de Violencia de Género; más concretamente, en la importancia que tienen para tantas mujeres los puntos municipales de atención que lo conforman, y también en la necesidad urgente de que este servicio, orientado a la atención y protección de las mujeres en nuestra región, esté garantizado desde la Comunidad de Madrid, con una gestión cien por cien pública, que tenga en sus filas a trabajadoras con todos sus derechos laborales garantizados.</seg>
+          <seg>La violencia de género no es un hecho aislado, señorías de Vox -estamos ya cansadas de repetírselo comisión tras comisión y pleno tras pleno-, es un fenómeno estructural, que atraviesa todos los ámbitos de la vida de las mujeres, que no se da solo en el ámbito doméstico, sino que también se da en el laboral, en las instituciones, en las calles y, por desgracia, a veces también en el propio sistema de atención que debería proteger a las víctimas. Por eso, hoy, más que nunca, necesitamos reforzar nuestras herramientas institucionales en la lucha contra la violencia de género, todas las que tengamos a nuestro alcance, entre ellas, en la Comunidad de Madrid, el Observatorio Regional de Violencia de Género, que debería ser una herramienta estratégica. Según ha dicho la directora, Patricia Reyes, ahora mismo es la mejor red, pero, los datos y los hechos demuestran lo contrario, porque no se puede combatir lo que no se conoce, y los datos, el análisis riguroso y continuado, deberían ser la base para diseñar políticas públicas eficaces.</seg>
+          <seg>La atención que se presta a través de los puntos municipales del observatorio resulta fundamental para tantas y tantas mujeres y para sus hijos e hijas, que ven cómo el máximo exponente del machismo, la violencia que se ejerce contra ellas, intenta lastrar sus vidas. Y es que los datos son abrumadores, señorías. Según los datos del Consejo General del Poder Judicial, del año 2024, el número de denuncias de mujeres víctimas de violencia de género aumentó un 6,6 en relación con 2023, y esta es una tendencia que se viene repitiendo desde hace muchos años. ¿Las causas de este incremento? Las desconocemos. ¿Por qué las desconocemos? Porque el Gobierno de la señora Ayuso lleva sin realizar un análisis específico sobre ello desde el año 2016, año en el que se publicó la última estrategia contra la violencia de género, que, como ya todos saben, caducó en 2016, y de la cual no se ha llevado a cabo prórrogas ni hay ningún tipo de interés político en desarrollar una nueva. ¿Sabemos algo de la estrategia, señorías del PP? ¿Y en qué se traduce esta situación? En el desamparo de miles y miles de mujeres, que ven mermados sus derechos y ven cómo las instituciones que deberían protegerlas miran hacia otro lado.</seg>
+          <seg>Las mujeres víctimas de violencia de género necesitan gobiernos que planten cara a los discursos negacionistas, que, como estamos viendo, se intentan difundir entre las posiciones más reaccionarias, y no gobiernos como el suyo, señorías del Partido Popular, que, como se ha visto en la comparecencia, pretenden entrar en el juego, en la batalla cultural, con el objetivo de ganar votos a costa de la protección de las víctimas. En este momento, de negacionismo disfrazado de libertad, de discursos que cuestionan hasta el lenguaje que usamos para hablar de violencia machista, es más importante que nunca que las instituciones estemos a la altura. No basta con condenar la violencia, hay que combatirla con hechos, con políticas públicas, con presupuestos y con medidas que tengan un impacto real; por eso, les insto a reforzar los puntos del observatorio regional para garantizar que la atención a las víctimas de violencia de género es prestada de forma directa por la Administración pública con profesionales dignamente contratadas y reconocidas, porque, si no cuidamos a quienes cuidan, estamos abandonando a las víctimas.</seg>
+          <seg>Desde una perspectiva progresista, feminista y profundamente democrática no podemos permitirnos menos, y, para eso, lo que necesitamos es el compromiso del Gobierno a poner más recursos, y no a guardar en un cajón la evaluación de la estrategia de violencia de género porque le</seg>
+          <seg>resulta molesta, porque pone de manifiesto la falta de recursos existentes, así como las consecuencias que esto está teniendo para las víctimas. Una mujer víctima de violencia de género que acude a uno de los puntos necesita que le atienda una profesional que esté bien formada, que tenga estabilidad, sin miedo a perder su empleo, que tenga condiciones dignas, que pueda tener una intervención estable con las mujeres, y no una trabajadora externalizada, con contratos temporales, con sueldos bajos y cargas de trabajo insoportables, como está pasando. La precarización de los servicios de atención es, en sí misma, una forma de violencia institucional, una revictimización. No pueden llevarse a cabo políticas que premien la lógica del beneficio de las empresas privadas por encima del sufrimiento de las víctimas. Esto es una irresponsabilidad. La atención a las víctimas de violencia machista debe ser un servicio público, integral, coordinado y universal, con profesionales que no estén agotadas ni rotando cada seis meses; con recursos suficientes para acompañar, escuchar e intervenir, y, por supuesto, con mirada feminista como base.</seg>
+          <seg>Pero es que, además, hay que combatir esta situación de raíz fomentando la prevención, huyendo de actuar con políticas meramente asistenciales, al contrario de lo que fomentan sus políticas, que año tras año han ido reduciendo las acciones de formación y prevención. Menos mal que, afortunadamente, hay ayuntamientos que, a pesar de ustedes y de las limitaciones que intentan imponer, continúan implementando acciones de prevención en los centros educativos, como en Coslada o en Rivas, donde el año pasado pusieron en marcha multitud de iniciativas para que los niños, niñas y jóvenes puedan ser educados en valores de la igualdad. La prevención, señorías, no es un gasto, es una inversión, y debe ser impartida por profesionales especialistas en la materia, y no solo a través de las profesionales que atienden a las víctimas, como han intentado plasmar en la última reforma que llevaron a cabo de los convenios con los municipios. Por todo ello, creemos que es fundamental que se apruebe esta PNL, porque es necesario abordar desde la raíz y porque, si no cuidamos a quienes nos cuidan, estamos abandonando a las víctimas, y es algo que una sociedad libre y feminista no se puede permitir. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u92">
+          <pb n="23276" />
+          <seg>Muchas gracias, señoría. Les informo de que no se han presentado enmiendas, por lo que procede abrir un turno de intervención de los grupos parlamentarios de menor a mayor. Tiene la palabra el representante del Grupo Parlamentario Vox, por un tiempo máximo de siete minutos.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u93">
+          <pb n="23276" />
+          <seg>Gracias, presidenta. Como le decía antes, este grupo parlamentario se va a ausentar y lo va a hacer por el boicot practicado al compareciente. Además, queremos denunciar que el Partido Popular ha querido coaccionar para retirar la comparecencia antes del inicio de esta sesión y que, no habiéndolo conseguido, se han organizado para censurarlo. Por este motivo, nosotros nos vamos de esta comisión. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u94">
+          <pb n="23276" />
+          <seg>Bien. Tiene la palabra la representante del Grupo Parlamentario Socialista, por un tiempo máximo de siete minutos.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u95">
+          <pb n="23277" />
+          <seg>Gracias, señora presidenta. En primer lugar, quiero agradecerle a Más Madrid que traigan esta proposición no de ley. Y voy a leer unas palabras: “La violencia de género es un problema estructural, por lo que la presente ley pretende, desde un enfoque multidisciplinar, abordar este fenómeno de un modo integral, profundizando en las medidas de sensibilización y prevención y perfeccionando aquellas otras encaminadas a paliar los efectos devastadores que la violencia produce en las víctimas, es decir, las medidas de atención, teniendo muy presente que el fin último que se persigue es la eliminación de la violencia de género de nuestra sociedad”. Estas palabras que acabo de leer forman parte del preámbulo de la Ley contra la Violencia de Género de la Comunidad de Madrid, en el año 2005; unas palabras pioneras, con las que no podemos estar más de acuerdo, pero que han quedado en papel mojado porque el PP nunca desarrolló este texto, y ahora menos que nunca, después de los discursos que acabamos de escuchar por parte también de la portavoz del Partido Popular, que directamente parecen negarla, convirtiendo a Madrid en el epicentro de la zona ultra.</seg>
+          <seg>Los datos ahí están, y el propio preámbulo de su ley habla sobre prevención y sensibilización, que es realmente la única vacuna contra el machismo, pero ustedes se cargaron ese apartado de los convenios con los ayuntamientos, que hoy reclama precisamente esta iniciativa que debatimos; así que, hemos pasado de más de 4.700 acciones de sensibilización en centros educativos en el año 2022, a 30 para el año 2025, y todo esto tiene consecuencias, y es que la violencia de género ha aumentado en Madrid siete puntos en pocos años, siempre por encima de la media española; algo estará ocurriendo en esta comunidad. Los ayuntamientos son la Administración más cercana a la que pueden acudir las víctimas de violencia de género y ustedes deberían estar haciendo un especial esfuerzo por apoyarlos para que todas las mujeres tengan ahí su puerta de entrada al sistema, sin importar si viven en Collado- Villalba, donde se firman pactos PP-Vox, que niega la violencia de género, o en Fuenlabrada, que es vanguardia en esta lucha, y con especial hincapié en el ámbito rural, donde lo tienen todavía más difícil para poder escapar de este infierno; por eso, es imprescindible que se mejoren los convenios con los ayuntamientos.</seg>
+          <seg>Miren, ya a la desesperada estoy. No quieren gastar un euro de sus propios recursos, algo que les retrata. Ya poco o nada esperamos de ustedes, porque hemos pasado de 52 millones, en 2023, a 39 para 2025, cuando de los fondos del pacto en esta semana les van a hacer las transferencias desde el Gobierno de España y van a recibir un 60 por ciento más que antes. Ya estaban ustedes destinando 6 millones de euros del pacto antes a convenios con los ayuntamientos, pues, si esto ya no les importa, dejen las migas a las Administraciones locales, que muchas de ellas gestionarán estos fondos con más atino que ustedes, velando por sus vecinas.</seg>
+          <seg>Y no me digan que sí que les importa, porque ustedes ni se están gastando el dinero del pacto plenamente ni apoyan a las mujeres, porque, como les he dicho antes, acaban de aprobar 6 millones para sus Centros de Apoyo a La familia, cuya función es mantener el vínculo con el progenitor maltratador, que están gestionados por entidades a favor del síndrome de alienación parental, por los enemigos de las mujeres, como acabamos de vivir en esta propia comisión.</seg>
+          <seg>Insisto, los ayuntamientos son una parte clave y sus puntos municipales del observatorio regional deberían tener los recursos necesarios para prestar la atención que merecen las mujeres; sin embargo, nos enfrentamos a su modus operandi: se desentienden, ofrecen miseria y, al final, se acaba privatizando al peor postor. Con ello, quienes van a perder son las trabajadoras, lo que supone una doble afectación, porque afecta a las mujeres usuarias de estos centros, a quienes no se les puede prestar el servicio que necesitan, y, a su vez, a las trabajadoras, que son mujeres principalmente, a quienes ustedes mantienen en unas condiciones de precariedad tales que no les quedó más remedio que ir a la huelga hace solo unos meses. Mire, todo no se puede poner en el mercado, como ustedes a veces creen, y estos puntos deberían ser obligatoriamente de gestión pública directa.</seg>
+          <seg>Le voy a leer otras palabras, a ver si le suenan: “Como presidenta de todos los madrileños, dentro de mis compromisos destaca la lucha contra la violencia de género, porque una sociedad democrática y desarrollada no puede mantener una actitud pasiva ante una violación de los derechos humanos que en la última década ha arrebatado la vida a más de 800 mujeres en nuestro país. Es responsabilidad de todos ayudar a las víctimas a romper su silencio y, sobre todo, rechazar y condenar cualquier manifestación de violencia machista existente en nuestro entorno, pero los poderes públicos tenemos un plus de responsabilidad y debemos luchar contra esta lacra social desde todos los frentes posibles; por eso, hacemos un especial hincapié en la prevención a través de la educación, de forma que las nuevas generaciones puedan vivir en una sociedad libre de esta clase de violencia”. Cristina Cifuentes, en la carta de inicio de la Estrategia Madrileña contra la Violencia de Género, que lleva caducada desde el año 2021. Han pasado ustedes de esto al machismo más retrógrado. No sé si estas palabras eran mentira, o es que nunca se creyeron esta lucha. En cualquier caso, les retrata, porque ustedes no han dudado en ningún momento en usar a las mujeres como moneda de cambio. Qué pena, señorías, la deriva que ustedes llevan dentro del Partido Popular. Hágannos un favor a las mujeres, y voten hoy a favor de esta propuesta no de ley. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u96">
+          <pb n="23278" />
+          <seg>Gracias, señoría. Tiene la palabra la representante del Grupo Parlamentario Popular, por un tiempo máximo de siete minutos.</seg>
+        </u>
+        <u who="#gomez-rodriguez" ana="#regular #turno.intervencion" xml:id="u97">
+          <pb n="23278" />
+          <seg>Gracias, presidenta. Sinceramente, no puedo evitar iniciar mi intervención manifestando mi sorpresa al escuchar a la representante del Grupo Más Madrid hablar de violencia de género sin ruborizarse y de la necesidad de hacer políticas públicas, porque el mayor ataque que se ha hecho a las mujeres víctimas de violencia de género es tener que ver cómo sus maltratadores salen a la calle antes de tiempo, o ver cómo se reducen las penas a los condenados, y ese ataque ha sido provocado por ustedes, por Más Madrid, Podemos y el Grupo Socialista, por la aprobación de esa nefasta ley del “sí es sí”, que ha conseguido que más de 120 violadores estén actualmente en la calle, sin tener que estarlo, y lo peor y más vergonzoso es que aún no han pedido perdón por ello. Eso, señora Arce, sí que es violencia institucional, y es lamentable que su llegada al panorama político -y lo digo por el Grupo Más Madrid- solo haya traído que las mujeres se sientan más desprotegidas. Por eso, me sorprende el ataque que hacen al Gobierno de la Comunidad de Madrid, porque el Gobierno del Partido Popular fue pionero al crear una ley de violencia contra la mujer en el año 2005, y también fue pionero al poner en marcha los primeros quince puntos municipales del Observatorio de Violencia de Género</seg>
+          <seg>con el objetivo de acercar los recursos de la Administración a las víctimas, garantizando siempre una atención próxima, especializada y de calidad. Observen la diferencia, señora Arce. Nosotras apoyamos a las mujeres, ustedes apoyan y benefician a los maltratadores, rebajando sus condenas. Y han pasado veinte años ya desde esa ley, y ya son 56 el número de puntos municipales del Observatorio Regional contra la Violencia de Género, teniendo la red más extensa de toda España y siendo referente tanto a nivel nacional como internacional. Aunque les cueste reconocerlo, tenemos un recurso puntero en el que todas las regiones miran.</seg>
+          <seg>Como hablamos de puntos municipales, para ponernos en contexto, primero, señalar lo que establece el artículo 140 de la Constitución, que garantiza la autonomía de los municipios estableciendo su personalidad jurídica plena; luego, el artículo 25.2. o), de la Ley Reguladora de Bases, que establece la competencia de los municipios en tema de violencia de género, y el artículo 37 de la Ley 5/2005, contra la Violencia de Género, que establece que los puntos municipales son unidades pertenecientes a la Administración local. Aquí es donde debemos ubicar esta PNL, de la que la señora Arce poco nos ha explicado en qué consiste; no sé si es que ahora mismo no le apetece mucho hablar de ello, después de oír a la directora general.</seg>
+          <seg>Como punto primero, piden incrementar el presupuesto de los convenios, pues, mire, señora Arce, en 2024 la Comunidad de Madrid incrementó el presupuesto dedicado a estos convenios en más de 3 millones de euros y ustedes, en su enmienda, pedían que se incrementara en 300.000. Fíjate por cuánto lo multiplicamos. ¿Con qué objetivo? Pues, con una triple finalidad: incrementar a jornada completa las jornadas de los trabajadoras de los puntos existentes en ese momento; incrementar el número de trabajadoras de los puntos, porque en los municipios de más de 90.000 se incrementa en la plantilla una psicóloga y una trabajadora social y en los municipios de más de 180.000 en dos psicólogas y una trabajadora social, y también ofrecer a mancomunidades con más de diez municipios mancomunados o más de 5.000 habitantes la posibilidad de abrir otro punto en la mancomunidad. Como saben, cuando se pusieron en marcha estos convenios, el año pasado, se estableció un periodo de carencia de seis meses para que los municipios se adaptaran, es decir, para que contrataran nuevo personal, o bien para que adaptaran las jornadas, para ver los efectos de estos convenios -qué mínimo que dejar un año desde que se haya puesto en marcha y que todo funciona al cien por cien-; por lo tanto, estimamos que ahora mismo es innecesario incrementarlo hasta no saber los resultados. Eso es gestionar, señora Arce, señora de Más Madrid, y eso es ser responsable con los fondos públicos, porque los fondos que vienen del Estado no son de Pedro Sánchez, son de todos los españoles. Lo que piden es demagogia pura. Piden que se incremente un presupuesto sin saber si es necesario, y les recuerdo que es dinero público, no de Pedro Sánchez.</seg>
+          <seg>En el punto segundo solicitan que obliguemos a los ayuntamientos a que el personal contratado sea laboral de los ayuntamientos y que las plantillas tengan como mínimo un 90 por ciento jornadas a tiempo completo. Eso de cumplir la norma no va con ustedes, ¿verdad? ¿No hemos dicho que las entidades locales tienen autonomía en sus competencias? ¿Cómo vamos a imponer desde la Comunidad de Madrid a los municipios que contraten de una manera u otra? Lo sorprendente es que ustedes aquí critican una cosa y, luego, cuando gobiernan -muy pocos sitios-, hacen la contraria. Getafe,</seg>
+          <seg>dos psicólogas y una abogada externa; Rivas, que ponen como ejemplo, dos psicólogas y una trabajadora social externa; Fuenlabrada, una psicóloga y una abogada externa, etcétera, etcétera, etcétera. Basta ya de demagogias. Aunque tampoco es nada nuevo en ustedes lo de “haz lo que yo digo, pero no lo que yo hago”. Y respecto a que el 90 por ciento de la plantilla esté a jornada completa... Pero, si está toda la plantilla al cien por cien; si se estableció con los nuevos convenios en 2024 con los 3 millones, no con los 300.000 que ustedes pedían.</seg>
+          <seg>Punto tercero de su PNL, incluir en los convenios un apartado dotado presupuestariamente para realizar acciones de sensibilización y prevención. Entendemos, y yo creo que ustedes estarán de acuerdo, que las profesionales de los puntos son las que tienen que establecer los vínculos con la población municipal a través de los colegios, de los centros de salud, de los centros de mayores, etcétera, y que estas profesionales son las mejor cualificadas para realizar este tipo de acciones, por lo que se reserva un 10 por ciento de la jornada laboral de las mismas para realizar acciones de sensibilización. Pero, vamos, que esto ya se lo explicó la consejera el 10 de noviembre de 2023; o sea, le estoy hablando del presupuesto de 2024, explicaciones de la consejera en 2023... Además, se evita que estos fondos se deriven a otros colectivos o acciones que nada tienen que ver, pero que a ustedes les gustan tanto: sus paelladas, sus batucadas... Esas cosas que a ustedes les gustan.</seg>
+          <seg>Por último, para rematar ya la PNL, se establece la obligatoriedad de cumplimiento de las cláusulas anteriores sin posibilidad de acogerse a un nuevo convenio. De verdad, es que esto es de Perogrullo. ¿No sabemos que cuando se firma un convenio tiene su vigencia el plazo que establece y que no se pueden acoger a uno anterior si han firmado uno nuevo? Porque los municipios tienen libertad para acogerse, o no acogerse, al convenio, pero, una vez firmado, tienen que someterse a él. Es que, de verdad, tener explicar esto... Pedir esto en la Asamblea de Madrid considero que está un poquito por debajo del nivel.</seg>
+          <seg>Por lo expuesto, obviamente, obviamente, vamos a votar en contra de su propuesta, porque para nosotros la lucha contra la violencia de género es una de nuestras máximas prioridades y lo seguirá siendo. Invertiremos todos los fondos necesarios, pero sin despilfarro, asegurando que ese dinero, que le recuerdo que es de todos los madrileños, vaya destinado a su fin. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u98">
+          <pb n="23280" />
+          <seg>Muchas gracias, señoría. Finalizado este turno de intervención, le pregunto al grupo parlamentario autor de la proposición no de ley si desea abrir turno de réplica. (Pausa.) Bien. Tiene la palabra la representante de Más Madrid, por un tiempo máximo de tres minutos.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u99">
+          <pb n="23280" />
+          <seg>Muchas gracias, presidenta. Yo, la verdad, al Partido Popular le querría preguntar: si las condiciones son tan buenas, si tan bien lo hacen, ¿por qué se pusieron en huelga el 25 de enero todas las trabajadoras? Todo está fenomenal y se pusieron en huelga. ¿Me puede explicar usted por qué se pusieron en huelga? Sería por alguna razón. Le digo casos concretos de las trabajadoras porque estamos pidiendo que estas trabajadoras sean un servicio esencial. Usted me está diciendo que los ayuntamientos, las entidades locales, deben tener la libertad, y claro que deben tener la libertad, estamos de acuerdo, pero si ustedes a estas trabajadoras las consideran servicio esencial,</seg>
+          <seg>como debería ser; aparte, ya lo ha declarado Europa y ocurre en varios sitios, y estas trabajadoras deberían pasar a otro estatus.</seg>
+          <seg>¿Y por qué queremos que sean servicio esencial? Les voy a explicar un caso concreto. ¿Saben que las trabajadoras, como están contratadas de manera externa, no a través del ayuntamiento, cuando hay un caso de VioGén, de alarma, no pueden entrar en VioGén? Como no son contratadas por el ayuntamiento, no pueden; entonces, tienen que pedirle a alguien, por ejemplo, de Cultura, que está contratado directamente por el ayuntamiento, que se meta al sistema VioGén, o bien tienen que ir corriendo a buscar a la policía para que ellos se puedan meter. ¡El tiempo que estamos perdiendo y el riesgo que está corriendo esa mujer en ese momento! Lo que estamos pidiendo no nos lo hemos inventado nosotras, son las trabajadoras las que están pidiendo estas ayudas. Y, luego, pasa otra cosa, y es que, como a las listas de espera ustedes las están disfrazando, no hay ayuda suficiente. Y hablan de que ustedes, de repente, han dado más presupuesto, cuando lo han vuelto a bajar; es decir, no me venga a decir que si los 3 millones, porque hemos pasado de cincuenta y pico a treinta y pico en estos presupuestos. Entonces, lo que les decía, las trabajadoras tienen ese problema, y son trabajadoras que a lo mejor llevan veinte años. Usted me va a decir que todos los años renuevan contrato, sí, pero están viviendo en inestabilidad, y así no se puede dar el proceso que sería correcto a las víctimas, además de que hay unas listas de espera, por mucho que las disfracen, por ejemplo, para ser atendidas por psicólogas. Por tanto, esta PNL es un mínimo, y deberíamos pensar entre todas cómo podemos hacer para que estas trabajadoras, por ser trabajadoras esenciales, sean parte del ayuntamiento; es decir, hemos traído una medida para lo mínimo, que es intentar que parte de esas trabajadoras vuelva. Además, respecto a la sensibilización, antes se hacía un montón, y de 4.700 hemos pasado a 30. El problema es que ustedes les han añadido ese trabajo extra a las trabajadoras, y ya con el trabajo que tienen... (Rumores.) No. No. ¡Es así! Ustedes pretenden que lo hagan ellas, cosa que es imposible, que ya bastante trabajo tienen, que tienen un montón de gente que no puede ser atendida. Al final, lo que están haciendo es no dar la ayuda necesaria a las víctimas, y es una pena que no voten a favor de esta PNL. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u100">
+          <pb n="23281" />
+          <seg>Muchas gracias, señoría. Le correspondería ahora el turno de palabra al Grupo Parlamentario Vox, pero no comparece; por lo tanto, tiene la palabra la representante del Grupo Parlamentario Socialista, por un tiempo máximo de tres minutos.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u101">
+          <pb n="23281" />
+          <seg>Gracias, señora presidenta. Nos comenta la portavoz del Partido Popular que son el partido que más apoya a las mujeres, pero yo no sé exactamente cómo lo hacen ustedes. ¿Con una estrategia caducada desde el año 2021? ¿Denegando las solicitudes de ayuda que les hacen las víctimas de violencia de género y sus huérfanos? ¿Recortando el presupuesto? Porque, dato mata relato, hemos pasado de 52 millones a 39. ¿Recortando las acciones de sensibilización? Hemos pasado de más de 4.700 a 30 para este año. ¿Votando en contra de la aplicación de la renovación del Pacto de Estado, que salió adelante gracias a Feijóo? Es que ustedes son insumisos hasta de su propio partido a nivel nacional. ¿O directamente negando la violencia de género, como hace su presidenta? ¿Así es como apoyan ustedes a las mujeres? Porque, sí, la ley de 2005 fue pionera, pero es que ustedes no son los mismos del año 2005. ¡Ojalá fueran ustedes los mismos del año 2005 y no</seg>
+          <seg>llevaran esta deriva ultra! Y se le ha olvidado decir, aunque siempre se les olvida cuando ustedes tienen que sacar pecho, que los 6 millones de euros de esos convenios los pone el Gobierno de España. Sí, son fondos que vienen del Gobierno de España, y siempre se les olvida decirlo. Ustedes, mientras están recibiendo el dinero, están recortando de sus propios recursos. Y me resulta curioso que hayan votado en contra de que se apliquen esos fondos del Pacto de Estado, cuando es un acuerdo que nos hemos dado entre todas las fuerzas. Ustedes, ahora votan en contra, pero están para sacar poco pecho por cómo gestionan los ayuntamientos los fondos del Pacto de Estado, porque les acaban de asignar 6 millones de euros a sus Centros de Apoyo a la Familia y los van a gestionar entidades defensoras del síndrome de alienación parental y de las denuncias falsas.</seg>
+          <seg>Háganselo mirar y dejen de hacer demagogia. Trabajen por las mujeres, porque los datos están ahí y la violencia de género está disparada en esta comunidad. Las trabajadoras no se ponen en huelga por gusto, sino porque ustedes las mantienen en unas condiciones de precariedad total, lo que repercute en esas trabajadoras, pero, sobre todo, en las usuarias, que son las mujeres más necesitadas; si no, acuérdense de las palabras de su compañera -si la pueden llamar así ya- Cristina Cifuentes.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u102">
+          <pb n="23282" />
+          <seg>Muchas gracias, señoría. Tiene la palabra la representante del Grupo Parlamentario Popular, por un tiempo máximo de tres minutos.</seg>
+        </u>
+        <u who="#gomez-rodriguez" ana="#regular #turno.intervencion" xml:id="u103">
+          <pb n="23282" />
+          <seg>Muchas gracias. Mire, le voy a explicar por qué se pusieron en huelga, porque las trabajadoras cobran poco, pero eso es culpa del Gobierno de España, no es culpa del Gobierno de la Comunidad de Madrid; entonces, ya tienen un trabajo que hacer. A ver si entre todos conseguimos que cobren bastante más; ahí nos sumaremos a la proposición que traigan.</seg>
+          <seg>Hablan de listas de espera, pero las listas de espera de mayores existen en los municipios gobernados por el Partido Socialista y por Más Madrid; de los siete en los que hay lista de espera, cuatro son suyos, con lo cual, miren a ver cómo lo hacen.</seg>
+          <seg>Dicen que nosotros no hacemos nada por la igualdad, cuando los que realmente no hacen nada por la igualdad son ustedes. No hay más que ver los casos que hemos tenido últimamente: Koldo, Ábalos, Sánchez... Todos empiezan y terminan en el mismo sitio, en un prostíbulo. ¿Y qué decir de los casos de agresión de Errejón o de Monedero? ¿Eso sí que ayuda a las mujeres? ¿Ese es su beneficio a las mujeres?</seg>
+          <seg>Nuestro modelo, obviamente, no es el suyo; nosotros apoyamos a las mujeres víctimas de violencia de género con hechos y con comportamientos, no como ustedes. El Partido Popular lleva décadas trabajando por la igualdad de todas las personas y promoviendo la cultura del esfuerzo, que contribuye a que las mujeres destaquen y asciendan por sí solas, sin dirigismo.</seg>
+          <seg>Quisiera terminar esta iniciativa haciendo algo que ustedes no han hecho, poniendo en valor a todas esas trabajadoras de los puntos municipales de la violencia de género por el gran trabajo que realizan en apoyo a todas estas mujeres que han sufrido esta lacra. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u104">
+          <pb n="23283" />
+          <seg>Muchas gracias, señoría. Finalizado el debate, antes de someter la propuesta a votación, pregunto si en algún grupo parlamentario ha habido alguna sustitución. El Grupo Parlamentario Vox no está. ¿Grupo Parlamentario Socialista? (Pausa.) Ninguna. Gracias. ¿Grupo Parlamentario Más Madrid?</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u105">
+          <pb n="23283" />
+          <seg>La sustitución de Marta Carmona por Samuel Escudero.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u106">
+          <pb n="23283" />
+          <seg>Bien. Gracias. ¿Grupo Parlamentario Popular? (Pausa.) Ninguna. Muchas gracias.</seg>
+          <seg>Sometemos a votación la PNL 482/24, en sus términos originarios. (Pausa.) Queda rechazada la PNL 482/24 con 6 votos a favor y 10 votos en contra.</seg>
+          <seg>Pasamos al quinto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u107">
+          <pb n="23283" />
+          <seg>¿Algún ruego o alguna pregunta? (Pausa.) Dígame, señoría.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u108">
+          <pb n="23283" />
+          <seg>Me gustaría, si puede ser, que, en la Junta de Portavoces, en el momento que exponemos el orden del día, como es verdad que a veces no da tiempo a comprobar los comparecientes, la Mesa tenga más tiempo para que lo podamos hacer y no tengamos este espectáculo. Yo creo que, en la próxima, si alguien activa una comparecencia, voy a pedir, aunque sea, un día, para revisar un poco y ver si podemos aceptar o no ese tipo de comparecencias. (Rumores.) ¿Tiene que aprobarse en el momento? Es que es complicado. Si tengo que revisar todas las comparecencias que tiene metidas Vox... (Rumores.) Yo creo que esta labor es de la Mesa. No lo sé, le estoy preguntando. (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u109">
+          <pb n="23283" />
+          <seg>Sí, es en el momento. La Mesa debemos llevar un listado de las comparecencias que se han hecho y las que no se han hecho, y, como va el objeto, se debe votar en ese momento si se va a activar esa comparecencia o no. (Rumores.) Dígame.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u110">
+          <pb n="23283" />
+          <seg>De nuevo, ruego a la presidencia de la Mesa que revise bien el orden del día y que, si es necesario, no se activen determinados puntos, como está ocurriendo en otras comisiones, para que no tengamos espectáculos como el de hoy. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u111">
+          <pb n="23283" />
+          <seg>Bien. Muchas gracias. Finaliza la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 40 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
