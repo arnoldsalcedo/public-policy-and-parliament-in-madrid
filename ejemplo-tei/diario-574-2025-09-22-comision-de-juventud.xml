@@ -1,0 +1,404 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-09-22-comision-de-juventud-574" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 574, Comisión de Juventud, 2025-09-22 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Juventud</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Juventud, 2025-09-22</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="62" xml:lang="es">62 intervenciones</measure>
+        <measure unit="words" quantity="8572" xml:lang="es">8572 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 574</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-09-22">2025-09-22</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="6">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="6">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="52">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="103">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="62">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Juventud</name>
+          <date when="2025-09-22">2025-09-22</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 15 horas y 38 minutos).</note>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenas tardes, señorías. Comenzamos la sesión de Juventud, del 22 de septiembre. Lo primero, excusar al portavoz de Juventud del partido Vox, que me ha comunicado esta mañana que tiene covid y, entonces, no puede venir a la sesión. Abriendo la sesión, antes de comenzar con los puntos del orden del día, y de acuerdo con lo dispuesto en el artículo 64.2 del Reglamento de la Cámara, pueden trasladar a esta Mesa las sustituciones que realicen en la presente sección de la Comisión de Juventud. ¿Por el Partido Socialista?</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>No hay ninguna modificación. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Muchas gracias. ¿Por el Grupo Más Madrid?</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Ninguna modificación.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muchas gracias. ¿Por el Grupo Popular?</seg>
+        </u>
+        <u who="#pasaron-gonzalez" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Sí. (Palabras que no se perciben al no estar encendido el micrófono).</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Se ha escuchado, ¿no? (Pausa.) Pues, sin más dilación, pasamos al punto número uno del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-5008/2024 RGEP.20082. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué acciones está realizando la Dirección General de Juventud de forma individual o junto a otras Consejerías para combatir la pobreza juvenil en la región? Para ello, vamos a pedir al director general don Ignacio Ayres, director general de Servicios Sociales e Integración de la Comunidad de Madrid, que tome asiento. Le dejamos que se acople. Muchísimas gracias por acudir. (Pausa.) Y tomaría la palabra, por lo tanto, la señora Bonmati.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Buenas tardes, señor Ayres. Gracias por comparecer en esta comisión. Nos gustaría preguntarle qué acciones está realizando la Dirección General de Juventud, de forma individual o junto con otras consejerías, para combatir la pobreza juvenil en la región.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Muchas gracias, señora Bonmati. Toma la palabra el director general.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.intervencion" xml:id="u10">
+          <seg>Buenas tardes. Muchas gracias, presidente. Señorías, les reiteraré lo expuesto en las distintas ocasiones en las que se me ha preguntado por la pobreza infantil y juvenil de la región: no es sino un reflejo de la pobreza en España. Reiteramos, por lo tanto, los últimos datos disponibles, proporcionados</seg>
+          <seg>tanto por la Oficina Estadística de la Unión Europea, Eurostat, por la red europea de lucha contra la pobreza y la exclusión social en el Estado español, sobre las condiciones de vida en Europa referidos a la pobreza y exclusión social, la tasa Arope, como por el Instituto Nacional de Estadística. De acuerdo con los datos de 2024, somos el cuarto país de la Unión Europea con mayor porcentaje de población en riesgo de pobreza o exclusión social, con un 25,8 por ciento frente al 21 de media de la Unión Europea, solo por detrás de Rumanía, Bulgaria y Grecia; somos el segundo país de la Unión Europea con el mayor porcentaje de niños en riesgo de pobreza o exclusión social, con un 34,6 frente al 24,2 de la media de la Unión Europea, solo por detrás de Bulgaria; somos el segundo país con la mayor tasa de abandono escolar temprano, con un 13 por ciento frente al 9,5 de media de la Unión Europa, solo por detrás de Rumanía; somos el quinto país en el que menos impacto tienen las transferencias sociales para reducir la pobreza, solo el 23,94 por ciento frente al 34,7 de la media en la Unión Europea; y, en el caso de la pobreza infantil, un 20,2 frente al 41,4 de media de la Unión Europea. Por lo tanto, mientras España avanza con paso firme a profundizar en la tasa de riesgo de pobreza y exclusión social, en Madrid se sitúa en el 21,2; es decir, 4 puntos por debajo de la media nacional.</seg>
+          <seg>Como sabe, al crecimiento del ritmo del PIB actual, harían falta cuatro décadas, como decía el informe de EAPN, para erradicar la pobreza en España, mientras el 20 por ciento de los trabajadores en este país no pudieron permitirse unas vacaciones este verano. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="26250" />
+          <seg>Muchas gracias, señor director general. Tome la palabra, señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u12">
+          <pb n="26250" />
+          <seg>A mí me gustaría que me dijera qué medidas específicas se desarrollan desde el Gobierno de la Comunidad de Madrid para paliar la pobreza juvenil de manera específica y, ya que estamos, si pudiera hablar de Madrid. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="26250" />
+          <seg>Gracias, señora Bonmati. Director general, tome la palabra.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u14">
+          <pb n="26250" />
+          <seg>De Madrid hablo; Madrid está en España, salvo que me esté confundiendo.</seg>
+          <seg>En cualquier caso, para completar la foto anterior: la Comunidad de Madrid está casi 5 décimas por debajo de la media nacional en tasa de pobreza; la renta media por hogar en Madrid es de 44.889 euros, muy por encima de la media nacional. Sin embargo, como los españoles trabajamos 228 días al año para pagar impuestos y desde que gobierna el señor Sánchez trabajamos 52 días más que antes, pues no sé qué oportunidad quieren ustedes dar a los jóvenes, igual abrimos paso a patadas.</seg>
+          <seg>Le pondré algunos ejemplos de los que me pide. Está la entrada en vigor de la Ley de Derechos y Garantías de Protección Integral de la Infancia y la Adolescencia de la Comunidad de Madrid, que ha supuesto un hito en nuestra región, reconociendo el derecho de los niños a la plena inclusión, a las condiciones de vida digna y a desarrollarse y crecer en el seno de una familia, especialmente en situaciones de vulnerabilidad. También tenemos el Plan de Empleo Joven 2024-2025, con un presupuesto de 200 millones y 50 medidas orientadas a mejorar la empleabilidad juvenil mediante</seg>
+          <seg>formación, digitalización y conexión del tejido empresarial. Tras algo más de un año en marcha y el 90 por ciento de las medidas ejecutadas, ya se ven los resultados: la tasa de paro juvenil de la Comunidad de Madrid se sitúa 7,7 puntos por debajo de la media nacional. Cultura: actividades culturales gratuitas para los jóvenes, reducidos a grupos determinados, como la entrada en los museos de la Comunidad de Madrid y las actividades desarrolladas es gratuita; la participación en todas las exposiciones de la red Itiner, en las que están involucrados 77 municipios, también es gratis; y un largo etcétera de actividades culturales. En materia deportiva, destinado a alumnos de Educación Primaria, Secundaria y Bachillerato de todos los centros educativos de la Comunidad de Madrid: desarrollo de diferentes programas gratuitos a precios asequibles; campeonatos universitarios en la Comunidad de Madrid gratuitos; acceso gratuito a las piscinas durante la temporada de verano para los jóvenes del Carné Joven; programas deportivos desarrollados en instalaciones propias; descuentos con una tarifa de un 30 por ciento a los niños de hasta 13 años y un 20 por ciento a los poseedores del Carné Joven. En transportes y vivienda: el plan Vive es el mayor proyecto de construcción de vivienda pública de alquiler asequible en España, y ya hemos entregado 4.000 viviendas de las más de 13.000 previstas hasta el momento; como se anunció en el DER la pasada semana, vamos a ampliar el plan Vive Solución Joven para menores de 35 años con 1.000 casas más, hasta alcanzar las 5.500; y mencionar también el plan Mi Primera Vivienda, que avala a los jóvenes ante los bancos para adquirir un hogar. Medio ambiente: la Comunidad de Madrid ha agotado en cuatro meses los 2,5 millones de euros en ayudas para la incorporación de jóvenes agricultores y ganaderos entre los 18 y los 40 años, que son incentivos que se encuentran dentro, además, de las 35 medidas del Plan de Dinamización del Sector Primario de la Comunidad de Madrid presentado a finales de abril.</seg>
+          <seg>Y voy a parar, porque se me ha agotado el tiempo. Pero, vamos, me ha pedido medidas y esta es una lista bastante extensa de medidas, que todavía no refleja todas las que hay en la cartera. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="26251" />
+          <seg>Muchas gracias, director general. Tome la palabra, señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="26251" />
+          <seg>Sí, sí, está claro que Madrid es España dentro de España. Esto ya lo sabíamos, pero, efectivamente, estamos aquí, en la Asamblea de Madrid.</seg>
+          <seg>Mire, sí, los datos del paro juvenil en la Comunidad de Madrid, no se lo voy a negar, son buenos. Igual algo tiene que ver la reforma laboral del Gobierno de España. En cualquier caso, desde aquí le volvemos a dar las gracias al señor Casero y, más recientemente, al señor Mesquida. Pero, fuera de eso, en fin, el plan de Empleo Joven es más un plan de asesoramiento y de intermediación que un plan de empleo realmente en serio.</seg>
+          <seg>En cualquiera de los casos, ustedes no tienen problemas en llevar, tal y como ha declarado, la renta mínima de inserción a la extinción, tras rechazarse el 95 por ciento de las solicitudes. Esta ayuda es literalmente vital para muchas personas en la Comunidad de Madrid, pero su consejería se muestra indolente. ¿Qué les impide modificar los requisitos para que se haga compatible la renta mínima</seg>
+          <seg>de inserción con el ingreso mínimo vital, como hacen otras comunidades autónomas? El Partido Socialista ha traído a esta Cámara esta propuesta y el Partido Popular votó en contra.</seg>
+          <seg>Por otro lado, sus rebajas fiscales no hacen sino acrecentar las desigualdades sociales. La redistribución de la riqueza es su animal mitológico favorito. Sus políticas fiscales invierten toda la lógica de la justicia social: en lugar de que los que más tienen contribuyan en términos de solidaridad, ustedes perdonan impuestos al 1 por ciento más rico de la región condenando a la vulnerabilidad a los madrileños y madrileñas que tienen menos oportunidades. Y es que, pese a la riqueza y a la capitalidad que tiene esta región, Madrid es una de las comunidades autónomas con mayor porcentaje en el índice Gini, que mide el desequilibrio existente entre los más ricos y los más pobres de la región.</seg>
+          <seg>¿Y qué decir en política de vivienda? Ustedes no solo no hacen literalmente nada para paliar la subida de los precios del alquiler, sino que boicotean aquellas medidas que el Gobierno de España ha puesto en marcha para aliviar la economía de las familias. Lo de tener un techo digno bajo el que vivir ustedes lo consideran sencillamente un privilegio. Cada año, con el inicio del curso ustedes demuestran que ni tan siquiera a través de las becas comedor pretenden aliviar esta situación; una ayuda que ni tan siquiera financian completamente, ya que están configuradas como copagos. Mientras sigue aumentando la pobreza de niños y adolescentes, ustedes aumentan los recortes en este ámbito. En el último año han denegado un tercio de las solicitudes. ¿Tienen algo que decir al respecto? ¿Y qué me dice de los niños y niñas de personas migrantes en situación administrativa irregular? Como sus padres no pueden acreditar el permiso de trabajo, ustedes les deniegan las ayudas, en un claro ejemplo de indefensión administrativa. Madrid ignora a 84.000 alumnos en situación de pobreza severa, porque si no se reconoce no se puede atender. Según el INE, más de 106.000 alumnos viven en pobreza severa, pero la consejería solo reconoce oficialmente a 22.000 alumnos en situación de desventaja socioeducativa. ¿El resto? Invisibles para justificar no invertir en estos niños. Esto supone que 4 de cada 5 estudiantes vulnerables están invisibilizados por la Administración educativa y, por lo tanto, excluidos de los recursos específicos. Y es que la consejería ni actualiza los protocolos de detección ni utiliza los indicadores sociales disponibles, y el resultado es una política deliberada de infradiagnóstico que permite justificar la falta de inversión para estos alumnos. Otro ejemplo sonrojante son las ayudas para el desayuno escolar dirigidas a las familias más vulnerables: ustedes gastan 1,75 euros por niño o niña. ¿Me puede decir qué desayuno cuesta menos de 2 euros?</seg>
+          <seg>Miren, la verdad es que cualquiera que les escuche podría pensar que ustedes despliegan un gran escudo social a favor de los vulnerables, pero no hay nada más lejos de la realidad: ustedes establecen privilegio sobre privilegio y les da exactamente igual la gente que lo pasa mal en esta comunidad. Tienen un serio problema, igual, como decía el señor Osorio, que no veía pobres. Pues les aseguro que los hay, porque, de hecho, como usted ha indicado, la tasa Arope y otras muchas tasas establecen que la Comunidad de Madrid cada vez, cada año, tiene más pobres en su región.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="26252" />
+          <seg>Muchas gracias, señora Bonmati. Tome la palabra, director general. Le queda un minuto y veintidós.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u18">
+          <pb n="26253" />
+          <seg>Gracias, presidente. Bueno, me habla de la renta mínima. La renta mínima desaparece porque ustedes crearon el ingreso mínimo vital que venía a sustituir a las rentas mínimas. Ese era el plan, que no hubiera duplicidades. Así lo pedía la Unión Europea y así se comprometieron ustedes. El problema es que ahora ustedes están pidiendo 500 millones de euros en reintegros del ingreso mínimo vital, profundizando en la vulnerabilidad de esas familias a las que han literalmente hundido, familias a las que les reclaman incluso 25.000 euros de reintegros. De eso no dicen nada. 500 millones de euros es la última valoración. La cifra está oculta, porque se niegan a dárnosla a las comunidades autónomas, pero a eso es a lo que tienen que intentar llegar, a ese ingreso mínimo vital que solo llega al 2 por ciento de las personas sin hogar o al 6 por ciento de las personas gitanas de la Comunidad de Madrid, y en toda España. Entonces, antes de ver si se puede complementar el ingreso mínimo vital, igual habría que ver si podemos hacer que funcione el ingreso mínimo vital. Tienen un trabajazo por delante.</seg>
+          <seg>En cuanto a la vivienda, las medidas que le he comentado son para decir que si alguien no ha hecho nada en la vivienda en estos siete años ha sido su Gobierno. Estamos esperando las 113.000 viviendas que ya prometió Pepe Blanco cuando era ministro de Fomento, y siguen prometiendo las mismas 113.000 viviendas. ¡Pepe Blanco!</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="26253" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="26253" />
+          <seg>Que le hablo de quince años. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="26253" />
+          <seg>Señora Bonmati, cuarenta segundos. (Pausa.) Los tenía disponibles. (Pausa.) Muchas gracias. Por lo tanto, muchísimas gracias, director general, le esperamos en la siguiente.</seg>
+          <seg>Para la siguiente pregunta, pedimos a la directora general Asistencial de la Comunidad de Madrid, doña Almudena Quintana Morgado, asidua a ese sillón de comparecencia, para contestar a la siguiente pregunta.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-5011/2024 RGEP.20085. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué acciones de coordinación está llevando a cabo la Dirección General de Juventud con la Consejería de Sanidad para prevenir las conductas autolíticas entre los y las jóvenes de la Comunidad de Madrid? Cuando quiera, tome la palabra, por favor.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u22">
+          <pb n="26253" />
+          <seg>Buenas tardes, señora Quintana. Ya sabe que si no la veo una vez a la semana me siento un poco incompleta. Gracias por venir también a esta comisión. Me gustaría</seg>
+          <seg>preguntarle sobre qué medidas ha puesto en marcha la Consejería de Sanidad para prevenir las conductas autolíticas entre los jóvenes de la región.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="26254" />
+          <seg>Gracias, señora Bonmati. Tome la palabra, directora general.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.intervencion" xml:id="u24">
+          <pb n="26254" />
+          <seg>Gracias, presidente. Señoría, la prevención de las conductas autolíticas entre los jóvenes es un fenómeno complejo, multicausal y que exige una respuesta coordinada, integral y sostenida en el tiempo. En este sentido, tanto la Organización Mundial de la Salud como la Unión Europea recomiendan situar la prevención del suicidio entre las prioridades de salud pública. Y es que, como saben, según los últimos datos disponibles, el suicidio constituye la primera causa externa de mortalidad en la población joven en España. Para afrontarlo, en el año 2022 la Comunidad de Madrid puso en marcha el primer instrumento de carácter autonómico en esta materia, el Plan de Prevención del Suicidio 2022-2024. Es un plan que, como sabe -creo que hemos hablado de este plan en varias ocasiones en la Comisión de Sanidad-, estamos evaluando y que nos ha permitido seguir avanzando en una de las prioridades, la atención a los jóvenes y a los adolescentes, con la apertura de distintos hospitales de día a lo largo de lo que llevamos de legislatura. Es una estrategia multisectorial que continúa trabajando sobre las ocho líneas de actuación, objetivos específicos e indicadores de seguimiento. Es una hoja de ruta que mantiene la implicación de absolutamente todas las consejerías con competencias relacionadas con la salud, la educación, la juventud, los servicios sociales y la seguridad. A través del Comité Técnico de Prevención del Suicidio, creado en el marco de este plan, se reúnen periódicamente representantes de varias direcciones generales, entre ellas la Dirección General de Juventud y la Consejería de Sanidad, para coordinar e identificar necesidades, alinear programas y evaluar los resultados obtenidos.</seg>
+          <seg>Respecto a la Dirección General de Juventud, participa de forma activa en la prevención primaria y en la promoción de la salud mental en población infantojuvenil y joven mediante acciones que son concretas: la sensibilización en institutos y centros juveniles, la formación de monitores y mediadores en habilidades de detección temprana y la creación de espacios de ocio y convivencia, que actúan como factores de protección frente al aislamiento social y la soledad no deseada.</seg>
+          <seg>En el ámbito asistencial, en 2023 se puso en marcha el servicio de asistencia psicológica para jóvenes de la Comunidad de Madrid. Es un servicio dependiente de la Dirección General de Juventud, pero en estrecha conexión con los recursos sanitarios de salud mental, que ofrece atención inmediata a través de teléfono, WhatsApp y correo electrónico, con derivación, cuando procede, a los dispositivos sanitarios de referencia. Y los resultados avalan su utilidad: más de 3.500 consultas relacionadas con ansiedad y estrés y más de 400 directamente vinculadas a ideación suicida en el primer año de funcionamiento completo.</seg>
+          <seg>Señoría, la prevención empieza por dar herramientas para identificar y manejar las dificultades emocionales de los jóvenes, pero también de los profesionales que trabajan con ellos. En este sentido, la Dirección General de Juventud, junto con Sanidad, impulsa programas de formación en gestión emocional dirigidos a ellos, acciones que se complementan con la labor cotidiana de la red de salud</seg>
+          <seg>mental infantojuvenil del Servicio Madrileño de Salud, reforzada con nuevas contrataciones de psicólogos clínicos en Atención Primaria y con iniciativas comunitarias que fomentan la integración y reducen los factores de riesgo asociados a las conductas autolíticas, como campamentos, programas de tiempo libre y actividades grupales. Medidas, todas ellas, que refuerzan los factores protectores frente a conductas autolíticas, como son la integración en grupos, la convivencia y el sentido de pertenencia. En definitiva, es un trabajo conjunto de la Dirección General de Juventud y la Consejería de Sanidad, basado en este plan de prevención del suicidio, canalizado a través del comité técnico y traducido en programas de apoyo psicológico, sensibilización, formación y acompañamiento. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="26255" />
+          <seg>Muchas gracias, señora directora general. Tome la palabra, señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u26">
+          <pb n="26255" />
+          <seg>Bueno, señora Quintana, como ya nos conocemos, estoy segura de que tendrá a bien contestarme de forma directa a alguna de las preguntas que quiero formularle. ¿Por qué no publican la lista de espera de los centros de salud mental de la región? ¿Dónde están los psicólogos por centro de salud prometidos por la presidenta Ayuso? ¿Los espacios libremente van a garantizar la longitudinalidad de la asistencia mental o va a ser el enésimo programa que sacan para parecer que hacen algo mientras siguen sin abordar los problemas estructurales? Por favor, cuando vuelva a decir que la Comunidad de Madrid tiene la salud mental entre sus prioridades, y muy especialmente la salud de los más jóvenes, dígame, ¿cree que ese compromiso se visibiliza en los 4.300 madrileños que están en listas de espera en psiquiatría del Hospital La Paz? O, si lo prefiere, dígame, por favor, ¿qué le parecen los seis meses de lista de espera del Hospital Infanta Sofía? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="26255" />
+          <seg>Muchas gracias, señora Bonmati. Señora directora general, dos minutos.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u28">
+          <pb n="26255" />
+          <seg>Gracias, presidente. Señoría, veo que en este asunto tampoco estamos de acuerdo y tampoco hablamos de la pregunta que nos trae aquí. Quiero poner en valor la coherencia, la solidez y, sobre todo, los resultados que está ofreciendo esta estrategia madrileña de prevención de suicidio infantil. La Comunidad de Madrid fue una de las primeras comunidades autónomas en elaborar un plan de prevención del suicidio. Es un plan que estamos evaluando, que ha dado lugar a un ciclo de planificación por dirección estratégica y que tiene como prioridad principal la atención a los jóvenes y a los adolescentes. Es una estrategia multisectorial que se articula a través del Comité Técnico de Prevención del Suicidio y que diseña las líneas de actuación, los objetivos específicos y los indicadores de seguimiento. Y esa coordinación tiene frutos muy concretos, y se los vuelvo a explicar otra vez: el servicio de asistencia psicológica para los jóvenes, que no es un recurso aislado y que funciona como puerta de entrada, que detecta señales de alarma y conecta inmediatamente con la red sanitaria de salud mental cuando es necesario; los programas de gestión emocional en centros juveniles y de tiempo libre, que han permitido formar a centenares de monitores en detección temprana, convirtiéndoles en agentes de salud capaces de identificar situaciones de riesgo en los entornos más cercanos a los jóvenes. Además, la prevención no se limita solo al ámbito sanitario, sino que se construye también en la vida cotidiana, y ahí el trabajo de</seg>
+          <seg>Juventud es esencial y la coordinación con Educación ha hecho posible introducir actividades de sensibilización y talleres en instituto, alcanzando a miles de adolescentes en su entorno natural.</seg>
+          <seg>Señoría, no se trata solo de atender crisis, sino de trabajar antes de que el problema aparezca, lo que se llama prevención primaria; de detectar y actuar en fases iniciales, la prevención secundaria; y de acompañar tras una tentativa, la prevención terciaria. Y, sin duda, siempre hay margen de mejora, pero no se puede negar que la Comunidad de Madrid ha situado esta cuestión como prioridad y que está destinando recursos humanos, tecnológicos y económicos crecientes para abordarla. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="26256" />
+          <seg>Gracias, señora Quintana. Señora Bonmati, tome la palabra.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="26256" />
+          <seg>Yo la verdad es que les debo reconocer que si existe algo que me supera profundamente es su triunfalismo desvergonzado. Hace tan solo unas semanas veíamos que sacaban pecho diciendo que ya han implementado el 85 por ciento de las medidas recogidas en el plan de prevención contra el suicidio de la Comunidad de Madrid. Este dato aparentemente exitoso tiene trampa, ya que computan aquellas medidas que se han iniciado, aunque sea de una manera muy muy incipiente. Por otro lado, y con el mismo tono triunfalista, sacaron una nota de prensa que decía: “El programa de salud mental de la Comunidad de Madrid llega, en solo dos cursos, a 146 centros escolares.” ¡En solo dos cursos! Bueno, la verdad es que llama mucho la atención que hayan ustedes establecido dos años de arduo trabajo para llegar a 146 centros educativos, teniendo en cuenta que la Comunidad de Madrid cuenta con más de 3.500 centros educativos. A este ritmo de gestión, necesitarían veintitrés años para implementarlo en toda la red educativa. Pero, aun así, no tienen sonrojo en autofelicitarse y en hacer pasar por éxito lo que es sencillamente incompetencia. Dígame, ¿a que esta ridícula implementación sirve para inflar el 85 por ciento de las medidas del plan de prevención contra el suicidio?</seg>
+          <seg>Lo cierto es que el Gobierno de Ayuso vive de la autocomplacencia y del engaño. Mire, según el último informe del estado de la salud de la población, la prevalencia de distrés psicológico en adolescentes de 4º de la ESO es de un 68 por ciento entre las chicas y de un 40 por ciento entre los chicos. Este dato es absolutamente aterrador. Esta es la realidad de su gestión y no la de las notas de prensa que de forma absolutamente obscena sacan ustedes desde las direcciones generales. Asimismo, según el último informe del Observatorio para la Convivencia Escolar de los Centros Docentes de la Comunidad de Madrid, se recoge que ustedes han realizado 214 actuaciones presenciales de asesoramiento sobre el riesgo de conducta suicida y 1.897 asesoramientos telefónicos. Este último dato, por cierto, ha aumentado respecto a años anteriores, pero queríamos preguntarle también a qué se debe ese desequilibrio entre las actuaciones presenciales y las actuaciones telefónicas, y si consideran desde el Gobierno que una atención telefónica es la más adecuada, teniendo en cuenta lo sensible del asunto del que estamos tratando. Por cierto, un dato que los directores de los centros educativos consideran que no refleja la realidad de lo que ellos se encuentran diariamente en las aulas. Y ya que hablamos de teléfono, usted misma ha hecho alusión a él, al Servicio de Asistencia Psicológica, funciona</seg>
+          <seg>de 13 a 22 horas; o sea, que las crisis emocionales agudas entienden de horarios, pero a ustedes, en cambio, les parece esto un gran éxito y que da una gran cobertura.</seg>
+          <seg>Miren, la tasa de suicidio entre la población joven no para de crecer y seguimos sin ver a los profesionales, seguimos sin ver las infraestructuras, seguimos sin ver el presupuesto y seguimos sin ver los recursos necesarios para hacer frente a un tema tan dramático como es este. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="26257" />
+          <seg>Señora Quintana, trece segundos.</seg>
+        </u>
+        <u who="#directora-general-asistencial-quintana-morgado" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="26257" />
+          <seg>Gracias, presidente. Si no ve las infraestructuras es porque no las ha mirado bien, porque estar están y ejecutar las estamos ejecutando. En la primera intervención ya le conté que se están incorporando los psicólogos de Atención Primaria y que lo estamos haciendo de manera progresiva, y se puede demostrar. Y el desarrollo de los centros libremente será un éxito y responde a las necesidades de los jóvenes, que está realizada con ellos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="26257" />
+          <seg>Muchas gracias, señora Quintana. Le damos las gracias por venir y nos vemos pronto, en otra comisión. Y ahora viene la directora general de Mujer de la Comunidad de Madrid, doña Patricia Reyes. Tome asiento, por favor. (Pausa.) Hoy tenemos muchas visitas de caras conocidas en estas comisiones. Y es para afrontar el tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-2847/2025 RGEP.10632. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Samuel Escudero León, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué acciones concretas ha llevado a cabo el Gobierno de la Comunidad de Madrid para prevenir la violencia machista entre la juventud de la Comunidad de Madrid? Tome la palabra, por favor.</head>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u34">
+          <pb n="26257" />
+          <seg>Gracias, presidente. Desear una feliz luna de miel a la señora Laura Castilla. Le pregunto qué acciones concretas ha llevado a cabo el Gobierno de la Comunidad de Madrid para prevenir la violencia machista entre la juventud madrileña. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="26257" />
+          <seg>Muchas gracias, señor Escudero. Tome la palabra, señora Reyes.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u36">
+          <pb n="26257" />
+          <seg>Buenas tardes. Muchas gracias, presidente. Muchas gracias, señoría. En primer lugar, debo decir que para nosotros, para la Comunidad de Madrid, es prioritaria la atención a los jóvenes y que, además de las actuaciones que realizamos directamente desde la Dirección General de la Mujer, nos coordinamos con prácticamente todas las consejerías de la Comunidad de Madrid, en especial con las de Presidencia, Justicia y Administración Local, y, como saben ustedes que existe un Observatorio Regional de Violencia de Género, con la de Educación, con la de Sanidad, y recientemente hemos creado -hace ya más de un</seg>
+          <seg>año- una comisión sociosanitaria con diferentes grupos de trabajo, entre los que están Mujer y Juventud y, por supuesto, al estar dentro de la consejería, con la Dirección General también de la Juventud.</seg>
+          <seg>Además, nos preocupan especialmente los recientes datos y estudios que señalan que en los últimos años ha aumentado la violencia contra la mujer en este sector de la población, en la juventud, y, dentro de ella, especialmente la violencia sexual. Y es importante también tener en cuenta que en estos casos en los que la violencia contra la mujer afecta a las mujeres jóvenes la tecnología y las redes sociales tienen un papel protagonista. Cabe destacar, antes de referirme a las acciones concretas de la Dirección General de la Mujer, que la Comunidad de Madrid cuenta con un servicio pionero de atención a las adicciones tecnológicas, dependiente de la Dirección General de Infancia, que ya imparte charlas y talleres específicos de prevención de la violencia sexual en redes.</seg>
+          <seg>Y termino esta primera intervención exponiendo de manera sucinta cuáles son las líneas que trabajamos desde la Dirección General de la Mujer, que en la siguiente explicaré con más detalle. En primer lugar, trabajamos desde la prevención, con campañas de sensibilización y también con formación a personal que atiende a jóvenes. En segundo lugar, a través de convenios con las entidades locales para acercar actuaciones y programas a todos los municipios de la Comunidad de Madrid. Y, en tercer lugar, por supuesto, con la intervención directa a través de recursos específicos: recursos de día y residenciales de violencia contra la mujer y también otros, más específicos aún, de atención a adolescentes y a jóvenes víctimas de violencia.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="26258" />
+          <seg>Muchas gracias, señora Reyes. Tome la palabra, señor Escudero.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u38">
+          <pb n="26258" />
+          <seg>Espero que en el siguiente turno de palabra me pueda concretar más sobre cosas específicas hacia la juventud madrileña. Me ha dicho, por encima, el centro de AdCom de adicciones tecnológicas, y me gustaría saber más sobre él. Pero una cosa es eso y otra cosa es lo que comprobamos día a día en nuestros centros educativos y en nuestros municipios. Creo que todos estos datos los sabríamos mejor si hubieran publicado la evaluación de la estrategia contra la violencia de género que la propia comunidad encargó y que posteriormente escondieron en un cajón porque no señalaba cosas buenas; les sacaba los colores. Un informe que, a pesar de su intento de esconder, hemos podido conocer. Pero ¿y qué decía esta evaluación? Señalaba que en el análisis de las memorias de las actuaciones del Gobierno regional se identificaba una ausencia total de medidas estructurales que promovieran la igualdad de género en los centros educativos; las pocas actuaciones implementadas eran limitadas, superficiales y, desde luego, insuficientes para generar un cambio profundo en el sistema educativo. Porque prevenir la violencia machista no consiste en dar una charla aislada o en repartir folletos, prevenir la violencia machista entre la juventud implica transformar las bases culturales y sociales que sostienen las desigualdades. Y eso significa revisar el currículo y los materiales didácticos, analizar y corregir prácticas educativas que siguen siendo desiguales, garantizar que todo profesor reciba formación obligatoria en materia de igualdad de género. El informe recomendaba, además, introducir en los centros educativos una figura referente, con formación específica de género, que pudiera intervenir desde una unidad experta y acompañar a toda la comunidad educativa. También alertaba de la necesidad de que estas medidas llegasen no solo a los centros educativos, sino a los</seg>
+          <seg>concertados y privados, donde muchas veces ni siquiera se abordan este tipo de temas. Y, por supuesto, pedía actualizar la estrategia para incluir cuestiones urgentes como la ciberviolencia, la pornografía, el acoso digital, como ha mencionado usted, que afectan de manera directa a nuestros jóvenes.</seg>
+          <seg>¿Qué hizo el Gobierno de la Comunidad de Madrid con estas recomendaciones? Al parecer, bastante poco o nada. Es más, las ocultó deliberadamente y, mientras tanto, los datos muestran con crudeza el desmantelamiento de las políticas de prevención de violencia de género. Espero que me pueda contradecir, porque, según los propios presupuestos de la Comunidad de Madrid, en 2019 se realizaron 4.740 actuaciones en prevención de centros educativos, mientras que en 2025 la cifra cayó a 30. Repito, de 4.740 a 30; una reducción de más de un 99 por ciento. Espero que me pueda contradecir, por favor. Esto no creo que sea un error, creo que es una decisión política consciente, una decisión de abandonar a la juventud madrileña frente a la violencia machista. Para que nos hagamos una idea de lo grave que es este recorte, un solo municipio, como Coslada, que cuenta con una concejalía de Igualdad, ha realizado en el último curso más de 100 acciones de prevención y sensibilización, y que un solo municipio realice más que toda la Comunidad de Madrid me parece escandaloso. Además, el Gobierno regional ni siquiera ha renovado la estrategia de violencia de género, que está caducada. Bueno, se creó en 2016 y finalizó en 2021; hace casi diez años de su creación y casi diez años después siguen sin renovarla. Y eso significa que, como ya advertía su evaluación, la Comunidad de Madrid carece de esas políticas de verdadera incidencia en las nuevas formas de violencia que afectan sobre todo a la juventud. Y le hablaba de violencia digital, de la difusión no consentida de imágenes íntimas, del consumo problemático de pornografía, de su impacto en la sociabilización con los chicos o del acoso a través de las redes sociales, que sigue creciendo en la Comunidad de Madrid mientras miran hacia otro lado.</seg>
+          <seg>Señorías, el mensaje que se transmite a la juventud madrileña con este abandono es demoledor. Se les deja sin herramientas, sin referentes, sin espacios seguros donde aprender a construir relaciones igualitarias y libres de violencia. Y esa dejación tiene consecuencias muy graves porque, como ha dicho, la violencia machista no se combate de un día para otro, sino que se combate con prevención, educación, sensibilización y compromiso institucional firme y sostenido. Desde Más Madrid lo tenemos claro, la prevención empieza en las aulas, pero no termina allí; es necesario un abordaje integral que incluya también el ocio juvenil, las familias, los espacios digitales y la calle. Sobre todo es necesario dotar de recursos y estabilidad a esas políticas públicas, no reducirlas a cifras ridículas que solo buscan maquillar estadísticas. Por eso le he preguntado, porque lo cierto es que las cifras y los hechos demuestran una respuesta, y la respuesta es ninguna. Señorías, lo mínimo es que el Gobierno reconozca o me desmienta todo esto, pero que deje de esconder evaluaciones críticas en un cajón. La juventud madrileña merece un Gobierno que les cuide, que les proteja y que se tome en serio la igualdad. Lo que hoy tenemos es un Gobierno que abandona a los y las jóvenes frente a la violencia machista, y esto creo que es inadmisible. Espero que usted, con datos reales y publicados, por favor, me pueda responder todo esto. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="26259" />
+          <seg>Muchas gracias, señor Escudero. Tome la palabra, directora general. Tiene tres minutos.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u40">
+          <pb n="26260" />
+          <seg>Muchas gracias, presidente. Bueno, habla usted de maquillar cifras, de falta de transparencia. Es curioso que me lo diga usted, que está gobernando, que tiene un gobierno. Estamos atónitos todos con el escándalo de las pulseras, con lo que estaba pasando, que estaban desprotegiendo a las mujeres, que tuvieron esa información y se la callaron, la guardaron en un cajón, y usted me habla de una estrategia que, además, ese es otro asunto, pero ya lo he explicado en diferentes ocasiones y no tiene nada que ver con lo que usted está diciendo. En cualquier caso, voy a contestar a lo que usted pregunta. Y bueno, ya no le hablo del caso Errejón, porque aquí precisamente, en la Comisión de la Mujer a la que suelo acudir yo, la portavoz que teníamos en la Comisión de Mujer era una diputada que fue la jefa de gabinete de Errejón y ocultaba..., llamaba a las mujeres víctimas de violencia de las actitudes de este señor, las llamaba para decirles que no le denunciaran y que no lo contaran. Esa era la portavoz que tenía el Grupo Más Madrid en la Comisión de Mujer, la portavoz de la mujer. Con eso ya, de verdad, que usted me hable de falta de transparencia y de maquillaje, pues es que me parece un poco ridículo, la verdad.</seg>
+          <seg>En cualquier caso, yo le hablaré de lo que sí hacemos, que son muchas cosas en la Comunidad de Madrid. Desde la prevención, hacemos campañas específicas siempre, todos los años. En 2002 se puso en marcha una campaña contra la sumisión química, que ustedes enseguida se lanzaron a criticar y que tuvo un resultado estupendo. En 2003, otra campaña dando a conocer todos los recursos con los que contamos contra las agresiones sexuales, que tanto afectan a las mujeres jóvenes madrileñas. En 2024, se pusieron en marcha dos campañas: una, para concienciar sobre lo que supone la violencia contra las mujeres y las niñas, y otra, de una gran magnitud, en la que se invirtió bastante dinero, para dar a conocer el nuevo centro de crisis 24 horas contra las agresiones sexuales de la Comunidad de Madrid, que tiene una parte residencial, algo que no existe en otras comunidades autónomas. Y precisamente para este año 2025 está prevista la puesta en marcha de dos nuevas campañas: una, para concienciar a los jóvenes madrileños sobre los riesgos y peligros que entraña para sus vidas el hecho de formar parte, a veces de manera inconsciente, de todo lo que se conoce como pornografía digital a través de ciertas redes sociales, e incluso a través de videojuegos, y otra segunda campaña para fomentar la construcción de relaciones de pareja saludable entre adolescentes y jóvenes. Además de ello, como decía, desde la dirección general se imparte formación específica a diferentes profesionales: funcionarios que atienden habitualmente a jóvenes, Fuerzas y Cuerpos de Seguridad del Estado. Y aprovecho, porque usted mencionaba que en Educación hemos quitado no sé cuántas acciones y no; han cambiado el tipo de acciones, que no tiene nada que ver. Usted saca eso de una memoria, que, ya lo he explicado también muchísimas veces...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="26260" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u42">
+          <pb n="26260" />
+          <seg>Lo que sí, desde luego, queremos es que las personas que entren en nuestros centros educativos tengan la formación suficiente y adecuada para poder impartir este tipo de charlas, cosa que a veces ustedes no hacen, dando determinadas subvenciones a entidades que más que hablar de igualdad y de sensibilizar sobre todo lo que tiene que ver con la violencia contra la mujer, lo que hacen es ideologizar.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="26261" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u44">
+          <pb n="26261" />
+          <seg>También trabajamos en convenios con las entidades locales... Bueno, no me va a dar tiempo. Pero a través de esos convenios también se dan mucha formación y muchas charlas. Y, bueno, le hablaría de todos nuestros centros, porque tenemos nada más y nada menos que cuatro centros residenciales específicos para chicas jóvenes, chicas jóvenes que han sufrido violencia de género y también violencia intrafamiliar, porque a veces va unido; la que ha sufrido violencia intrafamiliar sufre después violencia de género...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="26261" />
+          <seg>Muchas gracias, señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u46">
+          <pb n="26261" />
+          <seg>..., y me da mucha pena, porque hay muchos más centros y muchos programas que tenemos para los jóvenes que no me ha dado tiempo de contar. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="26261" />
+          <seg>Muchas gracias, señora Reyes. Me imagino que nuestros diputados estarán encantados de volverla a citar para que nos cuente todos los proyectos y todas las medidas, pero me tengo que ceñir al tiempo, generosamente ya por mi parte. Entonces, le quedan treinta y dos segundos, señor Escudero, tome la palabra.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="26261" />
+          <seg>Seré más breve. Mire usted, cuando le he preguntado por la evaluación me ha dicho que ya lo ha hablado y que queda lejos, y usted ha empezado a hablar de iniciativas del año 2002, 2003, que yo tenía 3, 4 años, y mi partido no existía. Me dice simplemente que ha cambiado la forma del presupuesto y que por eso he cogido ese dato de la prevención, pero tampoco le ha dado tiempo, o no ha podido darme un número de prevenciones o de actuaciones que se han realizado en este turno.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="26261" />
+          <seg>Muchas gracias, señor Escudero. Muchísimas gracias, señora Reyes. Y para el último punto pedimos de nuevo a don Ignacio Ayres que tome asiento. (Pausa).</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-3450/2025 RGEP.13346. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Samuel Escudero León, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué planes ha implementado el Gobierno de la Comunidad de Madrid para fomentar la natalidad entre la juventud? Puede tomar la palabra.</head>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u50">
+          <pb n="26261" />
+          <seg>Señor Ayres, le encuentro en todas las comisiones y en todos los lados. ¡Qué alegría! Esta es una pregunta que me obliga a reflexionar de una manera profunda sobre cuál es la realidad que atraviesan los jóvenes en Madrid y cuáles son las condiciones materiales que hacen posible o imposible que las nuevas generaciones puedan desarrollar un proyecto de vida vital que incluya la maternidad y la paternidad. Porque la raíz del problema no está en la falta de voluntad</seg>
+          <seg>de los jóvenes para tener hijos o hijas, o para aumentar el número de hijos que tienen, sino que la dificultad real es de emanciparse, de encontrar un empleo accesible, de acceder a una vivienda digna y asequible o de poder conciliar la vida laboral con la vida personal y familiar. Y es importante garantizar los servicios necesarios a las familias que sí tengan hijos, a la población con mayor índice de natalidad. Ustedes deben garantizar que puedan tener sus hijos en unas condiciones dignas y que puedan criarlos con los medios suficientes. Cuando ustedes no lo tienen en cuenta hacen imposible lanzarse a tener el segundo, el tercero o incluso el cuarto hijo. Por eso le pregunto ¿qué planes ha implementado el Gobierno de la Comunidad de Madrid para fomentar la natalidad entre la juventud? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="26262" />
+          <seg>Tome la palabra, señor Ayres.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.intervencion" xml:id="u52">
+          <pb n="26262" />
+          <seg>Gracias, presidente. Bueno, señoría, como sé que quiere los datos lo primero de todo, y luego si no se enfada, pues voy a hacer un pequeño resumen de lo que dijo la presidenta en el DER: tenemos una estrategia de maternidad y paternidad y natalidad, con 80 medidas y 4.800 millones de euros, hasta 2026, gracias a la cual se han concedido ayudas directas de hasta 14.500 euros que han beneficiado a más de 24.000 madres; se han aprobado rebajas fiscales por casi 900 millones de euros; vamos a aumentar hasta un 60 por ciento las ayudas a familias que acojan a adolescentes; apoyamos el acceso a la vivienda con una reserva dentro del plan Vive para mujeres embarazadas, familias numerosas y padres solos; y también hemos ampliado las deducciones fiscales. Madrid invierte 42 veces más que la siguiente comunidad autónoma en ayudas a las embarazadas. En 2025, superaremos los 300 millones de euros en ayudas directas para la puesta en marcha, en 2022, de este plan y somos, por ello, una de las regiones líderes en nacimientos. Por otra parte, a finales de año la región contará con el primer piso público para menores embarazadas sin apoyo familiar y en 2026 habilitaremos ayudas para las familias con pacientes pediátricos en cuidados paliativos, que reciben el respaldo al día a día que se merecen. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="26262" />
+          <seg>Muchas gracias, señor Ayres. Tome la palabra, señor Escudero.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u54">
+          <pb n="26262" />
+          <seg>El nivel de rapidez con el que me da los datos muchas veces no me deja ver ni apuntar todo. Me ha hablado usted de ayudas fiscales y ayudas económicas directas. Yo creo que -y lo sigo defendiendo firmemente- no se puede hablar de fomento de la natalidad si no hablamos antes de vivienda, de empleo y de conciliación. Creo que sin resolver esas cuestiones cualquier medida será un parche que no atacará las causas estructurales reales de fondo, como regular los precios de alquiler, promover un parque amplio de vivienda pública, aumentar la contratación indefinida, garantizar la verdadera conciliación laboral y familiar, que son medidas imprescindibles si queremos que la juventud madrileña pueda tener la libertad de decidir cuándo y cómo ser padres o madres.</seg>
+          <seg>En este sentido, nosotros hemos propuesto medidas concretas sobre la mesa, como fue la congelación de óvulos para mujeres mayores de 35 años con problemas de infertilidad, que está incluido dentro de las prestaciones sociosanitarias de la sanidad pública. Se trata de un derecho reproductivo que debería ser garantizado a quienes, por motivos de salud o por condiciones socioeconómicas, no</seg>
+          <seg>puedan dar el paso de ser madres o padres por primera o por tercera vez, pero que en el futuro sí podrían. Estar en contra de esto me parece que es estar en contra de la natalidad o del fomento de la natalidad. Otra gran medida de conciliación, y que repercute directamente también en la conciliación y, por tanto, en el fomento de la natalidad, es el comedor escolar gratuito, público y universal; a ver ustedes qué votan y cómo se posicionan ante esta propuesta. Defendemos el desarrollo de un plan integral de apoyo a familias jóvenes, que refuerce especialmente a las más vulnerables, con más cargas, como a las cuidadoras, a las madres y a los padres menores de 35 años. Este plan debe incorporar ayudas específicas de conciliación, acceso a vivienda y empleo, así como la equiparación efectiva de los derechos de las familias monoparentales, como ha dicho usted, con dos hijos, con uno, a personas con discapacidad o a estas familias numerosas a las que tanto dicen ayudar. Porque no se trata solo de promover la natalidad, sino de construir un marco de justicia y de igualdad para todos los modelos de familia.</seg>
+          <seg>No es que los jóvenes no quieran tener hijos o no tener el tercero; es que sencillamente no pueden. Con salarios precarios, alquileres imposibles y un mercado laboral inestable es comprensible que la natalidad se resienta, y creo que en eso estamos todos de acuerdo. Por tanto, cualquier debate serio de natalidad debería comenzar por el reconocimiento de esta realidad y actuar en consecuencia. También hay que subrayar que la natalidad no puede ser entendida como un objeto aislado y desconectado de las políticas sociales, que es su consejería. Apostar por la natalidad debe significar apostar por un modelo de sociedad en el que las personas jóvenes puedan construir vidas dignas, libres y plenas. En este sentido, las políticas de igualdad, de educación, de sanidad, de servicios sociales, son todas ellas políticas natalidad. Y resulta llamativo que, mientras se habla de la necesidad de fomentar la natalidad, el Gobierno de la Comunidad de Madrid siga sin garantizar una red suficiente de escuelas infantiles públicas, siga sin ofrecer una sanidad pública de calidad y universal o siga sin desplegar un plan de vivienda pública muy ambicioso.</seg>
+          <seg>Señorías, como dicen ustedes, los datos matan los relatos: nuestros jóvenes tardan, de media, hasta los 30 años en poder emanciparse frente a los 25 de la Unión Europea. Eso hace de Madrid, de la Comunidad Autónoma de Madrid, una de las comunidades con menor tasa de natalidad de España y, al mismo tiempo, una de las que más dificultades imponen a la emancipación juvenil y a tener una casa. Esta correlación no es causal, es directa y no podemos pretender que los jóvenes tengan hijos si no tienen antes la posibilidad de tener un hogar propio, un empleo estable y unos servicios públicos que lo respalden. Sin embargo, el Gobierno regional sigue apostando por políticas que benefician a unos pocos en lugar de los derechos que garantizan a la mayoría. Fomentar la natalidad es garantizar que los jóvenes puedan alquilar una vivienda a precios razonables, que puedan acceder a un empleo digno y estable, que puedan conciliar sin miedo a perder su trabajo y que puedan contar con los apoyos públicos cuando decidan ser madres o padres. Esto, realmente, permite que la natalidad se recupere con seguridad, estabilidad y derechos. Es una vergüenza que la Comunidad de Madrid retire una sola custodia de un niño a su familia por motivos económicos, mientras anuncia grandes ayudas al fomento de la natalidad.</seg>
+          <seg>Y termino con esto, presidente. No se trata de decir a los jóvenes que tengan más hijos, sino de darles las condiciones necesarias para que puedan hacerlo con los medios suficientes. Mientras no sea así, ustedes no promocionan la natalidad, sino que se posicionan en contra de que los jóvenes tengan a sus hijos con dignidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="26264" />
+          <seg>Muchas gracias, señor Escudero. Puede tomar la palabra, señor Ayres.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u56">
+          <pb n="26264" />
+          <seg>Gracias, presidente. Pues la verdad es que datos matan relatos, pero es que los datos que me da usted no me cuadran, ¿no? Según los datos del INE publicados en el mes de agosto pasado, Madrid ha sido la tercera comunidad autónoma que registró más nacimientos hasta mayo de 2025, con 25.758 nacimientos; la tercera, y usted ha dicho que somos de las últimas. El número de nacimientos de la Comunidad de Madrid, en mayo de 2025, fue de 4.307, un 4,86 por ciento más con respecto al mismo mes del año anterior. En cuanto a la variación anual del acumulado, la Comunidad de Madrid también destacó con un aumento del 4,87, situándose entre las regiones con mayor crecimiento, junto con Castilla-La Mancha y Galicia. En cuanto a la edad de las madres madrileñas, aunque el grupo de entre 30 y 39 continúa concentrando la mayoría de los nacimientos, en mayo de 2025 la edad media de la maternidad en Madrid descendió ligeramente, en el primer año de la puesta en marcha de nuestras medidas, un 32,28 por ciento en 2022 y un 33,18 por ciento en 2023. Con lo cual, los datos de que las políticas que se están aplicando sí funcionan están ahí. El primer planteamiento de la estrategia que le he comentado siempre fue la necesidad de establecer un equilibrio demográfico en nuestra región, partiendo de la premisa de una edad media de maternidad de las mujeres que, como le he dicho, es de las más elevadas. Al mismo tiempo, presentamos unos índices de fecundidad muy bajos. Esos son los retos que tenemos por delante.</seg>
+          <seg>Cada una de las 80 medidas de la estrategia se dirige al logro de ese mayor objetivo, pero sin duda la primera de las medidas implantadas para lograr apoyar económicamente a las mujeres jóvenes en su deseo de iniciar el proyecto familiar es una ayuda de 500 euros mensuales a las mujeres embarazadas, que se otorga desde el quinto mes de gestación y hasta que el bebé cumpla los 2 años de edad, lo que supone un máximo de 14.500 euros por hijo. Desde su inicio, el 1 de enero de 2022, hasta el 31 de julio de 2025, se han abonado ya en este concepto más de 272 millones de euros, beneficiando a 24.424 mujeres.</seg>
+          <seg>No son solo las ayudas económicas directas -como dice usted- a la maternidad las que se unen a este objetivo para apoyar la maternidad y la paternidad, sino que contamos también con medidas fiscales -como le enumeraba antes-, con medidas dirigidas a jóvenes para facilitar el acceso a un empleo estable y a la primera vivienda, con esa reserva que le he comentado en el plan Vive, y todo el paquete de medidas para favorecer la conciliación de la vida familiar y laboral, que para el 65 por ciento de los madrileños supone el principal freno a la hora de no tener hijos. Con lo cual, el resultado son las cifras que le he dado anteriormente.</seg>
+          <seg>Desde luego, con políticas como las que nosotros estamos impulsando y favoreciendo los números de Madrid continúan creciendo y son de los mejores de España. Yo no veo ese apoyo en el</seg>
+          <seg>Gobierno. Como le comentaba al finalizar mi última intervención -y lo he buscado entre pregunta y pregunta-, el ministro José Blanco, en el año 2011, prometió 190.000 viviendas, con una inversión de 1.700 millones de euros. El año pasado, el Gobierno actual volvió a prometer 190.000 viviendas ¡y no hemos visto ni una! ¡Han pasado quince años! Y luego se descarga en las comunidades autónomas toda la responsabilidad de que tenemos que hacernos cargo nosotros de solucionar la papeleta de la vivienda. Nosotros tenemos un papel, pero en ese marco estatal, que apoya las medidas y apoya la okupación y apoya otras medidas que socavan los alquileres y el mercado de la vivienda, es muy difícil que nadie se independice; si se retira la mitad del parque de viviendas en alquiler, ¿cómo se va a independizar nadie? Entonces, aquí la actuación está compartida. Efectivamente, lo que esperamos son leyes estatales que generen un marco de confianza y que permitan que todas estas medidas que desde la Comunidad de Madrid impulsamos, de ámbito fiscal y de apoyos directos a las familias, se vean apoyadas en un marco estatal razonable que sirva de suelo para que todo eso impulse a esas familias jóvenes a tener su propia familia. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="26265" />
+          <seg>(Palabras que no se perciben al no estar encendido el micrófono).</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="26265" />
+          <seg>(Palabras que no se perciben al no estar encendido el micrófono.) Los datos que yo tengo, según el INE, son que los nacimientos en la Comunidad de Madrid bajaron un 5,1 en el mes de julio. Con lo cual, se ponen en diferencia con el suyo. Y, por último -de verdad, termino rapidísimo-, creo que, de las ciento y pico mil viviendas que prometió ese señor al cual no conozco, ustedes prometieron 25.000 y, por supuesto, a ver si le superan en años, en lo que tardan en llegar. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="26265" />
+          <seg>(Palabras que no se perciben al no estar encendido el micrófono).</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u60">
+          <pb n="26265" />
+          <seg>Sí. Creo que del plan Vive ya hemos entregado unos cuantos miles de viviendas. Se van a cumplir, se lo aseguro.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="26265" />
+          <seg>Muchas gracias a todos. Señorías, pasamos al quinto y último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u62">
+          <pb n="26265" />
+          <seg>(Pausa.) Pues, antes de levantar la sesión, sí que me gustaría desear una pronta recuperación a nuestra compañera Borrás, que se me había olvidado al principio, igual que a Gallardo, y que, nada, que la esperamos en la próxima comisión, rápidamente, aquí. Se levanta la sesión. Gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 16 horas y 27 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
