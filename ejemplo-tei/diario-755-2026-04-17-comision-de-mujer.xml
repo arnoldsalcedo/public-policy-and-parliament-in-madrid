@@ -1,0 +1,533 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2026-04-17-comision-de-mujer-755" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 755, Comisión de Mujer, 2026-04-17 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Mujer</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Mujer, 2026-04-17</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="89" xml:lang="es">89 intervenciones</measure>
+        <measure unit="words" quantity="11458" xml:lang="es">11458 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-29">2026-12-29</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 755</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2026-04-17">2026-04-17</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="8">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="8">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="79">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="145">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="89">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Mujer</name>
+          <date when="2026-04-17">2026-04-17</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 31 minutos).</note>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Señorías, buenos días. Se abre la sesión de la Comisión de Mujer del día 17 de abril del presente. Y antes de cumplimentar el orden del día previsto, ruego, por favor, a los portavoces de los grupos parlamentarios que, de conformidad con lo dispuesto en el artículo 64.2 del Reglamento de la Asamblea, comuniquen, en su caso, las sustituciones existentes. ¿Por el Grupo Parlamentario Vox?</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>No hay ninguna, gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Gracias. ¿Por el Grupo Parlamentario Socialista?</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>La comparecencia la sustanciará la señora Monterrubio.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muy bien, gracias. ¿Por el Grupo Parlamentario Más Madrid?</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Ninguna, gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Gracias. ¿Y por el Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#gomez-rodriguez" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Sí, Gema Fernández Revuelta sustituye a David Parry e Irene Zamora sustituye a Eva Gallego.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Muchas gracias. Procedemos a cumplimentar entonces el orden del día previsto.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-6932/2024 RGEP.28252. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Jimena González Gómez, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo valora el impacto en las mujeres LBTI de la región la reforma de las leyes 3/2016 y 2/2016 un año después de su entrada en vigor? Comparece para dar contestación a la pregunta en representación del Gobierno el señor director general de Servicios Sociales e Integración de la Comunidad de Madrid, don Ignacio Ayres, al que le doy la bienvenida y le ruego que se siente en el estrado. Les recuerdo que, de conformidad con lo dispuesto en el artículo 196, el tiempo de tramitación de la pregunta no podrá exceder de diez minutos, disponiendo la diputada de cinco minutos y de otros cinco el representante del Gobierno. Para formular la pregunta tiene la palabra doña Jimena González Gómez, diputada del Grupo Más Madrid.</head>
+        <u who="#gonzalez-gomez" ana="#regular #turno.intervencion" xml:id="u10">
+          <seg>Gracias, presidenta. Gracias por venir aquí a responder esta pregunta, señor director general. Me perdonará que el enunciado de la pregunta no esté actualizado y es que, evidentemente, no hace un año de la derogación de las leyes 2/2016 y 3/2016, sino que hace</seg>
+          <seg>ya más de dos años de esa derogación. Pero entiendo que la respuesta me la podrá dar igual. Pensaba, de hecho, que esta pregunta, por referirse específicamente a mujeres, ya que estamos en la Comisión de la Mujer, la respondería la señora Reyes. En cualquier caso, me interesa específicamente saber cómo considera el Gobierno de la Comunidad de Madrid que ha impactado en las mujeres la reforma parcial -derogación encubierta- de estas dos leyes. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="34448" />
+          <seg>Muchas gracias, señoría. Para contestar a la pregunta tiene la palabra el señor director general de Servicios Sociales, don Ignacio Ayres.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.intervencion" xml:id="u12">
+          <pb n="34448" />
+          <seg>Gracias, presidenta. Señoría, tal y como se afirma en las exposiciones de motivos de la Ley 17/2023, de 27 de diciembre, por la que se modifica la Ley 2/2016, y de la Ley 18/2023, de 27 de diciembre, por la que se modifica la Ley 3/2016, dichas reformas tratan de asegurar la protección de las personas transexuales, especialmente de las mujeres transexuales, a la vez que aseguran que las medidas necesarias y justas para dicha protección no acaben yendo precisamente en detrimento de la mujer, de su seguridad física y jurídica y de su participación en las condiciones de igualdad efectiva de la vida profesional, deportiva, artística, de ocio social, ni del necesario reconocimiento e igualdad ante la ley. Como bien saben, no pocas organizaciones feministas han levantado la voz señalando este peligro, que, en respuesta a su pregunta, esta legislación está contribuyendo a soslayar, al tiempo que ampara a todos, especialmente a los menores. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="34448" />
+          <seg>Muchas gracias, señor director. Tiene la palabra la señora Jimena.</seg>
+        </u>
+        <u who="#gonzalez-gomez" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="34448" />
+          <seg>Hace pocas semanas, en León, como bien saben ustedes, una mujer fue brutalmente agredida por un grupo de personas, golpeada con botellas, golpeada a patadas en el suelo por casi una decena de personas, simultáneamente, simplemente por usar el baño que le correspondía; es una agresión que, de hecho, casi le cuesta un ojo y de la que todavía se está recuperando físicamente. Esto no es un caso aislado; los datos más recientes son claros, contundentes y muy preocupantes: más de la mitad de las personas LGTBIQ+ en España han sufrido algún tipo de violencia o discriminación en el último año y, lo que es todavía más alarmante, que las agresiones físicas se han triplicado en apenas dos años, pasando del 7 al 22 por ciento.</seg>
+          <seg>Y cuando miramos estos datos con la perspectiva de estos últimos años, desde que el Gobierno de la señora Ayuso decidió emprender el primer recorte en derechos LGTBIQ+ de la historia de la democracia en España, hay algo que tenemos que decir sin ambigüedades: que esta violencia no es marginal, que es estructural y que está empeorando en los últimos años. En el caso de las mujeres trans, a la transfobia se suma el machismo, porque sí, por supuesto que las agresiones a las mujeres trans tienen componente de transfobia y también tienen componente de misoginia. A la discriminación por identidad de género se le suma la violencia contra las mujeres y en ese cruce, en esa intersección, es donde se concentran las formas más crudas de violencia que podemos registrar, y no son solo agresiones físicas, son insultos en la calle, acoso en redes, que afecta ya a 4 de cada 10 personas LGTBIQ+; hablamos de discriminación en el empleo, por supuesto en la vivienda, en el acceso a los</seg>
+          <seg>servicios básicos..., y hablamos, en definitiva, de miedo generalizado e incrementado en las personas LGTBIQ+, una sensación creciente de mayor peligro en los últimos años, recogida en numerosos estudios y en numerosas encuestas: miedo a coger el transporte público, miedo a usar los baños en cualquier establecimiento público, miedo a existir en el espacio público. Y este incremento del miedo, este incremento de la inseguridad y este incremento de la violencia contrastada, ya no solo como una sensación, tiene culpables, tiene responsables y tiene cómplices. Y, desde luego, el Gobierno de la Comunidad de Madrid, de la señora Ayuso, desde que en diciembre de 2023 decidió emprender el primer recorte en derechos LGTBIQ+ de la historia de la democracia española, ha contribuido a empeorar las vidas de las personas LGTBIQ+ en la Comunidad de Madrid, pero también en el conjunto de España por la influencia que ha tenido en los discursos de odio y por la legitimidad que ese acto cobarde y vergonzoso ha dado a los discursos de odio en este país, y muy especialmente las vidas de las mujeres LBTI y concretamente de las mujeres trans.</seg>
+          <seg>Lo más preocupante no es solo que esta violencia exista, es que se está normalizando. Es que desde 2023, que ustedes decidieron, sin ninguna necesidad, recortar unas leyes que no generaban ningún problema, que no generaban ninguna inseguridad absolutamente a nadie, que llevaban funcionando con total normalidad desde 2016, la violencia ha crecido, la violencia se ha normalizado, y ustedes han contribuido a legitimar los discursos de odio, que acaban transformándose en violencia. De esto están avisando todos los estudios: el odio no solo crece, sino que se repite y se cronifica. Y, mientras tanto, muchísimas víctimas, cada vez más, no denuncian. ¿Por qué? Porque no confían en que las instituciones las protejan, porque el mensaje que están recibiendo de muchísimas instituciones, como del Gobierno de la Comunidad de Madrid, como del Gobierno de la Comunitat Valenciana, es que no nos protegen, es que son nuestro enemigo; no son las instituciones que tienen que estar velando por nuestros derechos y por nuestra seguridad, sino todo lo contrario.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="34449" />
+          <seg>Señoría, ha consumido su tiempo; acabe.</seg>
+        </u>
+        <u who="#gonzalez-gomez" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="34449" />
+          <seg>Termino ya. Las instituciones presididas por el Partido Popular en este país se están convirtiendo en el enemigo, en el peligro, en el legitimador de la violencia contra las personas LGTBI, y me gustaría ahora que me dijera si usted cree que la vida de las mujeres LGBTIQ+ en la Comunidad de Madrid ha mejorado o ha empeorado con la derogación de esas leyes. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="34449" />
+          <seg>Muchas gracias, señoría. En turno de dúplica y último turno tiene la palabra el señor director general.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u18">
+          <pb n="34449" />
+          <seg>Gracias, presidenta. Los datos que tenemos nosotros de los recursos de la Comunidad de Madrid y de las políticas que se han estado aplicando es que, en atención a las mujeres LBTI en situación de vulnerabilidad y por lo que se refiere a las actuaciones desarrolladas en el ámbito de actuación de las acciones subvencionadas, por ejemplo, considerando las personas que participan en los proyectos implementados en el marco de las convocatorias anuales de subvenciones a entidades sin ánimo de</seg>
+          <seg>lucro para la ejecución de los proyectos de atención a personas LGTBI en situación de vulnerabilidad, la evolución de la participación de las mujeres se ha incrementado año tras año. Si tenemos en cuenta el primer año de ejecución tras la modificación que se hizo en los recursos del IRPF en 2024, el último del que se dispone de datos de ejecución, la presencia de mujeres en los proyectos dirigidos a personas LGTBI en situación de vulnerabilidad alcanza a 578 mujeres, lo que supone un incremento del 67 por ciento respecto al año anterior.</seg>
+          <seg>Por otro lado, podemos hacer referencia también a los informes del programa madrileño de información y atención LGTBI de la Comunidad de Madrid, que, como saben, cumplirá en breve veinticuatro años de funcionamiento, y respecto a la intervención con las usuarias en el programa, desde el punto de vista de las intervenciones profesionales en el periodo mencionado, es decir, desde la aprobación de las modificaciones legislativas a las que usted hace referencia, el número de personas usuarias LBTI se ha mantenido en un nivel similar y las consultas realizadas también con una presencia sostenida e incrementada en mujeres trans como el colectivo especialmente vulnerable. Como referencia previa, en 2023, las personas que acudieron al programa que se identificaron con género femenino, el 44 por ciento era trans, en 2024 las mujeres trans fueron el 55 por ciento de las personas que se identificaron con el género femenino. Esta evolución indica que las mujeres trans no solo mantienen su presencia en el programa, sino que incrementan su peso relativo, consolidándose como un colectivo con necesidades de atención continuada y multidisciplinar.</seg>
+          <seg>Y por lo que se refiere a las problemáticas planteadas en el programa, las principales fueron recursos sociales, autoaceptación y extranjería y protección internacional por razón de orientación sexual e identidad de género. Eso es lo que nos dicen los datos del programa que son las problemáticas con las que se ha acudido a ese centro con más asiduidad.</seg>
+          <seg>Por lo tanto, entendemos que las leyes son importantes, sin duda, pero lo es más, en la práctica diaria, el respeto al ejercicio de la libertad. Desde luego, lo ocurrido en León es reprochable. También hay que recordar que, como ha dicho que fueron unas actuaciones machistas, esa persona fue agredida por mujeres precisamente, con lo cual, pues bueno... Hay que ver cada situación de manera individual y, desde luego, cualquier agresión merece todo el reproche, sin ninguna duda, pero, bueno, no fue en la Comunidad de Madrid, sino que fue en Castilla y León. Desde luego, todas las actuaciones y todas las distintas actuaciones que se hacen desde las distintas consejerías del Gobierno regional, con proyectos, medidas y actuaciones, son un compromiso de la sociedad en la que las mujeres LTBI vivan en las mismas condiciones de igualdad y respeto que el resto de los ciudadanos de la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="34450" />
+          <seg>Muchas gracias, señor director general; hemos concluido la pregunta, así que muchísimas gracias por asistir a esta comisión. Pasamos al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-1574/2025 RGEP.5259. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Lorena Morales Porro, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas tienen previstas para avanzar en igualdad entre mujeres y hombres? Comparece para dar contestación a la pregunta en representación del Gobierno la señora directora general de la Mujer de la Comunidad de Madrid, doña Patricia Reyes, a la que doy la bienvenida y le pido que suba el estrado. Para formular la pregunta tiene la palabra doña Lorena Morales Porro, diputada del Grupo Parlamentario Socialista.</head>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u20">
+          <pb n="34451" />
+          <seg>Gracias, presidenta. Bienvenida, señora Reyes. Como sabe, somos la única región sin ley de igualdad, y la estrategia de igualdad de oportunidades entre mujeres y hombres está caducada desde 2021. Hace unos días usted nos dijo que no vamos a tener ley de igualdad porque no hace falta tener normas, pero no tenerlas tiene graves consecuencias. Somos la región con más brecha salarial de toda España, más de 7.000 euros, y no es aún mayor porque somos la segunda región donde más salario mínimo interprofesional se cobra, la mayoría mujeres, y con la subida sustancial del Gobierno de España de los últimos años esa brecha se ha paliado. Hace unos días también nos dijo que la brecha en Madrid era muy alta porque los salarios eran muy altos. Señora Reyes, usted sabe que esto no es así, porque la brecha en regiones con salarios también muy altos, como País Vasco, es muy inferior, 5.000 euros, y ha bajado en 2026 respecto a años anteriores, mientras que en Madrid no deja de subir, y también no tener ley de igualdad hace que seamos la región, pero con muchísima diferencia, donde más excedencias tienen que coger las mujeres.</seg>
+          <seg>No tenemos ley de igualdad, pero en 2018 la entonces presidenta Cifuentes aprobó una estrategia de igualdad de oportunidades que, como le he dicho, caducó en 2021. Luego, me dirá usted que la ha ido prorrogando, pero solo sobre el papel, porque no hay dotación para esa estrategia, y, si no hay dotación, pues el papel lo aguanta todo, pero realmente no se está pudiendo poner en práctica. Usted, en agosto de 2024, publicó una licitación para que una empresa realizara una nueva estrategia de igualdad, y sobre esto dos cosas: una, que son ustedes infinitas poniéndolo todo en el mercado, porque yo entiendo que tienen ustedes unas muy buenas técnicas y esa estrategia se podría haber hecho con sus técnicas junto con otros actores como sindicatos, movimiento feminista, empresarios..., con quien hubiera sido, y no hubiera hecho falta externalizarla. Y, dos, según su propio contrato, la empresa les tenía que entregar el documento final de la nueva estrategia en agosto de 2025, y así se lo ha confirmado al medio de comunicación público la propia empresa adjudicataria. Así que usted tiene el documento desde esa fecha; tiempo, entiendo, más que de sobra, puesto que ese documento además iba acompañado de estudios y de una memoria económica para poderla haber incluido, aunque fuera inicialmente, en el presupuesto de 2026 o al menos colgarla en alguna parte, porque no hay ni rastro de esa estrategia. Me gustaría que nos explicara dónde está la estrategia. ¿Por qué ha prorrogado la de 2018 para 2026? Porque, claro, la estrategia que usted encargó que se hiciera ponía: 2024-2028; si ni 2024 ni 2025 y ha prorrogado la de 2018 para 2026 también, ¿cuándo piensa poner en marcha la estrategia que tenía pensada para 2024?, ¿cuando ya se vaya a acabar? Entonces, ¿dónde está la estrategia?, ¿cuándo la va a poner en marcha?</seg>
+          <seg>Y también le quiero preguntar por lo que ha pasado con el programa madrileño de igualdad, porque en abril de 2025 lo declararon desierto y nunca más se ha sabido. Me gustaría que nos explicara qué ha pasado con esos 1,3 millones de euros que presupuestaron, a dónde han ido; si es que se han dado a otra partida, ¿dónde han acabado? Porque, además, al estar financiado al 40 por ciento por fondos europeos -por cierto, esos que boicotearon en la Unión Europea-, me gustaría saber si es que los han devuelto, cuando a las mujeres madrileñas nos hace mucha falta. La desigualdad se da en todos los ámbitos, es estructural y es la causa, el origen, de la violencia de género. Si ustedes, que están recortando constantemente en igualdad y tienen nulas políticas, no atajan la desigualdad, no generan oportunidades para que vivamos a la par hombres y mujeres en Madrid, pues tiene unas consecuencias devastadoras, que es que vemos cómo año tras año la violencia de género en la Comunidad de Madrid no deja de subir, así que pónganse las pilas porque las madrileñas no somos ciudadanas de segunda y estamos a la cola de toda España. No le pedimos imposibles, le pedimos estar a la par que el resto de España, donde todas las comunidades, también las de sus compañeros, tienen ley de igualdad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="34452" />
+          <seg>Muchas gracias, señoría; le queda un minuto y algo más para el segundo turno. Para contestar a la pregunta tiene la palabra doña Patricia Reyes.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u22">
+          <pb n="34452" />
+          <seg>Muchas gracias, presidenta. Gracias, señoría. La pregunta era diferente. Usted se ha centrado en otra pregunta que va a formular su compañera y, por respeto a ella, voy a hablar de la estrategia después. Bueno, yo de antemano voy a pedir disculpas, porque esta pregunta exacta ya me la hizo usted en una comisión que fue hace poquito más de un mes, y no pasa nada, pero entiendan que si me repito es porque me hacen las mismas preguntas. Y de verdad que no pasa nada, lo digo con todo el respeto.</seg>
+          <seg>Como dije entonces, el objetivo de la Dirección General de la Mujer y de este Gobierno es el de alcanzar la igualdad de oportunidades entre mujeres y hombres en nuestra región, es decir, materializar lo que es un derecho fundamental que está recogido en nuestra Constitución. Se ha avanzado mucho, desde luego, y siendo España, además, en el mundo y, dentro de España, Madrid - repito, Madrid- uno de los lugares más avanzados en materia de igualdad, sabemos que todavía queda por hacer, y por eso existe la Dirección General de la Mujer. Se ha remitido a datos que di en otra comparecencia o en otra pregunta. Yo lo que dije respecto a los sueldos de las mujeres es que en la Comunidad de Madrid son de los más altos de España, eso fue lo que dije, y eso es una variable a tener en cuenta cuando se habla de brecha salarial, así que sea usted rigurosa.</seg>
+          <seg>Absolutamente todas las medidas que se impulsan desde esta dirección general van encaminadas a favorecer esa igualdad de oportunidades y, por supuesto, también desde otras consejerías. En cuanto a las medidas concretas, voy a terminar de escucharla y se las detallaré a continuación, y le hablaré del programa Mujer, que, por cierto, ya está en marcha. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="34452" />
+          <seg>Muchas gracias, señora directora general. Tiene la palabra doña Lorena Morales.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="34453" />
+          <seg>Hombre, yo le estoy preguntando, señora Reyes, por las medidas que va a poner en marcha para favorecer la igualdad. Creo que reclamarle la estrategia de igualdad no es desviarme precisamente de mi pregunta, porque, si no tenemos políticas correctoras de la desigualdad entre mujeres y hombres, difícilmente vamos a avanzar. Entonces, insisto, ¿cuándo vamos a tener la estrategia de igualdad?, ¿dónde está la estrategia de igualdad?, ¿por qué no la ha puesto en marcha? ¿Por qué se han cargado programas como el que favorecía que las niñas se incorporaran a las carreras STEM, 200.000 euros? ¿Por qué se ha cargado los convenios con los ayuntamientos para que pusieran en marcha medidas que favorecieran la igualdad? ¿Por qué se ha cargado el programa con las universidades, más de 500.000 euros para que hubiera programas que favorecieran la igualdad? ¡Es que todo lo que huele a igualdad se lo han cargado ustedes!; entonces, no me puede decir que somos la comunidad que más igualdad tiene y que pone muchas medidas en marcha. ¡Desglóselas! .</seg>
+          <seg>Yo lo que le pido es que usted nos dé aquí una descripción de las medidas que va a poner en marcha, empezando por esa estrategia que no sabemos dónde está. Pero es que a lo mejor resulta que lo poco que hacían ya no existe, se han encargado de recortarlo todo, y lo que les da el Gobierno de España, que es para violencia de género, no para igualdad, lo dedican a políticas natalistas. Y no me diga que somos la comunidad donde mejor viven las mujeres...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="34453" />
+          <seg>Doña Lorena, vaya terminando.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u26">
+          <pb n="34453" />
+          <seg>... -sí, ya acabo- cuando tenemos la brecha más alta de toda España, donde tenemos la violencia de género disparada y somos la tercera región donde más mujeres prostituidas hay y donde más excedencia cogemos las mujeres. Señora Reyes, estamos muy lejos de ser la región donde las mujeres vivimos más felices, ¡muy lejos! .</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="34453" />
+          <seg>Muchas gracias, señoría. Tiene la palabra en turno de dúplica la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u28">
+          <pb n="34453" />
+          <seg>Bueno, es evidente que todo lo que está diciendo... Vengo todos los viernes que me toca comparecer a esta comisión y he explicado por activa y por pasiva todas las medidas que están en marcha en la Dirección General de la Mujer. Y no nos dedicamos solamente a poner en marcha políticas de natalidad, hacemos mucho más, y usted lo sabe muy bien. Aunque yo tengo claro que usted, desde luego, no está interesada en escuchar lo que yo le diga y utiliza, como siempre, a las mujeres, a las víctimas..., que esos datos que ha dicho no son ciertos. No sé, preocúpese por lo que está haciendo el Ministerio de Igualdad, por ejemplo, o preocúpese por cómo está funcionando VioGén, porque, de las mujeres asesinadas, el cuarenta y tantos por ciento, casi la mitad, estaban en VioGén, con riesgo bajo, cuando no era el riesgo que les correspondía, porque, desgraciadamente, ha ocurrido lo que ha ocurrido. En cualquier caso, bueno, voy a intentar no entrar en provocaciones.</seg>
+          <seg>El programa Mujer. El programa Mujer es un programa que se ha puesto en marcha hace dos días, el 15 de abril, con lo cual, ese presupuesto se ha destinado a este programa. Y a veces las licitaciones, como también le pasa al ministerio -que, no sé, deberíamos hablar de eso también-, se</seg>
+          <seg>quedan desiertas. En cualquier caso, ya se ha puesto en marcha. Y este programa responde a esa necesidad de avanzar en la consecución de la igualdad en los diferentes sectores de la vida de la Comunidad de Madrid. Contribuirá también a la prevención y lucha contra la pobreza y la exclusión, apoyando a las mujeres víctimas de discriminación o en situación de desempleo.</seg>
+          <seg>También desde este programa se va a trabajar en el ámbito de igualdad entre mujeres y hombres con diferentes empresas y fomentando los planes de igualdad. En concreto, le voy a decir, este centro está constituido por diferentes áreas de intervención y un equipo multidisciplinar, profesional y especializado, y se prestarán los siguientes servicios: servicios dirigidos a mujeres víctimas de discriminación, como decía, con apoyo psicológico, terapéutico individual especializado, participación en talleres y grupos terapéuticos, además de orientación y asesoramiento jurídico; servicios dirigidos especialmente a mujeres en situación de desempleo de la Comunidad de Madrid. Ofrecerá orientación laboral, desarrollo de un itinerario personalizado e inserción laboral, con participación de sesiones de orientación y programas de formación, con especial atención, por supuesto, a aquellas mujeres que, por diversas circunstancias, tienen mayores dificultades para acceder o mantener un empleo, como mujeres en riesgo de exclusión social, mujeres con discapacidad, mujeres inmigrantes, mujeres del ámbito rural y, en general, todas las mujeres pertenecientes a colectivos más vulnerables. Son servicios dirigidos también a empresas que ofrecerán información y asesoramiento para realizar diagnósticos y el plan de igualdad. Se impartirá además formación especializada en la materia, además de asesoramiento para la elaboración de protocolos de acoso, planes de conciliación, corresponsabilidad, etcétera.</seg>
+          <seg>Además de eso, este año, como usted sabe, porque ya lo he repetido más veces, contamos con el programa de emprendimiento en igualdad, que se ha ido mejorando año tras año, y este año de manera significativa; es la edición 2026-2028, y hemos incrementado el presupuesto.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="34454" />
+          <seg>Señora Reyes, tiene que ir terminando.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u30">
+          <pb n="34454" />
+          <seg>Y además -tengo que terminar- tenemos las subvenciones -creo que ya lo he explicado muchas veces- a entidades sin ánimo de lucro para la ejecución de proyectos de atención integral a mujeres en situación de vulnerabilidad, que también se ha mejorado el importe un 26 por ciento. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="34454" />
+          <seg>Muchas gracias, señora directora general. Pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-2004/2025 RGEP.7146. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Lorena Morales Porro, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas va a adoptar el Gobierno Regional para favorecer el acceso al mercado laboral de las mujeres víctimas de violencia de género? Para formular la pregunta tiene la palabra doña Lorena Morales Porro.</head>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u32">
+          <pb n="34455" />
+          <seg>Señora Reyes, usted sabe bien que para que una víctima de violencia de género pueda escapar de su verdugo es fundamental que recupere su libertad económica. El maltratador trata de aislarla de todo, también del ámbito laboral, y, si además no tiene recursos económicos y depende de él, es difícil que dé el paso, porque nadie quiere irse debajo de un puente, especialmente si tiene criaturas esta mujer; así que las políticas de empleo, en el caso de las supervivientes, juegan, como digo, un papel fundamental. Ustedes llevan ya varias estrategias de empleo desde el año 2018, y en esas estrategias solo se acuerdan de las víctimas de violencia de género..., y solo hace falta poner en el buscador “víctima de violencia de género” para saber que solo hay una medida, que es la de los incentivos para la contratación por parte de empresas, y además mezclan esa medida, esos incentivos, con personas en exclusión social y víctimas de terrorismo. Y no me diga que miento con los datos, porque son sus propios datos los que le voy a dar, ¡y son demoledores!: en 2025 solo ha habido 21 incentivos para víctimas de violencia machista en la pareja y 1 para víctima de trata; teniendo en cuenta que en 2025 también ha habido más de 33.000 denuncias y que Madrid es la tercera región con más mujeres prostituidas, ¡miles!, pues entienda que me parezcan datos demoledores esos solo 21 incentivos. Pero es que además estos datos se repiten desde la estrategia del año 2018 y se han vuelto a repetir en la estrategia del año 2021; entonces, mi pregunta es por qué insiste en una medida fracasada, en una medida que por sí sola... Yo no digo que el incentivo sea malo, pero es una medida que fracasa por sí sola porque no la acompañan de otras medidas en la estrategia de empleo. ¿Por qué en esa estrategia de empleo no hay otras medidas para que realmente las mujeres se incorporen al mercado laboral cuando les hace totalmente falta para poder vivir una vida libre de violencia? Me da la sensación de que ustedes prefieren perpetuar una medida fracasada, porque ponen por delante lo barato que les sale, claro, porque no hay prácticamente quien coja esa medida; de hecho, solo una víctima de trata.</seg>
+          <seg>El otro día estuve hablando con Apramp y me dijo que ellas tampoco solicitaban el incentivo porque no servía. ¿También miente Apramp cuando dice que esa medida no vale para nada? Entonces, prefieren anteponer ese ahorro económico al bienestar de las mujeres. Y esas son las consecuencias de tener, definitivamente, una presidenta que es negacionista. Destinan 1,2 millones durante toda la duración de la estrategia 2025-2028 a esta medida, donde también, insisto, entran víctimas de terrorismo y de exclusión. Por cierto, en los incentivos para exclusión social, más hombres que mujeres. ¡Hombre, señora Reyes, si la pobreza en Madrid tiene rostro de mujer! Algo está fallando también en ese incentivo para la exclusión: 1,2 millones de 1.200 millones que han presupuestado para la estrategia de empleo. ¡Es que parece que les importan poco las mujeres! En las estrategias de 2021 y 2023 ni siquiera gastaron aquellos 1,2 millones, gastaron 800.000, y llegaron a 75 mujeres, y ahí también iban las de terrorismo y las de exclusión social.</seg>
+          <seg>¿Qué van a hacer para promover que las mujeres que sufren violencia de género se incorporen al mercado laboral? Porque les recuerdo que la señora Cifuentes, ¡que la han hecho ustedes buena!, tenía una estrategia contra la violencia de género y otra estrategia contra la trata, aparte de la estrategia de igualdad de oportunidades, que recogía muchísimas muchísimas medidas para favorecer que estas</seg>
+          <seg>mujeres pudieran acceder y pudieran permanecer en el mercado laboral. ¿Cuándo las van a renovar?, porque es un factor esencial.</seg>
+          <seg>Y ya acabo. Otro factor esencial es que estas mujeres puedan conciliar, porque están solas - un maltratador nunca puede ser un buen padre- y necesitan conciliar. A mí que alguien me explique cómo es posible, que a ustedes se les llena la boca con que la beca comedor es una medida de conciliación -y son sus propios datos-, que hayan aumentado sustancialmente las becas de comedor en la Comunidad de Madrid -eso es una buena noticia-, que haya aumentado el número de denuncias por violencia de género y que, sin embargo, el número de mujeres beneficiarias de beca comedor para sus hijos haya disminuido en los últimos años. ¡Es que algo está fallando, señora Reyes!, y usted tiene una dirección que es transversal al resto de consejerías y tendría que estar encima de lo que está pasando en otras consejerías, porque para estas mujeres no tener beca comedor es muy grave; son datos suyos, ¡no diga que miento! Yo no quiero provocar, yo quiero respuestas, porque a estas mujeres les va la vida en ello y necesitan, como pasa en otras comunidades, verdaderas medidas para que puedan tener una vida libre de violencia, y eso pasa por tener independencia económica. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="34456" />
+          <seg>Muchas gracias, señoría; le quedan unos segundos para el siguiente turno si quisiera consumirlos. Y para contestar a la pregunta tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u34">
+          <pb n="34456" />
+          <seg>Muchas gracias, señoría. Yo le doy respuestas, pero a usted no le valen. Como no dejo de repetir aquí, la Comunidad de Madrid cuenta con la red de recursos públicos más extensa y especializada de toda España para víctimas de violencia y para sus hijos. ¿Este es el negacionismo de la Comunidad de Madrid al que usted hace alusión? Yo creo que no.</seg>
+          <seg>Voy al dato que da. Usted está dando datos que, curiosamente, hace dos días salían publicados en prensa. Desde luego, no se han puesto en contacto con la Dirección General de la Mujer, que yo sepa, vamos; bueno, más que yo sepa, que lo sabría, ¡lo tengo clarísimo! El artículo habla de la medida 2.3, de incentivos a la contratación de personas especialmente vulnerables -por eso también hay hombres- incluidas en la estrategia de empleo de la Comunidad de Madrid 2024-2027, y habla de ella como si fuera la única actuación que se realiza con las mujeres víctimas de violencia de género en el ámbito del sector público de empleo, no solamente de la Dirección General de la Mujer o de la Consejería de Asuntos Sociales, sino de la Dirección General de Empleo, ¡y esto no es así! Es importante resaltar que esta es solo una -lo repito- de las actuaciones que se realizan desde el Servicio Público de Empleo de la Comunidad de Madrid; durante el año 2025, un total de 7.418 mujeres víctimas de violencia de género estuvieron inscritas como demandantes de empleo en los servicios públicos de la Comunidad de Madrid.</seg>
+          <seg>En este contexto, las oficinas de empleo desempeñaron un papel esencial -y hay que reivindicarlo- como vía de entrada al empleo y rotura con una posible dependencia económica con su agresor; todas y cada una de las oficinas de empleo de la Comunidad de Madrid cuentan con al menos una asesora especializada en atención a las víctimas de violencia contra la mujer, e incluso algunas</seg>
+          <seg>oficinas cuentan con más de una ya que la red dispone de un total de 59 asesoras especializadas, tutoras, para las víctimas de violencia de género. A lo largo del año recibieron atención efectiva 5.110 mujeres víctimas, y estas atenciones han sido de muy diversa índole, habiéndoles prestado un total de 28.980 servicios, entre los que se pueden citar actuaciones de orientación, seguimiento, intermediación y derivación a programas de empleo y formación. Dentro de esta atención destaca además la orientación individualizada, con un diseño inicial de un itinerario personalizado. En 2025 se gestionaron itinerarios de orientación profesional a 1.652 mujeres, consolidando una intervención intensiva dirigida a mejorar su empleabilidad. La formación para el empleo constituye uno de los ejes claves de la activación. Durante 2025, 453 mujeres víctimas recibieron estos servicios.</seg>
+          <seg>En términos de resultados, la inserción laboral alcanzó un número significativo de mujeres. A lo largo de 2025, de esas 7.418 mujeres inscritas, 3.385 lograron al menos una colocación; este dato evidencia que una parte relevante de las mujeres que se acercan al Servicio Público de Empleo de la Comunidad de Madrid consigue acceder al mercado laboral. En conjunto, los datos de 2025 muestran un modelo de intervención con resultados notables basados en esa atención personalizada, el acompañamiento continuado, que es importante para estas mujeres, y la intermediación laboral. Y esto es solamente lo que hace el Servicio Público de Empleo, entre otras cosas. Los datos que usted da ya le digo que están sesgados y se refieren a una única medida.</seg>
+          <seg>Además de ello, por supuesto que la Dirección General de la Mujer estamos en contacto con la Dirección General de Empleo; como le digo, estamos en contacto con esas tutoras de empleo que hay para las víctimas de violencia de género, estamos en contacto continuo. De hecho, la semana pasada, o la anterior creo que fue, se ha contactado con estas tutoras, han dado una formación a nuestras profesionales de la red y hemos activado una nueva intervención que consiste en que estas tutoras se desplacen a los centros, porque también le digo que en todos nuestros centros y en los puntos municipales del Observatorio de Violencia de Género hay un plan de intervención individual con cada mujer, y, en ese plan de intervención, una parte muy importante es todo lo que tiene que ver con el empleo, lo que pasa es que, claro, entenderá que hay mujeres que primero se tienen que recuperar y hay que atender esas especificidades. Así se hace en la Comunidad de Madrid, y, por más que repita usted que somos negacionistas, los datos están ahí; dato mata relato. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="34457" />
+          <seg>Muchas gracias, señora directora general; le quedan tres o cuatro segundos. ¿Quiere usar sus veinte segundos, señora Morales Porro? (Pausa.) Pues tiene la palabra.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="34457" />
+          <seg>Hablo de una única medida porque es la única que hay para víctimas de violencia de género en su estrategia por el empleo, ¡ojalá hubiera muchas!, así que pónganse las pilas para que en la próxima haya muchas.</seg>
+          <seg>Y no me ha respondido a cuándo va a renovar la estrategia contra la violencia de género y la estrategia contra la trata, que ahí sí se incluían muchas medidas para favorecer el empleo, que están caducadas desde el año 2021. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="34458" />
+          <seg>Gracias, señoría. Tiene cinco segundos, señora directora general. (Pausa.) Vale, pues muy bien. Pasamos al cuarto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-217/2026 RGEP.1002. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Mariana Paula Arce García, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Están implementando en la actualidad la nueva Estrategia de igualdad entre mujeres y hombres 2024-2028? Para formular la pregunta tiene la palabra doña Mariana.</head>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u38">
+          <pb n="34458" />
+          <seg>Gracias, presidenta. Buenos días, señora Reyes. Estamos ya en abril de 2026, y yo creo que mi compañera del Partido Socialista ya ha hecho una introducción sobre esta estrategia... Pero antes de nada quería comentarle otra cosa, y es que nos ha extrañado que de repente no contestara usted a la pregunta que ha hecho mi compañera Jimena, que está preguntando sobre mujeres en la Comisión de la Mujer; no entendemos muy bien si lo que está pasando es que usted ha decidido no ocuparse de las mujeres trans, o es que las mujeres trans ya no tienen cabida en la Comisión de la Mujer. Contésteme por qué no ha contestado a esa pregunta.</seg>
+          <seg>La compañera del PSOE, Lorena, ha hecho más o menos un breve resumen de lo que yo realmente le quería preguntar, pero es algo muy grave, porque estamos en abril de 2026 y de lo que hablamos es de un documento fantasma, porque yo lo estoy buscando y lo único que he hecho es encontrarlo en el Portal de Contratación; me refiero a la estrategia de igualdad de oportunidades entre mujeres y hombres 2024-2028 -estamos en 2026-, una estrategia que, por su propio nombre, debería llevar veintiocho meses guiando las políticas públicas de la Comunidad de Madrid; es decir, ya tuvieron que esperar hasta el 17 de marzo, según consta, para formalizar un contrato adjudicado por unos 50.000 euros, pero el problema es que llevamos cinco años con una estrategia prorrogada. ¿Usted cree que la estrategia de igualdad entre hombres y mujeres de 2021 es válida para 2026? Supongo que no, que por eso ha pedido una nueva estrategia para el periodo 2024-2028, pero estamos en abril de 2026 y seguimos sin una estrategia de igualdad entre hombres y mujeres.</seg>
+          <seg>Yo creo que lo que está pasando aquí -y usted está defendiendo que tenemos muchos recursos- es que están trabajando casi en piloto automático, parcheando una realidad que realmente exige ambición, y para mí, la verdad, es una dejación de funciones alarmante; por lo tanto, me gustaría que me explicara cómo la estrategia de igualdad para el periodo 2024-2028 -repito, 2024-2028-, que nominalmente empieza en 2024, no tuviera ni siquiera la empresa adjudicada en ese año y hasta entrado el año 2025 no tuviésemos esa empresa, incluso que todavía no sea algo público en la web esta estrategia de igualdad entre hombres y mujeres.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="34458" />
+          <seg>Muchas gracias, señoría. Tiene la palabra para contestar la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u40">
+          <pb n="34459" />
+          <seg>Muchas gracias, presidenta. Muchas gracias, señoría. Respecto a lo que decía de la pregunta de su compañera, doña Jimena, otras veces se quejan porque no vienen los responsables específicos. Hablaba de mujeres, obviamente, pero hablaba de mujeres LBT, y ha tenido que venir el director -y le doy las gracias- para responder de manera más específica porque se refería más a unas leyes que están dentro de su competencia; en cualquier caso, saben que yo siempre estoy abierta a responder. Y también hacen preguntas sobre empleo y mujer, alguna, y vengo yo porque en ocasiones no pueden venir, y ha habido preguntas en la Comisión de Empleo sobre la mujer a las que yo no he acudido...; en fin, bueno, si prefieren que venga yo, especifíquenlo y yo vengo, no hay problema.</seg>
+          <seg>En cualquier caso, como hacen todas las Administraciones públicas, efectivamente, en 2025 se licitó un contrato para el apoyo técnico de la redacción del documento inicial sobre el que elaborar la nueva estrategia; repito, apoyo técnico en la elaboración del documento inicial, que siempre dicen ustedes que externalizamos los trabajos, etcétera, o sea, es un trabajo de apoyo técnico... (Rumores.) Bueno, hoy no, pero me lo ha dicho en otras ocasiones. En cualquier caso, el contrato no consistía, repito, en la elaboración de la estrategia, sino en un trabajo de asistencia técnica, se adjudicó en 2025 y se ha ejecutado en plazo por parte de la empresa, como respondió; ese documento inicial se entregó en el plazo correspondiente, como digo, pero se validó posteriormente, porque hubo reuniones posteriores con el personal de la Dirección General de la Mujer, finalizando en septiembre de 2025. En este sentido, creo que es necesario aclarar que el contrato, otra vez, no consiste en la elaboración en sí de la estrategia, sino de un apoyo técnico para la redacción del documento inicial, que requiere de mucho más trabajo posterior, y le digo que los trabajos para elaborar esta estrategia no han finalizado.</seg>
+          <seg>Habla usted de prórrogas. Pues yo le diré: la prórroga de los presupuestos generales del Estado, ¿qué?, ¡que ustedes forman parte del Gobierno! ¡Eso sí que es inconstitucional!, vamos, presuntamente inconstitucional. En cualquier caso, sí que le diré que hay una estrategia nacional que también se ha prorrogado, ¿eh?, míreselo. Y de la estrategia nacional no hay ni una sola evaluación a pesar de que se ha contratado esa evaluación; míreselo usted en la página web. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="34459" />
+          <seg>Muchas gracias, señora directora. Tiene la palabra doña Mariana.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="34459" />
+          <seg>Señora Reyes, tengo aquí el contrato, el pliego, y pone: fase 1, validación del diseño y cronograma de actividades; fase 2, diagnóstico del contexto actual de la situación de mujeres y hombres en la Comunidad de Madrid; fase 3, actuaciones relevantes de la Comunidad de Madrid en materia de igualdad entre mujeres y hombres..., y fase 5, presentación del documento de la nueva estrategia. Es decir, ellos no tienen nada que ver, no van a presentar un documento de la nueva estrategia. De todas formas, usted me ha dicho que lo ha licitado en 2025, ¡y no!, lo ha licitado en 2024 y en 2025 es cuando han firmado esto, y está retrasando todo.</seg>
+          <seg>Realmente no tiene ningún tipo de estrategia. ¿Me está diciendo que desde 2021? ¡Es que no tienen estrategia de igualdad entre hombres y mujeres! En la estrategia contra la violencia de género, que ha cambiado el tipo de violencia que sufrimos las mujeres, no tienen en cuenta la violencia digital.</seg>
+          <seg>A ver, yo creo que realmente usted sí querría poner... (Rumores.) No, no la tienen en cuenta, porque una estrategia contra la violencia de género debe tener en cuenta todos los tipos de violencia. Si usted no hace un análisis o hace un análisis y lo guarda en el cajón, como pasó, ¡dígame cómo va a proteger a las mujeres madrileñas o cómo va a conseguir que haya una igualdad real entre hombres y mujeres! Pero es que, encima, cuando yo hago preguntas directamente a su dirección general, juegan ustedes al despiste, porque el pasado 18 de febrero, en su respuesta a la Pregunta 214, admiten que la estrategia se publicará en los siguientes meses, pero ese mismo día en otra pregunta que le hago, la 215, es decir, la siguiente, afirman que se está aplicando en la actualidad; o sea, ¿cómo pueden aplicar algo que aún no han publicado? Sin embargo, cuando les preguntamos por los planes todavía más sensibles como son los de la violencia de género, ¿sabe lo que me están respondiendo continuamente? Que me vaya a la PCOC 370 -es una respuesta que usted me dio en junio de 2025-, y siempre se escudan en eso. En aquella comisión yo le pregunté específicamente y su respuesta fue el paradigma de la evasión, que es lo que está haciendo usted ahora, es decir, se limitó a enumerar recursos habitacionales y centros de emergencia que ya existen para no reconocer que no hay un plan nuevo ni presupuesto actualizado, ni una estrategia política para este periodo. Gestionar el día a día de un recurso es el mínimo administrativo, pero no es tener una estrategia, así que ¿me quiere decir cuándo van a poner en marcha las estrategias contra la violencia de género y cuándo va a estar activa la estrategia de igualdad entre hombres y mujeres que tiene como título para el periodo 2024-2028 y estamos en marzo de 2026?, ¿va a ser antes de que se acabe esta legislatura? Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="34460" />
+          <seg>Muchas gracias, señoría; ha consumido su tiempo. Tiene la palabra ahora en turno de dúplica la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u44">
+          <pb n="34460" />
+          <seg>Muchas gracias, presidenta. Gracias, señoría. Yo le repito que a ustedes de verdad que les da igual lo que yo les diga. Dice que no abordamos la violencia digital. Cuando me han preguntado en muchísimas ocasiones sobre violencia digital hemos venido a hablar, tenemos muchísimas medidas para evitar esa violencia digital y para concienciar sobre ella, y, entre ellas, hicimos una campaña que ustedes lo único que hicieron fue criticarla, cosa que no han hecho otras comunidades autónomas gobernadas por ustedes.</seg>
+          <seg>Voy a lo que me preguntaba. Para la concreción y aprobación definitiva de la estrategia es necesario ese trabajo previo de coordinación con todos los departamentos -transversalidad, que ustedes también aluden a ella muchas veces- y consejerías; al tratarse de eso, de una estrategia transversal, repito, cuando este proceso concluya, se iniciarán las rondas de consultas con los departamentos y consejerías para cerrar el sistema de indicadores, porque queremos hacer un sistema de indicadores para luego hacer la evaluación correspondiente, la que no hace el Ministerio de Igualdad del Gobierno del que ustedes forman parte, y entonces se elevará a Consejo de Gobierno -le explico las fases- para su aprobación y posterior publicación. Cualquiera que tenga experiencia en el diseño e implementación de estrategias públicas sabe que no debe tratarse de ejercicios retóricos ni de anuncios inmediatos, aunque yo sé que a usted le gustan mucho, sino de procesos complejos que exigen una planificación, rigor y coordinación real entre múltiples áreas de gobierno, y si pretenden lo contrario yo creo que muestran un profundo desconocimiento, pues sería materialmente inviable dado lo que le he dicho, las</seg>
+          <seg>fases que conlleva, que una vez finalizada esa asistencia técnica en agosto de 2025 la estrategia se pueda publicar de manera automática, sin ese trabajo previo que requiere; es más, una parte importante de esa estrategia -también hace alusión- va a ser el eje que comprenderá todo lo relacionado con la prevención y atención a todas las formas de violencia contra la mujer, que así consta en las actas, eje que se está elaborando, que no elaboró la empresa, directamente desde la Dirección General de la Mujer.</seg>
+          <seg>Además, por supuesto, que parece que aquí no hacemos nada, ya le digo, da igual..., no da igual, mejor tenerla, pero, aunque no tengamos estrategia, tenemos la red de recursos más amplia y trabajamos continuamente con una programación, ¡claro que trabajamos así!</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="34461" />
+          <seg>Señora directora, tiene que concluir.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u46">
+          <pb n="34461" />
+          <seg>En cualquier caso, le digo que además estábamos sometidas al marco vigente en materia de igualdad. Tenemos esa estrategia que está prorrogada -la del Ministerio de Igualdad también está prorrogada, míreselo-, y no solo se aplica sino que vamos más allá, y por algo, como decía al principio, la Comunidad de Madrid es líder en España en igualdad de oportunidades entre mujeres y hombres. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="34461" />
+          <seg>Muchas gracias, señora directora general. Pasamos al quinto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-1868/2026 RGEP.7366. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Aitana Garrido Ali, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué medidas ha adoptado el gobierno regional para luchar contra la violencia sexual en los municipios donde no se instalan puntos violeta? Comparece asimismo la señora directora general de la Mujer para dar contestación a la pregunta. Y para formular la pregunta, en cuanto esté preparada, tiene la palabra doña Aitana Garrido Ali, diputada del Grupo Parlamentario Más Madrid.</head>
+        <u who="#garrido-ali" ana="#regular #turno.intervencion" xml:id="u48">
+          <pb n="34461" />
+          <seg>Le preguntamos qué medidas ha adoptado el Gobierno de la Comunidad de Madrid para luchar contra la violencia sexual en los municipios donde no se instala un punto violeta, y lo hacemos desde la realidad concreta del territorio, porque ahora comienza un periodo de fiestas patronales y en muchos de ellos no vamos a saber si hay recurso o no. En esta comunidad no hay un modelo homogéneo, hay municipios que protegen y otros donde se están retirando o sencillamente no existen, y la verdad es que es una casualidad que gran parte de ellos suelen tener el sello del Partido Popular. Existe un marco estatal, el plan Corresponsables, que utilizan los municipios para poder ayudar, pero por parte de la comunidad no existen recursos económicos, y mi pregunta es sencilla: ¿qué está haciendo su Gobierno para garantizar que la protección no dependa del código postal y del partido que gobierna? .</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="34462" />
+          <seg>Muchas gracias, señoría. Tiene la palabra para contestar la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u50">
+          <pb n="34462" />
+          <seg>Gracias, presidenta. Gracias, señoría. Me alegra que me haga esta pregunta, y se lo digo de verdad, porque antes de responderle me gustaría, si es tan amable, que me explicara exactamente qué son los puntos violetas, quiénes los atienden, a qué víctimas atienden, de qué manera y, además, con qué financiación cuentan; se lo digo de verdad, con el máximo respeto, porque después de muchos años ya trabajando en esto todavía no lo tengo del todo claro. Y si me responde, me explica a ver si son solamente los puntos en las fiestas a los que se refiere, o a qué se refiere en concreto, se lo agradeceré, porque de verdad que se lo digo porque en la página del ministerio no pone exactamente eso. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="34462" />
+          <seg>Muchas gracias, señora directora. Tiene la palabra doña Aitana.</seg>
+        </u>
+        <u who="#garrido-ali" ana="#regular #turno.replica" xml:id="u52">
+          <pb n="34462" />
+          <seg>Bueno, yo creo que en este caso somos nosotras quienes venimos a pedirle a usted información, a recibir datos, que es lo que necesitamos saber, pero, bueno, voy a bajarlo a la realidad y voy a poner ejemplos concretos para que no se vea esto en tema abstracto. Un ejemplo: en Valdemoro se eliminaron esos puntos violetas, y la alternativa que se propone es que las mujeres griten “¡Fuego!”; entonces, pasamos de tener unos recursos por parte de unos profesionales y de apoyo a estas mujeres a que alguien escuche unos gritos en medio de unas fiestas. Estos no son casos aislados, porque en Torrelodones también desaparece directamente; en Arganda se quitan, y cuando se pide que se vuelvan a instalar lo que se hace es cuestionar hasta el nombre, como en Galapagar, que se blanquea este punto y deciden llamarlo punto blanco, o en Aranjuez, que existen pero como si no estuvieran, porque se aparta a un lateral y apenas se ve, es como hacer un check y como que se cumple.</seg>
+          <seg>Yo creo que realmente no es solo quitar ese punto violeta, precisamente con esto que comenta, que ni siquiera sabe o le interesa qué ocurre con ellos, sino que lo que hacen es rechazar la política de igualdad que hay detrás de esto, y, curiosamente, todo esto ocurre en municipios gobernados por el Partido Popular, en muchos casos con el apoyo y yo creo que bastante influenciados por Vox. ¿Qué pasa en estos municipios donde en las fiestas, cuando se dan situaciones de acoso, de incomodidad o de riesgo, no hay punto violeta? Pues que se quedan sin unos espacios identificados a donde acudir, donde no hay un equipo preparado para atender en ese momento, no hay un lugar en donde parar, donde pedir ayuda o simplemente sentirse segura. Yo creo que ahí es donde está su responsabilidad, porque los ayuntamientos no pueden sostener esto solos ni depender de la voluntad de que no existan, es un servicio que necesita una presencia, una coordinación, un personal preparado y estar dotado de presupuesto.</seg>
+          <seg>Voy a hacerle también otro par de preguntas, que es a lo que he venido aquí, a informarme y poder trasladar datos. ¿Cómo están recogiendo los datos sobre lo que ocurre en las fiestas de los municipios donde hay ese punto violeta? Creo que, por lo que ha comentado antes, pues es evidente que no están. ¿Cómo puede dar su Gobierno apoyo si no tienen esos datos?, porque sin datos no se</seg>
+          <seg>puede planificar ni reforzar nada, y, cuando se quitan recursos, alguien tiene que garantizar la protección, y ahora mismo no hay refuerzo y, evidentemente, hay una falta de línea de actuación.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="34463" />
+          <seg>Gracias, señoría; le queda un minuto escaso para el último turno, concretamente cuarenta y cinco segundos. Tiene la palabra ahora la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u54">
+          <pb n="34463" />
+          <seg>Gracias. Señoría, se lo preguntaba porque de verdad que llevo muchos años trabajando en esto y no sabía si se refería a los puntos de las fiestas, a los puntos que menciona el Ministerio de Igualdad en su página web, o a qué, porque el Ministerio de Igualdad dice... Usted hablaba más de personal preparado. ¿Hay personal preparado en esos puntos en las fiestas?, ¿lo tiene usted claro? ¡Yo no lo tengo tan claro! En cualquier caso, le diré que el Ministerio de Igualdad dice que es un instrumento promovido para implicar al conjunto de la sociedad en la lucha contra la violencia machista y extender de forma masiva la información necesaria para saber cómo actuar en un caso de violencia contra las mujeres; no me queda del todo claro, creo que falta por aterrizar.</seg>
+          <seg>En cualquier caso, sí le diré que hemos visto anuncios públicos del Gobierno, del que su grupo forma parte también, como este: “La Seguridad Social” -y de verdad que lo he hecho porque me interesa, porque nosotros tenemos los puntos municipales, y ahora le explicaré lo que conlleva y el personal que tienen esos puntos municipales que financiamos desde la Comunidad de Madrid- “ya cuenta con más de 150 puntos violetas en sus oficinas de atención al ciudadano”. Pues resulta que hemos ido a los servicios centrales del Instituto Nacional de la Seguridad Social y nos dicen que no tienen ni idea de esto, ¡y esto sí que me parece una vergüenza! El Ministerio de Hacienda: “El Ministerio de Hacienda ha puesto en marcha varios puntos violetas para cualquier mujer que lo necesite”; hemos ido a la delegación de Guzmán el Bueno, que aparecía entre los que estaban, y en Información no tenían ni idea, han tenido que preguntar, y nos han dicho al final que hay funcionarios voluntarios que ayudan a las mujeres víctimas de violencia de género a hacer la declaración de la renta. A mí esto, sinceramente, no me parece serio, y por eso preguntaba qué eran los puntos violetas, porque aquí se queda en nada; de atendidos por personal especializado nada, desde luego, al que usted hacía alusión. Página web del Ministerio de Transición Ecológica: “Desde junio de 2024, el Centro Nacional de Educación Ambiental se convierte en un punto violeta”; nos ponemos en contacto y nos dicen que no tienen ni idea. ¡Esto sí que me parece una vergüenza!</seg>
+          <seg>Y yo ya le voy a explicar, por supuesto, lo que hacemos, porque hacemos muchas cosas desde la Comunidad de Madrid. Yo no voy a entrar en las competencias de los municipios, ¡faltaría más!, lo que sí hacemos desde la Comunidad de Madrid, a pesar de que es una competencia directa de los municipios, una competencia municipal, es que tenemos firmados convenios con todos para que pongan en marcha el punto municipal del Observatorio Regional de Violencia de Género, lo pongan y lo mantengan. Se han ido mejorando -esto también lo he repetido a lo largo de las comisiones- esos convenios, y, de hecho, estamos teniendo reuniones ahora para mejorarlos aún más; fuera de los convenios, intentar dar una atención extra desde la Dirección General de la Mujer. En cualquier caso, le diré que estos son 56 puntos municipales, que estos sí están..., y también le digo que no sé si recuerda</seg>
+          <seg>qué pasó con la directora del Instituto de las Mujeres: 64 contratos a dedo para gestionar los puntos violetas. Desgraciadamente, esto es lo que ha pasado con los puntos violetas, ¡que los han desprestigiado! Lo que tenemos en la Comunidad de Madrid, como le decía, son esos puntos municipales, que están formados por profesionales, hay una atención multidisciplinar con psicólogas, abogadas, psicólogas infantiles, trabajadoras sociales, etcétera, y estamos también impulsando todo lo que tiene que ver con el empleo, es decir, a través de esos convenios financiamos muchas acciones que tienen que ver con el empleo de las mujeres que se encuentran en una situación más vulnerable.</seg>
+          <seg>Hablaba de violencia sexual. En la Comunidad de Madrid, en general en Madrid, tenemos más centros de crisis y más centros de atención de violencia sexual que ninguna otra comunidad en función de la población que tenemos. Le diré que existen dos centros de crisis 24 horas destinados a prestar una atención integral ambulatoria a las mujeres víctimas de violencia sexual, donde también hay un equipo multidisciplinar que está las 24 horas del día, cambiando los turnos, por supuesto, los 365 días del año; además, uno de ellos tiene también plazas residenciales para aquellas mujeres que la necesiten. Y también líneas de información telefónica 900; una vez que se ponen en contacto telefónico las mujeres con esta línea, dan atención presencial y también atención telefónica.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="34464" />
+          <seg>Tiene que ir terminando, señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u56">
+          <pb n="34464" />
+          <seg>También están las 24 horas del día. Bueno, lo he explicado muchas veces. Lo siento. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="34464" />
+          <seg>Muchas gracias, señora directora general. Tiene cuarenta y cinco segundos, doña Aitana, si quiere consumirlos.</seg>
+        </u>
+        <u who="#garrido-ali" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="34464" />
+          <seg>Voy a ser muy rápida... (Palabras que no se perciben al no estar encendido el micrófono.) Perdón. En Coslada, por ejemplo, con un punto violeta pensado para atender, acompañar y cuidar, un espacio donde alguien puede parar en mitad de las fiestas y saber que va a ser protegida y escuchada. En Rivas-Vaciamadrid además ven cómo se estructura este modelo claramente; es un dispositivo de profesionales, es un dispositivo coordinado y con protocolo, con más de 140 personas atendidas en ese punto violeta en cuatro noches. ¡Esto es un servicio público! En Coslada y en Rivas hay puntos violetas que funcionan, pero en otros municipios ni siquiera hay puntos violetas adonde acudir. ¡Esta es la diferencia entre tener política pública de igualdad y no tener nada o no querer saber! .</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="34464" />
+          <seg>Muchas gracias, señoría. Muchas gracias, señora directora general, por su presencia aquí, en esta comisión. Y pasamos al punto sexto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>C-323/2026 RGEP.5225. Comparecencia de la Sra. D.ª Inmaculada del Pilar López López, miembro de la Asociación Movimiento Femenino por la Igualdad Real, a petición del Grupo Parlamentario Vox en Madrid, con el siguiente objeto: hablar sobre las políticas en materia de violencia de género en nuestra región (por vía del artículo 211 del Reglamento de la Asamblea). Ruego a la compareciente, doña Inmaculada, que tome asiento en la tribuna. (Pausa.) Buenos días. Le doy la bienvenida a nuestra comisión. Va a tener un turno por un tiempo máximo de quince minutos para empezar; después intervendrán los grupos parlamentarios, y finalizará usted por un tiempo de diez minutos. Tiene la palabra.</head>
+        <u who="#miembro-de-la-asociacion-movimiento-femenino-por-la-igualdad-real-lopez-lopez" ana="#regular #turno.intervencion" xml:id="u60">
+          <pb n="34465" />
+          <seg>Gracias. Una explicación: yo soy abuela, no soy oradora; entonces, voy a hablar con mis palabras de abuela, que es por lo que estoy aquí. Me he escrito, en parte, la intervención. Gracias por haberme invitado a todas las señorías, a Belén también, que es la que ha luchado por que yo esté aquí.</seg>
+          <seg>En primer caso, soy mujer, madre y abuela, y somos también un montón de familias de las que las abuelas estamos luchando por nuestros nietos... Perdón por los nervios, ¿vale? Nosotras luchamos por esto, por el amor que tenemos a nuestros nietos, y no sentimos ningún rencor por nadie ni nada. Nos hemos unido en una realidad que hemos llevado en silencio, pero ya hoy en día hemos decidido no callar tanto. Amamos a nuestros nietos incondicionalmente, aunque no podamos abrazarlos. Y quiero hacer una pequeña introducción hablando de una palabra: edadismo. Esta palabra significa discriminación por grupos de edad, y nosotras, las abuelas, nos sentimos así, ya que solo sufrimos, pero no podemos ver a nuestros nietos, por lo que sufren también nuestros hijos, y en algunos casos vemos que no soportan tanto dolor, y algunos la han quitado del medio. Nos sentimos maltratadas, infravaloradas e injustamente señaladas tanto a nivel institucional como a nivel jurídico, administrativo y social. No sé si lo sabrán, pero las abuelas estamos..., vamos contra el reloj bielógico..., perdón, biológico -esto me lo he escrito yo, pero...- (Pausa.) Vale, sigo; ¡es que estoy supernerviosa!</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="34465" />
+          <seg>Si quiere, puede beber un poquito de agua.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-movimiento-femenino-por-la-igualdad-real-lopez-lopez" ana="#regular #turno.intervencion" xml:id="u62">
+          <pb n="34465" />
+          <seg>Gracias. Lo que pasa es que se me acaba el tiempo. Y muchas de nosotras, por todo esto..., se está permitiendo..., que nuestros hijos estén desarrollando una serie de enfermedades por somatizar este tipo de acontecimientos, aparte de, supuestamente, psicológicamente, que es lo que estamos...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="34465" />
+          <seg>A ver, no se preocupe, vamos a parar un poquito; beba agua y tranquilícese un poco, que paramos el tiempo...</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-movimiento-femenino-por-la-igualdad-real-lopez-lopez" ana="#regular #turno.intervencion" xml:id="u64">
+          <pb n="34465" />
+          <seg>Esto es lo que me he escrito yo para hablar mejor. Vamos a ver, el tema es este, el tema es que nosotros... (Pausa).</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="34466" />
+          <seg>Beba un poquito de agua, y luego sigue, pero tranquilícese, que aquí no...</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-movimiento-femenino-por-la-igualdad-real-lopez-lopez" ana="#regular #turno.intervencion" xml:id="u66">
+          <pb n="34466" />
+          <seg>Queremos tener derechos como todas las mujeres, ¿vale? Resulta que, por ejemplo, a mí, en la puerta del colegio de mi nieto..., y a muchas abuelas, a otras las han pegado también, nos han tratado muy mal. A mí me han tenido que llevar dos veces al hospital por tener que... No quiero desarrollar aquí el problema de una familia. Somos muchísimas familias. Entonces, estamos siendo violentadas, no podemos ver a nuestros nietos, no tenemos ninguna orden... Por ejemplo, mi hijo, hasta ahora, hasta el fiscal, todo lo que tiene archivado y..., ¿vale?, pero la madre no nos deja ver a los niños, no porque haya pasado nada y tal. Se ha puesto la madre en que no podemos ver a los niños y no los vemos desde hace cinco años. Para mí eso es un sufrimiento, y más con mi edad. Y yo hablo de mí y represento a todas las abuelas que estamos en el grupo también, y muchas ya, por desgracia, ya desaparecidas, y abuelos que también lo están pasando mal.</seg>
+          <seg>Entonces, nosotros lo que pedimos es ayuda, ayuda para resolver esto, no estar poniendo demandas judiciales las cuales luego no se cumplen. Yo misma no la he puesto, ¿para qué si luego no se cumple? Todo lo que le pusieron para mi hijo, siendo inocente..., ¿por qué, para mí, tampoco lo van a cumplir? Yo quiero una igualdad que sea real, tanto para..., yo, bueno... Yo estoy a favor de las víctimas, estoy a favor de los niños. Estamos a favor de todo lo que sea violencia...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="34466" />
+          <seg>Bueno, entiendo que usted no comprende cómo funciona esto. Esto es la Mesa; los grupos parlamentarios están representados y debe dirigirse a todos, se lo agradecería.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-movimiento-femenino-por-la-igualdad-real-lopez-lopez" ana="#regular #turno.intervencion" xml:id="u68">
+          <pb n="34466" />
+          <seg>Perdón, es que con los nervios...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="34466" />
+          <seg>No se preocupe, que lo entendemos.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-movimiento-femenino-por-la-igualdad-real-lopez-lopez" ana="#regular #turno.intervencion" xml:id="u70">
+          <pb n="34466" />
+          <seg>Porque es que nosotras, como madres, como mujeres... Yo he estado luchando por ser una igual, he luchado con mi padre cuando... (Rumores.) .</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="34466" />
+          <seg>Señorías, vamos a callar. (Rumores.) ¡No, no, no! Vamos a ver, doña Lorena, vamos a dejar expresarse a la compareciente y después ya tendrá la palabra usted.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-movimiento-femenino-por-la-igualdad-real-lopez-lopez" ana="#regular #turno.intervencion" xml:id="u72">
+          <pb n="34466" />
+          <seg>Aquí lo sencillo es esto, la comparación -que a lo mejor es que yo no me explico bien- es que nosotras, como mujeres, madres que miramos por nuestras hijas y nuestros hijos, queremos los mismos derechos. Nos están prohibiendo unos derechos que tenemos por ley de unos nietos que hemos criado y que de la mañana a la noche han desaparecido. Yo he llamado, cuando me han maltratado, al 016 y a mí no me han dado ninguna solución de ninguna clase; me han dicho que no, que llame a este teléfono, a este teléfono y al otro teléfono, ¿vale?, ha sido así. Y nosotras, las</seg>
+          <seg>abuelas, queremos los mismos derechos y queremos que nos oigan ustedes en la Asamblea, en el Congreso... Nos ha recibido la ministra también, pero ¿qué ha pasado? ¡Nada!, ¡nada! Queremos que se vea también una pequeña solución para todo esto, como mujeres; es que, como mujeres, somos..., vamos, que no somos igual que todas las mujeres. No sé cómo explicarlo. Somos mujeres a las cuales no nos hacen caso, por mucho que digamos que seamos mujeres. Y perdón, pues, por todo, porque traía otra cosa escrita mucho mejor, pero con los nervios se me ha olvidado todo.</seg>
+          <seg>En fin, vengo sobre todo por la representación de todas estas abuelas -cada día hay más fallecidas- y abuelos, porque queremos ver y abrazar a nuestros nietos. Pasan Reyes, pasa Navidad y estamos muriendo poquito a poco. Y queremos que ustedes, como mujeres representantes de la mujer, y no quieren..., también somos violentadas, queremos que nos ayuden en este... No sé si me habré explicado bien o no me habré explicado, porque... Yo he escrito en mi casa tranquilamente, pero luego no he podido leer lo que..., lo que he escrito. Y no sé si me ha... O sea, somos mujeres olvidadas, digamos, y silenciadas. Y ya estamos hartas de eso, de que no nos oiga nadie, siendo mujer. Porque somos mujeres que en los años setenta hemos luchado por tener una igualdad, pero queremos también una igualdad justa para nuestros hijos, porque no todas las mujeres son malas, no todas las mujeres son buenas, no todos los hombres son malos, ni todos los hombres son buenos. Hay que dividir, hay que estudiar y hay que saber quién es culpable y no es culpable de las cosas.</seg>
+          <seg>Yo no sé si me habré expresado bien, creo que a lo mejor no les habrá gustado mucho algo que he dicho, pero lo siento mucho. Vengo a luchar por la mujer, la abuela, por los derechos de mi hija, por los derechos de mis nietas y por los derechos de mis nietos también, y de mis hijos, claro. Y aquí vengo para ver si ustedes nos entienden y que a las abuelas nos den un poquito de voz, aunque sea un poquito, porque es que no, ni la ministra misma cuando nos recibió; es que nada, han pasado los meses, casi un año, y no nos ha dicho nada. O sea que por eso yo, donde pueda y a donde me inviten, sea quien sea, ahí estaremos. Si no soy yo, seremos otras abuelas, depende de en qué comunidades nos pille. Y eso es lo que estamos pidiendo solamente, que se nos vea, que se nos oiga.</seg>
+          <seg>No sé si tendré que decir algo más, continuar más o les leo el último papelito. A ver, también les voy a decir una cosa, aquí el problema es la abuela paterna y la abuela materna. La abuela materna tiene más derechos que la abuela paterna, aunque hayan criado juntas a los niños y hayan sido abuelas para los niños igualmente, pero cuando ha habido un proceso de divorcio, que no es que ha sido un poco..., más bien, que tenía que ser tranquilo, con acuerdos... Hay personas que se aprovechan de ciertas cosas, tanto hombres como mujeres, y resulta que al final salimos también perjudicados la familia paterna y algunas veces también voy a decir la materna, pero ocurren los casos más en la paterna. Entonces, ahí nos vemos, en que por qué yo no tengo los mismos derechos que tienen las otras abuelas de ver a mi nieto, que llevo cinco años, ¡cinco años sin verlos! O sea que no se querían ir de mi casa. No voy a contar la historia de mi hijo, porque no se querían ir con la madre y me decían: abuela, habla con mamá, y yo digo: mi hijo, esto lo tienes que hablar tú con mamá, yo no puedo meterme ahí. Nunca me ha gustado malmeter y nunca me ha gustado hacer nada en contra de los niños ni nada. Gracias por oírme.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="34468" />
+          <seg>Muchísimas gracias a usted, y tiene que quedarse por si quiere luego decir algo contestando a las intervenciones de los grupos parlamentarios. Señorías, vamos a pasar a la intervención de los grupos parlamentarios, comenzando por el Grupo Parlamentario Vox, que tiene un tiempo máximo de diez minutos.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u74">
+          <pb n="34468" />
+          <seg>Gracias, Inmaculada, por estar hoy aquí. Usted decía que no era oradora; no pasa nada, porque su comparecencia, usted la ha explicado como ha podido, es un testimonio profundamente humano que le agradecemos muchísimo. Ya le adelanto que probablemente no reciba de todos los grupos el respeto que merece, porque a veces, ante el sufrimiento real, como el suyo, hay personas que reaccionan con mucha incomodidad y con hostilidad, simplemente porque es la pieza que no pueden permitirse en su discurso. Esto lo hemos visto en numerosas ocasiones en esta comisión.</seg>
+          <seg>Se preguntaban por qué hablaba usted de lo que hablaba cuando el objeto de la comisión es otro. El objeto de la comisión es para hablar de las políticas en materia de violencia de género en nuestra región y de sus consecuencias, y en esas consecuencias está usted y el hecho de que los abuelos y las abuelas a las que usted representa no puedan ver a sus nietos. En este grupo hemos traído en ocasiones a personas que han sufrido enormemente, hemos traído a hombres que han sido falsamente acusados, a padres separados de sus hijos, a familias enteras marcadas por procesos injustos, con testimonios durísimos, y lejos de encontrar empatía nos hemos encontrado con intentos de silenciarles; primero, de intentar impedir que se hablara y de desacreditarles después atacándoles sin piedad. Así que espero que esto no le suceda.</seg>
+          <seg>Esto que nos cuentan no es un caso aislado, esto es una consecuencia; es una consecuencia de políticas que han terminado generando nuevas víctimas, y no solo víctimas de violencia, que las hay de ambos sexos y que merecen toda la protección, sino también víctimas de leyes mal diseñadas y de leyes ideológicas que han destrozado vidas, como la suya. Cerca del 80 por ciento de los denunciados resultan absueltos o no condenados; muchísimas personas absueltas, personas declaradas inocentes, pero a las que nunca se les devolvió su vida, padres alejados de sus hijos, y también, como en su caso, abuelas apartadas de sus nietos.</seg>
+          <seg>Esta es la Comisión de la Mujer, por eso hoy está usted aquí, porque... Bueno, algunos pretenden que solo haya un tipo de mujer y un único relato válido, pero la realidad es mucho más compleja. Usted es una mujer que, como le digo, es víctima de un sistema que en nombre de la protección ha terminado generando nuevas formas de injusticia; una mujer, una madre y una abuela que ha visto cómo le arrancaban una parte esencial de su vida. Y, a pesar de ello, merece ser escuchada... (Pausa).</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="34468" />
+          <seg>Espere un momento, señoría. (Pausa.) (Rumores.) ¡Un momento, un momento! Vamos a ver, señorías, vamos a hacer un pequeño receso hasta que la compareciente se restablezca.</seg>
+          <seg>(Se suspende la sesión a las 11 horas y 46 minutos).</seg>
+          <seg>(Se reanuda la sesión a las 11 horas y 51 minutos).</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u76">
+          <pb n="34469" />
+          <seg>Vamos a reanudar la comparecencia con el solo objeto de darla por concluida dadas las circunstancias en las que se encuentra la compareciente y habiendo sido asistida por la doctora y no debiendo ser recomendable para ella la continuación de la misma; así que, doña Inmaculada, retírese y a ver si se mejora y descansa. (Pausa.) Hemos concluido ya la comparecencia, sí.</seg>
+        </u>
+        <u who="#miembro-de-la-asociacion-movimiento-femenino-por-la-igualdad-real-lopez-lopez" ana="#regular #turno.intervencion" xml:id="u77">
+          <pb n="34469" />
+          <seg>Será por mi ignorancia, pero ahora, después de todo esto, iba a venir a hablar...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u78">
+          <pb n="34469" />
+          <seg>Vamos a ver, la comparecencia ya ha terminado, doña Inmaculada; después, ya hablaremos fuera de las necesidades que usted quiera exponernos. (Pausa).</seg>
+          <seg>Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="34469" />
+          <seg>(Pausa.) ¿Sí?</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u80">
+          <pb n="34469" />
+          <seg>Sí, presidenta. A lo mejor la compareciente no puede seguir hablando, pero no sé por qué los grupos no pueden hacer sus intervenciones... (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="34469" />
+          <seg>Vamos a ver, cállense, por favor. El objeto de la comparecencia no se ha sustanciado en absoluto...</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u82">
+          <pb n="34469" />
+          <seg>El objeto de la comparecencia sí se ha sustanciado.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="34469" />
+          <seg>No se ha sustanciado, doña Belén.</seg>
+        </u>
+        <u who="#gonzalez-moreno" ana="#regular #turno.intervencion" xml:id="u84">
+          <pb n="34469" />
+          <seg>¡Sí se ha sustanciado! Ella viene a hablar de las políticas de violencia de género, y esas son...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="34469" />
+          <seg>Yo entiendo que no se ha sustanciado, y no le voy a dar la palabra puesto que la compareciente no ha podido terminar y no se ha podido llevar a cabo esta comparecencia; por eso, ya se ha decidido que se suspendiera. Si tienen algún ruego o alguna pregunta más, yo les contestaré.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.intervencion" xml:id="u86">
+          <pb n="34469" />
+          <seg>Yo le quiero agradecer su humanidad a la vista de cómo se encontraba la compareciente y velando por la salud de la compareciente, y lamento la situación que ha</seg>
+          <seg>tenido que atravesar; le deseamos lo mejor y una pronta recuperación. Es lamentable que tengamos que asistir a esta situación. Gracias, presidenta.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u87">
+          <pb n="34470" />
+          <seg>Pues eso deseamos todos, y poderla ayudar, en su caso, en otras circunstancias.</seg>
+        </u>
+        <u who="#gomez-rodriguez" ana="#regular #turno.intervencion" xml:id="u88">
+          <pb n="34470" />
+          <seg>En el Grupo Popular también lamentamos lo que ha ocurrido; esperamos que se recupere pronto. Y deseamos que estas situaciones no tengan que volver a ocurrir, que una señora mayor tenga que pasar por esto en una comisión, cuando no es necesario. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u89">
+          <pb n="34470" />
+          <seg>Muchas gracias, señoría; pues así es. Se da por concluida la comisión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 54 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
