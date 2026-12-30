@@ -568,3 +568,40 @@ tanda, con sesiones nuevas completándose para la siguiente).
 Bloqueo: ninguno; Diario 672 sigue declarado no descargable.
 Traducción al inglés: al final, tras descarga y etiquetado completos
 (decisión de Rojo del 2026-12-29 17:07 CET).
+
+## Tanda 16 y decimocuarta interrupción (2026-12-30 ~03:12 CET, revisión programada)
+
+El bucle relanzado al cerrar la tanda 15 murió de nuevo (reemplazo de
+VM sobre las 03:08 CET): descarga en la ficha 381/1.056 (error
+transitorio IncompleteRead) y procesamiento con 265 sesiones completas
+en `salida/` fuera de Sanidad, sin procesos vivos al revisar a las
+03:12 CET (fuera de la ventana de resumen 06:30-21:30; no se envió
+resumen). Relanzado de forma reanudable y sin traducción: descarga y
+procesamiento vivos (descarga en la ficha 398/1.056 y lista local
+reconstruida con 301 sesiones con Diario al cerrar la tanda; las
+completas se saltan). Interrupciones acumuladas: 14.
+
+Integrada la tanda 16: 22 sesiones (Diarios 585-590, 623-628, 630 y
+910-912, 914-919 con Diario, sin traducción), solo ligero (TEI, -meta
+regenerado tras la raíz, .registry; derivados pesados .ana/.conllu/
+.vert quedan en local para release por órgano). Raíz reconstruida con
+`--incluir-organos` y validada RNG: **320 sesiones** (49 Sanidad +
+271 resto), 26.744 turnos, 523 personas, 0 @who sin registro. Base de
+datos partida regenerada: 320 sesiones, 44 particiones.
+
+Hecho por órgano (integrado): Sanidad 49; Presupuestos y Hacienda 42;
+Turismo y Deporte 20; Educación/Ciencia/Universidades, Digitalización
+y Pleno 18; Medio Ambiente/Agricultura/Interior 17; Vivienda/
+Transportes/Infraestructuras, Cultura, Familia y Asuntos Sociales y
+Presidencia/Justicia/Administración Local 15; Economía y Empleo 13;
+Políticas Integrales de la Discapacidad y Mujer 10; Radio Televisión
+Madrid, Vigilancia de las Contrataciones y Juventud 9; Participación
+6; Estudio de la Droga 5; Estudio «ley de Nietos» y Estudio del
+Concierto Singular de Cataluña 3; Estatuto de Autonomía 1. Pendiente:
+resto del denominador (1.056 fichas; descarga en curso en 398/1.056 al
+cerrar la tanda; 301 sesiones con Diario en la lista local de
+procesamiento, 271 completas en `salida/` e integradas fuera de
+Sanidad al cerrar la tanda, con sesiones nuevas completándose para la
+siguiente). Bloqueo: ninguno; Diario 672 sigue declarado no
+descargable. Traducción al inglés: al final, tras descarga y
+etiquetado completos (decisión de Rojo del 2026-12-29 17:07 CET).

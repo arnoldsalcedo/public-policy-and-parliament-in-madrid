@@ -1,0 +1,857 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-11-07-comision-de-cultura-625" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 625, Comisión de Cultura, 2025-11-07 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Cultura</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Cultura, 2025-11-07</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="140" xml:lang="es">140 intervenciones</measure>
+        <measure unit="words" quantity="20988" xml:lang="es">20988 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 625</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-11-07">2025-11-07</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="5">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="5">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="134">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="321">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="140">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Cultura</name>
+          <date when="2025-11-07">2025-11-07</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 34 minutos).</note>
+        <u who="#vicepresidenta-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Señorías, buenos días. Damos comienzo a la Comisión de Cultura. Como cuestión preliminar, en virtud de lo dispuesto por el artículo 64.2, párrafo tercero, del Reglamento, solicito que por parte de los grupos parlamentarios se comuniquen a esta Mesa las sustituciones para la sesión de hoy. ¿Por parte del Grupo Parlamentario Vox? (Pausa.) ¿Por parte del Grupo Parlamentario Socialista? (Pausa.) ¿Por parte del Grupo Parlamentario Más Madrid? (Pausa.) Ninguna. ¿Y por parte del Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#samboal-ugena" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Doña Ana Gómez sustituye a Mirina Cortés y Jonatan Arroyo sustituye a María José Martínez de la Fuente.</seg>
+        </u>
+        <u who="#vicepresidenta-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Estupendo; muchísimas gracias. Finalizada esta cuestión preliminar, abordamos el primer punto del orden del día.</seg>
+          <seg>Designación de la Presidencia de la Comisión.</seg>
+          <seg>De conformidad con el artículo 65.5 del Reglamento, ruego al portavoz del Grupo Parlamentario Popular que comunique quién va a ocupar la Presidencia de la comisión.</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Perdón, señora presidenta. Es Miguel Ángel Rumayor.</seg>
+        </u>
+        <u who="#vicepresidenta-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muchísimas gracias, señor Corral. Esta comisión acuerda nombrar presidente a don Miguel Ángel Rumayor Fernández y dar cuenta a la Mesa de la Asamblea de este nombramiento para que lo declare formalmente. Le damos la enhorabuena al nuevo presidente y le rogamos que ocupe su lugar en la mesa. (Pausa).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u6">
+          <seg>Buenos días, señorías. En primer lugar, muchas gracias por esta elección. Todavía no había tomado la Presidencia de la Mesa y hay un asunto que hay que ver. Quería decir unas palabras; luego va a transcurrir la comisión.</seg>
+          <seg>Primero, cuento con su colaboración y con su buen espíritu democrático, su talante y sus buenas formas, de todos los diputados de todos los grupos, sin excepción. Por mi parte, trataré de hacer las cosas lo mejor que pueda, con espíritu de servicio a lo que los madrileños nos han encargado, que es que les sirvamos democráticamente, con ideas diferentes, si quieren ustedes. Va a haber debates; estoy convencido de que van a ser apasionantes, y voy a decir lo que dije cuando tomé posesión de la Comisión de Familia: me parece que es muy importante entender que, sobre todo, somos personas; que no se nos olvide. Y, desde mi punto de vista, voy a tratar de mantener eso, obviamente, también, respetando sus posicionamientos políticos.</seg>
+          <seg>Dicho esto, quiero detener o suspender durante un rato la comisión para arreglar o dar curso a aquel asunto con el que me he encontrado cuando todavía no era presidente de la comisión. Entonces,</seg>
+          <seg>voy a suspenderlo y voy a hablar con la letrada de este asunto, sobre todo de cara a la paz y al buen orden de la comisión. ¿De acuerdo? Suspendo, hablo con la letrada, hablo con los portavoces y llegamos a una decisión conforme a Reglamento. ¿de acuerdo? Muchas gracias.</seg>
+          <seg>(Se suspende la sesión a las 10 horas y 38 minutos).</seg>
+          <seg>(Se reanuda la sesión a las 10 horas y 49 minutos).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="28473" />
+          <seg>Buenos días, señorías. Reanudamos la comisión y vamos a empezar con el primer punto del orden del día. El tema que hemos estado hablando ahora lo vemos en la reunión de Mesa y Portavoces y ya lo arreglamos. Ahora tenemos que empezar a trabajar y, como les decía, también dar la imagen de lo que somos, que somos diputados de la Asamblea y nos tenemos que poner de acuerdo en algunas cosas que no están reglamentadas. ¿De acuerdo? Empezamos con el segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-3099/2025 RGEP.11519. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Velasco Vidal-Abarca, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Tiene previsto el Gobierno adquirir el archivo documental del poeta Vicente Aleixandre? Le voy a pedir al señor director general de Patrimonio, Cultura y Oficina del Español, don Bartolomé González, que se siente en la mesa de presidencia. Vamos a esperar a que se coloque. En este caso, la pregunta será formulada por el Grupo Parlamentario Vox, por la señora Ana María Velasco Vidal-Abarca. Cuando usted esté dispuesto, don Bartolomé... (El Sr. DIRECTOR GENERAL DE PATRIMONIO CULTURAL Y OFICINA DEL ESPAÑOL: Cuando quiera, presidente.) Adelante; tiene usted la palabra, señora Velasco.</head>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u8">
+          <pb n="28473" />
+          <seg>Muchas gracias. Buenos días; buenos días, señor González. El pasado 24 de octubre acudió a esta comisión don Alejandro Romero, presidente de la Asociación de Amigos de Vicente Aleixandre. Su intervención fue muy interesante e ilustrativa, ya que, además de mostrarnos el ingente trabajo que su asociación ha llevado a cabo durante muchísimos años para lograr que la casa de la poesía sea una realidad y para que la casa de Vicente Aleixandre se salvase del abandono y de la ruina, nos relató la situación en que se encuentra el archivo documental del premio Nobel. Y la verdad es que es muy preocupante lo que expuso abiertamente y lo que nos sugirió entre líneas.</seg>
+          <seg>Se lo voy a decir claramente: ese archivo, de incalculable valor literario y que fue declarado BIC en 2022, se encuentra en manos de una persona desaprensiva que lo sustrajo en su día de la casa del poeta sin ningún tipo de autorización, que lo ha tenido en su poder desde el año 1984 y cuya única legitimación es la de la usucapión debida a la falta de reflejos de los herederos legales del poeta, que dejaron pasar el plazo legal para su reclamación. Esta señora lo ha conservado en cajas de plástico que</seg>
+          <seg>dejan pasar la luz y que, por tanto, no garantizan su correcto mantenimiento. No permite a nadie analizarlo ni estudiarlo, y lo que pretende es lucrarse desmedidamente vendiéndoselo al mejor postor. Ya lo intentó en 2007, cuando trató de enajenárselo a la Diputación de Málaga por 5 millones de euros en una operación que después se truncó. Sabemos que ahora está negociando con la Comunidad de Madrid y que pide más de 8 millones por el archivo. Esto es gravísimo, porque ahora que por fin, después de años de desidia y de abandono, el proyecto de Velintonia ve la luz al fin, nos encontramos con que cabe la posibilidad de que ese archivo tan valioso e imprescindible acabe no formando parte de la casa museo, lo cual significaría que el proyecto nacería cojo y tuerto. Y la otra posibilidad es que la comunidad tenga que hacer un desembolso que constituye un robo, un abuso indecente que no debería producirse.</seg>
+          <seg>Ustedes dicen que han ofrecido al ministerio comprar conjuntamente el archivo. ¿De verdad están dispuestos a pagar la exorbitante cantidad que solicita la propietaria? ¿Qué van a hacer si no? ¿Hay alguna otra opción para conseguir el archivo sin tener que desembolsar esa suma astronómica?</seg>
+          <seg>Y me va a permitir que haga un reproche a quien corresponda. ¿Cómo es posible que nadie actuase cuando el archivo fue sacado de la casa del poeta, que nadie lo reclamase, que dejasen pasar el tiempo legal de años que consolidó la situación? La casa quedó en ruinas por el abandono y la desidia de las Administraciones, que no le dieron el valor que le dan ahora. Con el archivo, más valioso aún que la casa, porque ahí sí que está el alma del poeta y de su generación, ha ocurrido lo mismo. Espero que sean ustedes capaces de recuperarlo sin someterse al chantaje de la actual tenedora.</seg>
+          <seg>Mi pregunta es: ¿tiene previsto el Gobierno adquirir el archivo documental del poeta Vicente Aleixandre? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="28474" />
+          <seg>Muchas gracias. Tiene la palabra el señor Bartolomé González.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u10">
+          <pb n="28474" />
+          <seg>Muchas gracias, señor presidente. Señorías, muy buenos días. En primer lugar, me van a permitir -ya lo ha dicho la señora Velasco- que haga referencia a que, después de muchos años de reivindicación histórica, gracias a la apuesta de la Comunidad de Madrid, con la presidenta a la cabeza y el consejero Mariano de Paco, hoy ya no es una reivindicación: hoy ya es un hecho. La casa de Vicente Aleixandre es propiedad de la Comunidad de Madrid. Les adelanto que ya se está trabajando en el anteproyecto, con la intención de que el próximo año empiecen las obras para convertir la casa de Vicente Aleixandre en la casa de la poesía y en la casa del autor.</seg>
+          <seg>El archivo... Yo no voy a entrar a cuestionar la legalidad o la no legalidad de la titularidad del archivo, pero el archivo, por ley y por una sentencia judicial, se le adjudica a esta señora a la que usted ha hecho referencia, a ella y a sus hijos. Yo tampoco voy a hacerme responsable ni voy a culpar a quien entonces permitió que la casa se abandonara, que la casa se cayera y que la buena de Conchita, hermana de Vicente Aleixandre, dejara que cada uno se fuera llevando de allí cada una de las cosas que estimó pertinente.</seg>
+          <seg>Sí decirle que el archivo personal de Vicente Aleixandre constituye, como usted bien ha dicho, un conjunto de extraordinario valor histórico, literario y patrimonial y se trata de un fondo documental y bibliográfico único. Está integrado por más de 6.000 manuscritos, correspondencia con los principales poetas, escritores e intelectuales del siglo XX, material gráfico, objetos personales y una biblioteca de más de 4.000 volúmenes. Este archivo es considerado por muchos especialistas como el más completo de la Generación del 27 y uno de los más importantes para el estudio de la literatura española.</seg>
+          <seg>La Comunidad de Madrid ha reconocido oficialmente este bien, como usted bien sabe y ya ha dicho, declarando el archivo bien de interés cultural mediante el Decreto 128/2022, de 7 de diciembre, que se publicó en el Boletín de la Comunidad de Madrid de 15 de diciembre de 2022. Esta declaración se fundamenta en la excepcionalidad del archivo, tanto por la riqueza y variedad de sus fondos como por su integridad y la relevancia de su productor, Vicente Aleixandre. El expediente contó con el respaldo unánime del Consejo Regional de Patrimonio Histórico y el informe favorable de la Real Academia de la Historia, que lo calificó como una verdadera joya documental de incalculable valor.</seg>
+          <seg>El archivo no solo permite reconstruir la trayectoria recreativa de Aleixandre, sino también las relaciones intelectuales y personales que mantuvo con las figuras principales de la literatura española e hispanoamericana del siglo XX. Entre la correspondencia destacan cartas con miembros de la Generación del 98, de la Generación del 27, con poetas novísimos, así como con autores como Camilo José Cela, Carlos Bousoño u Octavio Paz, premio Nobel de Literatura en el año 1990, entre otros. Además, el archivo incluye objetos personales, obra gráfica -como un grabado de Joan Miró dedicado al poeta- y documentos que enriquecen la comprensión de su vida y de su obra.</seg>
+          <seg>Conscientes de la importancia de este legado, desde la Comunidad de Madrid se ha impulsado su protección y valoración. De hecho, la dirección general competente encargó una tasación independiente a un perito judicial y librero anticuario, cuyo informe cifra el valor razonable del archivo y la biblioteca en 4,5 millones de euros. Este informe destaca, además, su interés cultural, así como su relevancia para el patrimonio histórico y bibliográfico nacional. Es intención y estamos negociando con la propiedad la compra del archivo y, por supuesto, el precio que marca ese informe de tasación, 4,5 millones, es el máximo al que la Comunidad de Madrid puede comprar ese archivo después de esta tasación.</seg>
+          <seg>A su pregunta, entendemos que sería completar el proyecto de Velintonia y le transmito el interés de la Comunidad de Madrid, con la presidenta y el consejero, en la compra de este archivo.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="28475" />
+          <seg>Muchas gracias. Tiene la palabra la señora Velasco; le informo de que le quedan dos turnos y un minuto y cuarenta segundos, para como los quiera utilizar.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u12">
+          <pb n="28475" />
+          <seg>Muchas gracias. 4,5 millones por un archivo que fue usurpado de sus propietarios legales... La verdad es que el negocio de la actual tenedora es redondo y me gustaría que me dijera si ella está dispuesta a aceptar esa cifra o les pide más dinero, porque, evidentemente, les tiene en sus manos. La casa-museo de Vicente Aleixandre sin el archivo documental no tendría sentido; por lo tanto, ustedes necesitan comprar ese archivo y ella lo sabe.</seg>
+          <seg>Por otra parte, me gustaría también que me dijera si están negociando también con el Ministerio de Cultura o van a asumir esa compra en solitario. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="28476" />
+          <seg>Muchas gracias. Tiene la palabra el señor Bartolomé.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-y-oficina-del-espanol-gonzalez-jimenez" ana="#guest #turno.duplica" xml:id="u14">
+          <pb n="28476" />
+          <seg>Gracias. Le vuelvo a reiterar: yo no voy a discutir cómo la propietaria, los propietarios del archivo se hicieron con él. La sentencia se lo adjudicó y, frente a esa situación, no hay más vuelta de hoja.</seg>
+          <seg>Aquí es la cuestión del valor y el precio. El valor de tasación es el máximo al que podemos pagar. Por supuesto que la aspiración de los propietarios es mayor, pero ¿hasta dónde puede llegar la Comunidad de Madrid? A esos 4,5 millones. Y no hay ningún chantaje. Es una negociación. O sea, se está negociando y, desde luego, ella es consciente de que es el máximo al que podemos llegar; y lo haremos con compañía en el viaje, con el ayuntamiento o el ministerio si quieren, y si no, la Comunidad de Madrid lo afrontará en solitario, como ha hecho con lo de la casa.</seg>
+          <seg>Ya le digo que la casa y el archivo pueden funcionar independientemente. La casa por sí sola tiene la fuerza suficiente para convertirse en la casa de la poesía, y el archivo es un complemento más, va a aportar, pero no es imprescindible. La casa puede perfectamente ser, como va a ser, puesta a disposición de los madrileños como centro de interpretación de la Generación del 27, como casa de la poesía y como la casa del autor.</seg>
+          <seg>Por lo tanto, le digo que se está negociando. No hay chantaje; hay negociación. Los propietarios piden un precio y la comunidad llega hasta los 4,5 millones. Yo espero que antes de 2027 -porque, si no es la Comunidad de Madrid y las Administraciones, nadie va a comprar ese archivo-, la propiedad acceda a la oferta de la comunidad.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="28476" />
+          <seg>Muchas gracias; ha finalizado su tiempo. Tiene la palabra la señora Velasco.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="28476" />
+          <seg>Muchas gracias. Simplemente, lamentar que, por errores pasados, se encuentren ahora en esta situación. Eso nos tiene que hacer recapacitar y pensar en que, cuando las cosas se hacen mal en un inicio, las consecuencias vienen antes o después; y ahora, poner en marcha esta casa-museo está siendo muy dificultoso, cuando podría haber sido mucho más sencillo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="28476" />
+          <seg>Muchas gracias, señora Velasco. Gracias, señor Bartolomé González, por su visita. Pasamos entonces al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>C-525/2025 RGEP.6623. Comparecencia de la Sra. D.ª Pamela María Palenciano Jódar, miembro de la cooperativa Gerundio. S.Coop., a petición del Grupo Parlamentario Más Madrid, con el siguiente objeto: informar sobre la situación actual del sector de las artes escénicas en la Comunidad de Madrid. (Por vía del artículo 211 del Reglamento de la Asamblea). Le pedimos a la señora Palenciano que pase a ocupar su lugar en la mesa. Recordarles - aunque ustedes lo saben ya perfectamente- que la intervención se llevará a cabo con un primer turno de quince minutos por parte del compareciente; luego, cada grupo hablará durante diez minutos, y finalmente, el compareciente cerrará esta comparecencia durante diez minutos más. (Pausa.) Buenos días. Cuando quiera, tiene usted quince minutos; tiene usted la palabra.</head>
+        <u who="#miembro-de-la-cooperativa-gerundio-s-coop-palenciano-jodar" ana="#regular #turno.intervencion" xml:id="u18">
+          <pb n="28477" />
+          <seg>Muchísimas gracias, señor presidente. Tenía muchas ganas de decir “señor presidente” y decir: “buenos días, señorías”. Gracias, porque quería verles a más de uno y a más de una a los ojos, la verdad; me hacía muchísima ilusión y estoy muy encantada de estar aquí, muy nerviosa, porque he enfrentado demasiada violencia que tiene que ver con espacios como este, sí. Gracias por este espacio, por escuchar, y si escucharan con el corazón, también sería muy bonito en el día de hoy.</seg>
+          <seg>Soy Pamela Palenciano Jódar, actriz, comunicadora y activista. Desde hace 23 años llevo mi monólogo No solo duelen los golpes a institutos, teatros, cárceles, universidades, pueblos y ciudades dentro y fuera del Estado español. Es una historia autobiográfica sobre la violencia machista que enfrenté de los 12 a los 18 años con mi primer novio. Lo que empezó como una exposición fotográfica se convirtió en un taller y después, en un monólogo teatral. Pero esta propuesta, señorías, no es un desahogo personal. Es un grito colectivo, una herramienta educativa y una conversación incómoda y necesaria con el público que la ve. Vengo hoy aquí no solo como artista, sino como una mujer que ha puesto su cuerpo y su voz en un escenario para hablar de lo que muchas callamos y que, por hacerlo, he tenido que enfrentar violencia institucional, mediática, política y digital. Porque cuando las mujeres y las disidencias nos atrevemos a contar lo que vivimos, el sistema tiembla; y cuando además lo hacemos desde el arte, con humor, con rabia, con verdad, el sistema responde con castigos.</seg>
+          <seg>Desde 2017 hasta hoy he vivido censura, acoso mediático, violencia digital, amenazas, difamaciones y campañas organizadas para desacreditarme. He visto cómo Administraciones públicas se echaban para atrás en programar mi obra no por su contenido, sino por miedo: miedo a las presiones, miedo a las redes, miedo a la ultraderecha.</seg>
+          <seg>En 2017, un grupo de custodia compartida me denunció afirmando que mi trabajo hacía apología de la violencia. La denuncia fue archivada, pero desde entonces comenzó un acoso digital constante, una caza en redes que hasta el día de hoy no se detiene.</seg>
+          <seg>En 2019, la Asociación de Españoles contra la Corrupción me denunció en Valencia por un supuesto maltrato a menores, alegando que mi monólogo confunde a los adolescentes y hace sentir que ser hombre es malo. Tras nueve meses de vueltas judiciales y gracias al acompañamiento de mi abogada, Laia Serra, se archivó la causa.</seg>
+          <seg>El 25 de mayo de 2021, la diputada Alicia Rubio, de Vox, publicó en Twitter un fragmento manipulado de mi monólogo. Ese tuit fue disparador de una campaña de odio digital masiva, una oleada de mensajes, insultos, amenazas, difamaciones y ataques coordinados que se multiplicaron en cuestión de horas. Ahí entendí lo que significa el terror de la violencia digital, una violencia que atraviesa pantallas, que invade la intimidad, que busca quebrarte el ánimo y la credibilidad; una violencia que te aísla, que te hace pensar dos veces antes de hablar, antes de crear, antes de subir a un escenario; una violencia que amplifica el patriarcado y lo actualiza con tecnología, y que se perpetúa porque muchas instituciones todavía no la reconocen ni la detienen.</seg>
+          <seg>Poco después, el 4 de junio de 2021 -día de mi cumpleaños, por cierto-, recibí otra denuncia, esta vez, de la Asociación Hispanoamericana de Hombres Maltratados, por incitación de odio contra los hombres. Esa denuncia también se archivó, pero el daño ya estaba hecho. Tuve que ir a declarar, soportar titulares y revivir todo el proceso.</seg>
+          <seg>Y todo esto, señorías, se llama violencia patriarcal, porque es violencia institucional cuando una artista es vetada porque incomoda; es violencia institucional cuando una mujer que habla de machismo es señalada como manipuladora, sectaria o enemiga de los hombres, y es violencia institucional cuando el Estado, en vez de proteger la libertad de expresión, se suma al silencio.</seg>
+          <seg>A raíz de estas violencias y censuras se vio salpicada también mi nueva obra de teatro, que se llama Arrancamiento. En 2023 estrenamos en el Teatro del Barrio, aquí en Madrid, una obra que habla de las madres protectoras como la señora Juana Rivas, y de la violencia institucional que viven. Fue dirigida por Laura Pacas, escrita con Iván Larreynaga y la colaboración de Celia Garrido -que está aquí sentada-, trabajadora social, que es mi amiga y compañera, que me acercó a esta barbarie de los miles de arrancamientos que se producen en España; una obra que está hecha con rigor, con sensibilidad y con verdad; una obra que se atrevió a mirar donde el sistema no quiere mirar y por eso fue castigada. Arrancamiento fue censurada y expulsada de un espacio cultural público por hablar de justicia, de maternidad, de reparación; por dar voz a las madres protectoras que luchan contra la violencia institucional. La censura se repitió de forma sutil, disfrazada de excusas: que si no hay presupuesto, que si la fecha está ocupada, que se acaba la subvención... La más directa fue cuando el Espacio de Igualdad de Villaverde quiso programarla en noviembre de 2024, dentro de la campaña del 25-N en Matadero, aquí en Madrid, y del Ayuntamiento de Madrid le dijo por teléfono una técnica que una institución no podía contratar una obra que habla de violencia institucional. Y cuando se censura una obra así, no se apaga solo una función: se apaga una verdad. Y cada vez que una mujer artista es silenciada, la democracia, señorías, se debilita.</seg>
+          <seg>Pero quiero hablar también de otro silencio, también profundo y doloroso: el silencio frente al abuso sexual que enfrentan muchas mujeres en las artes escénicas, abusos cometidos por compañeros, directores, profesores, por hombres con poder en la industria cultural; abusos que se callan por miedo a perder el trabajo o a ser tachada de conflictiva, a que nadie vuelva a contratarnos; abusos que se silencian porque se protege más al agresor que a la víctima, porque no conviene remover el tema, porque esas cosillas, mejor resolverlas en privado. Y mientras tanto, los escenarios siguen brillando, las</seg>
+          <seg>instituciones miran hacia otro lado y las mujeres seguimos actuando con heridas abiertas. Eso también es violencia institucional y duele igual que un golpe. Duele saber que los espacios que deberían ser refugio, teatros, escuelas, festivales, también pueden ser lugares de abuso, de miedo y de impunidad.</seg>
+          <seg>Hablar de esto, señorías, no destruye la cultura: la limpia, la hace más honesta, más humana y más libre.</seg>
+          <seg>Yo no hablo de ideología, señorías: hablo de derechos humanos, de los cuerpos de las mujeres, adolescentes y criaturas que siguen siendo golpeados, violados o asesinados cada semana, y hablo de cómo esa violencia también se reproduce en los espacios culturales, donde muchas veces las que creamos, dirigimos, gestionamos, tenemos que demostrar el doble para valer la mitad. El arte es político, señorías, lo queramos o no, y lo que hacemos las mujeres artistas también es una forma de resistencia, pero resistir no debería ser una condena. A mí me han intentado callar, y no solo desde los extremos, sino desde instituciones que prefirieron mirar hacia otro lado.</seg>
+          <seg>Cuando una mujer denuncia la violencia, el problema no es ella: el problema es la violencia; pero lo que he vivido demuestra que todavía hay estructuras que castigan a quien habla, no a quien agrede. A esto se le llama violencia institucional y tiene muchas caras: censura disfrazada de neutralidad, cancelación disfrazada de prudencia, la soledad disfrazada de protocolo, el silencio cómplice ante los abusos sexuales, y la violencia digital, esa forma nueva de linchamiento que busca callar nuestras voces a golpe de tuit, de amenazas y de odio organizado.</seg>
+          <seg>Lo que me ha sostenido todo este tiempo ha sido mi red de cuidado: mi hermana, mi familia; mis comadres y amigas como Celia, que están aquí hoy; los cientos de personas que siguen contando conmigo para trabajar con adolescentes; las maestras que me escriben diciendo: “tu monólogo aquí salvó la vida”; las adolescentes que me abrazan después de una función y me dicen: “me pasó lo mismo”; las mujeres que encontraron en mi historia una palabra para la suya... Eso es cultura: una herramienta para reparar, para pensar, para sanar. Y, sin embargo, demasiadas veces se nos trata a las artistas como si fuéramos un riesgo que hay que gestionar y no una riqueza que hay que cuidar.</seg>
+          <seg>Por eso quiero aprovechar este espacio al que tanto he deseado venir para hacer propuestas concretas: reconocimiento institucional del valor del arte feminista y de las creadoras que trabajan por los derechos humanos; que no se nos silencie por incomodar; protección efectiva frente a la censura, el acoso, los abusos sexuales y la violencia digital en el ámbito cultural; protocolos claros y con acompañamiento especializado; formación en igualdad y violencia de género en todas las instituciones culturales, desde la programación hasta la gestión; apoyo real a las mujeres artistas; financiación estable; espacios seguros de creación; redes de acompañamiento y cuidado; defensa pública de la libertad artística cuando se ataque a ese discurso feminista o se intente cancelar una obra o a un artista por denunciar, porque el silencio institucional también es una forma de violencia.</seg>
+          <seg>Termino con una convicción profunda: la cultura no solo refleja el mundo, lo transforma. Y si queremos una sociedad libre de violencia machista, necesitamos una cultura que no tenga miedo a mirar de frente; una cultura que escuche, que abrace, que eduque; una cultura que no se cancele, sino</seg>
+          <seg>que dialogue; que no se castigue a las mujeres por hablar, sino que las proteja por hacerlo. Porque no solo duelen los golpes -me dijo así mi primera psicóloga-: duelen las puertas que se cierran, los contratos que se rompen, las instituciones que callan; duelen los abusos silenciados, la censura disfrazada de prudencia y el acoso digital que deshumaniza, y las heridas que se cubren con aplausos; y también duelen los silencios que todavía nos piden. Pero aquí estoy y ya no vivo en Madrid: vivo felizmente en Cádiz.</seg>
+          <seg>Seguimos porque no me van a callar; porque mi voz, como la de tantas, no habla por mí: habla por todas. Muchas gracias por escucharme con el corazón, señorías.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="28480" />
+          <seg>Muchas gracias, señora Palenciano.</seg>
+        </u>
+        <u who="#miembro-de-la-cooperativa-gerundio-s-coop-palenciano-jodar" ana="#regular #turno.intervencion" xml:id="u20">
+          <pb n="28480" />
+          <seg>Gracias, señor presidente. No sabía que no había que aplaudir. Como vengo del teatro... perdón.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="28480" />
+          <seg>Muy bien. Informarles también... que estoy viendo que hay gente que está usando los teléfonos. No se pueden hacer fotografías. Lo digo... no lo sabían pero se lo cuento, ¿de acuerdo? Tiene la palabra la señora Velasco, del Grupo Parlamentario Vox.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u22">
+          <pb n="28480" />
+          <seg>Muy buenos días. Muchas gracias, señora Palenciano, por comparecer usted aquí. La primera pregunta que le quería hacer es qué tiene que ver su intervención con el estado de las artes escénicas, porque en toda su intervención... vamos, en toda no, pero en la inmensa mayoría, solo ha hablado usted de sí misma. Se debe querer muchísimo. Yo me alegro de que se quiera usted tanto.</seg>
+          <seg>Dice que la democracia se debilita porque a usted la censuran. Yo creo que en este momento en España estamos viviendo una situación en la que la censura viene exactamente del lado contrario, porque se aprueban leyes que censuran la libertad de expresión y la libertad de pensamiento; y saben muy bien a lo que me estoy refiriendo: a la famosa Ley de Memoria Democrática, que impone una única visión de la historia reciente de España. ¿Usted cree de verdad que representa la sensibilidad de todas las mujeres? Porque yo no me siento representada por lo que usted ha dicho, en absoluto. Me imagino que se alegrará muchísimo de que no me sienta representada. Yo también me alegro, la verdad.</seg>
+          <seg>Yo creo en los hombres. Me parece que los hombres son personas como nosotras, y creo que no tiene que haber una guerra de sexos y que lo que tenemos que hacer es llevarnos bien; y que situaciones particulares, tristes, dolorosas y que deben, por supuesto, tener una consecuencia legal en el caso de que se cometan delitos, no implican que todos los hombres sean malos, en absoluto. Hay hombres estupendos, igual que hay mujeres estupendas y mujeres malvadas. Hay de todo en la viña del Señor.</seg>
+          <seg>En fin, usted habla de derechos humanos y yo me pregunto: ¿derechos humanos de quién? Porque también los niños manipulados por sus madres tienen sus derechos humanos, que a veces son conculcados precisamente por sus propias madres.</seg>
+          <seg>Y me alegro mucho de que diga usted que el arte es política, lo queramos o no, y pido aquí al resto de grupos que tomen nota de lo que dicen las activistas.</seg>
+          <seg>A mí me parece que quien odia, de verdad -por lo menos, es lo que ha transmitido en esta comparecencia- es usted; y a lo mejor el linchamiento digital no solamente se comete desde un lado sino que, efectivamente, las redes sociales se han convertido en un foro de insultos que verdaderamente es muy lamentable.</seg>
+          <seg>Yo creo sinceramente, en Vox creemos que hay que proteger a los adolescentes de las personas que transmiten odio y resentimiento y de las que quieren hacer activismo ideológico con ellos. O sea, a los adolescentes, en los institutos y en los colegios, hay que enseñarles geografía, historia, música, matemáticas..., pero no hay que llenarles la cabeza de ideas en muchos casos sectarias, sinceramente.</seg>
+          <seg>Usted dice que se enamoró del teatro como herramienta transformadora, que hace activismo, feminismo y sororidad entre las mujeres. Yo le agradezco su sinceridad, porque es verdad que hay otras personas que hacen lo mismo pero intentan disimular. Por lo menos usted va a las claras, y ya sabemos quién es y lo que hace y lo que pretende.</seg>
+          <seg>A mí, su trayectoria previa también me sitúa en su actitud vital, porque que su reconocimiento y aceptación por parte del público empezase en casas okupas significa que le parece a usted fenomenal la okupación y que no respeta la propiedad privada. Eso, francamente, la define también a usted.</seg>
+          <seg>Ha actuado en salas como el Teatro del Barrio de Madrid, y quiero decir aquí públicamente que el Teatro del Barrio ha obtenido subvenciones de la Comunidad de Madrid desde el año 2021 de 229.971 euros, para que lo sepamos. Y sus premios vienen de colectivos de mujeres 8 de marzo, y del Ministerio de Igualdad y la Delegación del Gobierno.</seg>
+          <seg>Usted forma parte de la cooperativa Gerundio, que es un espacio para el desarrollo de proyectos culturales. Le quería preguntar qué proyectos han llevado ustedes a cabo en la Comunidad de Madrid y si han recibido alguna subvención.</seg>
+          <seg>Yo lamento muchísimo que usted haya sufrido violencia machista, lo mismo que lo lamento de cualquier otra mujer, y creo que contra la violencia machista, efectivamente, debemos luchar como sociedad, pero eso no significa, como ya le he dicho antes, que tengan o que tengamos que criminalizar a todos los hombres.</seg>
+          <seg>¿Nos podría detallar usted cuál ha sido su colaboración con el Teatro del Barrio, aparte de la obra Arrancamiento, que han representado ustedes allí?</seg>
+          <seg>Y respecto a lo que usted denomina “madres protectoras”, yo creo que, abiertamente, usted está cuestionando al Poder Judicial, a las sentencias judiciales y al cumplimiento de las sentencias. Usted misma ha dicho que hay jueces que perpetúan la tortura de denuncias de violencia falsas y que la madre es malvada, y la criatura debe ser apartada de quien la protege y condenada a vivir con su</seg>
+          <seg>abusador. Pues, francamente, cuestionar de esa manera a los jueces a mí me parece gravísimo, gravísimo. ¿Niega usted el valor de las sentencias judiciales y su cumplimiento? ¿Lo niega? Pues eso... el Poder Judicial es un pilar básico y esencial de la democracia, esa democracia que usted dice que se debilita con la violencia machista. Pues la democracia se debilita muchísimo más si no se respeta al Poder Judicial.</seg>
+          <seg>Y ahora me voy a dirigir a las señorías del PP. Miren ustedes, cuando desde Vox les repetimos una y otra vez que no se dejen infiltrar por los activistas políticos disfrazados de artistas, nos referimos a personas como doña Pamela, que reconoce abiertamente para qué considera ella que sirve la cultura.</seg>
+          <seg>Ustedes dicen que esta comunidad promueve la excelencia y la creatividad frente a la propaganda, con una política cultural que hace frente a la ideologización y a la politización; y, por otra parte, justifican su dejación en impedir que con los impuestos de los madrileños se haga activismo político e ingeniería social en la libertad de expresión. Pues miren, de verdad... Iba a poner varios ejemplos de obras que se representan en la Comunidad de Madrid con dinero de nuestros impuestos, pero, mire, eso lo voy a dejar para otra Comisión de Cultura en la que creo que debemos analizar esta cuestión.</seg>
+          <seg>Simplemente, quiero dar las gracias a la señora Palenciano por comparecer hoy aquí, porque nos ha aclarado usted muchas cosas; y ya sabe que tiene usted las puertas abiertas en esta comunidad para hacer sus montajes activistas con el inestimable apoyo de la Consejería de Cultura, que garantiza su libertad para que, con nuestro dinero, siga usted transformando la sociedad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="28482" />
+          <seg>Muchas gracias, señora Velasco. Pasamos entonces al siguiente grupo parlamentario, y en este caso será el PSOE. Tiene la palabra la señora Raquel Barahona Noriega.</seg>
+        </u>
+        <u who="#barahona-noriega" ana="#regular #turno.intervencion" xml:id="u24">
+          <pb n="28482" />
+          <seg>Gracias, presidente. Buenos días, señora Palenciano. Permítame que me dirija unos segundos a la señora Velasco. Ella ya sabe de sobra que no compartimos su intervención, pero sí que me parecen muy graves unas palabras que ha dicho. No puede ser que pongamos el foco en las familias hablando de que quieren influir en sus hijos y luego, sin embargo, apoyemos a esas mismas familias cuando toman decisiones por sus hijos o por el resto de adolescentes cuando van a manifestarse a las puertas de las clínicas IVE o cuando llevan a sus hijos a terapias de conversión. ¿Ahí sí se puede influir en las familias? Desde luego, la doble vara de medir que tienen ustedes no es compartida ni mucho menos por este grupo.</seg>
+          <seg>Y ya sí -disculpe esta interrupción-, gracias por acompañarnos en esta comisión; gracias por su trabajo, por su voz, por su compromiso, no solo por su labor artística sino también por su papel para despertar conciencias, como profesional que utiliza el arte para transformar a la sociedad, para educar y para cuestionar la violencia estructural que sufrimos las mujeres y que muchas veces se quiere invisibilizar. Su presencia aquí es en sí misma un acto político en el mejor sentido de la palabra: el deponer a la cultura al servicio de la ciudadanía.</seg>
+          <seg>Desde luego, la campaña de acoso y derribo que ha sufrido usted es una prueba más de todos los tipos de violencia que sufrimos las mujeres continuamente. Desde el Grupo Parlamentario Socialista queremos agradecerle su intervención, porque pone sobre la mesa la realidad a la que nos tienen acostumbradas y que el Gobierno de la Comunidad de Madrid se empeña en ignorar. Y es que el sector de las artes escénicas sigue siendo un espacio profundamente machista, y no por falta de talento, no por falta de público, no por falta de creatividad -de eso, Madrid va sobrada-, sino por la falta de apoyo institucional. En nuestra región, miles de profesionales del teatro, de la danza, del circo, de las artes viven en una precariedad continua. La intermitencia laboral, la ausencia de contratos estables, la falta de espacios públicos para ensayos o para exhibición se han convertido en una norma o, como dice usted, en la censura continua. Ser mujer en el ámbito de la cultura sigue siendo todavía hoy una carrera de obstáculos. Las creadoras, intérpretes, gestoras, técnicas, se enfrentan a la precariedad, a la invisibilización y a una brecha de género que atraviesa todos los niveles, desde el sueldo hasta la presencia en los espacios de decisión y programación. Las mujeres llenan las aulas de las escuelas artísticas pero siguen siendo una minoría en la dirección de museos, teatros, festivales; y cuando logran hacerse con un hueco, deben hacerlo el doble de bien para ser reconocidas la mitad. Y no hablemos de si se plantean ser madres.</seg>
+          <seg>La cultura, que debería ser un motor de igualdad y espejo de la sociedad que queremos construir, no puede seguir reproduciendo desigualdades que ya no tienen cabida en el siglo XXI, y una vez más, como decía anteriormente, el Gobierno regional mira hacia otro lado. No hay una estrategia autonómica para el fomento de las artes escénicas y el apoyo a las mujeres; no hay una planificación cultural que tenga en cuenta todo el territorio de la región. Porque, si además hay desigualdad entre hombres y mujeres, también hay una enorme desigualdad entre el centro y la periferia. La cultura sigue concentrándose en unos pocos espacios del centro de Madrid mientras muchos municipios carecen de una oferta pública estable o de recursos para poder sostenerla. Y es que el modelo cultural de nuestra región en Madrid se basa en una idea muy clara: la cultura como escaparate, como consumo y como un evento rentable, no como lo que debería ser, que es un derecho para los ciudadanos y las ciudadanas, un motor de cohesión y una herramienta de pensamiento crítico. Han convertido la cultura en un producto de marketing institucional vinculado al turismo de masas, a la foto y al titular, mientras el tejido real, las compañías pequeñas, las cooperativas o los artistas independientes, sobreviven con contratos precarios y subvenciones insuficientes. Los grandes festivales y macroeventos reciben el foco, la inversión y la intención mediática y, en cambio, los proyectos que nacen desde la base, los que trabajan en las comunidades con jóvenes, con barrios, se quedan fuera del radar.</seg>
+          <seg>Y cuando hablamos de infraestructuras culturales públicas, el problema es aún mayor. Y es que la privatización y la externalización se han convertido en la norma. Espacios que deberían ser públicos, abiertos y gestionados desde los espacios públicos acaban en manos de empresas privadas o fundaciones que priorizan la rentabilidad económica frente al valor social y educativo que puede tener el arte.</seg>
+          <seg>Y, mientras tanto, presumimos de libertad cultural, pero esa libertad es en realidad la libertad del mercado, no la de los creadores. Se olvidan de que la cultura no florece sin un apoyo público, sin</seg>
+          <seg>políticas activas y sin estabilidad para quienes la sostenéis. Porque no se puede vivir de la cultura cuando no se puede vivir en la cultura, sin seguridad social, sin cotizaciones suficientes, sin compatibilidad con prestaciones, sin espacios públicos de creación.</seg>
+          <seg>Y frente a esto, por suerte, el gobierno de España ha puesto en marcha el estatuto del artista, una reivindicación que ha sido histórica en el sector; se ha trabajado para garantizar la compatibilidad entre la creación y la percepción de prestaciones; para mejorar la fiscalidad del trabajo cultural; para reconocer la intermitencia y proteger la carrera de profesionales. Sin embargo, aún queda mucho trabajo por hacer y creemos que desde la Comunidad de Madrid no se han sabido aprovechar estas herramientas ni complementarlas con políticas propias. Y el resultado que tenemos es una región que lidera el producto interior bruto cultural de España pero donde la precariedad también lidera los rankings; una región donde hay talento de sobra, pero falta voluntad; donde los profesionales pedís diálogo y el Gobierno responde con silencio o con censura; donde la cultura se utiliza como un escaparate turístico -lo decía antes- mientras se desmantelan los programas de medición cultural, los proyectos educativos o las residencias artísticas en los barrios.</seg>
+          <seg>Por suerte, el resto de grupos tenemos una visión muy distinta. Creemos en la cultura entendida como un derecho y como un servicio público, y por eso queremos proponer que haya un plan estratégico de artes escénicas que garantice esa financiación plurianual, estabilidad a las compañías y una distribución territorial justa. Queremos que se impulsen programas de medición cultural, que acerquen el teatro, la danza y los circos a los centros educativos, a los barrios, a las zonas rurales; porque sin cultura no hay democracia, porque los escenarios también son espacios de resistencia, de memoria, de igualdad; porque detrás de cada función, de cada ensayo, hay personas que trabajan, que pagan impuestos, que forman parte de nuestro tejido y que merecen un Gobierno que las respete.</seg>
+          <seg>Por eso queremos agradecer de nuevo su intervención y la de tantas creadoras que con enorme esfuerzo mantenéis viva la escena madrileña a pesar del abandono institucional. Somos muchas las mujeres, por suerte, que sí nos sentimos representadas -quédese con ello- y que sí creemos en otro tipo de cultura, que sea amplia, libre, inclusiva y que ponga a las mujeres en el lugar donde deben estar. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="28484" />
+          <seg>Muchas gracias, señora Barahona. A continuación tiene la palabra el Grupo Parlamentario Más Madrid, doña Marisa Escalante; muchas gracias.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u26">
+          <pb n="28484" />
+          <seg>Buenos días. Muchas gracias, presidente. Bienvenido a esta Comisión de Cultura; le deseo muchos aciertos en su labor como presidente de esta comisión.</seg>
+          <seg>Y, sobre todo, muchísimas gracias a la señora Palenciano por estar hoy aquí; gracias por su voz, por su presencia y por su valentía. Nosotras sabemos especialmente lo que significa que estés sentada en esta comisión y por eso te hemos invitado y te acuerpamos de corazón; porque esta misma Asamblea, con el Partido Popular al frente y con la señora Ayuso como presidenta de la comunidad, te vetó, te canceló y te expulsó literalmente a la calle, obligándote a hacer tu monólogo No solo duelen los golpes a las puertas de esta institución. Aquella escena de 2020 fue vergonzosa: una artista teniendo</seg>
+          <seg>que representar su obra en la calle porque en la Asamblea de Madrid no se toleraba escuchar hablar de violencia machista. Por eso, que hoy estés aquí, cinco años después, no es solo un acto político: es un acto de reparación democrática; de reparación para ti como mujer, como artista, y también para todas las creadoras y artistas que fueron y siguen siendo canceladas por hablar de la verdad.</seg>
+          <seg>Porque sí, en la Comunidad de Madrid se cancela a artistas y a creadoras. Y también, aquí hay que señalar a Vox, que desde que entró en gobiernos locales y autonómicos, con la complicidad del Partido Popular, empezaron a censurar: Orlando, de Virginia Woolf; Buzz Lightyear, la película de Disney, que se censuró porque dos mujeres -¡oh, qué horror!- se daban un beso; La villana de Getafe, de Lope de Vega; Paco Rabal y Asunción Balaguer, en Alpedrete... La señora Ayuso fue la precursora de toda esta ola de censuras, con Santa Teresa de Jesús, de Paco Bezerra, que no pudo ver la luz en un teatro público. La derecha y la ultraderecha juntas para censurar lo que les incomoda, para marcar la agenda cultural y censurar aquellas representaciones sociales y artísticas que consideran fuera de su marco ideológico. Y si no, que se lo digan a Nacho Duato, un artista de prestigio internacional al que, desde que publica vídeos contra la señora Ayuso, ejerciendo su derecho de libertad de expresión y además diciendo verdades como puños, se le cancelan espectáculos en los Teatros del Canal y se le veta para comparecer en esta Comisión de Cultura. ¿Acaso es que le tienen miedo a Nacho Duato? ¡Qué vergüenza y qué barbaridad, señorías del Partido Popular!</seg>
+          <seg>Me preocupa especialmente esto de las censuras y de que los poderes políticos tutoricen la cultura, más aún cuando las direcciones artísticas de la Comunidad de Madrid y del Ayuntamiento de Madrid están elegidas a dedo; ni un solo concurso público. Esto es muy peligroso y hay que decirlo una y otra vez. Se veta y se cancela a las incómodas para la señora Ayuso, a las que hablan de derechos, a las que nombran las violencias machistas y también a las que ondean banderas de Palestina. Porque aquí, según parece, hay verdades que ofenden y causas que incomodan.</seg>
+          <seg>Cuando una artista como Pamela es silenciada por decir “no solo duelen los golpes”, no se está censurando un monólogo. Se está censurando una verdad colectiva, la de miles de mujeres que viven con miedo, con culpa y con cicatrices invisibles. Tu presencia hoy aquí, pamela, dignifica por fin esta comisión y nos recuerda algo esencial: que la cultura también es un espacio de resistencia y que defenderla con perspectiva feminista es una obligación democrática que tenemos las mujeres. Porque el teatro, las artes escénicas, la cultura en su sentido más profundo, no son un entretenimiento: son identidad, son pertenencia y son dignidad; y tú, Pamela, encarnas todo eso: dignidad. Tu trabajo, tu palabra y tu trayectoria son la demostración de que el arte puede ser pedagógico, transformador y profundamente político.</seg>
+          <seg>Si hay una palabra que define la situación actual de la Comunidad de Madrid, esa palabra es retroceso. La Comunidad de Madrid está atravesando un retroceso serio en igualdad, en cultura y en derechos fundamentales. ¿Cómo es posible que lleven desde 2021 con la estrategia contra la violencia de género caducada y sin prorrogarla, en una comunidad que es la tercera de España con más delitos sexuales en todo el país? La única comunidad autónoma donde no hay ley de igualdad, en una región donde las denuncias por violencia machista no paran de crecer -un 6,6 por ciento en 2024-, con más</seg>
+          <seg>de 32.000 casos cada día; donde cada día, 88 mujeres madrileñas denuncian a su agresor. Sin olvidar a todas aquellas mujeres que, por distintas razones, no pueden denunciar; mujeres en situación administrativa irregular, por ejemplo. A esto se suma el hecho vergonzoso de que el presupuesto de la Comunidad de Madrid en materia de igualdad año tras año sufre recortes y depende casi en su mitad de fondos estatales. Así que cuando el Partido Popular habla de su apuesta por la igualdad, conviene traducir: al Partido Popular no le importan las mujeres.</seg>
+          <seg>Pero es que, si ponemos el foco en la prevención, el panorama es peor: Ayuso ha fulminado la prevención y la educación sexual integral en los centros escolares, pasando de 4.740 actividades de sensibilización...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="28486" />
+          <seg>Señora Escalante, discúlpeme que le interrumpa. El asunto es hablar de las artes escénicas. Si quiere, se lo leo. Porque, a ver... alguna contextualización puede hacer usted; pero, claro... veo que ha cogido un camino que no tiene nada que ver con la comparecencia. Mire: “situación actual del sector de las artes escénicas”, y está hablando de otra cosa. Le pido por favor que se atenga y vuelva a lo que la compareciente ha venido.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u28">
+          <pb n="28486" />
+          <seg>Señor presidente, estoy poniendo en contexto... para hablar de cultura, estoy hablando del contexto en el que nos encontramos en la Comunidad de Madrid.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="28486" />
+          <seg>Sí, lo que pasa es que...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u30">
+          <pb n="28486" />
+          <seg>Pero sí, me atengo; no se preocupe.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="28486" />
+          <seg>Gracias.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u32">
+          <pb n="28486" />
+          <seg>Como le decía, hemos pasado de 4.740 actividades de sensibilización a 30 actividades en 2025, y eso, a pesar del aumento de menores agresores en contextos escolares, chicos de 14, 15 o 16 años. ¿Qué broma de mal gusto es esta? ¡Treinta talleres para millones de adolescentes en un contexto en el que las redes sociales reproducen mensajes machistas y violencia con total impunidad! Este es el resultado del negacionismo de Ayuso. Porque la presidenta ha decidido callar. Calla ante las violencias sexuales, calla ante las familias monomarentales y calla ante los cuidados, esa gran tarea invisible que miles y miles de mujeres sostenemos, sin ningún respaldo, por cierto.</seg>
+          <seg>Pero es que este retroceso, señor presidente, no es solo en igualdad. También es un retroceso cultural, porque la política cultural del Partido Popular sigue el mismo patrón: retrocesos en derechos culturales. La Comunidad de Madrid dedica solo el 1,05 por ciento del presupuesto autonómico a cultura, muy por debajo del 2 por ciento recomendado por el Parlamento Europeo y, aun así, presumen de ser capital cultural. Lo que no cuenta la señora Ayuso es que ese capital se sostiene sobre la precariedad de artistas y creadores. Ayuso ha convertido la cultura en una herramienta de propaganda. Donde debería haber derechos culturales hay macroeventos; donde debería haber planificación hay dedazos y una red clientelar opaca; donde debería haber descentralización hay abandono territorial. Mientras en el mundo se celebran foros como Mondiacult, que debaten sobre el acceso a la cultura y los derechos</seg>
+          <seg>culturales, aquí, en Madrid, el consejero de Cultura se permite decir que los derechos culturales son una falacia. Aquí, en Madrid, se invierten más de 7 millones de euros en toros mientras se deja fuera de los presupuestos de cultura a los grandes museos nacionales. Lo que es una falacia es llamar política cultural a financiar la tauromaquia con millones de euros y negar ayudas a la danza, al cine, a la música, al teatro, al sector del libro, a la creación feminista y al arte comunitario. La única verdad sobre el sector cultural es que está exhausto y precarizado y que se sostiene a pesar del Gobierno, no gracias a él.</seg>
+          <seg>Miren, según el informe ¿Dónde están las mujeres en las artes escénicas?, elaborado por la Fundación SGAE y la Asociación Clásicas y Modernas, solo 1 de cada 4 obras representadas en España fue escrita por mujeres y apenas un 31 por ciento estuvo dirigida por una mujer. En la Comunidad de Madrid, las creadoras, las técnicas, las compositoras, las guionistas siguen siendo minoría en las programaciones institucionales, y lo que es peor: cuando alzan la voz para denunciar acoso o desigualdad, se las tacha de conflictivas o se las borra de la agenda, o directamente, como hicieron con Pamela, se las cancela. El informe Después del silencio, elaborado por la Asociación de Mujeres Cineastas CIMA, lo dice bien claro: el 80 por ciento de las mujeres en el sector audiovisual ha sufrido o presenciado algún tipo de violencia sexual o de poder; 8 de cada 10 mujeres. Y sin embargo, la Comunidad de Madrid no tiene ni un solo protocolo para prevenir las violencias machistas en el ámbito cultural. Frente a esto, el Ministerio de Cultura ya ha dado pasos claros: el Plan de Igualdad en la Cultura 2024-2026, con 46 medidas que abordan igualdad de oportunidades, visibilidad, formación y violencias machistas. Pero aquí, en Madrid, ni siquiera existe una hoja de ruta autonómica.</seg>
+          <seg>Señorías, mientras el ministerio impulsa unidades de prevención, aquí, la presidenta Ayuso es más de celebrar premios taurinos. Mientras el Estado diseña un plan estratégico para corregir la brecha de género en la cultura, la comunidad sigue negando que exista. Por eso, escuchar voces hoy como las de Pamela Palenciano es tan necesario, porque su voz representa a las mujeres artistas que el sistema cultural de Ayuso ignora y porque su presencia recuerda que no hay cultura sin igualdad ni igualdad sin cultura.</seg>
+          <seg>Frente a este panorama de retrocesos, desde Más Madrid tenemos alternativas, propuestas y un modelo claro de política cultural feminista, de derechos y de cuidados; un modelo que se construye sobre tres palabras esenciales: igualdad, dignidad y libertad. La libertad de verdad, la que amplía derechos, no la que los recorta. Y para avanzar hacia esa libertad real, hacen falta políticas concretas. Por eso les proponemos dos instrumentos fundamentales: un plan de igualdad en la cultura de la Comunidad de Madrid y una unidad de prevención y atención contra las violencias machistas en el sector cultural; un proyecto para construir una cultura madrileña libre de violencias, igualitaria y segura, donde las mujeres puedan crear, participar y trabajar en condiciones dignas; un plan que garantice la igualdad real de oportunidades.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="28487" />
+          <seg>Ha agotado su tiempo ya.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u34">
+          <pb n="28487" />
+          <seg>Vale, voy terminando. Señorías, como dice Pamela, no solo duelen los golpes. Está llamando al cuerpo, al lenguaje y al testimonio. Y eso, aunque a ustedes</seg>
+          <seg>les incomode, es cultura; una cultura que interpela, que exige y que transforma. Por eso, que Pamela Palenciano esté hoy aquí es un acto de reparación, porque su voz fue cancelada, pero su palabra sigue viva en la calle, en los institutos, en los teatros independientes, en la memoria de una generación de jóvenes que ha aprendido con ella que el amor no tiene por qué doler.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="28488" />
+          <seg>Muchas gracias.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u36">
+          <pb n="28488" />
+          <seg>Hoy su voz, la de Pamela, vuelve al lugar del que fue expulsada. Sí, ya termino. Vuelve para recordar que el arte no es neutro...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="28488" />
+          <seg>Tiene que...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u38">
+          <pb n="28488" />
+          <seg>..., que la cultura no es un escaparate y que el feminismo dignifica a todas las mujeres. Desde Más Madrid, Pamela, te damos las gracias por tu valentía...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="28488" />
+          <seg>Ya tiene que terminar.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u40">
+          <pb n="28488" />
+          <seg>..., por tu voz, por seguir subiéndote al escenario cada día...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="28488" />
+          <seg>Señora Escalante, a ver, por favor...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u42">
+          <pb n="28488" />
+          <seg>..., para recordarnos que la cultura puede doler, pero también puede curar. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="28488" />
+          <seg>Señora Escalante, le he dado un minuto y pico de más.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u44">
+          <pb n="28488" />
+          <seg>Bueno, también me había quitado tiempo porque me ha parado antes.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="28488" />
+          <seg>No le he quitado tiempo, lo hemos parado. Le pido por favor que se atenga a los tiempos porque, si no... Imagínese que cada uno va extendiéndose. Una cosa es cerrar una idea y otra cosa es extenderse un minuto y pico. Tiene la palabra la señora Pasarón por un tiempo de diez minutos.</seg>
+        </u>
+        <u who="#pasaron-gonzalez" ana="#regular #turno.intervencion" xml:id="u46">
+          <pb n="28488" />
+          <seg>Gracias, presidente. Gracias, señora Palenciano, por estar hoy aquí. Quiero empezar lamentando la mala educación del Grupo Más Madrid, en especial de su portavoz, Marisa Escalante, que ha vuelto a demostrar su arrogancia y su falta de respeto por la Asamblea de Madrid y por el resto de grupos que representamos a todos los madrileños. Mire, usted lleva su mezquindad política hasta el mismo asiento; una falta de respeto que demuestran también con ese bulo del veto a Pamela Palenciano. Yo entiendo que, para usted, la política es un timo constante, pero ¡tápese un poco las vergüenzas! Porque que la señora Palenciano esté hoy aquí demuestra que no hay veto alguno, aunque eso no lo puedan soportar y tengan que seguir mintiendo, que es lo único que saben hacer. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="28489" />
+          <seg>A ver, por favor... Perdone un segundo, señora Pasarón. Usted va a tener diez minutos para responder tranquilamente; apunte cosas y cuando la señora Pasarón... (Rumores.) Gracias. Nada, no se preocupe.</seg>
+        </u>
+        <u who="#pasaron-gonzalez" ana="#regular #turno.intervencion" xml:id="u48">
+          <pb n="28489" />
+          <seg>Señora Palenciano, mire, ha hablado usted de los abusos en los espacios culturales, ha hablado de estructuras que castigan a quien habla y no a quien sufre los abusos, y creo que eso suena demasiado a lo que hace Más Madrid. Yo no sé si sabe usted qué grupo le ha traído a hablar: un grupo que dejó claro su desprecio absoluto a la mujer tapando los presuntos abusos de su líder, que conocían, y denigrando a su compañera, portavoz de mujer, a la que tomaron de chivo expiatorio. Yo no sé si eso concuerda, señora Palenciano, con lo que usted defiende, pero creo que no. ¿Usted cree que obraron bien? Usted cree que silenciar obras de arte es condenable, ¿pero no lo es mucho más silenciar abusos sexuales porque no conviene dañar la imagen del líder? ¿Eso no es también violencia institucional?</seg>
+          <seg>Bueno, señorías de Más Madrid... constatamos una vez más, con esta comparecencia y con su intervención, que para ustedes la Comisión de Cultura no es más que un escaparate, un instrumento al que vienen a burlarse de todos los madrileños o a intentar fanatizarlos. Con el pretexto que sea - hablar de la gordofobia en producciones audiovisuales, del racismo en los museos o de cualquier otro asunto-, traen a comparecientes que solo sirven a un discurso falaz, manipulador, guerracivilista y que usa la cultura como arma de discordia y confusión en esa España de los muros que ustedes quieren.</seg>
+          <seg>Esta vez, señorías, se trataba de hablar de las artes escénicas en Madrid, pero, para sorpresa de nadie, han decidido emplear esta iniciativa para hablar de cuestiones que nada tienen que ver con ello. Señorías de Más Madrid, lo que hacen ustedes es ningunear a todas esas personas que dedican su vida al teatro, al circo, a la danza, a la música o a las artes plásticas. Quieren poner las artes al servicio de sus ideologías políticas excluyentes en lugar de hacer política al servicio de las artes y que estas lleguen a todos, y que cualquiera con vocación y talento pueda ejercerlas en libertad.</seg>
+          <seg>Señora Palenciano, yo entiendo que usted viene aquí a hacer publicidad de obras como la que va a representar hoy en el Ayuntamiento de Villanueva de Perales. Usted es muy libre de representar lo que le parezca oportuno y cualquiera debería poder representar sus propuestas escénicas en libre concurrencia de los recursos públicos, y debemos cuidar también especialmente la calidad de lo que se lleva a los colegios y según para qué edades. Me preocupa que en sus obras se ensalce a las llamadas “madres protectoras”, un grupo de mujeres que secuestran a sus hijos para alejarlos de sus padres, denunciándolos por maltrato o abusos sexuales, siempre con el mismo patrón: denuncias desestimadas, rechazo a las vacunas, dietas estrictas y negativa a escolarizar a los niños. Ese es el perfil de un movimiento que utiliza el lenguaje del feminismo radical para justificar actuaciones al margen de la ley, y no todo vale; y si hay que ser libre para hacer teatro, también debemos ver qué se ofrece con dinero público y para qué edades.</seg>
+          <seg>En sus espectáculos, que usted ha defendido como herramienta educativa dirigidos a adolescentes, se transmite una visión del mundo dividida entre opresores y oprimidas, entre hombres</seg>
+          <seg>violentos y mujeres víctimas; un mensaje que fomenta el miedo, el resentimiento y la desconfianza entre los sexos. Se justifica incluso la violencia contra los hombres. Se caricaturiza a los chicos como orangutanes y se invita a las alumnas a pensar que el amor es peligroso y que deben vivir con miedo. Es comprensible que muchos padres, profesores y alumnos hayan protestado, no por censura sino por responsabilidad; porque no es lo mismo representar un monólogo de activismo en un teatro ante adultos que hacerlo en un centro educativo, ante menores de edad. Mire, las artes son libres, la crítica a esas artes ha de serlo también, y además, está la responsabilidad de las artes dirigidas a menores con fines educativos y dinero público.</seg>
+          <seg>La Comunidad de Madrid, con gobiernos del Partido Popular, es la región más libre de España y de Europa para el ejercicio de las artes escénicas. La señora Palenciano, que hoy viene aquí a quejarse de las políticas culturales de la Comunidad de Madrid, esta misma tarde, como he dicho, actúa en nuestra región y este mes que viene tiene programados varios espectáculos en el Teatro del Barrio. Entonces yo le pregunto: ¿dónde está la censura de la que habla? Lo que hay es libertad: libertad para crear, para representar, para opinar, también para criticar al Gobierno de la Comunidad de Madrid desde un escenario madrileño o, por supuesto, desde esta misma Asamblea. Aquí no se pide filiación ideológica ni el carné ni el certificado de nacimiento en la región a nadie para abrirles los escenarios, concurrir a una subvención ni para premiar su trabajo, y muy pocos gobiernos pueden decir esto. Madrid es la región que más espectáculos escénicos representa cada año en sus teatros públicos y privados.</seg>
+          <seg>La comunidad mantiene un compromiso claro con el apoyo a los artistas, a los técnicos, a los empresarios y a los estudiantes de estas disciplinas, y cuidamos también del público en todas sus variedades, a todas las edades. Se hace con criterios profesionales, de pluralidad, libertad y respeto por el derecho administrativo, y no ideológicos, apostando por el talento y la calidad, no por la propaganda. El Gobierno de la Comunidad de Madrid tiene una verdadera política cultural, que además funciona; es la más eficaz y abierta. Y eso, señorías, es lo que les molesta, lo que no toleran. Pensaban que las artes escénicas eran su cortijo, que la cultura era de lo que llamaban la izquierda. Pues no: hay una verdadera política pública de la cultura en la Comunidad de Madrid, que es una gran potencia cultural en calidad, en cifras y en igualdad de oportunidades.</seg>
+          <seg>Mientras ustedes se dedican a señalar, en Madrid defendemos la libertad. Defendemos a los artistas, con programas de residencias, becas y ayudas a la producción. Los teatros de la Comunidad de Madrid están abiertos a todos, de cualquier forma de pensar, estilo, de cualquier rincón de la comunidad y de todas las regiones de España. El consejero Mariano de Paco está haciendo realidad que en los escenarios de la Comunidad de Madrid sea posible lo que es una realidad en las series: unir al público y a los creadores y la industria en español a ambos lados del Atlántico. Ya es una realidad que compartimos escenarios con Hispanoamérica mientras seguimos disfrutando una gran programación europea e internacional.</seg>
+          <seg>El consejero y el Gobierno de Isabel Díaz Ayuso apuestan por las industrias culturales, por que la danza, la música y el teatro lleguen a todos, en la política cultural más abierta, transparente y decidida</seg>
+          <seg>de las últimas décadas. Por eso, Madrid es la gran capital de las artes escénicas y sigue creciendo, entusiasmando y acogiendo, por mucho que les moleste. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="28491" />
+          <seg>Muchas gracias, señora Pasarón. Para finalizar esta comparecencia, tiene el turno la señora Palenciano por diez minutos; adelante.</seg>
+        </u>
+        <u who="#miembro-de-la-cooperativa-gerundio-s-coop-palenciano-jodar" ana="#regular #turno.intervencion" xml:id="u50">
+          <pb n="28491" />
+          <seg>Bueno. Muchas gracias, señor presidente. Yo la verdad es que estoy perpleja. No sé qué decir, porque veo, señorías, primero, que mi obra no la han visto -se nota un montón- y que se dedican a lo que pasó... Cuando digo que no vivo en la Comunidad de Madrid y me he ido a Cádiz a vivir... (Rumores.) Estoy hablando yo. Pues ya está; eso. Y está el PP. Además, Bruno es muy guay. Muy guay, Bruno; un tío simpatiquísimo; se nota que es andaluz y no madrileño. Para no entrar en esto, señorías, yo me he ido de Madrid por la censura y por las amenazas de muerte que se jalean desde este lugar; porque ustedes jalean aquí unas propuestas que los youtubers continúan, y que luego, a la que dicen “te vamos a pegar”, ustedes no ejecutan eso. Cuando he responsabilizado al Grupo Vox -y lo sigo haciendo- de todas las amenazas de muerte que he tenido, porque Alicia Rubio, la diputada, jaleó aquel tuit... Reitero, de verdad, reitero que ustedes son responsables porque son los que tienen este poder de estar aquí. Y estoy perdiendo las formas, señor presidente, porque estoy muy expuesta, muy expuesta, ahora mismo, frente... Dígame.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="28491" />
+          <seg>Lo entiendo muy bien, pero le pido por favor... Usted puede decir lo que quiera dentro del decoro y... no se vaya exaltando, porque al final va a ser peor.</seg>
+        </u>
+        <u who="#miembro-de-la-cooperativa-gerundio-s-coop-palenciano-jodar" ana="#regular #turno.intervencion" xml:id="u52">
+          <pb n="28491" />
+          <seg>Lleva usted razón. Luego hablaré, de todas formas, con mi terapeuta. Vale. Yo pierdo las formas y me exalto porque irme de Madrid no fue una decisión de decir: “ay, que...” No. Es que estaba tan harta de la violencia de esta... ¿cómo la llama usted? ¿Comunidad libre...? Estar yo en Villanueva de Perales ha costado años, que estaban empujando a que yo asistiera, como años lleva este grupo que yo viniera a comparecer aquí, cinco años después de ser vetada. Entonces, hija mía de mi vida... He venido cinco años después porque en el momento en el que me vetaron no me dejaban entrar aquí. Entonces, por favor...</seg>
+          <seg>Ustedes no ven la obra de teatro. Ustedes van como... bueno. Cuando he dicho lo de mi cumpleaños y lo de que fue en mi cumpleaños, señora de Vox, es que mucha gente de su partido investiga a través de pequeñas asociaciones, como Españoles contra la Corrupción... todas esas asociaciones pequeñitas que parece como que en una democracia libre... que tienen que ver con tentáculos de meter miedo a la gente que somos actrices y activistas. Yo puedo ser las dos cosas, ¿sí? Yo me he ido porque me he sentido censurada, vetada y ultrajada.</seg>
+          <seg>El Teatro del Barrio es un teatro independiente y mi relación con el Teatro del Barrio es que es mi casa. Yo trabajo allí, voy a taquilla... no sé qué quiere que le responda con mi relación con el Teatro del Barrio, Premio Nacional de Teatro el año pasado, por cierto; un teatro en el que hemos sido vetados varios artistas, no solo yo, por decir cosas que incomodan y cosas que hacen que el sistema</seg>
+          <seg>tiemble. Sí. Yo, a la vez que puedo ser vetada, puedo seguir trabajando. Por eso estoy aquí, señores del PP. Conviven las dos cosas, pero me he tenido que ir y pasar un proceso terapéutico inmenso, sí, y estar mal de salud muchísimo tiempo por tener que soportar amenazas de muerte que, les repito, vienen de youtubers, y de frases de youtubers con un discurso que se proporciona desde aquí, de discursos que hablan de democracia, de libertad y tal.</seg>
+          <seg>No voy a contestar sobre otras cosas que me querían... además que lo noto, porque me dicen: “gracias por venir, señora Palenciano”, y no me miran ni a los ojos y me miran desde un lugar que corporalmente... de verdad se lo digo, es tremenda la hipocresía que tienen. O sea, tremenda. Y estas señoras no son perfectas, ¿eh?, pero igual que yo tampoco lo soy, y acabo de perder las formas, señor presidente. Nadie es perfecto, pero tienen una forma de decir las cosas tan hipócrita, de verdad, a la hora de dirigirse a un artista, de hablar de que Madrid es un lugar abierto... ¿un lugar abierto para quién? Que yo vaya esta tarde a actuar ha costado años. ¡Que en Villanueva de Perales he estado sin trabajar mucho tiempo!</seg>
+          <seg>Y trabajar con adolescentes desde el teatro... pedagógicamente, yo estoy respaldada por muchísima gente. Ustedes me ven aquí sola, pero yo estoy respaldada por muchísima gente.</seg>
+          <seg>Y no voy a entrar a hablar mucho de las madres protectoras. ¡Vengan a ver la obra, mejor! En vez de hablar de ellas, ¡vengan a verla, que para eso está! Para que entiendan que desde el teatro sensibilizamos. Porque yo no soy política. Yo soy activista desde el teatro. Desde el teatro se hace política, y no tiene que ver con una ideología de un partido concreto poner mi cuerpo en un escenario, como hacen miles de artistas.</seg>
+          <seg>Y, luego, me hace gracia cuando dice la señora de Vox que yo he venido a hablar de mí. Bueno, me han invitado a mí. ¿Pues no soy censurada yo, señora...? ¡Y yo hablo por muchas mujeres de las artes escénicas, como bien se ha corroborado! Mi nombre no es hablar de mí porque yo me quiera mucho, que por cierto, señoría, me ha costado muchísima terapia, además, llegar hasta donde he llegado a nivel emocional. Yo estoy representando a un montón de mujeres que saben que hoy estoy aquí, mujeres que estamos cobrando, de verdad, la mitad, y teniendo que enfrentar un montón de otras violencias y la censura y el acoso, y por ellas también estoy aquí; pero si me invitan aquí es porque hace mucho tiempo que me han vetado desde este lugar. Por eso estoy aquí. ¡Es que es matemático, hija! No sé...</seg>
+          <seg>Yo, de verdad... agradecer este espacio. Me imaginaba que podía perder las formas o ponerme a temblar, pero, la verdad, me sorprende un montón que son ustedes los que de verdad tienen que ir a ver las obras de teatro en lugar de sacar ciertos cortes de vídeo, como hacen sus grupos. Vengan a verlo y, sobre todo, no vengan a verme a mí. A mí me pueden ver en YouTube. Vengan a ver los miles y miles de adolescentes, como vi ayer en Rivas-Vaciamadrid, 500 adolescentes, y esos chicos varones que tanto odian el feminismo, que después de ver el monólogo completo dicen: “ah, es que yo veía un corte y es que usted en ese corte parecía una «odia hombres»”. ¿Una “odia hombres”, señorías? ¡Tengo dos hijos, una hija y un hijo, y he estado casada quince años con un hombre! Y yo no odio a los</seg>
+          <seg>hombres. Yo lo que detesto es el machismo patriarcal que ejercen hombres y mujeres, pero sobre todo los hombres, que son los que tienen el poder.</seg>
+          <seg>Me han querido condenar ustedes a ser una sectaria. Me han vetado de ciertos espacios comiéndoles la cabeza a ciertos padres y madres que han venido a decirnos “que no venga esta señora”, y he tenido que entrar por la puerta de atrás de institutos de la Comunidad de Madrid. Esta comunidad es la única en la que yo he entrado por la puerta de atrás a poder ejecutar mi trabajo, y eso en Cádiz, estando el PP, señoría, no me pasa. Entonces, háganse cargo de en qué comunidad están ustedes diciendo que hay libertad. ¿Aquí de qué? ¡Por la puerta de atrás! Y diciendo que era un taller de igualdad y que mi nombre no apareciera mucho, que, si no, se iba a armar un escándalo. ¿Escándalo de qué? ¿Porque voy al instituto a hacer pensar a los chavales contando mi historia?</seg>
+          <seg>Ustedes lamentan que haya sido maltratada. No sé si lo lamentarán o no, pero lo que lamentan es que yo haya podido levantar la voz, como muchas mujeres, y que muchas mujeres y hombres puedan pensar por escucharme. Eso es lo que lamentan ustedes: que lo que yo voy a hacer a los institutos no es adoctrinar, es hacerles pensar; y que un adolescente piense es terriblemente peligroso, porque no los pueden manipular para el día del futuro. No tengo nada más que decir. Gracias. (Aplausos).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="28493" />
+          <seg>Muchas gracias, señora Palenciano. Por favor...</seg>
+        </u>
+        <u who="#miembro-de-la-cooperativa-gerundio-s-coop-palenciano-jodar" ana="#regular #turno.intervencion" xml:id="u54">
+          <pb n="28493" />
+          <seg>Gracias y perdón.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="28493" />
+          <seg>Gracias. (Rumores.) Un segundo. Muchas gracias por su intervención.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u56">
+          <pb n="28493" />
+          <seg>Perdón. Quería pedir la palabra por alusiones.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="28493" />
+          <seg>Vale. Vamos a ir por partes. Dígame, señora Escalante. (Rumores.) A ver, el resto...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u58">
+          <pb n="28493" />
+          <seg>Sí. Quiero pedir la palabra por el artículo 114.1.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="28493" />
+          <seg>Vale. ¿Por qué...?</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u60">
+          <pb n="28493" />
+          <seg>Por alusiones. La señora Pasarón ha hablado de mí, de mi persona, diciendo que soy una persona mezquina, y me gustaría que lo retirase.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="28493" />
+          <seg>Yo no he escuchado eso. Ha hablado de un posicionamiento político... (Rumores.) A ver, por favor. Ha hablado de un posicionamiento político. Yo lo he entendido así. Si hubiera sido...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u62">
+          <pb n="28493" />
+          <seg>Un posicionamiento político mezquino, ha dicho. Creo que eso es una alusión personal, ¿no?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="28493" />
+          <seg>Bueno... no es personal. Si hubiera sido su nombre, hubiera sido usted...</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u64">
+          <pb n="28494" />
+          <seg>Sí, ha dicho mi nombre. “La señora Marisa Escalante” ha dicho.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="28494" />
+          <seg>Bueno... un posicionamiento político mezquino es un análisis normal, político.</seg>
+        </u>
+        <u who="#escalante-miragaya" ana="#regular #turno.intervencion" xml:id="u66">
+          <pb n="28494" />
+          <seg>O sea que es un análisis normal que se puede utilizar en esta Asamblea, ¿no? Vale, no... si yo es por saberlo, porque también lo utilizaré entonces, lo de la mezquindad. Vale, vale.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="28494" />
+          <seg>Pues son palabras, como dice... bueno. Son palabras gruesas, como dice el presidente Ossorio, pero no entran dentro del 114; discúlpeme. Señora Velasco.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u68">
+          <pb n="28494" />
+          <seg>Bueno. Yo simplemente quería dejar constancia de que Vox jamás, jamás...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="28494" />
+          <seg>Perdón. ¿Por qué artículo quiere hablar?</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u70">
+          <pb n="28494" />
+          <seg>Por el mismo que la señora Escalante, por alusiones por parte de la señora invitada a esta comisión.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="28494" />
+          <seg>Ah, vale, 114. A ver, un segundo. Dígame el tema y yo le digo si le doy el tiempo adecuado para responder.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u72">
+          <pb n="28494" />
+          <seg>Bueno, porque nos ha acusado a Vox de incitar a la violencia.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="28494" />
+          <seg>Yo no lo he entendido tan directamente.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u74">
+          <pb n="28494" />
+          <seg>Pues yo sí.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="28494" />
+          <seg>O sea, ha sido una alusión genérica...</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u76">
+          <pb n="28494" />
+          <seg>Simplemente lo quiero desmentir, nada más; desmentir, porque nosotros jamás hemos incitado a la violencia contra nadie.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="28494" />
+          <seg>Bueno. Yo no le voy a dar la palabra... A ver, señora Velasco... señora Velasco, yo no he escuchado ni siquiera la palabra Vox en la...</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u78">
+          <pb n="28494" />
+          <seg>Pues estaría usted distraído, porque lo ha dicho.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="28494" />
+          <seg>Yo creo que no ha sido una cosa directa. Ha sido una alusión... probablemente tenga que ver con ideas políticas.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u80">
+          <pb n="28494" />
+          <seg>Lo ha dicho. Escúchelo después.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="28495" />
+          <seg>Perfecto. Pero yo creo que, en ese sentido, no le voy a dar la palabra.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u82">
+          <pb n="28495" />
+          <seg>En cualquier caso, lo desmiento.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="28495" />
+          <seg>Bueno. No hace falta; no tiene usted la palabra. Muchas gracias, señora Pamela Palenciano; le agradezco que nos haya visitado hoy en la Asamblea. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>C-966/2025 RGEP.13007. Comparecencia del Sr. D. Carlos Soroa Sáinz, actor, a petición del Grupo Parlamentario Socialista, con el siguiente objeto: su experiencia como actor sordo y el ámbito artístico de las personas con discapacidad auditiva. (Por vía del artículo 211 del Reglamento de la Asamblea). Voy a pedir que haya algunos movimientos en la sala porque tiene una logística el compareciente... El compareciente puede pasar a estar en la mesa, el señor Carlos Soroa Sáinz. (Pausa.) El compareciente será traducido por usted, me parece... por los dos. Entonces, les voy a pedir que cada vez que él vaya hablando, obviamente, vayan encendiendo el micrófono y lo vayan haciendo de manera coordinada para que podamos oír la comparecencia. Señor Soroa... (Pausa.) Se acaba de ir la señal. (Pausa.) Quiero decir que va a empezar a funcionar en cuanto empiece a hablar.</head>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u84">
+          <pb n="28495" />
+          <seg>(Transcripción realizada a partir de la traducción proporcionada por el intérprete.) Tengo un tiempo de quince minutos; igual por la interpretación se extiende un pelín.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="28495" />
+          <seg>Bien. Con cierta flexibilidad. (Pausa.) A los quince minutos le avisaré y a partir de ese momento tiene usted que cerrar. (Pausa).</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u86">
+          <pb n="28495" />
+          <seg>Perfecto.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u87">
+          <pb n="28495" />
+          <seg>Le avisaré a los quince minutos y, a partir de ahí, si es necesario cerrar alguna idea, le dejaré un poquito de tiempo más, como al resto de comparecientes.</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u88">
+          <pb n="28495" />
+          <seg>Muchas gracias. Lo primero, me voy a poner de pie, porque es un poco raro signar sentado. Buenos días a todos, señorías, diputados... no sé cuál es el término correcto para esta institución política. Yo me llamo Carlos; este es mi signo. Aquí hay unas fotos. Como veis, tengo mi pelo rubio, mis ojos azules, tengo un cuerpo, unos labios... Yo, en realidad, tengo una discapacidad, que es la sordera, y es una discapacidad invisible. Entonces, esto es por fuera, pero por dentro me siento así: negro. Es una reflexión que quiero que tengáis.</seg>
+          <seg>Me gustaría contaros un poco sobre mi vida con esta explicación. Yo nací en Madrid, soy gato por generación, y yo he crecido normal. No he tenido barreras. En el colegio estaba integrado y tenía un sueño de ser actor, de ser artista, y es lo que siempre me ha gustado. Lo que pasa es que no tenía</seg>
+          <seg>referencias de otras personas sordas que hicieran eso ni en España ni en Europa. En Estados Unidos van el triple de avanzados que en Europa en ese aspecto y en España eso está un poco pobre.</seg>
+          <seg>Yo hice Bachillerato Artístico y me quería ir por la rama de audiovisuales, de actor; pero claro, en el futuro el trabajo resultaba bastante complicado, porque no había intérpretes de lengua de signos. Pero bueno, era algo que ya había asumido.</seg>
+          <seg>Yo me metí a actor en un grupo sordo, hice algunos anuncios de la ONCE, que me llamaban... Estuve estudiando un ciclo superior de cocina también. No era mi pasión del todo pero me parecía más sencillo encontrar trabajo por esa vía. Entonces, hubo un director que se llamaba Roberto Pérez que me abrió las puertas a un mundo de oyentes en el que yo me incluí con algunos cortos, y por primera vez me llamaron para una serie de Netflix que se llama Bienvenidos a Edén. Hice la primera temporada como actor secundario y luego, en la segunda temporada, iba a tener un papel principal. Entonces, podéis estar orgullosos de que haya un actor madrileño que ha sido el primer actor sordo...Y la primera temporada fue muy bien y cuando fue la segunda temporada...bueno, ya tuve muchas entrevistas, en Vogue, en otros medios, que podéis hacer un trabajo de investigación si queréis saber más sobre estas entrevistas. Como tengo poco tiempo... pues eso, podéis hacer una investigación.</seg>
+          <seg>Entonces ¿por qué decía que me sentía como oscuro, como negro dentro? Porque en verdad me siento solo. Me sentía como un poco atrás respecto a mis compañeros actores, como que yo iba siempre por atrás. Y yo quiero dar esa imagen de que puedo. También estuve en el Centro Dramático Nacional y haciendo tours por España, pero, por ejemplo, cuando voy a eventos, las barreras son muy evidentes. Es como un muro enorme porque no tengo un intérprete. O si voy a un taller o a un curso, me encuentro estas barreras, que se solucionarían con un intérprete que solo se proporciona, por ejemplo, en servicios públicos, como el médico o los juicios; pero cuando voy a este tipo de servicios más culturales, no siento esta inclusión. Es como imposible. Por ejemplo, sí que sabéis que... no quiero aburriros con el tema de los subtítulos, etcétera, pero es difícil para una profesión, porque siempre que voy me dicen que no hay presupuesto para incluir un intérprete. Entonces, yo me siento un poco atrás.</seg>
+          <seg>Entonces, ¿qué hago?, ¿me voy? No. Yo intento ir a estos eventos y a estas cosas, intento buscar un intérprete voluntario o lo pago de mi propio bolsillo. Por ejemplo, el Premio Forges. Hace poco fui a esta entrega de premios. Me dijeron que no cubrían el intérprete, que no había presupuesto; entonces, fui con otro actor, pero no me parece que sea una medida accesible para el mundo laboral en el que me encuentro.</seg>
+          <seg>Yo he hecho investigación. Por ejemplo, en Dinamarca tienen un modelo en el que se pueden cubrir estos intérpretes privados para teatro o para debates. Existe un bono que se les da, y le dan como cinco servicios al mes a cada persona sorda, y puede elegir ir a un curso o a un taller, y es mi derecho también. Yo también pago estos impuestos y no se me devuelve de esa manera. Por ejemplo, este modelo de Dinamarca está muy bien, por bonos. Entonces, yo creo que se podría reflexionar respecto a este tema de que se nos pueda dar esta llave para abrir estas puertas en este caso.</seg>
+          <seg>Este año, por ejemplo, también he hecho dos películas para Amazon; tenía un papel pequeño. Y también en la película Sorda, que no sé si la habéis visto, que también estoy en esa película y en otros proyectos más adelante. Por ejemplo, si yo quiero ir a un curso o a un taller, la normativa dice que solo se cubren estas cosas públicas, pero, claro, yo me siento bastante solo. Hay un actor conmigo, otra persona, pero claro... Hay actores sordos pero hay una diversidad ahí. Hay algunos que pueden hablar mejor, hay otros que necesitan un intérprete, hay otros que van con un implante... Entonces, cada uno tiene sus propias necesidades. Hay algunos que con el implante pueden escuchar, hay otros que no... Entonces, yo he asumido las barreras que tengo, pero claro, yo quiero que a mí se me den también oportunidades, por ejemplo, con este modelo que os he explicado de los bonos, y presentarme como madrileño y sentirme orgulloso de ello, y yo creo que tengo confianza en que se puede trabajar en ello.</seg>
+          <seg>Os he explicado un poco en resumen, porque me gustaría explicaros mi experiencia de vida, pero no tengo tiempo. Entonces, yo al final me siento un poco cansado, porque en estos eventos... Por ejemplo, cuando se abren... pues claro, yo voy a los photocalls, y claro, como imagen queda muy bien pero, realmente, como actor siento que yo no quiero ser como un político. O sea, yo soy actor y yo quiero hacer mi trabajo. Entonces, tengo que explicar que yo necesito buscar un intérprete... se dan siempre estas situaciones.</seg>
+          <seg>Por ejemplo, en Estados Unidos hay actores sordos con los que también he estado en contacto; también en Francia...Yo les pregunto cómo hacen para ir a estos festivales de cine y me dicen que ellos ponen soluciones bastante rápidas, intérpretes, y aquí todo ese tema va como bastante más atrasado, va más lento. Por ejemplo, esta es una película francesa que hice sobre la guerra...</seg>
+          <seg>Y claro, yo quiero que también haya niños sordos que me vean como referente y animarles a que se puede. Entonces, yo muestro esa imagen de que se puede, pero por dentro es bastante duro. Por ejemplo, yo he trabajado mucho con una persona que se llama Mariluz respecto a los castings de Netflix, de otras plataformas, y siempre tengo que explicar lo mismo y es bastante cansado. Entonces, yo sé que hay subvenciones para cine, para teatro, y se debería incluir alguna norma en referencia a la discapacidad respecto a eso también, porque también queremos esa oportunidad de trabajo. Muchas veces hay empresas de casting que me llaman y dicen: “uf, me encanta cómo actúas, Carlos, me encanta”, pero piensan que yo soy una persona oyente y en realidad no. Entonces, a lo mejor me seleccionan y quieren trabajar conmigo sin hacer casting ni nada, y luego dicen: “ay, no; qué pena...” Entonces, imaginad cómo me siento yo. Entonces, yo no quiero que me vean como “ay, pobrecito”. O sea, yo simplemente estoy reclamando unos derechos, y aquí, en Madrid, que trabajemos juntos para ofrecer estas oportunidades y que todos nos podamos sentir orgullosos.</seg>
+          <seg>Es verdad que yo he tenido suerte respecto a mi familia porque tengo familia sorda. Paloma Soroa trabaja en televisión, es periodista y trabaja en un programa de La 2, y yo he recibido mucho apoyo de mi familia, pero también empiezo a sentirme agotado porque toda la paciencia tiene un límite.</seg>
+          <seg>Entonces, es simplemente sensibilizar sobre la accesibilidad que debería haber; por ejemplo, lo que os he contado, la solución de los bonos u otro tipo de solución para eventos culturales, para que los actores podamos participar también. Pero siempre ocurre que no hay presupuesto o tengo que pagar el intérprete de forma privada. No sé... quiero invitaros a reflexionar respecto a esto.</seg>
+          <seg>No sé si he ido muy rápido, si me queda tiempo... no lo sé, porque he hablado de forma muy rápida. ¿Cómo vamos?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u89">
+          <pb n="28498" />
+          <seg>Llevas once minutos. Te quedarían cuatro minutos más; si quieres, un minuto más para cerrar la intervención.</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u90">
+          <pb n="28498" />
+          <seg>Ah, vale. De acuerdo, perfecto. Yo creo que vamos bien. En resumen, en general, para que quede claro -después, si queréis, en el pasillo, podemos hablar más en profundidad-, yo siento que a los sitios a los que voy, por ejemplo, cuando me invitan en Cataluña o en Andalucía, siempre hago como este rol de sensibilización, y yo lo que quiero es hacer mi trabajo como actor. Hacer la sensibilización está bien, pero por otro lado no.</seg>
+          <seg>Por ejemplo, yo quiero que se abran estas puertas para mí, simplemente. Yo sé que la situación laboral de los actores es muy complicada para los oyentes, pero imaginad... como persona sorda, para mí hay el doble de barreras. Entonces, a veces tengo dudas de continuar en el mundo laboral de la cultura o buscar otro oficio. Al final, tengo la sensación de que tengo que elegir otra ruta, incorporarme a otro mercado laboral. Hay muy pocos actores sordos en la cultura.</seg>
+          <seg>Y también me molesta, por ejemplo, ir al teatro, un teatro público, por ejemplo, en Canal, que dicen que es accesible, que hay subtítulos, y son solo justo un día o dos días los que ponen subtítulos, y solo puedes ir a disfrutar de esa cultura uno o dos días. O, por ejemplo, en el cine español. Yo no conozco mucho, porque tengo que esperar a que lo suban a plataformas y poner los subtítulos.</seg>
+          <seg>Por ejemplo, en Instagram, en redes sociales, tengo bastantes seguidores y puedo hacer esa sensibilización, pero al final no sé por qué tengo que ser yo responsable de hacer esta sensibilización. Debería recibir más apoyo y que todo fuera más fluido. Estamos en el siglo XXI y debería ser algo más avanzado.</seg>
+          <seg>Yo confío en todos vosotros, la verdad, y en poder trabajar juntos para conseguir esto, y me gustaría hablar también de que en Madrid se podría hacer. Con el nivel de presupuesto, yo creo que es fácil esta accesibilidad. ¿Justo he tenido este tiempo? (Pausa.) ¿Un minuto? Vale. Pues nada. Yo estaré encantado de responder a vuestras preguntas, y a ver si construimos un mundo mejor. Tengo miedo de que me ataquéis de algún modo... He acabado. (Pausa.) Lo de aplaudir, así es como lo hacemos de manera oyente y sorda, con una palmada y también moviendo la mano. ¿Me quedo de pie? ¿Me siento? No sé... (Pausa).</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u91">
+          <pb n="28499" />
+          <seg>Muchas gracias, señor Soroa, y también, especialmente, por el esfuerzo que ha hecho por estar aquí con nosotros. Continuamos con el turno de grupos. Gracias. Le tocaría la palabra al Grupo Parlamentario Vox, a la señora Velasco, por un tiempo de diez minutos.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u92">
+          <pb n="28499" />
+          <seg>Muchas gracias. Muchas gracias, señor Soroa, por su intervención. La verdad es que ha sido muy, muy interesante. Le quiero dar la enhorabuena por su brillante trayectoria profesional, que es un ejemplo y un estímulo para otros actores sordos que se enfrentan a barreras complicadas. Me parece admirable su fuerza de voluntad y su determinación para llevar a cabo su vocación. Demuestra que no siempre todo depende de las Administraciones y del Estado, sino que las propias personas, como individuos, tenemos que trabajar para alcanzar nuestros sueños.</seg>
+          <seg>Ha dicho usted una cosa que es muy importante: ser un referente para los niños sordos que vienen detrás; y si usted lo es, le doy doblemente la enhorabuena, porque es un estímulo muy importante para ellos, que probablemente lo necesitan.</seg>
+          <seg>Y se queja también usted de que tiene que hacer la labor de sensibilización que en realidad no le correspondería. Pues bien, sinceramente le digo que se debe usted enorgullecer de hacer esa labor de sensibilización, porque es una cosa generosa que está usted haciendo y que hace bien a las personas que tienen sordera. Por lo tanto, aunque a veces le pese, está haciendo usted un bien a la sociedad y a las personas sordas. Por lo tanto, también le doy la enhorabuena por eso y le pido que lo siga haciendo. Aunque también lo hagan las Administraciones, que es su obligación, usted sígalo haciendo, porque hace mucho bien.</seg>
+          <seg>Me gusta mucho pensar que la lengua de signos y ser sordo en realidad es una cultura, la cultura sorda, y que la lengua de signos es una lengua más, como puede ser el español, el francés, el inglés, el alemán o el ruso. Así pues, así es como debemos verla: como una lengua más que nos enriquece a todos.</seg>
+          <seg>Usted ha manifestado que la representación de personas sordas en el arte es muy escasa. Me gustaría preguntarle cómo se puede ampliar esa representación de personas sordas en el arte; cómo se puede ayudar a que los profesionales conozcan cómo trabajar mejor con las personas sordas; si necesitan ustedes alguna formación específica, y cuáles son las principales barreras a las que se enfrentan como actores sordos. A mí me parece, por la exposición que nos ha hecho usted, que la principal barrera es la de que faltan intérpretes de la lengua de signos, porque es verdad que con intérpretes ustedes pueden estar en cualquier sitio y entenderse con cualquier persona, y creo que debemos tomar nota en esta Asamblea de su petición de que hagamos algo como el ejemplo que nos ha puesto de Dinamarca, de los bonos anuales con cinco servicios al mes para poder contratar intérpretes de signos. Me parece que eso lo debemos estudiar, y digo más: lo debemos implantar, porque no creo que cueste mucho dinero y hace mucho bien. (El Sr. ACTOR: Sí, por favor, por favor.).</seg>
+          <seg>También le quería preguntar, más a título personal, cuáles son los principales obstáculos que ha tenido que superar usted mismo para alcanzar sus metas, que yo creo que en buena medida las ha</seg>
+          <seg>alcanzado, y qué se puede hacer para que la lengua de signos no sea un accesorio sino parte del lenguaje artístico.</seg>
+          <seg>Usted ha dicho que es fundamental que la sociedad reconozca la existencia de los actores sordos y trabajar en su visibilización. ¿Cómo se puede hacer esto? ¿Hacen falta más papeles para actores sordos? ¿Podrían ustedes interpretar papeles que no sean específicos para sordos? ¿Cómo se puede alcanzar la igualdad de condiciones en los papeles, la preparación, los ensayos? ¿Puede ayudar la Administración pública, esta Comunidad de Madrid, en algo más que no sea únicamente facilitar los intérpretes de la lengua de signos? ¿Cómo podríamos potenciar las producciones que integran a sordos y a oyentes o dirigidas a públicos mixtos? ¿Cómo se puede conseguir que las adaptaciones no limiten la calidad artística sino que la amplíen?</seg>
+          <seg>No le voy a abrumar con más preguntas porque no me va a poder contestar a todas, porque, además, son preguntas que le hago no solamente a usted sino a nosotros mismos, como Comisión de Cultura y como Asamblea de Madrid, que deberíamos reflexionar para ayudar a solventar todas estas cuestiones que acabo de plantear.</seg>
+          <seg>Simplemente le quiero decir que espero que cada vez más se visibilicen el talento, la aportación y la integración de los actores sordos, porque sus formas de contar historias nos enriquecen a todos con ese lenguaje suyo, maravilloso y que comunica igual que cualquier otro idioma. Y creo que lo que deberíamos hacer es aprenderlo todos, porque la verdad, le voy a ser sincera, nunca me había parado a pensarlo, pero creo que es muy enriquecedor y que incluso se podría enseñar en los colegios, por lo menos lo más elemental, para que todas las personas nos pudiéramos comunicar con ustedes. Muchísimas gracias por haber comparecido aquí hoy y por contarnos su trayectoria profesional que, le vuelvo a repetir, me parece admirable y ejemplar. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u93">
+          <pb n="28500" />
+          <seg>Muchas gracias, señora Velasco. Tiene el turno entonces ahora el representante del Grupo Parlamentario Socialista, el señor Santiago Rivero, por un tiempo de diez minutos; muchas gracias.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u94">
+          <pb n="28500" />
+          <seg>Muchas gracias, presidente. Voy a intentar hablar un poco más lento de lo que lo hago habitualmente, porque suelo hablar muy rápido y sé que para los intérpretes es más complicado.</seg>
+          <seg>Lo primero que quiero es darle las gracias a Carlos por tener la valentía de estar hoy aquí contándonos su historia, contando las barreras que se encuentra no solo en el mundo interno de la cultura, sino también como consumidor sordo de la cultura. Creo que era imprescindible que abordáramos este asunto en esta comisión.</seg>
+          <seg>Creo que con esta comparecencia también hemos demostrado que en este Parlamento no siempre nos estamos peleando. Creo que se puede hablar de temas nobles, que ayudan a que la ciudadanía sea más inclusiva y a que ampliemos derechos y ampliemos oportunidades para todos y para todas, independientemente de cómo seamos. Y yo la verdad es que hoy me siento muy orgulloso</seg>
+          <seg>de que mi grupo político haya traído aquí esta comparecencia, para que no solo la señora Velasco sino también yo y creo que todas y todos hayamos abierto los ojos a una realidad que quizá no nos toca muy de cerca pero que está muy presente en nuestra sociedad. También en esta como la casa de todos los madrileños y las madrileñas es imprescindible que abordemos la realidad de las personas con discapacidad en general y también con las distintas discapacidades, porque el mundo de la discapacidad es muy, muy diverso.</seg>
+          <seg>En segundo lugar, quería pedir disculpas porque registré mal tu nombre, Carlos. Yo te voy a tutear porque nos conocemos personalmente, y fíjense... estamos siempre criminalizando o hablando mal de las redes sociales, y es cierto que las redes sociales tienen un componente muy negativo. Se ha visto en la anterior comparecencia cómo se ejerce violencia digital hacia las mujeres, hacia las personas con discapacidad, hacia las personas pobres, hacia las personas del colectivo LGTBI -como ustedes saben, a mí me amenazaron de muerte a través de las redes sociales-, pero también hacen magia. Hicieron la magia de que nos pudiéramos conocer y de que hoy puedas estar aquí hablando de un tema que ya va a quedar grabado en el Diario de Sesiones, que es como el diario que tenemos en esta Asamblea. También está grabado cuando nos peleamos, pero hoy va a estar grabado creo que un hecho muy necesario, y es que estés aquí contando tu realidad.</seg>
+          <seg>Quiero agradecer también a los intérpretes que estén aquí, que no solo hayan interpretado, hayan traducido la comparecencia de Carlos, sino que durante toda la sesión de la comisión hayan estado traduciendo. Creo que es una labor muy buena.</seg>
+          <seg>Y decía la señora Velasco... Fíjese, yo tengo que confrontar en un par de cosas, pero estoy seguro de que usted me va a permitir esta confrontación. En la anterior comparecencia, usted hablaba de la influencia de lo público en la cultura, y a veces la influencia de lo público en la cultura no solo tiene que ser en la dirección política que cada gobierno de turno tenga. Evidentemente, cuando hay un gobierno del PSOE, de Más Madrid, del PP o de Vox -cuando no se salen-, ¡claro que tienen los gobiernos una orientación política! ¡Claro que la programación cultural va a depender en función de quien gobierne! ¡Si es que lo hacemos todos! Lo que también tiene la influencia de lo público en la cultura es, por ejemplo, lo que estaba hablando Carlos de tener un bono para que puedan asistir con un intérprete a eventos culturales. Esto también es influencia de lo público, y para esto están los presupuestos y por eso hay que pagar impuestos, y por eso hay que pagar impuestos que sean fiscalmente justos. Porque en nuestra Constitución se establece la redistribución de la riqueza, y eso no es un ataque a la propiedad privada. Eso es una oda a la solidaridad social, que parece que está muy denostada últimamente, pero yo sí quiero reivindicar el papel que tienen los impuestos, aportados de forma solidaria y de forma justa, para que las personas que tienen capacidades distintas o que necesitan una ayuda del Estado porque el mercado no se la proporciona, como ha demostrado aquí Carlos, tengan esa ayuda del Estado. Porque le ha dicho usted, señora Velasco... y esto no es una confrontación, pero lo voy a tomar para hacer una reflexión. Le ha dado usted la enhorabuena por la brillante carrera que ha tenido y que eso demuestra que a veces no hace falta la ayuda del Estado para llegar a donde ha llegado Carlos. Ya, pero es que cuesta muchísimo más, y es que ¿cuántos Carlos...? Carlos tiene la suerte, gracias a su trabajo y seguramente, también a la propia suerte... Porque no podemos decir que la gente solo llega al éxito a</seg>
+          <seg>través del esfuerzo, porque hay gente que se esfuerza mucho y que nunca llega, y que a lo mejor tiene mucho talento. ¿Cuánto talento, cuántos Carlos podemos estar perdiéndonos en el mundo de la cultura, que hacen un trabajo maravilloso, porque no se está educando debidamente en las escuelas, porque no se están dando las oportunidades de vida, porque tiran la toalla cuando tienen que ir a un evento, cuando tienen que presentarse a un casting...? ¿Cuánto talento se está perdiendo por no reconocer la diversidad que tenemos en esta sociedad?</seg>
+          <seg>Y le lanzaba también la señora Velasco una pregunta, y era cómo podríamos hacerlo para fomentar... Creo que no lo ha dicho así literal. No quiero que se ofenda. No lo digo por eso; simplemente quería hacer una reflexión. Cómo podemos, digamos, fomentar la incorporación de las personas sordas o que haya más personas sordas en el mundo de la cultura sin limitar la calidad artística. Ha dicho algo así. Bueno, presidente... no era un ataque. Simplemente, lo que yo quería reflejar es que la diversidad social enriquece culturalmente. Incorporar la diversidad que hay en la sociedad cuando hablamos de personas con discapacidad, de personas LGTBI, de personas racializadas... Ayer, por cierto, estuve viendo un espectáculo maravilloso, que venía de personas africanas, en los Teatros del Canal, que fue espectacular, y se lo recomiendo, que está solo esta semana. Esa diversidad nos abre los ojos y nos hace ver que no solo estamos nosotros en el mundo o personas como nosotros, sino que hay un mundo mucho más abierto, y la cultura tiene que ser ese reflejo.</seg>
+          <seg>¡Claro que la cultura es política! Se lo he dicho antes: ¡claro que la cultura es política! Y sacar la política de la cultura significa sacar la política de la vida. Y la política tiene que ser democracia, y cuando se saca la política de la cultura, lo que se saca es la democracia, y entonces se empieza a censurar. Porque ¿quién tiene la verdad absoluta sobre los contenidos que son culturalmente válidos o no? Que cada uno y cada una vaya a ver lo que quiera, lea lo que quiera, y que el espectador decida; pero no digan ustedes que es que ustedes hacen una cultura neutra. ¡Claro que no! Cuando ustedes hacen un Festival de la Hispanidad y cuando promocionan unos tipos de conciertos, unos tipos de eventos, unos tipos de charlas, ¡claro que ustedes están metiendo la ideología en la cultura! ¿O es que el Partido Popular no se presenta con un programa electoral a las elecciones? ¡Claro que lo hace! Y ustedes llevan una serie de medidas que son distintas a las medidas que llevamos el resto de grupos políticos, ¡y es que eso es la democracia! Es que ustedes parece... Cuando dicen muchas veces desde el PP y Vox: “oigan, es que nosotros no introducimos la ideología”... ¡Hombre! Pues digo yo que, si ustedes están en política, será porque tienen unas ideas y porque quieren aplicar esas ideas a la administración del gobierno de una sociedad. Ese es el principio de la democracia. Si no es así, ustedes me corrigen y los cinco años que me pasé de carrera de Ciencias Políticas me los tiran a la basura.</seg>
+          <seg>En definitiva, Carlos, yo creo que hoy nos has abierto los ojos no solo a nosotros sino también a la repercusión que tu comparecencia aquí pueda tener. Yo creo que hoy deberíamos todos los grupos comprometernos a que, en el marco de las competencias que tiene la Comunidad de Madrid -que no son pocas- en materia de cultura, podamos llevar a cabo una iniciativa -y ojalá fuera una iniciativa de consenso de todos los grupos políticos- para mejorar el acceso de las personas sordas al teatro, al cine, a los eventos culturales; poder potenciar este bono cultural para personas sordas; que podáis tener... Podemos ver en los presupuestos... Yo también te digo que mi grupo parlamentario va a introducir</seg>
+          <seg>enmiendas en el presupuesto de la Consejería de Cultura para que se haga este bono cultural. Esperemos que el Partido Popular y el Gobierno y el consejero lo acepten.</seg>
+          <seg>Quiero volver a darte las gracias por estar hoy aquí, por no dudar en ningún momento de haber venido aquí desde la primera vez que te lo propuse. Creo que necesitamos que tu voz se escuche en muchos más espacios para abrir los ojos de muchas más personas.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u95">
+          <pb n="28503" />
+          <seg>Tiene que finalizar.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u96">
+          <pb n="28503" />
+          <seg>Y para concluir, presidente, lo único que quiero decir es que, como reflexión, a veces me pienso muchas veces traer a comparecientes externos porque creo que el espectáculo que damos precisamente en esta comisión, de insultos y... No sé... Creo que tenemos que dar ejemplo a la sociedad. Se puede debatir todo, se puede hablar de todo, pero no deberíamos entrar en las faltas de respeto. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u97">
+          <pb n="28503" />
+          <seg>Muchas gracias, señor Rivero. A continuación tiene la palabra el Grupo Más Madrid, la diputada Paredes Choquehuanca.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u98">
+          <pb n="28503" />
+          <seg>Gracias, señor presidente. Muchas gracias, señor Soroa, por acompañarnos hoy y compartir su experiencia, sus vivencias con todos nosotros y nosotras. Su testimonio es abrir un debate que la cultura madrileña lleva demasiado tiempo posponiendo, un debate sobre cómo garantizar la accesibilidad, la visibilidad y la dignidad de las personas con discapacidad auditiva en el ámbito artístico y cómo también dejar de ser una región capacitista y eliminar la existencia de barreras estructurales, culturales y sociales.</seg>
+          <seg>Su presencia hoy aquí, señor Soroa, nos interpela directamente como representantes públicos y nos interpela a dialogar para que desde las políticas públicas se establezcan medidas inclusivas para hacer de la cultura una herramienta liberadora y no excluyente. Nos recuerda que la cultura no puede ser verdaderamente libre si no es accesible a todos los ciudadanos y ciudadanas, y que una comunidad que se llama a sí misma capital cultural, como hace constantemente el Gobierno de la Comunidad de Madrid, no puede seguir ignorando a quienes literalmente no pueden acceder a esa cultura.</seg>
+          <seg>Hablar de arte y discapacidad no es hablar de inclusión como algo estético o de puro marketing: es hablar de derechos culturales, de justicia, de representación y de recursos públicos. Los datos son claros: el Cermi, el Comité Español de Representantes de Personas con Discapacidad, señalaba en su informe Derechos humanos y discapacidad en España, del año 2023, que más del 70 por ciento de las personas con discapacidad considera que no puede disfrutar plenamente de la oferta cultural por falta de accesibilidad física, sensorial o económica, y que las personas sordas o con discapacidad auditiva se encuentran entre los colectivos con mayores barreras en el ámbito escénico y audiovisual. El Ministerio de Cultura reconocía en su último Plan de Cultura Inclusiva 2024-2028 que solamente el 18 por ciento de los espacios escénicos españoles dispone de recursos de accesibilidad para personas sordas o con discapacidad auditiva, como intérpretes de lengua de signos, bucles</seg>
+          <seg>magnéticos o subtitulado simultáneo, y apenas un 7 por ciento cuenta con personal formado en atención accesible.</seg>
+          <seg>En Madrid, la situación no mejora. De los más de ochenta teatros y salas estables de la región, solo una decena incorpora accesibilidad comunicativa de forma permanente, y de las ayudas públicas de la Comunidad de Madrid en 2024 destinadas a producción teatral, ninguna incluía criterios específicos de accesibilidad o representación de personas con discapacidad entre los baremos de puntuación. Eso significa en la práctica que la inclusión no es todavía un criterio cultural sino una excepción.</seg>
+          <seg>Su experiencia nos sirve para visibilizar que las personas sordas no son solo público sino creadoras, intérpretes y artistas, y que la cultura no se enriquece adaptándoles: se enriquece cuando aprende de ellos y de ellas.</seg>
+          <seg>A mí me gustaría preguntarle -ya nos ha dicho algunas medidas- qué políticas públicas considera imprescindibles para garantizar la participación plena y visible de artistas con discapacidad auditiva, visual o física en todos los ámbitos culturales, especialmente en el audiovisual, donde la falta de representación aún vulnera el derecho a la igualdad y a la diversidad. Por ejemplo -usted también lo comentaba antes-, sabemos que Netflix ha puesto en marcha una línea de trabajo especial sobre artistas que no están lo suficientemente representados en el sector audiovisual en la actualidad o que muchas veces, cuando lo están, están infrarrepresentados y asociados a estereotipos.</seg>
+          <seg>También me gustaría preguntarle si usted tuvo referentes; en caso afirmativo, qué referentes tuvo y cómo se siente ahora que usted también es referente. Se lo pregunto también porque usted ha llegado al éxito, pero también nos preguntamos cuántas personas hay con las mismas o con otras discapacidades que no llegan allí, no llegan al éxito.</seg>
+          <seg>Yo discrepo totalmente del discurso de la señora Velasco, la diputada de Vox. Hacía un discurso que enfoca solamente el éxito o el fracaso en el individuo, sin pensar y sin tener en cuenta todas las barreras, sean físicas, invisibles o visibles, administrativas, barreras económicas, culturales o sociales. Es decir, no se puede condicionar el éxito o fracaso de una persona sin tener en cuenta el entorno y todas las condiciones que le rodean en su día a día.</seg>
+          <seg>Desde Más Madrid lo decimos con claridad: no basta con poner intérpretes en el escenario; hace falta cambiar las estructuras, repensar qué entendemos por comunicación y por representación. Porque la accesibilidad no es una rampa ni es un subtítulo: es una mirada política sobre quién tiene derecho a narrar, a actuar, a dirigir, a ser parte de la vida cultural de esta región. Y eso implica financiación pública, formación y mucha voluntad.</seg>
+          <seg>La Comunidad de Madrid no tiene ninguna estrategia integral de accesibilidad cultural. No existe un plan específico ni una unidad técnica en la Consejería de Cultura que evalúe o impulse la accesibilidad sensorial en teatros, museos o centros culturales. No hay tampoco convenios estables con asociaciones de personas sordas o intérpretes de lengua de signos ni programas de formación artística dirigidos a personas con discapacidad auditiva. Y aunque la Comunidad de Madrid cuenta con un servicio</seg>
+          <seg>de intérpretes de lengua de signos, este no garantiza los derechos de accesibilidad y comunicación de las personas sordas. Es un servicio mínimo, mal dimensionado y sin planificación social real, cuya cobertura no llega ni al 40 por ciento de las posibles necesidades reales si las personas signantes usaran el servicio una vez al menos; un servicio que se limita a gestiones administrativas puntuales, citas médicas, trámites o entrevistas, pero que no cubre ámbitos tan importantes como la educación, la cultura, el empleo, el ocio o la participación social. La Ley 27/2007 y el Real Decreto 674/2023 obligan a garantizar el uso de la lengua de signos en todos los ámbitos de la vida pública. Sin embargo, el Gobierno de Isabel Díaz Ayuso limita la prestación a lo estrictamente administrativo, incumpliendo el espíritu de la norma y perpetuando la desigualdad comunicativa.</seg>
+          <seg>Y lo que es más grave, no hay tampoco indicadores públicos de accesibilidad cultural, algo que reclaman desde hace años tanto la Fundación ONCE como el Cermi y la propia Unesco en su informe mundial sobre cultura y discapacidad, del año 2022. La ausencia de estos datos no es una casualidad: es el reflejo de una política cultural que confunde el escaparate con la igualdad. Porque no se puede presumir de ser Madrid la capital cultural mientras las personas sordas no pueden disfrutar de una obra de teatro, de una película o de un museo sin encontrarse constantemente con barreras invisibles.</seg>
+          <seg>La experiencia de actores como usted, señor Soroa, demuestra que el arte puede ser también una forma de emancipación. Su trabajo en compañías inclusivas y en producciones que incorporan la lengua de signos no solo amplía el horizonte estético sino que rompe estereotipos sobre la discapacidad al mostrar que la diferencia no es un límite sino una fuente de creatividad. Y eso tiene implicaciones profundas, porque cuando el arte abre espacio para todas las corporalidades, la cultura se vuelve verdaderamente democrática.</seg>
+          <seg>La Convención de Naciones Unidas sobre Derechos de las Personas con Discapacidad, ratificada por España en el año 2008, lo dice claramente en su artículo 30: los estados deben garantizar el acceso de las personas con discapacidad a la vida cultural y promover su participación en actividades artísticas en igualdad de condiciones con los demás. Eso no es una recomendación: es una obligación jurídica, y su incumplimiento sistemático es en realidad una forma de exclusión estructural.</seg>
+          <seg>Desde Más Madrid creemos que la accesibilidad no puede ser aparcada en la política cultural. Debe ser un eje transversal y presupuestado. Desde nuestro grupo parlamentario le solicitamos al gobierno de la Comunidad de Madrid... y haremos también las enmiendas para los próximos presupuestos, pero entre otras medidas, por ejemplo, les proponemos que elaboren un plan integral de accesibilidad cultural en la Comunidad de Madrid con recursos específicos, con objetivos claros a alcanzar y con seguimiento y evaluación anuales; un plan que incorpore a las asociaciones de personas sordas y al sector cultural en su diseño y evaluación, que incorpore también criterios de accesibilidad y representación en todas las convocatorias de ayudas públicas a la creación y producción escénica; que implemente también un plan de formación en accesibilidad cultural para los equipos técnicos y de programación de teatros, museos y centros culturales, para que la accesibilidad no dependa de la buena voluntad del personal y sea una competencia profesional más. Por ejemplo, también, la creación de una oficina técnica de cultura accesible, dependiente de la Dirección General de Promoción Cultural, que</seg>
+          <seg>centralice información y dé asesoramiento y apoyo técnico a los espacios culturales madrileños. También pueden crear programas de residencias artísticas y becas de creación específicamente dirigidas a artistas con discapacidad auditiva, visual o física como una política de acción positiva para corregir desigualdades históricas; y también, el impulso de circuitos de teatro inclusivo y bilingüe, lengua oral y lengua de signos, con programación estable en espacios públicos de la Comunidad de Madrid. Porque si hay una red de Teatros del Canal, también puede y debe haber una red de teatros accesibles. Y también tomamos nota, cómo no, del bono que usted ha propuesto.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u99">
+          <pb n="28506" />
+          <seg>Debe finalizar, señora Paredes; vaya cerrando la idea.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u100">
+          <pb n="28506" />
+          <seg>Vale. Por eso, señor Soroa, gracias por recordarnos que la cultura es también la capacidad de incluir a todas las personas. Gracias por recordarnos que el arte también son todas las sensibilidades a través de las cuales se siente, y gracias por recordarnos que en una comunidad verdaderamente democrática e inclusiva nadie debería quedarse fuera del escenario. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u101">
+          <pb n="28506" />
+          <seg>Muchas gracias, señora Paredes. Pasamos entonces al último turno, que sería del Partido Popular, de la señora Marta Marbán, por un tiempo de diez minutos.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u102">
+          <pb n="28506" />
+          <seg>Muchas gracias, presidente. Bienvenido a tu casa, Carlos; bienvenido a la Asamblea de Madrid, a la representación de todos los madrileños en esta institución. Gracias -por supuesto que sí- a los intérpretes por haber podido seguir esta comparecencia, y por supuesto, claro que sí, gracias al grupo proponente, porque es una manera también de buscar que en esta comisión podamos tener esta capacidad de conocer otras sensibilidades, otros espacios y sobre todo, entre todos, de poner las instituciones en su sitio.</seg>
+          <seg>Y es lamentable, efectivamente, lo que hemos vivido al inicio de esta comparecencia y también, por qué no... El compareciente decía que tenía miedo, después de lo que ha vivido en la jornada de hoy, a empezar su discurso, y yo le digo: quien regala respeto recibe cariño. Eso es lo que va a recibir usted hoy de todos los grupos parlamentarios. Y también lamentar que la señora Paredes, de Más Madrid, se haya quedado sola en la intervención del compareciente y que además ha sido un derroche de sillones para la pelea con la que hemos empezado en el día de hoy.</seg>
+          <seg>Pero llegando a contestar a la comparecencia que ha hecho usted, ha empezado diciendo que usted tiene una discapacidad invisible. Yo creo que en la sociedad todos estamos aprendiendo y cada vez más hablamos de capacidades diferentes. Nos alegra saber que en el colegio usted puede expresar libremente que ha estado integrado, que ha podido estudiar un Bachillerato Artístico.</seg>
+          <seg>Desde luego que sí; el mundo del arte no es fácil. Se lo podemos decir unos cuantos que estamos aquí sentados y que no hemos podido... o que intentamos compaginar el mundo del arte o ese sueño, en tu caso, de ser actor. Pero creo que es el momento de visibilizarlo y de sensibilizarlo, y yo voy a intentar también ponerle una serie de ejemplos en los que veamos cómo esas barreras se están eliminando en actividades culturales. Usted ponía ejemplos de Dinamarca, con el bono, y como digo,</seg>
+          <seg>yo puedo ponerle otros ejemplos. De hecho, incluso -usted lo ha comentado- el Teatro Canal tiene días especiales. Seguramente tengamos que ir creciendo para que ese acceso y esa accesibilidad sea total. Ahora mismo, por ejemplo, el acceso gratuito a los acompañantes en el festival Teatralia... como le digo, le voy a dar más ejemplos.</seg>
+          <seg>Y solamente déjeme hacer un paréntesis para responder a los dos grupos que me han precedido en cuanto a algunas diferencias que podamos tener. El PSOE hace mucho marcaje con la política en la cultura. Yo creo que un gobierno puede marcar una línea de gestión cultural, pero, mire, discrepo de ustedes, porque, sinceramente, cuanto más aperturista seas, cuando llegues a más público, cuando realmente definas esa libertad con esa forma de trabajar hacia todos, va a haber más creación. Y yo lo entiendo, ¿eh? A veces es difícil de comprender que hay que ser muy valiente y defender esta postura cada día, pero, sinceramente, merece la pena. Y, sobre todo, usted ha puesto el ejemplo: ayer vino de los Teatros del Canal con esa obra de teatro con diversidad racial y con actores africanos. Es que usted está poniendo ejemplos de la gestión del Gobierno de la Comunidad de Madrid. Y seguramente tengamos que seguir avanzando y tengamos muchas barreras y muros que derribar, y por eso estamos aquí.</seg>
+          <seg>Y contestarle también a la portavoz de Más Madrid. Yo creo que usted no se ha leído la estrategia integral de accesibilidad cultural que plantea el Ministerio de Cultura, pero la plantea en el papel, no en la práctica. Usted decía que iba a hacer enmiendas en el presupuesto. Es que nosotros no podemos hacer enmiendas a los presupuestos nacionales porque no existen ni han existido desde hace seis años. Entonces, dígame usted si va a seguir leyendo la hoja de ruta pero no la va a poner en práctica. Eso es lamentable; por lo tanto, nosotros lo tenemos que denunciar.</seg>
+          <seg>Y ahora sí, me voy a centrar en ejemplos para que todos podamos llevarnos esa sensación de que seguramente hay que seguir avanzando, pero que los tenemos y los tenemos aquí, en la propia Comunidad de Madrid. De hecho, ayer mismo -lo he apuntado... déjeme que lo busque-, el señor consejero de Cultura -seguramente lo encontraré- presentó la Asociación Letras Inclusivas, que está promovida por un extraordinario grupo de escritores con discapacidad visual más la Fundación ONCE. Y esto lo digo porque, a la hora de trabajar esta comparecencia, siempre busco cuál es el trabajo que se está haciendo desde el Gobierno, y justamente ayer, el consejero estaba... casualmente ayer. Pero no solo ayer; voy a intentar lanzar otras propuestas que se hacen. Por ejemplo, la Comunidad de Madrid tiene el premio de Plena Inclusión...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u103">
+          <pb n="28507" />
+          <seg>A ver, señora Marbán... perdóneme un segundo... estamos percibiendo por aquí que igual va demasiado rápido, ¿vale?</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u104">
+          <pb n="28507" />
+          <seg>Vale. Iré más despacio.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u105">
+          <pb n="28507" />
+          <seg>Creo que los traductores están un poco ahí... sufriendo con el tema. Entonces, le voy a pedir que vaya un poquitín más despacio. (El Sr. ACTOR: Yo creo que está bien.) Va bien, ¿no? ¿Traductores? (Pausa.) Bien, vale. Gracias.</seg>
+        </u>
+        <u who="#marban-de-frutos" ana="#regular #turno.intervencion" xml:id="u106">
+          <pb n="28508" />
+          <seg>Vale. Voy a dar tres ejemplos de la Comunidad de Madrid en tres líneas: una, la del público, porque en el fondo todos somos público, también los que tenemos una discapacidad, y por eso, poner en valor el reconocimiento al impulso de la accesibilidad cognitiva y promoción cultural a favor de la inclusión social de las personas con discapacidad. En este caso, estamos hablando de que en los museos, salas de exposiciones y en el festival Teatralia se ha dado ese impulso a la accesibilidad. Hay unas propuestas específicas de adaptación en lectura fácil a la muestra de red Itiner, como otras iniciativas que fomentan esa accesibilidad: visitas guiadas en lengua de signos, instalación de lazos magnéticos para personas con audífonos o implantes cocleares, la creación en materia de letra grande, lectura fácil, agendas visuales en el método TEACCH... pero, como digo, seguramente tengamos que seguir mejorando. También destaca la colaboración con el proyecto Empower Parents, que está dirigido a familias con personas con autismo, y ahora mismo, como le he dicho, acceso gratuito al acompañante en funciones del festival Teatralia. Estas son una serie de medidas para el público.</seg>
+          <seg>Otras medidas que serían para el público, pero también para los artistas: la Comunidad de Madrid tiene firmado un convenio con la ONCE. Este convenio plantea tanto promocionar a los artistas como promocionar a las compañías, como poder llegar al público. En la edición número 19 de la Bienal de Teatro, en mayo de 2025, se hizo un evento aquí, en la Comunidad de Madrid, por primera vez, en el que nueve compañías de la ONCE -es decir, que los profesionales a un lado y a otro del escenario tenían algún tipo de discapacidad, y por lo tanto pudieron expresar su talento y su creatividad- estuvieron en 19 municipios de la Comunidad de Madrid. Por lo tanto, llegaron a una gran población en toda nuestra región.</seg>
+          <seg>Desde luego que tenemos que seguir creciendo en la adaptación de nuestros espacios, en la normativa en materia de accesibilidad, pero en eso estamos. En muchos casos, como museos y salas de exposiciones, tienen ya un gran recorrido, pero tendremos que seguir trabajando, como por ejemplo con los bucles magnéticos; y en los centros culturales y teatros se está trabajando, por ejemplo, en los Teatros del canal, y usted también ha puesto un ejemplo en su experiencia.</seg>
+          <seg>Y quería aportarles también otro ejemplo de la Comunidad de Madrid: la gala SuperArte. No sé si la conoce. Es el evento inclusivo más importante de Europa. Acogió a más de 1.400 personas en Madrid el 24 de septiembre y estuvimos algunos diputados. En esta gala, no solamente estamos hablando de actores que trabajan con becas, que en este caso se llaman becas SuperArte: estuvieron allí y en el Teatro Real de Madrid. Porque no es solamente trabajar y tener becados a los artistas, sino con un nivel tan alto, en un escenario internacional, como es el Teatro Real, a profesionales que tenían, por ejemplo, una parálisis cerebral o enfermedades mentales como una esquizofrenia o una discapacidad visual degenerativa, o tener a un DJ que toca con los pies. Eso es al final conseguir tanto que el público sea más sensible a la realidad como que vosotros estéis rompiendo todas esas barreras. Pero le tengo que decir que tendrá que seguir siendo usted activista. Tendremos que seguir siendo nosotros sensibilizados por vosotros en primera persona. Creo que hay mucho camino todavía por recorrer, pero, sinceramente, podemos dar ejemplos de muchos de los avances que tenemos, sobre todo en la Comunidad de Madrid. Así que cerrar con ese agradecimiento por estar usted aquí, en la casa</seg>
+          <seg>de todos los madrileños; por ser un ejemplo para todos, para muchos de los que conocemos esa situación y el mundo del arte y la sensibilidad que hay, pero para otros muchos que a lo mejor ni siquiera conocen esas realidades e incluso para algunos que se sorprenden cuando algunos aplauden con las manos hacia arriba, agitándolas. Yo creo que hay un lenguaje universal que va calando ya también en una sociedad inclusiva y, por lo tanto, espero que avancemos todos juntos intentando derribar muros entre todos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u107">
+          <pb n="28509" />
+          <seg>Muchas gracias. Para finalizar, tendría... (Pausa.) No sé si quiere pedir usted la palabra... (La Sra. PAREDES CHOQUEHUANCA. Perdón, señor presidente, quería pedirla pero no sé si, por respeto al compareciente, esperar a que hable él y pedirla después, pero es porque considero que la diputada Marbán ha dicho una inexactitud en su exposición. ) Si quiere, vamos a terminar y luego ya me dice el artículo por el que quiere pedir la palabra y lo vemos, ¿de acuerdo? (La Sra. PAREDES CHOQUEHUANCA: Vale.) Vamos a terminar con el compareciente. Tiene la palabra el señor Soroa por diez minutos.</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u108">
+          <pb n="28509" />
+          <seg>Bueno. Yo quería daros las gracias, primero, por todas las aportaciones, las diferentes opiniones y también... Antes, a la señora de Vox, quería decirle que no es lenguaje. Es lengua de signos española.</seg>
+          <seg>También me ha preguntado cómo seguir potenciando. Bueno, sensibilizando en espacios donde todavía no hay accesibilidad. Pero si no hay accesibilidad, ¿cómo sensibilizamos? Porque, claro, depende del espacio si se puede o no participar en él. Hay muchas personas que no conocen la comunidad sorda o el mundo sordo y muchos se preguntan cómo poder interactuar con ellos. Entonces, hace falta esa educación, esa sensibilización desde pequeños.</seg>
+          <seg>A nosotros, actores sordos, siempre nos dan un papel de persona sorda, pero podemos hacer otros muchos, como por ejemplo aquí que hacía de militar, en la imagen que veis. Entonces, se nota que a lo mejor no habéis visto la serie Bienvenidos a Edén. Bueno, es más para público adolescente, pero no tengo un papel solamente de... más persona sorda, pero puedo hacer muchos otros papeles: de profesor, de médico, etcétera; vamos, como en la vida real.</seg>
+          <seg>De todas las opiniones que me han dado, de todas las preguntas, quería hacer una conclusión. Quería centrarnos más... Por ejemplo, en los Teatros del Canal es verdad que se ha dado un paso en inclusividad, pero sí que querría que hubiese más. Por ejemplo, no puedo ir a ver la obra de Cenicienta, que ahora está en los teatros. Entonces, ¿dónde está mi derecho? Me has dicho antes que cómo poder ayudarme. No, no es ayudarme: es que es mi derecho.</seg>
+          <seg>Sí que me habéis hablado de leyes y, sinceramente, es un rollo, me aburro, pero quiero que realmente se empiece a trabajar; porque, al final... sería maravilloso que todos trabajaseis juntos y colaboraseis, no por partidos políticos. Ojalá fuese así y hubiera unanimidad, que no hubiera ninguna exclusión. Porque es verdad que tenéis poca experiencia, quizás, y podemos colaborar en ver dónde están los fallos para que en un futuro haya mejor inclusión de personas sordas.</seg>
+          <seg>Tenéis razón, es verdad: yo he tenido mucha suerte porque he podido actuar en Netflix, he podido estar en el Centro Dramático, trabajar en Amazon... porque la verdad es que la mayoría de los sordos tienen esta barrera y no han podido acceder a estos espacios por falta de referentes. Mi situación ha sido dura. Yo he seguido luchando, pero yo sí que pienso que es muy complicado. Doy la imagen de que se puede, pero necesito apoyo. Porque sí, bueno, me contáis las cosas, me habláis de leyes, pero necesito que esto empiece a avanzar rápido, porque no hay tiempo; faltan soluciones.</seg>
+          <seg>Y es verdad... habláis de los eventos privados, pero ¿cómo puedo hacerlo? Os pregunto: ¿cómo puedo acceder? Al final, ¿yo por qué tengo que pagarlo de mi bolsillo? Yo sí que he pedido que se pueda poner intérprete y me han dicho “no, porque es que en los presupuestos no hay cabida, no hay partida presupuestaria. Pídelo a las ONG, pide voluntarios”... ¿Cómo informo? ¿Cómo puedo hacer esta gestión? Pues al final voy solo o voy... bueno, intento hablar con el director, con los productores, así, con mímica, un poco con un lenguaje muy pobre. Entonces, necesito que se hable en serio ya para que podamos tener... Podemos trabajar juntos. O sea, me da igual qué ideología, si izquierda o derecha; simplemente, colaborar para mejorar. Es verdad que de cuando yo era pequeño hasta ahora, la situación ha cambiado muchísimo, sobre todo gracias a la tecnología, pero es verdad que veo otros países que avanzan muy rápido y en España vamos muy lentos. Entonces, necesito que se trabaje.</seg>
+          <seg>Sinceramente, ahora mismo, estoy cansado, estoy agotado. Espero que... a ver si para el premio Forbes, del 13 de diciembre, puedo tener un intérprete de lengua de signos, si se puede gestionar. Porque siempre hablamos del teatro, de la accesibilidad, pero hablo también del ámbito laboral, del actor como profesión. Es muy difícil para mí. Y es verdad que yo he venido aquí y soy el único que he venido, soy el pionero en esto y espero que detrás de mí vengan muchos más.</seg>
+          <seg>Sinceramente, contratar un intérprete de lengua de signos es bastante caro y es verdad que, por ejemplo, en las rampas para personas con movilidad reducida, el gasto es solo una vez. Es verdad que mi situación es distinta, pero yo necesito un intérprete. La situación es un poco más... jodida, por así decirlo, y perdón por la palabra. Pero podemos sentarnos a hablar, a debatir, a colaborar y hacer un poco lluvia de ideas, a ver qué podríamos hacer.</seg>
+          <seg>He venido con un compañero que también es actor. Es sordo. Su situación es distinta porque sí que lee más los labios, es más oralista, y trabajo en colaboración con él. Tampoco quiero que haya ningún enfrentamiento, porque me parece absurdo; simplemente, algo más constructivo. Aportemos todos lo que podamos para enriquecernos.</seg>
+          <seg>Ese es el resumen. Espero que lo investiguéis y miréis mi Instagram, Carlos Soroa. He ido a bastantes festivales. Podéis conocerme más a través de esta vía y preguntarme, porque se nota que me conocéis poco, que es normal, ¿eh? Es normal, porque entiendo la situación. Es difícil entender o saber sobre la comunidad sorda cuando somos un grupo minoritario. Entonces, me gustaría que investigarais. Es verdad que la lengua de signos es una lengua minoritaria, pero en la calle sí que es verdad que puedes ver a mucha gente hablar en lengua de signos, o incluso personas sordas que pasan por tu lado pero no sabes que son personas sordas. La lengua de signos... hay muchas personas jóvenes</seg>
+          <seg>que tienen una pérdida de audición y no necesitan la lengua de signos, sino que a lo mejor necesitan otro tipo de adaptación, como puede ser el bucle magnético o el subtitulado.</seg>
+          <seg>Y nada... no sé si está bien mi resumen, si os he contestado más o menos. No sé si podéis preguntarme algo más y yo contestar...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u109">
+          <pb n="28511" />
+          <seg>Me temo que no está previsto.</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u110">
+          <pb n="28511" />
+          <seg>Ven, ven, por favor. Preséntate. Dime. ¿Puede mi compañera decir una cosa? Sí, ven, cuéntame.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u111">
+          <pb n="28511" />
+          <seg>No, no se puede.</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u112">
+          <pb n="28511" />
+          <seg>Ah, no se puede.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u113">
+          <pb n="28511" />
+          <seg>Lo siento. Este es el Reglamento. Se puede tener una cierta flexibilidad, pero...</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u114">
+          <pb n="28511" />
+          <seg>Bueno, no pasa nada. La organización es así, el protocolo es así.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u115">
+          <pb n="28511" />
+          <seg>Imagínese que cada compareciente... Yo le agradezco mucho, de verdad...</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u116">
+          <pb n="28511" />
+          <seg>Sí, sí. Lo entiendo. Nada. No conozco el mundo político; discúlpenme. Nada, cumplimos el protocolo y ya está. Yo lo entiendo pero, sinceramente, ahora estoy un poco bloqueado. He querido hacer un resumen pero no sé si lo he hecho bien o no. Yo os propongo, a partir de enero, reunirnos y ver cómo podemos aportar, pero sin excusas. Yo pido, por favor... tengo una idea: lo que os he contado antes del bono. Puede ser maravilloso. Puede ser ámbito privado o ámbito público, porque las empresas no tienen presupuesto para contratar un intérprete de lengua de signos; entonces, ¿cómo lo hacemos? Podemos buscar soluciones. Y ya está.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u117">
+          <pb n="28511" />
+          <seg>Muchas gracias otra vez.</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u118">
+          <pb n="28511" />
+          <seg>Muchas gracias a todos.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u119">
+          <pb n="28511" />
+          <seg>Créame que, si por mí fuera, yo le hubiera dado mucho más tiempo, pero el Reglamento es así y los comparecientes nos tenemos que someter a esto.</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u120">
+          <pb n="28511" />
+          <seg>Para mí... ¡es que quince minutos es muy poco, claro!</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u121">
+          <pb n="28511" />
+          <seg>Es poco... bueno, ha tenido...</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u122">
+          <pb n="28511" />
+          <seg>Al final tengo que ir cogiendo una idea de cada cosa y pensar cómo estructurarlo... pero bueno. Yo vengo de familia sorda. Mis primos son sordos. Soy la tercera</seg>
+          <seg>generación sorda. Son... pues eso; no puedo contaros todo. Otro día podemos tomarnos una cerveza, nos sentamos y hablamos.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u123">
+          <pb n="28512" />
+          <seg>Otro día. Perfecto.</seg>
+        </u>
+        <u who="#actor-soroa-sainz" ana="#regular #turno.intervencion" xml:id="u124">
+          <pb n="28512" />
+          <seg>Nada. Pero sin peleas, ¿eh? Sin peleas, por favor. Con cerveza..., bueno, o café.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u125">
+          <pb n="28512" />
+          <seg>Sin peleas. Muchas gracias, señor Soroa, otra vez, por todo este esfuerzo y transmitirle, estoy seguro de que por parte de todos los grupos, el cariño por todo el trabajo que está haciendo y todo este proyecto que está llevando a cabo. Ahora sí...</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u126">
+          <pb n="28512" />
+          <seg>Sí. Yo solamente, por el artículo 114.1, por una inexactitud.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u127">
+          <pb n="28512" />
+          <seg>A ver... perdone. El 114.1 no es un artículo para inexactitudes.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u128">
+          <pb n="28512" />
+          <seg>Por alusiones inexactas.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u129">
+          <pb n="28512" />
+          <seg>Sí, pero no es un artículo... es un artículo de juicios de valor... tendría... tiene que ser...</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u130">
+          <pb n="28512" />
+          <seg>Sí, pero es que... por alusiones. ¿Lo puedo explicar?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u131">
+          <pb n="28512" />
+          <seg>Sí, si me dice, yo le digo si le doy el tiempo.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u132">
+          <pb n="28512" />
+          <seg>La diputada Marbán ha dicho que nosotros no podemos presentar enmiendas a los presupuestos. Quizás ha sido que yo me he explicado mal. Me refería a que vamos a presentar enmiendas a los presupuestos autonómicos. Me parece... simplemente, a lo mejor me he explicado yo mal.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u133">
+          <pb n="28512" />
+          <seg>Bueno, no se preocupe, eso es parte de... (Rumores.) No, no, es parte del debate y de que a veces uno no se da...; no tiene más complicación. No vamos a aludir al Reglamento para eso porque, si no, estaríamos todo el rato sin terminar, y ya... en fin. Pues nada. Pasamos al último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u134">
+          <pb n="28512" />
+          <seg>¿Ruegos y preguntas? (Pausa.) Adelante.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u135">
+          <pb n="28512" />
+          <seg>Perdón. En referencia también... ahora que han terminado las comparecencias y por respeto a los comparecientes, y en referencia a lo que ha pasado</seg>
+          <seg>al inicio de esta comisión, simplemente quería que quede en acta que no es la primera vez que el Grupo Parlamentario Más Madrid se sienta en esos asientos. Pueden ustedes si quieren revisar la hemeroteca, donde van a ver que no es la primera vez y que muchas veces el Grupo Parlamentario Popular se ha sentado en esos asientos.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u136">
+          <pb n="28513" />
+          <seg>Bueno, ya. Su ruego ya...</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u137">
+          <pb n="28513" />
+          <seg>No quiero pensar, de verdad, que por parte del Partido Popular se ha venido quizás con un ánimo más enfadado del normal por la compareciente que venía, pero, vamos, me parece...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u138">
+          <pb n="28513" />
+          <seg>El ruego...</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u139">
+          <pb n="28513" />
+          <seg>Y si no se puede hablar de mezquindad política y no se puede decir, le diría que la mezquindad política es la que ha demostrado hoy el diputado Corral.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u140">
+          <pb n="28513" />
+          <seg>Yo recojo el ruego que ha hecho usted, que es que ustedes expresan que se han sentado ahí otras veces y así lo va a hacer constar en acta. Tampoco... ¿Alguna cosa más? (Pausa.) Bueno, se levanta la sesión. Muchas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 13 horas y 4 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
