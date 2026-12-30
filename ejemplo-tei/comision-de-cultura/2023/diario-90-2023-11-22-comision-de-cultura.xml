@@ -1,0 +1,420 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2023-11-22-comision-de-cultura-90" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 90, Comisión de Cultura, 2023-11-22 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Cultura</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Cultura, 2023-11-22</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="69" xml:lang="es">69 intervenciones</measure>
+        <measure unit="words" quantity="10934" xml:lang="es">10934 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 90</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2023-11-22">2023-11-22</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="2">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="2">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="170">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="38">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="69">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Cultura</name>
+          <date when="2023-11-22">2023-11-22</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 3 minutos).</note>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Señorías, buenos días. Damos comienzo a la sesión de la Comisión de Cultura. Como cuestión preliminar, solicito por parte de los grupos parlamentarios que nos comuniquen, por favor, a esta Mesa las sustituciones. Empezamos por el Grupo Parlamentario Vox en Madrid.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Buenos días. Sustituyo a José Antonio Fúster Lamelas; soy Ana Velasco Vidal-Abarca. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Perfecto; muchas gracias. ¿En el Grupo Parlamentario Socialista? (Pausa.) No hay sustituciones. ¿En el Grupo Parlamentario Más Madrid? (Pausa.) Nada. ¿En el Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#corral-corral" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>El señor Andrés Navarro sustituye a la señora Isabel Vega.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muchas gracias. Seguidamente abrimos el primer punto del orden del día.</seg>
+          <seg>PCOC-1052(XIII)/2023 RGEP.11446. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. José Antonio Fúster Lamelas, diputado del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: considera adecuada la programación de los Teatros de la Abadía.</seg>
+          <seg>La Consejería de Cultura ha comunicado a los servicios de la Cámara que en representación del Gobierno responderá a esta pregunta y a la siguiente el señor director general de Promoción Cultural, don Gonzalo Cabrera Martín, a quien agradecemos su presencia y damos la bienvenida; le rogamos que ocupe su sitio. (Pausa.) De este escrito ha tenido conocimiento la Mesa de la comisión. En cumplimiento de lo previsto en el artículo 196.2 del Reglamento, les recuerdo que las preguntas se tramitarán de conformidad con lo establecido por el artículo 196.1 del Reglamento de la Asamblea: diez minutos en total, divididos en tres turnos, y cada interviniente tiene hasta cinco minutos. La iniciativa, en este caso, corresponde a la señora Velasco, del Grupo Parlamentario Vox en Madrid, y tiene su turno para la formulación de la pregunta.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Muy buenos días. En 2024, los Teatros de La Abadía van a recibir una subvención de 1.950.000 euros a través del Centro de Estudios y Creación Escénica de la Comunidad de Madrid; esta cantidad es el 54,9 por ciento del total de los ingresos de la institución, que se declara sin ánimo de lucro. Ustedes dicen en la presentación de los Teatros de La Abadía que es una entidad que se caracteriza por imprimir criterios de excelencia y calidad a todas sus iniciativas y que tiene una comisión de seguimiento y control de actuaciones integrada por dos representantes de La Abadía y dos representantes de la Consejería de Cultura, Turismo y Deporte; mi pregunta es: ¿considera adecuada la programación de los Teatros de La Abadía? Muchas gracias.</seg>
+          <seg>3736</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Muchísimas gracias, señoría. Tiene la palabra en representación del Gobierno el señor director general de Promoción Cultural.</seg>
+        </u>
+        <u who="#director-general-de-promocion-cultural-cabrera-martin" ana="#guest #turno.intervencion" xml:id="u8">
+          <seg>Muchas gracias, presidente. Señoría, durante los últimos años, nuestra comunidad se ha convertido en una región capaz de atraer y generar talento como pocos lugares equiparables cualitativa y cuantitativamente hablando. En este sentido, el Teatro de La Abadía ha jugado un papel cultural fundamental dentro de la amplia oferta cultural y de ocio que promovemos en la Consejería de Cultura, Turismo y Deporte.</seg>
+          <seg>La temporada 2023-2024 ha supuesto una auténtica explosión de propuestas de las más variadas naturalezas: del teatro documental a la autoficción, de la máscara al títere para adultos, de la ópera a la poesía visual...; una pluralidad de géneros, estilos y maneras de entender el arte dramático que nuevamente ha conseguido cautivar al público. Hablamos de más de 73.768 localidades vendidas en lo que va de año, en 2023. Señoría, nos encontramos ante un cartel en el que hasta 8 de los 25 espectáculos programados son estrenos absolutos en España, lo cual pone de relieve la importancia de la institución. Madrid es una vez más epicentro de la creación y espejo de la diversidad territorial del teatro en español, porque este era precisamente un eje central de la programación de la presente temporada: convertir Madrid en un gran escaparate para creadores normalmente afincados en Andalucía, en Baleares, en Cataluña, en la Comunidad Valenciana o en Euskadi, por citarle algunos ejemplos.</seg>
+          <seg>Otra punta de lanza del Teatro de La Abadía es el importante número de colaSoraciones y coproducciones que desarrolla junto a grandes instituciones culturales como son la Compañía Nacional de Teatro Clásico, el Teatro Real, la sala Beckett de Barcelona, Lazona y Barco Pirata.</seg>
+          <seg>Tal es el éxito cosechado por algunas de las obras programadas que el cartel de esta temporada ha recuperado algunas piezas que ya estuvieron en escena la temporada pasada, como es el ejemplo de Finlandia, El mar y Electra, de las más aplaudidas por los espectadores.</seg>
+          <seg>Señoría, la formulación de su pregunta en esta comisión me hace sospechar que el verdadero motivo de su inclusión en el orden del día es hablarme de algunas de las obras en concreto, de acuerdo con los postulados de su grupo parlamentario. Nunca deberían haber formado parte de esta programación, ¡ojalá me equivoque!, pero, por supuesto, espero su réplica. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Muchas gracias, señor director general. Señora Velasco, tiene su turno de réplica.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u10">
+          <seg>Muchas gracias a usted. Tiene toda la razón: el motivo de la pregunta es respecto, en concreto, a una obra que tienen ustedes programada del 18 al 28 de enero. Esa obra tiene por nombre Altsasu, y en ella se representa la agresión que sufrieron dos guardiaciviles y sus novias en un bar de Alsasua la noche del 15 de octubre de 2016, y se les califica como “visitantes foráneos”, se minimizan los ataques que sufrieron y se cuestiona la sentencia judicial</seg>
+          <seg>3737</seg>
+          <seg>que emitió la Audiencia Nacional contra los agresores, que consideró que fue un delito de atentado a la autoridad con lesiones, desórdenes públicos y amenazas, y que les condenó a varios años de cárcel. Por cierto, están ya todos en libertad.</seg>
+          <seg>Como usted sabe muy bien y todos los presentes sabemos aquí, en esta sala, la Guardia Civil ha sido atacada implacablemente por la banda terrorista ETA; en Alsasua, en concreto, más de una treintena de veces, con asesinatos, atentados contra la casa cuartel, cócteles Molotov, incendios de coches particulares, lanzamiento de artefactos incendiarios, el “ospa eguna”, día contra la Guardia Civil, que celebran todos los años y que es una auténtica ignominia, y una campaña de acoso que qué les voy a decir... ha tenido lugar durante décadas y hoy se mantiene.</seg>
+          <seg>Esta obra de teatro que ha programado los Teatros de la Abadía, a los que ustedes subvencionan con casi 2 millones de euros, ampara a los agresores y criminaliza a los guardiaciviles, y acusa a las propias víctimas del terrorismo y a la Justicia de, literalmente, “estigmatizar a la sociedad vasca”.</seg>
+          <seg>Mire, señor director general, yo estuve visitando el cuartel de la Guardia Civil en Alsasua y vi cómo vivían los guardiaciviles, ellos, sus familias, su día a día, protegidos por una inmensa valla de hormigón coronada por una alambrada de varios metros. Vi las fotografías de sus 230 compañeros asesinados por ETA; vi las condiciones en que trabajan, y la verdad es que sentí un profundo agradecimiento por su compromiso y su valor. Y también me paseé por el pueblo, por Alsasua, y vi un contenedor de basura que tenía pintada la bandera de España, y en la plaza de la iglesia, los retratos de todos los etarras del pueblo -que son bastantes, por cierto-, y a los que jalean y homenajean constantemente, y vi el ambiente hostil y cruel hacia nuestros servidores públicos. Y ahora resulta que en una obra de teatro que subvenciona la Comunidad de Madrid, se pone de nuevo en la picota a la Guardia Civil, a la Justicia, a la verdad de lo que ocurrió aquella noche en Alsasua, y se traslada un mensaje clarísimo contra la Guardia Civil y contra España.</seg>
+          <seg>Yo simplemente les pido, de verdad, que rectifiquen y que no se presten a este tipo de adoctrinamientos y de obras teatrales que realmente lo que son es una justificación de algo que es injustificable. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u11">
+          <seg>Muchas gracias, señoría. Tiene la palabra el representante del Gobierno para dúplica.</seg>
+        </u>
+        <u who="#director-general-de-promocion-cultural-cabrera-martin" ana="#guest #turno.intervencion" xml:id="u12">
+          <seg>A mí me gustaría saber si usted la ha visto; o sea, ¿usted conoce la obra?, ¿la ha visto?</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u13">
+          <seg>No la he visto, pero he leído el...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u14">
+          <seg>Perdone, perdone, no pueden hacer un debate; tiene que seguir el director general y luego ya tiene su turno de dúplica, ¿vale?</seg>
+          <seg>3738</seg>
+        </u>
+        <u who="#director-general-de-promocion-cultural-cabrera-martin" ana="#guest #turno.intervencion" xml:id="u15">
+          <seg>Disculpe, presidente. Yo no he visto la obra de teatro, la verdad. Yo he hablado con Juan Mayorga sobre la programación. A mí me ha dicho que, en concreto, esta obra, por la que le he preguntado porque ya me preguntó su compañero por ella el otro día en la Comisión de Presupuestos, es una obra que no aporta ningún tipo de versión concreta, ni una versión buena ni una versión mala de los hechos; que plantea un hecho que ocurrió, que fue un hecho que digamos que es histórico. Por supuesto, desde la Comunidad de Madrid no podemos más que respetar las sentencias y, por supuesto, condenar la violencia -no puede ser de otra manera-; pero yo creo que en el ámbito de la creación no solamente hay que respetar a los creadores, sino que hay que entender que lo que se plantea en un escenario o en una película siempre es una ficción, o sea, una narración que toma recursos de la realidad para llevar a cabo una ficción. Las películas, las obras, muchas veces no se están posicionando hacia un lado o hacia otro: están dejando que el espectador reflexione sobre una serie de acontecimientos que han sucedido, en concreto. Yo voy a ir a verla, y me consta que muy probablemente sea así. No creo que haya ningún tipo de enaltecimiento del terrorismo ni nada por el estilo y, desde luego, si esta obra tiene algún indicio que tiene que ser perseguido desde un punto de vista judicial, así se hará, evidentemente, cosa que dudo muchísimo, la verdad, porque no nos ha pasado nunca.</seg>
+          <seg>Yo creo que Madrid es una región que es capaz de libertad absoluta. Los creadores tienen que sentirse completamente libres para poder contar sus propias versiones o su propia visión de las cosas, y muchas veces, lo que hacen este tipo de proyectos es hacer reflexionar hacia un lado y hacia otro, porque es verdad que habrá distintos puntos de vista sobre un acontecimiento en concreto. Yo estoy convencido... Juan Mayorga es un excelentísimo creador, es una persona con una cabeza impresionante, es un premio Princesa de Asturias... estoy convencido de que esta obra tendrá la excelencia artística que caracteriza a toda la programación de La Abadía y espero que sea un éxito, al igual que el resto de la programación de ese teatro. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u16">
+          <seg>Muchas gracias, señor director general. Señora Velasco, tiene un minuto y un poco más para dúplica.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u17">
+          <seg>Muchas gracias, señor director general. La verdad es que siento muchísimo la respuesta que me ha dado. Me apena que tenga usted ese concepto de la libertad y me apena que considere usted que la manipulación de la verdad es libertad, y que diga usted que, si hay un delito, se perseguirá. Esto no es una cuestión de que sea delito o no sea delito: es una cuestión moral. Es una cuestión moral y ustedes, que son del Partido Popular y que subvencionan con casi 2 millones de euros a estos teatros, resulta que en el propio Congreso de los Diputados han reclamado en diversas ocasiones que se persiga o que no se permita el enaltecimiento o la justificación de los ataques a la Guardia Civil. No son ustedes coherentes, señor director general, y bueno... no sé... que diga también que se puede reflexionar o hacia un lado o hacia otro, equiparando los dos lados, como si fuera lo mismo que esté bien agredir a unos guardiaciviles o ser el agredido... verdaderamente -se lo vuelvo a repetir- me da muchísima pena la respuesta que me ha dado usted. Muchas gracias.</seg>
+          <seg>3739</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u18">
+          <seg>Muchas gracias, señoría. Señor director general, dispone de cuarenta segundos para concluir esta pregunta.</seg>
+        </u>
+        <u who="#director-general-de-promocion-cultural-cabrera-martin" ana="#guest #turno.intervencion" xml:id="u19">
+          <seg>Yo creo que no me he expresado bien o no me ha entendido bien. Mire, hay un profundo respeto y agradecimiento a la Guardia Civil. Aquí, en Madrid, no hay censura. Solo una decisión judicial podría llevarnos a retirar una obra; eso lo he dicho y lo afirmo.</seg>
+          <seg>Mire, voy a ponerle un ejemplo: Patria. Un ejemplo clarísimo. Aquí hay una visión desde dos lados, desde dos puntos de mira. Usted ha visto Patria, me imagino. ¿Usted le diría a Fernando Aramburu que no escribiera esa novela, o retiraría esa serie tan exitosa de HBO? No lo sé, porque estamos hablando prácticamente de lo mismo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u20">
+          <seg>Muchísimas gracias, señor director general. Pasamos al segundo punto del orden del día concluida la primera pregunta.</seg>
+          <seg>PCOC-592(XIII)/2023 RGEP.9218. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Diana Carol Paredes Choquehuanca, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo piensa el Gobierno apoyar las asociaciones interculturales de la región?</seg>
+          <seg>En representación del Gobierno también responderá a esta pregunta el director general de Promoción Cultural. En este caso, la iniciativa corresponde a la señora Paredes, del Grupo Parlamentario Más Madrid, que tiene su primer turno para la formulación de la pregunta; cuando quiera. (Pausa).</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u21">
+          <seg>Buenos días, señor presidente. Gracias, señor director, por venir aquí hoy. Como bien sabemos la mayoría de los aquí presentes, la población madrileña está en constante movimiento y por ello las sociedades también cambian y avanzan, obviamente. Caeríamos en un error si dijéramos que la sociedad madrileña es la misma que hace veinte años, sin tener en cuenta su población migrante, pero también caeríamos en un error si negáramos la presencia de las poblaciones y comunidades no blancas a lo largo de los siglos de historia de esta península. Cabe resaltar esto porque generalmente el discurso que desde la tribuna, desde aquí, se lanza es el de homogeneizar a toda la población migrante, y debemos considerar que, si bien la población migrante hace diversa nuestra comunidad, nuestra sociedad, también es diversa ella misma en sí. Y esto lo podemos ver claramente con los datos poblacionales de nuestra comunidad. Además de la comunidad latinoamericana, que es la mayoritaria, también son numerosas las comunidades procedentes de Rumanía, con 144.000 habitantes; de países africanos, con una población total de 109.000 habitantes, entre los que destaca, obviamente, Marruecos, con 77.000 habitantes; o la comunidad china, con 60.000 habitantes. Evidentemente, como decía, la población mayoritaria es la procedente de Latinoamérica, con 386.000 habitantes, y si bien el castellano es compartido por la mayoría de los países, también tenemos muchas poblaciones... podríamos citar Brasil, donde el idioma es el portugués; Paraguay,</seg>
+          <seg>3740</seg>
+          <seg>donde se habla el guaraní, o los países andinos, como Ecuador, Perú y Bolivia, donde, además del castellano, también se habla la lengua originaria, que es el quechua, y que muchas personas que de allí provienen hablan aquí, en nuestra comunidad. Estas poblaciones también se organizan en colectivos y asociaciones que también hacen parte de nuestra región.</seg>
+          <seg>Dicho esto, señor director, procedo a formularle mi pregunta: ¿cómo piensa el Gobierno apoyar a las asociaciones interculturales de la región?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u22">
+          <seg>Muchísimas gracias, señoría. Tiene la palabra en representación del Gobierno el director general de Promoción Cultural.</seg>
+        </u>
+        <u who="#director-general-de-promocion-cultural-cabrera-martin" ana="#guest #turno.intervencion" xml:id="u23">
+          <seg>Muchas gracias, presidente. Señoría, durante mi anterior participación en esta Comisión de Cultura ya estuvimos debatiendo la interculturalidad. Para tratar de no redundar en los mismos asuntos, debo decirle que he recogido el guante y he revisado uno de los informes de los que usted me habla, que es el de Felipa Manuela. Ahí solicitan a las Administraciones públicas, concretamente a la Comunidad de Madrid, que desarrollemos herramientas estadísticas para poder recabar y publicar datos sobre la diversidad étnico- racial de España; por otro lado, que modifiquemos las leyes vigentes para conseguir una igualdad étnico- racial efectiva, que apliquemos políticas de acción desde una perspectiva étnico-racial, y que garanticemos la participación de las asociaciones culturales de personas migrantes y racializadas.</seg>
+          <seg>Señoría, yo creo que ahondar en todas estas cuestiones, por mucho que a su grupo parlamentario le parezca que tiene todo el sentido del mundo, no nos hace un gran favor. El tejido asociativo cultural de nuestra región cuenta con todo nuestro respaldo, sea cual sea la procedencia de sus integrantes, y esta es la base de nuestra política: trabajar de la mano con todos los sectores. Estoy de acuerdo en que hemos de buscar entendimiento entre los distintos agentes con capacidad de gestión en estos momentos. Me refiero a mis compañeros de la Consejería de Sanidad y de Educación, por ejemplo, sobre los que hemos hablado aquí varias veces. En numerosas ocasiones, a nuestra dirección general llegan propuestas muy variadas y cuyos artífices nos demandan interlocución con nuestros homólogos al frente de centros escolares y de centros sanitarios, y créame que tratamos de vehicular todos esos proyectos.</seg>
+          <seg>Pero, señoría, déjeme que le diga también que desde la Consejería de Cultura, Turismo y Deporte de la Comunidad de Madrid hacemos cada año un serio esfuerzo presupuestario para promover la actividad de asociaciones. Ahí están nuestras ayudas a entidades sin ánimo de lucro para proyectos de artes visuales por valor de 100.000 euros y nuestras ayudas también a entidades sin ánimo de lucro para teatro, danza, música o cinematografía, por valor de 450.000 euros. Le anuncio, además, que tenemos la intención de aumentar esta última partida -la de asociaciones- en el plan estratégico de subvenciones de 2024 hasta los 550.000 euros. Le digo más: durante la última legislatura hemos destinado más de 2,1 millones de euros de estas ayudas para beneficiar a un total de 413 proyectos.</seg>
+          <seg>Pero, más allá de las cifras, y aunque ya hemos debatido sobre estas cuestiones, tenemos sonados ejemplos de colaboración con las asociaciones culturales para la programación de nuestra</seg>
+          <seg>3741</seg>
+          <seg>actividad: con Madrid en Vivo, con asociaciones culturales de América Latina para la hispanidad -que son muchísimas-, con Emprendo Danza para el programa de compañías residentes, con Madpac para vehicular el apoyo al circo, con el tejido asociativo de Móstoles a través del CA2M, entendiendo el arte como una herramienta más de transformación social... Encontramos proyectos de colaboración con las residencias de menores tutelados, con colectivos como las asociaciones para personas sin hogar o el proyecto Tejiendo Móstoles, o, por ponerle un último ejemplo, el caso del festival MiraDas FlamenKas 2023, que está transcurriendo en este momento -quedan dos fines de semana y les invito a que vayan- , donde encontramos propuestas como la de Pepe Bao y su banda, un proyecto sociocultural que fusiona el flamenco con las músicas africanas y los ritmos gitanos, y OuTSIdErS, donde se fusionan la música tradicional senegalesa, ibérica y latinoamericana.</seg>
+          <seg>Aprovecho finalmente esta sesión para dar las gracias por su trabajo al amplio tejido asociativo cultural de la región, con el que mantenemos un diálogo constante en beneficio de todos los madrileños. Espero su réplica. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u24">
+          <seg>Muchas gracias, señor director general. Señora Paredes, tiene su turno de réplica.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u25">
+          <seg>Gracias, señor director, por su respuesta. Creo que aquí valdría señalar qué entendemos por apoyar, por la palabra “apoyar”, a las asociaciones interculturales; y creo que también esta palabra implica la de respetar la interculturalidad que forma parte de Madrid y entender -como decía antes- que, si bien la población migrante no es homogénea sino que es diversa, esa diversidad también implica diversidad de idioma, diversidad de historias -porque la historia tampoco es solamente una, tampoco es estática, como también escuchamos decir aquí una y otra vez en esta comisión-, y tampoco supone un peligro o amenaza, como el discurso de odio nos pretende hacer ver, porque en nuestra querida comunidad conviven diferentes culturas, culturas que vemos desde sus manifestaciones más visibles, como los bailes, danzas o música, hasta las diferentes filosofías de entender el mundo y la vida, pasando por las diferentes manifestaciones del arte que usted ya me ha dicho.</seg>
+          <seg>No sé si tiene usted idea del número de asociaciones culturales que existen en nuestra región. Si bien muchas de ellas funcionan de manera operativa como asociaciones, por la falta de información desde la burocracia -podríamos decir- no lo son como tal. En este sentido, creo que se podría apostar por una campaña de información y formación a las comunidades migrantes para que formalicen sus asociaciones. Creo que esto nos ayudaría a ver realmente la cantidad de asociaciones que hay, y seguro que el número que saldría de esto nos llamaría la atención, lo que a su vez también les abriría a estas nuevas asociaciones puertas para poder acceder a subvenciones para proyectos que hasta el momento llevan sacando adelante desde su propio bolsillo.</seg>
+          <seg>También sabe usted bien que la erróneamente llamada migración de segunda generación, que en realidad son españoles y españolas, muchas veces también siente que se le obliga a elegir entre dos culturas, entre la cultura de sus padres y la cultura aquí predominante o hegemónica, y que esto es un</seg>
+          <seg>3742</seg>
+          <seg>falso debate que en nada ayuda a la plena convivencia. Y aquí nuestra comunidad creo que tiene un papel importante que ejercer. Un ejemplo de eso puede ser fortalecer un catálogo intercultural en las bibliotecas. Quizá usted me diga que eso ya existe o que ya se está llevando a cabo, pero creo que, mientras haya artistas como Sandra Gamarra, artista peruana a la que la Comunidad de Madrid le obligó a retirar de su exposición las palabras “racismo” y “destitución”, no estaremos consiguiendo el objetivo. Por lo tanto, tenemos también que buscar que las y los artistas migrantes, así como las asociaciones, puedan trabajar de manera autónoma o con autonomía.</seg>
+          <seg>Y, por último y para finalizar, me gustaría señalar que en los últimos presupuestos de nuestra comunidad, la comunidad más rica, sin duda una de las más diversas de nuestro país, no aparece ni una sola mención a la interculturalidad, así como que el volumen de financiación a las entidades locales y asociaciones está lejos de compararse con la inversión y la financiación a las entidades privadas. Me gustaría contarle que el lunes pasado vinieron a comparecer a la Comisión de Familia y Asuntos Sociales tres niños y niñas procedentes de Unicef, y uno de sus reclamos era que en cada barrio haya una pared para arte urbano. Yo le pregunto: ¿qué cree usted, señor director, que veríamos si dejáramos una pared para arte urbano en distritos como Usera o Villaverde, o en municipios como Parla y Leganés?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u26">
+          <seg>Tiene que ir concluyendo, señoría.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u27">
+          <seg>Sí, termino; me queda solamente un párrafo. Y, sin embargo, en los presupuestos de nuestra región, estas comunidades están olvidadas. Acaba de decir usted que nuestra comunidad es o pretende ser un espejo de la diversidad, y creo que para eso es tan importante invertir en financiar a las entidades locales como nombrarlas y tenerlas presentes, como significado tanto de la voluntad como del compromiso político. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u28">
+          <seg>Muchísimas gracias, señoría; ha agotado todo su tiempo, señora Paredes. Para terminar esta pregunta tiene aproximadamente dos minutos el señor director general de Promoción Cultural.</seg>
+        </u>
+        <u who="#director-general-de-promocion-cultural-cabrera-martin" ana="#guest #turno.intervencion" xml:id="u29">
+          <seg>Muchísimas gracias. Lo primero de todo, me gustaría reiterar el hecho -lo he dicho trescientas veces, pero bueno... lo digo una vez más- de que a Sandra Gamarra no se le pidió que retirara ningún texto ni ningunas palabras, en primer lugar, porque Sandra Gamarra no escribió ningún texto para la exposición. Fue el comisario el que escribió un texto. El texto fue modificado, fue cambiado de la parte principal porque necesitaba introducirse un texto en inglés y un texto mucho más amplio. El texto con todos los adjetivos está contemplado en el catálogo. Agustín Pérez Rubio escribió un catálogo con cerca de 18 páginas... creo que ha sido el comisario que ha hecho un texto más largo dentro de un catálogo. El catálogo, si quiere, yo se lo regalo, y ahí encuentra todos los términos de los que usted me habla. En ningún momento hubo ningún tipo de retirada o de censura, porque aquí todo el tiempo se está hablando de que “se censura, se censura, se censura”, cuando nosotros no hemos hecho más que reiterar una, diez, veinte o treinta veces -y efectivamente, aquí hemos visto el ejemplo hoy en día con la pregunta que</seg>
+          <seg>3743</seg>
+          <seg>nos ha hecho el Grupo Vox- que nosotros estamos absolutamente abiertos a que los creadores se expresen con total y absoluta libertad.</seg>
+          <seg>Apartando el tema de Sandra Gamarra, una excelentísima artista que hizo una exposición fantástica... y gracias a esta exposición está ahora en la Bienal de Venecia precisamente, y esta exposición salió de la Consejería de Cultura, Turismo y Deporte -entonces no llevaba Deporte- de la Comunidad de Madrid... Al margen de esto, insisto: mire, yo creo que Madrid es la región más integradora que existe, por lo menos en nuestro país; eso sin lugar a dudas. Yo soy canario, he venido a vivir aquí, y la verdad es que desde el primer día que estás en Madrid te sientes madrileño. Existe una relación -y además es que lo comparten con nosotros- de las poblaciones migrantes que vienen a vivir aquí, que tienen la sensación de una integración total. No tenemos los problemas que tienen otras ciudades como, a lo mejor, París o Londres. Madrid está muchísimo más integrada. Además, ponemos en valor constantemente la cultura asiática, la cultura africana, la cultura hispanoamericana. Yo ya se lo dije en su día: no creo que nadie en este momento esté haciendo tanto por la cultura hispanoamericana y por poner en valor esa conexión con Hispanoamérica y con los valores tradicionales de la cultura... Porque ya no estoy hablando de relaciones económicas, que también, etcétera; estoy hablando de la raíz, del folclore, de la base. Incluso ese folclore muchas veces en los países de origen se menosprecia, ni se mira, porque las grandes ciudades están pendientes de intentar tener una cultura muy europeizada. Entonces, creo que, de verdad, en Madrid se está haciendo un esfuerzo enorme por esa integración. Hablamos del ámbito asiático...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u30">
+          <seg>Tiene que ir concluyendo, señor director general.</seg>
+        </u>
+        <u who="#director-general-de-promocion-cultural-cabrera-martin" ana="#guest #turno.intervencion" xml:id="u31">
+          <seg>Mire, cuando entran en el CA2M, la gran obra de arte que hay ahí es de An Wei, que es asiático, y es... usted lo llama de segunda generación. Yo nunca lo digo, porque no me gusta. Creo que es un madrileño por hecho. Otro día, si quiere, seguimos debatiendo.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u32">
+          <seg>Muchísimas gracias, señor director general; muchísimas gracias una vez más por comparecer en esta comisión y darnos esas explicaciones tan amplias de todo su trabajo. Ahora pasamos al tercer punto del orden del día.</seg>
+          <seg>PCOC-229(XIII)/2023 RGEP.7456. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Jazmín Beirak Ulanosky, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo valora el Gobierno la desigualdad en el acceso a la cultura en la Comunidad de Madrid?</seg>
+          <seg>En este caso, en representación del Gobierno responderá a esta pregunta el director general de Patrimonio Cultural, señor González Jiménez; por favor, ocupe su asiento aquí con nosotros, en la mesa. (Pausa.) Ahora sí, la iniciativa, en este caso, corresponde a la señora Beirak Ulanosky, del Grupo Parlamentario Más Madrid; tiene la palabra para la formulación de la pregunta.</seg>
+          <seg>3744</seg>
+        </u>
+        <u who="#beirak-ulanosky" ana="#regular #turno.intervencion" xml:id="u33">
+          <seg>Gracias, presidente. Esta pregunta iba dirigida al director de Promoción, pero entiendo que usted la podrá contestar también. He hablado muchas veces en esta comisión sobre la importancia de atender a la igualdad en el ámbito de la cultura y, entonces, creo que es bueno que tengamos la oportunidad de abordar específicamente esta cuestión, así que le pregunto cómo valora el Gobierno la desigualdad en el acceso a la cultura en la Comunidad de Madrid.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u34">
+          <seg>Muchas gracias, señoría. Tiene la palabra el señor director general de Patrimonio Cultural.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u35">
+          <seg>Muchas gracias, señor presidente. Muy buenos días, señorías. Esta pregunta iba dirigida a mi compañero Gonzalo, pero también la puedo responder perfectamente yo porque la literatura, los libros y las bibliotecas también son cultura; por lo tanto, la podríamos responder cualquiera de los dos, y yo, encantado de poder responderla.</seg>
+          <seg>En primer lugar, decirle que la respuesta a su pregunta sería muy breve, porque está mal planteada de inicio, porque habla de desigualdad en el acceso a la cultura partiendo de una premisa falsa. En Madrid no existe desigualdad de acceso a la cultura. En Madrid hay plenas garantías para que cualquier vecino, independientemente de su edad, de su condición económica y de su situación geográfica, pueda acceder a la cultura.</seg>
+          <seg>Yo simplemente le voy a plantear algunos ejemplos, desde la dirección general de la que yo tengo la responsabilidad y la dirección general de la que tiene la responsabilidad mi compañero. Desde la Dirección General de Patrimonio Cultural le puedo hablar del club virtual de lectura Comando Lector, dirigido a jóvenes de entre 13 y 16 años. A través de una plataforma web, se facilitan los libros electrónicos y se accede a un espacio para hablar, comentar el libro y compartir opiniones. Las lecturas concluyen con un encuentro virtual de los lectores con el autor.</seg>
+          <seg>También, de la campaña #LeeMadrid Jóvenes, campaña de actividades de fomento de la lectura dirigida a jóvenes entre 12 y 16 años, que se puso en marcha en 2018 y que en 2022 incluyó actividades de fomento de la lectura y divulgación concertadas con los institutos de los distritos de Villaverde, Puente de Vallecas y Villa de Vallecas, con talleres de redes, con cómics o con diseño. También le puedo hablar del torneo de videojuegos en diez bibliotecas de la Comunidad de Madrid, o de los encuentros de escritores juveniles.</seg>
+          <seg>Pero también, si quiere, hablamos de los talleres pedagógicos de archivos, los talleres pedagógicos que se han programado en dos partes: una visita general a las instalaciones del Archivo Regional y actividades en el aula de formación.</seg>
+          <seg>También en la misma línea trabajamos desde la dirección general de mi compañero, de Promoción Cultural: facilitamos el acceso de los jóvenes a actividades culturales a través de una política de precios reducidos en nuestros centros; organizamos festivales de artes escénicas y musicales dirigidos a nuevos públicos, especialmente jóvenes -ahí tenemos, por ejemplo, Teatralia, Sesión Vermú</seg>
+          <seg>3745</seg>
+          <seg>y Radar Joven, entre otros-; apoyamos la creación escénica y musical de nuevos talentos -hablamos, por ejemplo, de festivales como Suma Flamenca Joven, que reúne cada año a verdaderas potencias emergentes del arte jondo, o Surge Madrid en otoño, por citar otro-, y, finalmente, destacar también nuestro apoyo a los nuevos talentos y la industria de la animación a través de la colaboración con Next Lab Generation. En definitiva, son algunos ejemplos. Encantado de ir aportándole datos, en la segunda intervención y tantas veces como usted lo requiera, de cómo en Madrid la cultura es accesible para todas y todos.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u36">
+          <seg>Muchísimas gracias, señor director general. Señora Beirak, tiene su turno de réplica.</seg>
+        </u>
+        <u who="#beirak-ulanosky" ana="#regular #turno.intervencion" xml:id="u37">
+          <seg>Bien. Le confieso que no esperaba que negase el problema. La cultura es uno de los aspectos más desiguales de nuestras sociedades, aunque muy pocas veces se habla de ello. Los ingresos familiares, el nivel educativo, el género, el origen y el código postal intervienen directamente en las posibilidades efectivas de participación cultural. Es algo que, por ejemplo, ha comentado mi compañera y que se plasma en el informe de Felipa Manuela que se ha mencionado.</seg>
+          <seg>Esta desigualdad se manifiesta, por una parte, del lado del acceso. Según un informe de la Universidad de Warwick, en el Reino Unido, la cultura financiada con fondos públicos llega solo al 15 por ciento de la población, dentro de la cual se encuentra el 1 por ciento que tiene rentas más altas; o en Barcelona, en la encuesta de participación cultural que se hizo en 2019, se vio que en los barrios con rentas más bajas, el 50 por ciento de la población no accedía a ninguna actividad cultural, y en los barrios con rentas más altas, ese porcentaje era solo del 28 por ciento. Me encantaría ponerle ejemplos de datos de la Comunidad de Madrid, pero es que aquí no se realiza ningún informe sobre la situación de la cultura en nuestra región. Ya le hemos señalado muchas veces la necesidad de que se realice.</seg>
+          <seg>En todo caso, la conclusión es clara y responde a los ejemplos que usted ha mencionado. La mera existencia de una oferta cultural no garantiza el acceso a la cultura, sino que son necesarias políticas específicas que tengan en cuenta los distintos condicionantes de desigualdad.</seg>
+          <seg>Y sucede lo mismo en la creación y en el trabajo cultural. ¿Quién puede permitirse trabajar en cultura? El trabajo cultural es precario, pero es que además hay que poder permitirse esa precariedad, porque el éxito y la sostenibilidad de una carrera en cultura dependen en buena medida de tener una base económica sólida previa y conexiones familiares que ayuden a superar los obstáculos asociados al trabajo cultural, y eso es un síntoma también de una importante desigualdad. Le voy a mencionar otra vez un informe del Reino Unido en el que se revela que una persona que tiene padres que trabajan en el mundo de la cultura tiene hasta tres veces más posibilidades de trabajar en el ámbito cultural que las personas cuyos progenitores trabajan en otros ámbitos, aunque tengan la misma titulación. De nuevo, ojalá tuviéramos estos informes en la Comunidad de Madrid para saber qué es lo que sucede.</seg>
+          <seg>En la Comunidad de Madrid no hay ninguna atención específica a este fenómeno. Ya le dijimos, por ejemplo, que en los presupuestos no se menciona esta cuestión ni una sola vez. Al contrario, le voy</seg>
+          <seg>3746</seg>
+          <seg>a poner un ejemplo muy concreto de las clases de auxiliares de danza que se han anunciado en los colegios. Además de que los profesores no van a estar dados de alta en la Seguridad Social y no van a tener derecho al paro -lo cual también hay que poder permitírselo-, la distribución de los colegios revela un patrón socioeconómico claro: en el norte es donde se concentran buena parte de los colegios que van a poder contar con los auxiliares de danza en sus clases; sin embargo, en municipios del sur como Getafe, Leganés, Alcorcón o Móstoles, no hay ni un solo colegio que participe en este programa, del cual ustedes han sacado una bandera tan alta. ¿Qué sucede? ¿Que los madrileños de estos municipios tienen menos derechos? Pues mire, cuando hablamos de desigualdad en la participación cultural, hablamos, por ejemplo, de algo tan concreto como que, cuando se planifican los colegios que participan en un programa de arte público, se tenga en cuenta la distribución económica y territorial.</seg>
+          <seg>El hecho es que el modelo de política cultural que existe actualmente y en el cual ustedes siguen insistiendo no ha servido para garantizar el derecho a la cultura a mayorías sociales. Las políticas culturales actuales han mostrado un límite en la redistribución del acceso a la participación cultural y al trabajo cultural. Y no solo es que no estén sirviendo para reducir la desigualdad, sino que lo que están haciendo es fomentarla aún más; porque, a día de hoy, lo que está sucediendo es que se están redistribuyendo unos recursos públicos que son de todos hacia grupos de población que ya cuentan con facilidades de acceso a la cultura. Esto, en primer lugar, está detrás de la falta de relevancia social de la cultura y de la política cultural, porque si las políticas culturales no se preocupan por la gente, es normal que la gente no se preocupe mucho por las políticas culturales; afecta a la diversidad y representatividad de nuestros imaginarios y significados colectivos, que al final reflejan unos sectores muy concretos de la población, y, sobre todo, deja en entredicho la eficacia de una política que no es capaz de garantizar un derecho fundamental. Y esto no es menor, porque las desigualdades en el derecho a participar en la vida cultural conectan con otras desigualdades y son fundamentales para entender los procesos de exclusión material y simbólica de importantes sectores de nuestra sociedad. Es necesario socializar los lenguajes, recursos y capacidades culturales para favorecer que la construcción de significados y representaciones no termine siendo patrimonio exclusivo de quienes cuentan de partida con un capital económico, social y cultural. Por eso es fundamental incorporar la cuestión de la equidad en las políticas culturales y entender que la política cultural también tiene una dimensión importante de política social. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u38">
+          <seg>Muchas gracias, señoría; le quedan diez segundos para su último turno. Señor director general, tiene la palabra para su réplica.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u39">
+          <seg>Muchas gracias, señor presidente. Inicio esta intervención como inicié la anterior: no puedo reconocer el problema porque no lo hay. En la Comunidad de Madrid no existe desigualdad en el acceso a la cultura, en ningún distrito, en ningún pueblo, en ninguna edad, en ningún sexo, en ninguna condición económica.</seg>
+          <seg>Usted me ha hecho una serie de planteamientos y yo creo que se ha equivocado en el foro, en el marco. Son de Educación; a mí me encantaría responderle, pero no lo puedo hacer porque son de</seg>
+          <seg>3747</seg>
+          <seg>Educación. Lo único que se me ocurre, desde una experiencia anterior, es que a lo mejor son los propios colegios los que deciden qué tipos de actividades, dependiendo de su planteamiento, tienen que realizar; pero como es un tema de Educación por el que deberá usted preguntar, le invito a que lo haga.</seg>
+          <seg>La mayor garantía del acceso a una cultura de calidad es precisamente nuestra política, pensada para llegar a la totalidad de los 179 municipios de nuestra región, tratando de cubrir todas las disciplinas artísticas y creativas. Hemos culminado la implementación del carné único de bibliotecas para una población de más de 6 millones de habitantes -ahí hago un paréntesis: salvo un municipio, el municipio de Pozuelo de Alarcón, que esperemos que en esta legislatura se integre y sean todos los municipios los que tengan este servicio-; y, señoría, lo hacemos pensando siempre en que el ciudadano acceda a una programación bajo el principio de que sea gratuita.</seg>
+          <seg>A nuestra política de descuentos para personas con discapacidad y acompañantes, familias numerosas y otros colectivos con necesidades especiales en nuestra red de centros propios, se une una programación para todos los públicos en todos y cada uno de los festivales organizados desde la consejería. Es esa transversalidad la que nos da tan buenos resultados.</seg>
+          <seg>Y un último inciso, en este caso, sobre las personas mayores. En la Comunidad de Madrid, los mayores de 65 años tienen todas las facilidades para acceder a la cultura a través de descuentos tanto en cines y teatros privados como en aquellos gestionados por la Administración, así como una enorme variedad de actividades gratuitas tanto de espectáculos como en centros propios, visitas guiadas y todas las actividades culturales que se desarrollan desde nuestra comunidad.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u40">
+          <seg>Muchísimas gracias, señoría. Señora Beirak, diez segundos tiene.</seg>
+        </u>
+        <u who="#beirak-ulanosky" ana="#regular #turno.intervencion" xml:id="u41">
+          <seg>El programa de auxiliares de danza forma parte de su tan anunciado plan integral de danza; por lo tanto, creo que algo sí que les incumbe. Aunque no sea su competencia, deberían estar atentos.</seg>
+          <seg>Negar el problema no va a ayudar a resolverlo. Supongo que por eso se niegan a medir los impactos, para no ver las carencias, pero el problema va a seguir ahí. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u42">
+          <seg>Muchas gracias, señora Beirak. Señor director general, le queda un minuto de su turno de dúplica.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u43">
+          <seg>Es que no nos vamos a poner de acuerdo. Su señoría sigue diciendo que existe un problema en Madrid, un problema que no es real. O sea, no es real, y usted nos ha puesto ejemplos de algunos países... A mí a lo mejor también me hubiera gustado que hubiera sacado otros países más de su entorno y de su ámbito político, de su sintonía, porque no los hay... (Rumores.) No, no; Venezuela lo ha dicho usted, no lo digo yo. Pero, por ejemplo, si quiere Venezuela, pues... encantado... (Rumores.) No, lo ha dicho usted. Yo he sido prudente, señoría, y no he citado ninguno, pero en el subconsciente ustedes lo tenían... (Rumores).</seg>
+          <seg>3748</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u44">
+          <seg>Señorías, por favor.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u45">
+          <seg>En su subconsciente estaba Venezuela, ¡ por algo será!</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u46">
+          <seg>Muchísimas gracias, señor director general; muchísimas gracias, señorías. Solo una aclaración, señora Beirak: según lo establecido en el artículo 196.2 del Reglamento de la Asamblea, cuando se formula una pregunta al Gobierno, es el Gobierno el que decide la persona que contesta a esa pregunta, y en este caso nos ha comunicado que la va a responder el señor director general de Patrimonio Cultural, igual que el resto de preguntas; quería que constara en acta.</seg>
+          <seg>Pasamos al cuarto punto del orden del día, que también va a responder el director general de Patrimonio Cultural, señor González.</seg>
+          <seg>PCOC-1174(XIII)/2023 RGEP.12215. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Guillermo Martín Jiménez, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué valoración hace del estado de conservación del Bien de Interés Cultural del Palacio del Canto del Pico en el municipio de Torrelodones?</seg>
+          <seg>En este caso, la iniciativa corresponde al señor Martín Jiménez, del Grupo Parlamentario Socialista; tiene su turno de formulación de la pregunta.</seg>
+        </u>
+        <u who="#martin-jimenez" ana="#regular #turno.intervencion" xml:id="u47">
+          <seg>Muchas gracias; buenos días. El palacio del Canto del Pico es un edificio de estilo ecléctico, del siglo XX, situado en el municipio de Torrelodones. Fue construido en 1920 como casa museo para albergar la colección de arte de José María de Palacio, tercer conde de las Almenas, que fue su promotor, autor del proyecto y también propietario inicial. Aunque cada vez menos, desgraciadamente, constituye un edificio singular por haber incorporado una enorme cantidad de elementos arquitectónicos, escultóricos y decorativos de gran valor artístico y arqueológico, con procedencias y estilos muy dispares. Está además ubicado en un entorno de encinas, de enebros, de pinos, de zarzas, que conforman uno de los parajes naturales más bellos del parque regional de la Cuenca Alta del Manzanares.</seg>
+          <seg>Además, el palacio tiene una historia fascinante. En este palacio murió Antonio Maura; durante la Guerra Civil, fue sede del estado mayor del ejército republicano, y desde él se dirigió la batalla de Brunete. En 1940, al fallecer el conde, este palacio fue legado al dictador sublevado, quien lo utilizó durante 35 años como finca personal, y a la muerte del mismo, en un acto incomprensible, el palacio pasó a manos de su hija, con el que, por supuesto, especuló e hizo caja.</seg>
+          <seg>Desde entonces, la historia del palacio ha venido a menos. Sin mantenimiento ni vigilancia, el edificio ha sufrido multitud de robos, expolios y destrozos de sus elementos escultóricos, arquitectónicos y de todas las obras que albergaba. Dos incendios han afectado al edificio, en 1998 y en 2019, y a día</seg>
+          <seg>3749</seg>
+          <seg>de hoy son visibles los efectos del último incendio, que sigue sin repararse y por el cual la lluvia sigue entrando, deteriorando aún más el edificio.</seg>
+          <seg>A este grupo parlamentario, además de preocuparle seriamente los problemas de seguridad que en él se presentan... La última vez, yo tuve la oportunidad de asistir con una predecesora suya, y el estado por dentro es complicado. Sin embargo, son muchos los jóvenes que siguen entrando en el edificio, en Halloween, por ejemplo, recientemente, con las implicaciones que eso tiene para la seguridad de ellos mismos.</seg>
+          <seg>Declarado bien de interés cultural desde hace más de ochenta años, se encuentra en estado de abandono y muy deteriorado, figurando en la lista roja de patrimonio en peligro; y aun con todo esto, señorías, el palacio y su finca merecen todavía ser salvados, merecen todavía ser protegidos, merecen tener un futuro, pero es imposible hacerlo con la inacción de la Comunidad de Madrid.</seg>
+          <seg>La historia de este palacio es similar a la de otros bienes patrimoniales de nuestra región: una dirección general con pocos recursos, con poco personal, lo hace muy difícil. Lo vimos hace nada aquí, en esta misma comisión, con la presa de El Gasco, por ejemplo. Los propietarios han intentado sin éxito especular con el inmueble, que es importante recordar, como les he dicho, que se encuentra en una enorme finca de alto valor natural. Se han encerrado en una única solución hotelera de hace treinta años, sin aportar nuevas ideas y proyectos de futuro, y su obligación, la de los propietarios, evidentemente no cumplida, era la de mantener y conservar el edificio. Y, ante eso, solamente en 2019 la Comunidad de Madrid decidió empezar a imponer una multa -ridícula si la comparamos con el daño hecho- a los propietarios por no cumplir con sus obligaciones de conservación. ¿Cómo está este expediente, director? ¿Cuánta cantidad han reclamado a los propietarios? ¿Cuánto han pagado?</seg>
+          <seg>El año pasado, además, a instancia del ayuntamiento y no de la Comunidad de Madrid, se abrieron diligencias previas en un juzgado de Collado Villalba por daños sobre bienes de valor histórico y artístico. Pero el tiempo pasa y, ante eso, ¿qué hace la Comunidad de Madrid?, ¿qué valoración hace del estado de conservación de este bien de interés cultural?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u48">
+          <seg>Muchas gracias, señoría. Señor director general de Patrimonio Cultural, tiene la palabra.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u49">
+          <seg>Muchas gracias, señor presidente. Señor Martín, el estado de conservación es lamentable; no le puedo decir lo contrario. Usted bien ha descrito cómo era el bien y cómo es la situación actual. En lo que no coincido es en la última parte de su intervención, hablando de la inactividad por parte de la Comunidad de Madrid. Yo lo que voy a hacer es relatarle, desde el año 2017, las distintas actuaciones y las distintas comunicaciones que ha habido desde la dirección general con la propiedad.</seg>
+          <seg>Empezamos en abril de 2017, cuando se recibe denuncia en el buzón de sugerencias solicitando la intervención de la Comunidad de Madrid ante el mal estado de conservación. El 17 de mayo de 2017, apenas un mes después, informa el Área de Catalogación de Bienes Culturales en</seg>
+          <seg>3750</seg>
+          <seg>relación con el estado de conservación del edificio y de las piezas históricas que estaban en el interior del inmueble. El 18 de mayo de 2017, al día siguiente, se abren diligencias informativas en las que se requiere al propietario para que presente en un mes un proyecto de rehabilitación y/o construcción del inmueble y para que restituya las piezas sacadas sin autorización. El 18 de mayo de 2017 se notifica al propietario la apertura de las diligencias previas. El 23 de mayo de 2017, informe del Área de Catalogación de Bienes Culturales relativo a la queja presentada en abril de 2017. El 13 de junio de 2017 se recibe escrito del propietario. El 4 de julio de 2017 se contesta al propietario solicitándole que se ponga en contacto con la Secretaría de la dirección general para concertar una cita. El 3 de octubre de 2017 -y me salto algunos de los hitos que se han ido dando en este camino- se mantiene reunión con doña Marta, propietaria, para la consulta de documentación. Se remite un nuevo escrito solicitando que nos informaran sobre el estado actual de las actuaciones para proteger el inmueble y para recuperar las piezas que, como le decía, habían sacado sin autorización. En diciembre de 2017 se remite nuevo escrito en los mismos términos.</seg>
+          <seg>Me salto algunos hitos, le digo. El 22 de marzo de 2018, el propietario presenta un escrito adjuntando los planos del palacio Canto del Pico, de 2004, en formato digital, así como el proyecto de ejecución al que usted hacía referencia y que nunca se puso en práctica. Fases de rehabilitación, reforma y conservación del palacio Canto del Pico, en Torrelodones, fechado en diciembre de 1999. En mayo de 2018 se remite requerimiento sobre el proyecto presentado, al entender que la documentación no era suficiente ni adecuada a lo solicitado, ya que no aportaba documentación sobre el estado actual ni estudio patológico, ni se describían las técnicas de intervención para la rehabilitación y restauración del mismo. Se recibe del Ayuntamiento de Torrelodones el historial, antecedentes administrativos y licencias en junio de ese mismo año. Ese mismo año, al no haber recibido de los propietarios la documentación solicitada, la Dirección General de Patrimonio reitera nuevamente la necesidad de presentar un proyecto de rehabilitación y construcción adecuada, advirtiendo en esta ocasión que la no atención del requerimiento supondría que se estudiarían las acciones pertinentes por el incumplimiento del deber de conservación previsto. Como usted sabe, es el propietario el que tiene que custodiar y el que tiene que mantener. En julio de 2018, ante la inacción que usted decía, pero no de nuestra dirección general sino del propietario, la dirección general financia, con autorización de la propiedad, un estudio que permitiera tener una imagen fiel de la situación estructural en la que se encuentra el inmueble, con el fin de facilitar la redacción del proyecto de rehabilitación requerido, de forma que este se pudiera centrar en las cuestiones más urgentes que determinara el informe. Se remite el informe a la propiedad; se reciben distintos escritos con el interesado, y el 25 de junio de 2019, transcurrido el plazo de dos meses que se le da al propietario en el último escrito, se acuerda la imposición de multas coercitivas por importe de 1.000 euros. Usted dice que es ridícula, pero es el máximo que permite la legislación de patrimonio histórico. Será ridícula la legislación, según su criterio, porque es el máximo, 1.000 euros, que se reiterarán tantas veces como sea necesario hasta la atención del requerimiento formulado; resolución de 25 de junio de 2019, de la Dirección General de Patrimonio Cultural, por la que se imponen estos 1.000 euros de multa. Frente a esta multa, se presenta un recurso de alzada por el propietario contra la resolución de 25 de julio de 2019, de imposición de esta multa. El 28 de noviembre de 2019 se requiere documentación del Juzgado de Primera Instancia e Instrucción número 2 relativa al recurso, y</seg>
+          <seg>3751</seg>
+          <seg>la última comunicación que hemos tenido por parte del juzgado ha sido el 5 de noviembre de 2023, que se requiere por parte del Juzgado de Primera Instancia e Instrucción número 2, que nos solicita información sobre si la protección legal del palacio se extiende también al muro de piedra que delimita la propiedad; le digo, el 5 de noviembre. Se contesta desde la dirección general el día 7, dos días después. Con fecha 7 de noviembre, se remite al juzgado el informe del Área de Catalogación sobre este extremo.</seg>
+          <seg>En definitiva, no hay inacción por parte de la dirección general. Estamos a la espera de que un tema que está judicializado, la Justicia lo resuelva. Por cierto, la Justicia no depende de la Comunidad de Madrid.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u50">
+          <seg>Muchas gracias, señor director general. Solo para que lo sepa, ha agotado todo su tiempo. Señor Martín, tiene su turno para cerrar esta pregunta; le queda aproximadamente un minuto.</seg>
+        </u>
+        <u who="#martin-jimenez" ana="#regular #turno.intervencion" xml:id="u51">
+          <seg>El estado es lamentable y la acción de la Comunidad de Madrid ha sido perfecta. Una historia de éxito de gestión clarísima, ¿no? Por supuesto, ustedes nunca tienen culpa de nada.</seg>
+          <seg>Me habla usted de 2017. ¡No, si es que en 2017 ya estaba muy deteriorado el edificio! ¿Qué hicieron en 2016, en 2015, en 2014, en 2013, en 2020? ¡Es que la historia de deterioro del palacio no es de 2017, desgraciadamente! Pero, además -se ha quedado usted sin tiempo-, ¿qué van a hacer?, ¿cuánto han cobrado de esa multa?, que me temo que no han cobrado nada.</seg>
+          <seg>Pero, más allá de eso, yo, de verdad, intentaría centrarme en el qué van a hacer, porque yo creo que sí hay un consenso. Nosotros, desde el Partido Socialista, volvemos a traer este asunto aquí - no es la primera vez que cae- para que no caiga en el olvido. Y yo creo que, por cerrar la intervención de forma positiva, hay un consenso de todos los grupos parlamentarios y de la sociedad civil en Torrelodones al menos, de que merece la pena conservar este bien, y en eso es en lo que tenemos que centrarnos. El pasado es el que es; no estamos de acuerdo, claramente, pero que no caiga en el olvido. Debemos recuperarnos y debemos todos involucrarnos mucho más, la Comunidad de Madrid la primera.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u52">
+          <seg>Muchísimas gracias, señoría. Concluido el turno de esta pregunta...</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u53">
+          <seg>Señor presidente, ¿no me va a regalar un segundo siquiera?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u54">
+          <seg>No podemos, estoy siendo bastante permisivo con los tiempos; ha tenido más tiempo de los cinco minutos, igual que el interviniente ha tenido más tiempo que sus cinco minutos. Pasamos al quinto punto del orden del día, y en este caso también, en representación del Gobierno, va a contestar el director general de Patrimonio Cultural, el señor González Jiménez.</seg>
+          <seg>3752</seg>
+          <seg>PCOC-1545(XIII)/2023 RGEP.14389. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª María del Mar Espinar Mesa-Moles, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué previsión temporal tiene la Consejería de Cultura, Turismo y Deporte para incoar el expediente que protegerá a la antigua Fábrica Clesa como BIC?</seg>
+          <seg>La iniciativa en este caso corresponde a la señora Espinar, del Grupo Parlamentario Socialista, y tiene su turno de formulación de la pregunta.</seg>
+        </u>
+        <u who="#espinar-mesa-moles" ana="#regular #turno.intervencion" xml:id="u55">
+          <seg>Muchas gracias, señor presidente. Señor director general, a mí me gustaría saber cómo va la cosa en esto del expediente BIC de la antigua fábrica Clesa, no porque me sorprenda que ustedes digan una cosa a la oposición y luego no hagan absolutamente nada, sino porque lo que sí me preocupa profundamente es esta distopía de la gestión pública en la que ustedes se han instalado, en la que todo vale; porque total, hagan lo que hagan, luego ustedes lo arreglan con una cañita, una buena bandera y un buen grito de libertad, y ya se les abren las puertas para hacer y deshacer a su antojo. Creo que todos los que estamos aquí sabemos que ese edificio ya estaba comprometido, y lo que mucho me temo es que ustedes están arreglando las cosas para que el empresario de turno no se quede sin la posibilidad de hacer y deshacer a su antojo, una vez más, en un bien que es de todos los madrileños y no de la comunidad, porque si no, señor director general, ¿cómo me explica el retraso en incoar el expediente y así parar los pies a ese colaborador tan necesario, como es el Ayuntamiento de Madrid, que sigue a pico y pala aprobando expedientes sobre la antigua fábrica Clesa que mucho me temo que no encajan nada bien con esa futura declaración BIC?</seg>
+          <seg>Y, por saber de lo que estamos hablando, sí quiero aclararle que cuando el Partido Socialista está hablando de BIC no está hablando del bolígrafo, está hablando de la máxima protección de patrimonio que contempla esta institución; lo que me gustaría saber es de qué hablan ustedes cuando dicen que van a proteger la antigua fábrica Clesa. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u56">
+          <seg>Muchas gracias, señoría. Tiene la palabra el señor director general de Patrimonio Cultural para su respuesta.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u57">
+          <seg>Muchas gracias, señor presidente. Señora Espinar, solo le ha faltado decir si es BIC naranja o BIC cristal; ¡hasta ahí llego! Yo creo que esa falta de respeto no es lógica.</seg>
+          <seg>El consejero podría haber adoptado una postura fácil porque había un informe por parte de la Comunidad de Madrid en el que decía que apostábamos por una declaración como bien de interés patrimonial -con P-, pero, ante la situación y la inquietud que había por parte de distintos colectivos, lo que se hace es pedir un informe complementario, y se le pide a alguien que yo creo que es imparcial, como es el COAM. El COAM encarga un informe a un arquitecto de prestigio en el que analiza cuál es la situación de Clesa, y concluye que, si bien se partía de una declaración de bien de interés patrimonial como bien industrial y no existía nada del bien industrial que allí había, porque prácticamente lo que se conservaba era la estructura, con la nueva ley lo que se viene a justificar es que, en lugar de ir a esa</seg>
+          <seg>3753</seg>
+          <seg>declaración, vayamos a una declaración como monumento, significando el valor que tuvo en su época la construcción, siendo un referente constructivo. Y ya no se opta por hablar de industria, sino por hablar de monumento, y es por lo que nos decidimos a hacerlo y a declararlo como bien de interés cultural; hasta ahí.</seg>
+          <seg>Y, ayer, el propio presidente de la fundación, Alejandro de la Sota, nos decía que llevan once años. Y usted habla ahora de prisas, después de once años, cuando estamos hablando de apenas tres meses en los que el Gobierno de la Comunidad de Madrid y el consejero, en pleno, se han comprometido a que a primeros de año sea efectiva la declaración. Pero es que, además, no solamente lo hace en pleno el consejero, sino que en el último Consejo de Patrimonio, celebrado recientemente, hace veinte días, había un representante de su grupo, y ese representante de su grupo le debería haber informado a usted de lo mismo que le voy a decir yo aquí ahora: que a principios de año. ¿Y por qué estamos...? (Rumores.) No, usted habla de retraso. Estamos en noviembre.</seg>
+          <seg>Estamos hablando de un expediente complejo, porque, aparte del informe inicial, hay otro informe, y nuestra voluntad y nuestra vocación es añadir otros informes, los que sean necesarios, para que sea un proyecto y un informe completo y que no deje lugar a dudas ni a ninguna interpelación ni a ninguna alegación que lo haga inviable, como ya hemos tenido otros casos. Las prisas no son buenas, y en este proyecto -porque entendemos que es un proyecto necesario- está nuestro compromiso de garantizar y defender ese bien patrimonial -con C- al que usted hacía referencia.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u58">
+          <seg>Muchísimas gracias, señor director general. Tiene la palabra la señora Espinar para su réplica.</seg>
+        </u>
+        <u who="#espinar-mesa-moles" ana="#regular #turno.intervencion" xml:id="u59">
+          <seg>Muchas gracias. Es cierto que llevamos con este tema más de once años, pero sí le aclaro que el Partido Socialista siempre ha tenido mucha prisa por proteger la antigua fábrica Clesa; el problema es que ustedes no han querido hacerlo hasta ahora.</seg>
+          <seg>Y usted ha hecho referencia a ese informe independiente que piden al arquitecto, que, si me apura, creo que es lo que hace que el consejero no pueda tener esa postura cómoda a la que hacía referencia al principio. Precisamente es ese informe al que usted hace referencia el que hace que no puedan seguir escurriendo el bulto de proteger la antigua fábrica Clesa. Y, si no es así, ¿por qué no lo hacen público?, ¿por qué no hacen público ese informe? He tramitado varias peticiones de información solicitando ese informe y no me ha llegado. Pero no porque me llegue a mí, sino porque les llegue a todos, a las más de treinta asociaciones que están detrás de la protección de ese edificio.</seg>
+          <seg>Y yo no dudo que ese informe sea un informe complicado de tramitar. De lo que sí tengo la certeza es de que incoar el expediente es muy sencillo, y paralizas toda enajenación posible de esa protección; porque, si me permite un ejemplo, lo que usted está haciendo es que, mientras que los cirujanos -que somos nosotros, la Comunidad de Madrid- le estamos diciendo a un paciente que le vamos a operar de los pulmones, los enfermeros -que son el ayuntamiento- se están fumando puros con él. ¿Por qué no incoan el expediente y hacen que los enfermeros se guarden los puritos y no se los den al enfermo, para que cuando llegue el momento de la operación tengamos todo en orden; para</seg>
+          <seg>3754</seg>
+          <seg>que nada se nos pase; para que, si hay algo que había que proteger, no digamos: ¡uy!, es que mira lo que ha hecho el ayuntamiento? Porque en algo conozco al señor Almeida y dudo que haya enloquecido, y si hay algo que le caracteriza es su obediencia al jefe de turno que le pongan. No es exigente; le da igual uno que otro, pero si se lo ordenan, lo hace, porque el señor Almeida, al igual que muchos de su partido, saben que el interés del Partido Popular está muy por encima del interés de los madrileños. El hecho de que se esté dilatando esta tramitación BIC me parece que responde más a una operación orquestada que a la dificultad del propio informe. Insisto, no digo que terminen el informe en tres meses, pero sí pueden incoar el expediente en dos días. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u60">
+          <seg>Muchas gracias, señoría. Tiene la palabra el señor director general para réplica.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u61">
+          <seg>¿Cuánto tiempo me queda?</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u62">
+          <seg>Le quedan aproximadamente dos minutos y diez segundos.</seg>
+        </u>
+        <u who="#director-general-de-patrimonio-cultural-gonzalez-jimenez" ana="#guest #turno.intervencion" xml:id="u63">
+          <seg>¡Ah!, vale, perfecto. Yo hace treinta años que dejé de fumar. Nunca he fumado puros, pero dejé de fumar; por lo tanto, en esto, es una expresión que yo creo que no viene al caso.</seg>
+          <seg>Pero, mire usted, por parte del Ayuntamiento de Madrid, desde el principio, nosotros hemos estado pendientes de la situación y siempre hemos tenido la colaboración por parte del ayuntamiento. El ayuntamiento podría actuar y no está actuando; insisto, no está actuando. Y le voy a dar algún dato en esa línea. El edificio tiene problemas de evacuación de aguas, tiene problemas en cubierta. El ayuntamiento podría haber dejado pasar el tiempo y dejar que ese edificio se cayera, y no lo ha hecho. El ayuntamiento se ha puesto en contacto con la dirección general diciéndonos que era necesario hacer una obra para que el edificio no se deteriorara, pero que esas obras no las quería hacer al margen de la Dirección General de Patrimonio siendo consciente de que ya habíamos anunciado que íbamos a declarar el edificio como bien de interés cultural. Se crea un grupo de trabajo en la dirección general, capitaneado por nuestros técnicos, en el que participa el ayuntamiento, para analizar qué obras son las que hay que hacer para consolidar y para que el edificio no se siga deteriorando; obras que, aunque no es necesario que pasen por la Comisión Local de Patrimonio, nosotros le decimos que queremos que pasen, para que sea la propia dirección, en la que están presentes no solamente los técnicos municipales de la dirección general sino también representantes del Colegio de Arquitectos, por ejemplo... para que sean conscientes de que lo que se va a hacer allí en ningún momento va a ir en contra del bien.</seg>
+          <seg>Por otra parte, esa comisión de trabajo, una vez analizados los trabajos, va a continuar para que el proyecto que tiene adjudicado el ayuntamiento, que es una realidad que no viene de ahora... El ayuntamiento convocó un concurso para adaptar ese proyecto a las condiciones que exige una declaración de BIC, para que no se destruya nada de lo que hay allí, para que el espíritu y la esencia de Alejandro de la Sota, como ayer nos trasladaba el presidente de la fundación, se siga manteniendo. Eso es lo que se está haciendo hasta ahora. Entonces, no hable de retraso cuando hace apenas un mes</seg>
+          <seg>3755</seg>
+          <seg>y medio que se ha anunciado y estamos diciendo que lo vamos a hacer en el mes de marzo, cuatro meses después de anunciarlo. Yo creo que no es hablar de retraso; es hablar, más que de retraso, de responsabilidad, porque no queremos frivolizar, porque lo podíamos haber hecho deprisa y corriendo para justificar ¿el qué? No, ese no es nuestro objetivo. Quizá a ustedes les guste más eso, lo del titular, más decir que hacer. A nosotros nos gusta hacer, y hacerlo bien; y en esto, las prisas no son buenas, señoría.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u64">
+          <seg>Muchísimas gracias, señor director general; que sepa que ha agotado todo su tiempo. Para concluir esta pregunta tiene su turno final la señora Espinar por un tiempo máximo de minuto y medio aproximadamente.</seg>
+        </u>
+        <u who="#espinar-mesa-moles" ana="#regular #turno.intervencion" xml:id="u65">
+          <seg>Muchas gracias. Por contextualizar, el ayuntamiento cedió esta parcela por 75 años a la empresa Kadans, lo que es un gran regalo, en línea también con otros regalos que ha hecho el Ayuntamiento de Madrid, como a la fundación Rebaudengo; para que vea usted que no es nada personal.</seg>
+          <seg>Pero ¿qué pasa, señor director general, si de pronto el plan de montar un edificio con laboratorios, oficinas, no se puede llevar a cabo? Ese plan es verdad que tenía previsto -todo hay que decirlo- un pequeño centro cultural, que apenas ocupaba el 12 por ciento del espacio, es decir, una pequeña aldea gala, para que no se diga que ustedes no piensan en los madrileños. Pero ¿qué pasa, señor director general? Pues que habrá que indemnizar. (Rumores.) No lo sabe no; eso es así. Precisamente usted mismo lo ha dicho: es un espacio sobre el que ya se hizo un concurso público, que ya se adjudicó. Si al final ese concurso, que gana un proyecto, no se puede realizar porque no responde a la protección que se le va a dar al edificio, habrá que indemnizar a la empresa. O a lo mejor, como son amigos, se lo perdonan; pero en un principio, todo indica que habrá que hacerlo.</seg>
+          <seg>Miren, yo creo que es aquí donde está el quid de la cuestión. Ya salió en un periódico importante que el más alto reconocimiento patrimonial trae consigo una nueva obligación, que es que los usos permitidos deberán ser compatibles con la puesta en valor del bien. Creo que ese es el problema por el que ustedes están retrasando todo esto: porque lo que quieren es que el proyecto que ganó no tenga que alterarse ni lo más mínimo porque ahora la sociedad civil les haya torcido el brazo...</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u66">
+          <seg>Tiene que ir concluyendo.</seg>
+        </u>
+        <u who="#espinar-mesa-moles" ana="#regular #turno.intervencion" xml:id="u67">
+          <seg>... y les haya obligado a proteger un edificio que ustedes no querían proteger. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u68">
+          <seg>Muchísimas gracias, señoría. Agotados los tiempos de esta pregunta, agradecemos al director general de Patrimonio Cultural su intervención hoy en la comisión, y seguro que muy pronto nos volveremos a ver. Pasamos al sexto punto del orden del día.</seg>
+          <seg>3756</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>Ruegos y preguntas 3757</head>
+        <u who="#presidente-comision-de-cultura" ana="#chair #turno.intervencion" xml:id="u69">
+          <seg>¿Algún ruego?, ¿alguna pregunta? (Pausa.) Pues, no habiéndose formulado ruegos ni preguntas, levantamos la sesión, señorías. Muchísimas gracias a todos.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 4 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

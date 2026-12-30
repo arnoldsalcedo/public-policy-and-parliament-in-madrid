@@ -1370,3 +1370,39 @@ y Diarios de la Comisión de Investigación cátedras UCM con slug
 demasiado largo pendientes de acortar. Traducción al inglés: al final,
 tras descarga y etiquetado completos (73 sesiones con `-en.xml` ya
 existente; decisión de Rojo del 2026-12-29 17:07 CET).
+
+## Tanda 36 y trigesimosegunda interrupción (2026-12-30 ~18:25 CET, revisión programada)
+
+El bucle relanzado en la tanda 35 murió de nuevo tras completar el
+Diario 92 (el 94 quedó a medias), sin procesos vivos al revisar a las
+18:12 CET; descarga ya completa (1.056/1.056 fichas, 974 PDF, 80 sin
+transcripción, 2 errores declarados). Relanzado de forma reanudable y
+sin traducción a las 18:14 CET: bucle vivo, las completas se saltan
+(564 saltadas en esta pasada) y procesa a ~10 s/sesión. Interrupciones
+acumuladas: 32.
+
+Integrada la tanda 36: 16 sesiones (Diarios 90-92, 94-97, 99-107, sin
+traducción), solo ligero en `ejemplo-tei/<organo>/<año>/` (TEI,
+-meta, .registry; derivados pesados .ana/.conllu/.vert en local para
+release por órgano). Raíz reconstruida con `--incluir-organos` y
+validada RNG: **694 sesiones** (49 Sanidad + 645 resto), 59.156
+turnos, 833 personas, 0 @who sin registro. Base de datos partida
+regenerada: 694 sesiones, 80 particiones.
+
+Hecho por órgano (integrado): Presupuestos y Hacienda 75; Pleno 59;
+Sanidad 49; Turismo y Deporte y Familia y Asuntos Sociales 42;
+Medio Ambiente/Agricultura/Interior, Educación/Ciencia/Universidades
+y Digitalización 41; Presidencia/Justicia/Administración Local y
+Cultura 39; Vivienda/Transportes/Infraestructuras 36; Economía y
+Empleo 33; Políticas Integrales de la Discapacidad 24; Vigilancia de
+las Contrataciones, Radio Televisión Madrid y Juventud 22; Mujer 21;
+Participación 15; Estudio de la Droga 13; Estudio del Concierto
+Singular de Cataluña 10; Estudio «ley de Nietos» y Estatuto de
+Autonomía 3; Estudio de la Tecnología/Infancia 2. Pendiente: 188
+sesiones del denominador cerrado de 882 con Diario (701 procesadas
+contando Sanidad, 694 integradas). Bloqueo: ninguno; sesiones no
+descargables declaradas en la tanda 30 y Diarios de la Comisión de
+Investigación cátedras UCM con slug demasiado largo pendientes de
+acortar. Traducción al inglés: al final, tras descarga y etiquetado
+completos (73 sesiones con `-en.xml` ya existente; decisión de Rojo
+del 2026-12-29 17:07 CET).
