@@ -1,0 +1,731 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2024-12-16-comision-de-familia-y-asuntos-sociales-384" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 384, Comisión de Familia y Asuntos Sociales, 2024-12-16 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Familia y Asuntos Sociales</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Familia y Asuntos Sociales, 2024-12-16</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="130" xml:lang="es">130 intervenciones</measure>
+        <measure unit="words" quantity="18460" xml:lang="es">18460 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 384</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2024-12-16">2024-12-16</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="5">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="5">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="123">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="226">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="130">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Familia y Asuntos Sociales</name>
+          <date when="2024-12-16">2024-12-16</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 2 minutos).</note>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, señorías. Se da inicio a la Comisión de Familia y Asuntos Sociales. Como cuestión preliminar previa, solicito a los grupos, según el artículo 64.2, que comuniquen sustituciones, si es que las hubiera. El Grupo Parlamentario Vox no se encuentra en la sala en este momento, ¿no? (Pausa.) Por eso digo que no va a haber sustitución. ¿Grupo Parlamentario Socialista? (Pausa.) Nada, ¿no? ¿Grupo Parlamentario Más Madrid? (Pausa.) Tampoco. ¿Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#lavin-moreno-torres" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Sí, a Gema Covadonga la sustituye Paula de las Heras Tundidor; a Ruth Alcocer, Isabel Vega de la Vara; a Ismael Sirio López, Gustavo Eustache, y a Mercedes López, Carlota Pasarón.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Estupendo; muchas gracias. Empezamos con el primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-6136/2024 RGEP.23977. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Samuel Escudero León, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cuándo tiene previsto el gobierno regional aprobar una nueva estrategia de inclusión del pueblo gitano? La Consejería de Familia, Juventud y Asuntos Sociales ha comunicado a los servicios de la Cámara que en representación del Gobierno responderá a esta pregunta don Ignacio Ayres, director general de Servicios Sociales e Integración, a quien, por favor, le pido que ocupe el lugar en la mesa. Del escrito ha tenido conocimiento la Mesa de la comisión, según el artículo 196.2 del Reglamento. En este caso la iniciativa corresponde al señor Escudero León, así que, si están los dos dispuestos, le doy la palabra al señor Escudero; adelante.</head>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Muy buenas, señor Ayres. Pasado, presente y futuro; sin tener en cuenta el pasado, el presente se construye sin cimientos, lo que aboca a un futuro desastroso. Espero que esté de acuerdo. Por eso le pregunto cuándo tiene previsto aprobar la nueva estrategia hacia el pueblo gitano.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muchas gracias, señor Escudero. Tiene la palabra el señor Ayres.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.intervencion" xml:id="u6">
+          <seg>Gracias, presidente. Como sabe, hemos estado este año trabajando en un proyecto importante, que es el diagnóstico sobre la situación de la población gitana en la Comunidad de Madrid, y en unas breves semanas tendremos ya los resultados y lo incorporaremos al plan de integración de la Comunidad de Madrid, que, como sabe, está en elaboración ya. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Muchas gracias. Tiene la palabra el señor Escudero.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u8">
+          <pb n="17736" />
+          <seg>Me ha quedado claro que no ha entendido lo que le he dicho. El pasado, en este caso, es la Estrategia 2017-2021, una estrategia de inclusión hacia el pueblo gitano dotada con 219 millones de euros, que recogía un total de cincuenta y nueve medidas, de las cuales ustedes presupuestaron veinticinco; 219 millones, veinticinco medidas, cuatro años de plan y cuatro años sin él, y siguen sin publicar la evaluación de dicho plan, lo único que publicaron fue un balance, un balance bastante penoso y con triquiñuelas. Ustedes dicen que se ejecutó el 60 por ciento de ese plan en el balance. Son cincuenta y nueve medidas presentadas, veinticinco presupuestadas y cumplidas siete; pero es que esas siete también son horribles.</seg>
+          <seg>Ese balance de ejecuciones es mentira: del 60 por ciento que dicen haber ejecutado tan solo se han llevado a cabo siete medidas del plan, solo un 11 por ciento de estas medidas presentadas. Del eje de educación, cinco medidas presupuestadas con 7 millones de euros y solo han cumplido una, según el balance; del eje de empleo presupuestaron una medida por 1.070.000 euros y ni siquiera llegó a cumplirse, quedó en desarrollo, según el balance, que hablaba de estudiar la compatibilidad de trabajos inferiores a tres meses con la renta mínima de inserción; del eje de vivienda no escogieron ninguna, según el balance -porque no tenemos otra información-, pero presupuestaron 9 millones de euros, el Partido Popular, que se preocupa por la vivienda; el eje de salud y servicios sociales es el que tiene más medidas cumplidas, de las catorce presentadas y presupuestadas con 25.800.000 euros, cumplieron tres. Y les voy a leer textualmente una de las medidas supuestamente cumplidas: la colaboración con las Administraciones públicas, especialmente locales, para atajar la mendicidad y conductas delictivas fomentadas por redes organizadas, con particular atención a la trata y explotación de menores. Esto en una estrategia de inclusión hacia el pueblo gitano. Le podría preguntar por qué no hacen pública la evaluación del plan, pero sinceramente creo que les da vergüenza, que es lo que pasa, les da vergüenza publicar la chapuza que han hecho.</seg>
+          <seg>El presente, que sería la diagnosis de la que usted me habla, que ya le pregunté anteriormente por esta cuestión y me dijo que una vez que estuviera la diagnosis se fomentaría la creación del nuevo plan. Una diagnosis que se aprueba hace ya dos años, en octubre de 2023, que se otorgó a una empresa... Pero vamos con las bases y vamos a lo que he dicho, a construir unos cimientos sólidos. Unos 100.000 euros -97.000 para ser exactos- ha costado ese diagnóstico. Entre las bases, se encuentra la consulta a cien familias gitanas sobre el plan y la colaboración con al menos dos entidades del pueblo gitano.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="17736" />
+          <seg>Señor Escudero, tiene que finalizar, ha agotado su tiempo ya. Dispone usted de tres minutos y en este segundo turno de réplica ya lleva tres minutos... (Pausa.) ¡Ay!, discúlpeme, discúlpeme, tiene toda la razón. Ha sido un fallo mío, pensaba que eran seis, me he ido al pleno; adelante.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u10">
+          <pb n="17736" />
+          <seg>¿Cree que se sientan las bases reales para un plan con la consulta a cien familias y al menos colaboración con dos entidades, sin ni siquiera publicar el balance del nuevo plan, que es de lo que debería partir, al igual que parte el de otras comunidades autónomas como Cataluña, como Navarra, como Andalucía, como Valencia o incluso el Plan Estratégico Nacional?</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="17737" />
+          <seg>Sí, tiene usted razón, le queda un minuto, ahora ya lo he contabilizado bien. Me he confundido con el pleno, discúlpeme. Tiene la palabra el señor Ayres.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u12">
+          <pb n="17737" />
+          <seg>Gracias, presidente. Señoría, nosotros, efectivamente, como dice usted, miramos pasado, presente y futuro. Por eso, como bien dice, se encargó este informe, que es lo que nosotros tenemos que utilizar como base para trabajar, y, como sabe, recientemente se anunció en el debate del estado de la región que se iba a elaborar un plan estratégico, un plan de integración regional. Ese plan de integración obedece a distintos cambios normativos, como el de la nueva Ley de Servicios Sociales, que contempla planes operativos que se estructuran sobre un plan director, con lo cual ya no estamos hablando de estrategias; de hecho, la palabra estrategia ya no aparece en la Ley de Servicios Sociales actual, sino que aparecen los planes operativos. Y este informe se va a utilizar para la elaboración de ese plan de integración, que es el que va a incluir todas las medidas para esta cuestión. Ese plan de integración, además, se va a ver reflejado en que, como sabe, hace unos pocos días se modificó la estructura de la dirección general en la que aparece ahora la Subdirección General de Integración Social. Es decir, vamos construyendo toda la estructura que va a acoger estas gestiones y la elaboración de ese plan, que esperamos que en unos pocos meses esté disponible.</seg>
+          <seg>En cuanto al informe, está finalizado, lo que estamos es con las revisiones con la entidad, y arroja ya determinados datos, que son los que se van a utilizar, y lo haremos público cuando el informe esté totalmente revisado por las entidades y tal. Respecto a la estructura de cómo se ha elaborado, entendemos que es un informe profundo, serio y que tiene la estructura que debe tener para sacar unas conclusiones razonables. Como usted bien ha dicho, abarca muchos temas: vivienda, sanidad, educación, que superan las competencias de servicios sociales y que, por lo tanto, debe ser sometido además a un estudio completo por parte del resto de consejerías, que tienen que aportar a este informe su valoración y en la elaboración del plan estratégico los puntos que consideren convenientes.</seg>
+          <seg>Nosotros mientras tanto estamos avanzando en distintas cuestiones en relación con la población gitana. Como sabe, se ha resuelto la convocatoria del 0,7, donde subvencionamos proyectos muy importantes, el Plan de Desarrollo Gitano de este año ya ha concluido y se ha ejecutado al cien por cien, en la Mesa de Diálogo de la Población Gitana de la Comunidad de Madrid se está revisando por parte de las entidades la estructura de la misma para renovar esa mesa. Por lo tanto, consideramos que sí que avanzamos en la dirección correcta, pero mirando sobre todo hacia el futuro, no mirando solo hacia el pasado. Es decir, tenemos nuevas leyes, tenemos nueva estructura y avanzamos hacia un modelo que creemos y esperamos que sea el que consolide determinadas medidas del plan. Sí le puedo adelantar algunas cuestiones de las conclusiones que trae. En materia de educación se detecta que siguen siendo necesarios esfuerzos de seguimiento y refuerzo educativo; en materia de desaceleración de procesos de actividad laboral las políticas de ingresos mínimos -que es una cuestión que ya he tratado aquí en esta comisión en varias ocasiones- dicen que la política de ingresos mínimos estatal, que se han desvinculado los itinerarios de activación laboral, han tenido un efecto claro sobre ella, y otras cuestiones varias que desgranaremos cuando el informe esté concluido. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="17738" />
+          <seg>Muchas gracias. Tiene la palabra señor Escudero.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="17738" />
+          <seg>Le agradezco la información, de verdad, sé que ese diagnóstico ya está realizado y se está revisando por las entidades que han colaborado con él; esperemos que a la vuelta del siguiente periodo de sesiones nos lo puedan presentar. Pero sigo diciéndole que la evaluación de dicho plan son las bases para construir los nuevos planes. Entiendo que haya cambios y que haya cosas que se escapan de sus manos o de las manos de todos y que hagan reestructurar la forma en la que se hace el plan, pero no es excusa para haber estado cuatro años sin plan, no es excusa para no haber publicado la evaluación de dicho plan. Y, repito, se hace con el Plan Estratégico Nacional, se hace con el europeo; se hace un plan, se ponen indicadores medibles dentro de esas medidas, se ejecutan, se publica una evaluación y de esa evaluación, junto con todas las entidades y las Administraciones, se hace el nuevo plan. Es lo más normal y se suele hacer con todos los planes. Entiendo que pueda haber cambios, lo que no se entiende es que se haya estado cuatro años sin plan y que...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="17738" />
+          <seg>Termine con la idea, si quiere.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="17738" />
+          <seg>Le repito: un buen pasado y una revisión al pasado hace que el presente se construya con cimientos y tenga un futuro que podamos construir y que se pueda medir. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="17738" />
+          <seg>Muchas gracias, señor Escudero. Tiene la palabra el señor Ayres.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u18">
+          <pb n="17738" />
+          <seg>Gracias, presidente. Nosotros estamos trabajando en eso. Habla usted de la estrategia nacional. La estrategia nacional es interesante, pero una de las conclusiones más importantes de este estudio es que precisamente hay un impacto muy importante en el aspecto laboral para la población gitana provocado por el ingreso mínimo vital. Es decir, se ha perdido la parte de seguimiento de los itinerarios de formación y de integración al mundo laboral y eso está impactando muy negativamente en la población gitana. Eso se ha repetido en sucesivas ocasiones, la última vez en la última reunión con la comisión de seguimiento del ingreso mínimo vital, a lo que el ministerio nos contestó que han descubierto ahora que el ingreso mínimo vital tiene un doble derecho -nos informaron en la reunión pasada-, no eran cuestiones de origen científico, como dijo en la primera comisión de seguimiento, sino que hay un doble derecho, un derecho que es cobrar el ingreso mínimo vital y otro derecho que es ese seguimiento. Entonces eso, si lo queremos, que lo paguemos las comunidades autónomas. Eso es una novedad de hace unos días. Con lo cual la estrategia nacional para la población gitana ni siquiera ha tenido capacidad de contemplar esas distorsiones que hay en el ingreso mínimo vital; al final es interesante que haya una estrategia nacional, pero estaría muy bien que estuviera alineada con sus propias medidas, como el ingreso mínimo vital. Todo eso lo tenemos que considerar en este plan de integración de la Comunidad de Madrid, lo tendremos en cuenta y esperamos que incluso mejore ese plan nacional, que es nuestra aspiración. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="17738" />
+          <seg>Muchas gracias, señor Ayres. Pasamos al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-6373/2024 RGEP.24643. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Diana Carol Paredes Choquehuanca, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Tiene pensado el gobierno elaborar un nuevo Plan General de Cooperación al Desarrollo para los próximos años? También en este caso la Consejería de Familia ha delegado en el señor Ayres, director general de Servicios Sociales e Integración, para que responda a la pregunta. La iniciativa corresponde en este caso a la señora Paredes Choquehuanca; tiene usted la palabra.</head>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.intervencion" xml:id="u20">
+          <pb n="17739" />
+          <seg>Gracias, señor presidente. Buenos días, señor director. Le pregunto por el Plan General de Cooperación.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="17739" />
+          <seg>Tiene usted la palabra, señor Ayres.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.intervencion" xml:id="u22">
+          <pb n="17739" />
+          <seg>(Palabras que no se perciben al no estar encendido el micrófono.) Buenos días. El Plan General de Cooperación ya está en sus últimas fases de tramitación y precisamente pasará por Consejo de Gobierno este mismo miércoles. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="17739" />
+          <seg>Tiene usted la palabra, señora Paredes.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="17739" />
+          <seg>Gracias por su respuesta, señor director. Como era de esperar, este año los presupuestos de la Comunidad de Madrid en cuanto a cooperación han sido nuevamente decepcionantes e invisibles, podríamos decir. Desde la crisis, la partida presupuestaria destinada a cooperación se encuentra estancada, desde un 0,22 por ciento que suponía de los presupuestos, alrededor de unos 38 millones de euros en los años 2006-2007, ustedes han pasado destinar un 0,02 por ciento, una cifra que no llega actualmente ni a los 5 millones, una cifra vergonzosa. Hasta el Ayuntamiento de Madrid el año pasado destinaba más dinero a cooperación que la Comunidad de Madrid, y el ayuntamiento, evidentemente, con mucho menos presupuesto. En las elecciones, ustedes siempre prometen a las organizaciones la histórica cifra del 0,7 por ciento de los presupuestos para que se destine a cooperación, pero cuando gobiernan la realidad sabemos que es otra. Creo que tanto usted como yo estaremos de acuerdo en la importancia de la cooperación al desarrollo, de la cooperación para conseguir los objetivos de la Agenda 2030 en un mundo interdependiente e interconectado, donde nuestras sociedades dependen unas de otras. Justamente en ello reside la importancia de la cooperación, que tiene también que ser entendida desde la importancia de lo local en el mundo, desde la importancia de la cooperación descentralizada, con enfoque feminista y también desde nuestra responsabilidad misma en el mundo.</seg>
+          <seg>Por ello, para este objetivo es importante contar con el apoyo, con la visión, la organización y la experiencia de las organizaciones que se dedican a esta labor y a este sector. La Comunidad de Madrid tiene un Consejo de Cooperación del que podríamos decir que no es que lo hayan convocado muchas veces, pero lo más importante o lo más lamentable de todo es que ustedes no tienen en cuenta la participación de estas organizaciones. Lo que está pasando con los consejos de la Comunidad de</seg>
+          <seg>Madrid -no solamente con este en concreto, podríamos hablar de muchos más- es que, ustedes, en lugar de considerarlos como una forma de participación de la sociedad civil y de las organizaciones expertas en cada tema, los utilizan como órganos meramente testimoniales, sin capacidad ninguna de -podríamos decir- incidencia; lo acaban de hacer además con el Consejo de la Juventud, que acaban de eliminar y acaban de cargarse. En este caso, para hablar del plan general sobre el que le pregunto sabe usted muy bien que no tiene en cuenta la participación de las asociaciones y organizaciones del sector de la cooperación. Me gustaría, si es posible, que me respondiera si van ligados a un escenario económico y si tienen también en cuenta el enfoque feminista. Estamos viendo ya cómo nuestras sociedades están interconectadas con los refugiados climáticos. También aprovechamos para trasladarle otra preocupación de las organizaciones, que es el tema de los proyectos destinados a la educación para la ciudadanía global; han aplicado un recorte del 50 por ciento destinado a estos proyectos.</seg>
+          <seg>Por último, es que ustedes no solamente presupuestan mal y tarde, es que además de esto hay muchas partidas que se están quedando sin ejecutar y sin gastar al cien por cien, porque ustedes no permiten que las organizaciones reformulen sus proyectos cuando las cantidades subvencionadas no se ajustan al presupuesto inicial. Lo que, como es entendible, desmotiva a que las organizaciones presenten proyectos en el futuro, pero también a la hora de las convocatorias, ya que las partidas presupuestarias se dividen en gastos corrientes y gastos de infraestructuras, que ahora se encuentran divididas al 50 por ciento, cuando antes el porcentaje en gasto corriente era mayor. Tampoco se puede entender la cooperación si no es como herramienta profunda para la paz. Desde nuestro grupo parlamentario hemos hecho diversas proposiciones y propuestas para que la Comunidad de Madrid se comprometa a financiar a la UNRWA para que creen una oficina de atención al refugiado, como hicieron, tal cual como hicieron, con los refugiados ucranianos y ucranianas, y también en los últimos presupuestos hemos metido una enmienda para que la Comunidad de Madrid se comprometa a organizar campañas y actividades con la UNRWA. Por supuesto, ustedes todo esto nos lo han votado en contra. En definitiva, la Comunidad de Madrid, la comunidad más rica de España, no solamente es que apoye y legitime un genocidio, sino que también está a la cola de la cooperación y la solidaridad de todo el país.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="17740" />
+          <seg>Muchas gracias, señora Paredes; le informo que le quedarán, para un tercer posible turno de réplica, veinticinco o treinta segundos si quiere decir algo después. Doy la palabra al señor Ayres.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u26">
+          <pb n="17740" />
+          <seg>Gracias, presidente. Yo creo que no tiene toda la información al respecto de algunas cuestiones que me ha dicho. Habla de un compromiso del 0,7, pero el compromiso del 0,7 es del Gobierno de España, que no solo no alcanza el 0,7, sino que salía en recientes fechas el anuncio de que ha bajado la aportación a pesar de ese compromiso; es decir, que el Gobierno es el que lo promete y el Gobierno es el que se aleja, no la Comunidad de Madrid.</seg>
+          <seg>En cuanto al Consejo de Cooperación, ha sido convocado en varias ocasiones y hay varios grupos de trabajo en marcha con los que se está trabajando y que han sido convocados también; de</seg>
+          <seg>hecho, usted nos ha solicitado las actas de esas reuniones, que se las estamos contestando por escrito y se las estamos enviando. ¿Que en esos grupos de trabajo no se puede avanzar a la velocidad que quisiéramos? Claro, es que los grupos de trabajo están basados principalmente en los desarrollos reglamentarios de la Ley de Cooperación estatal, que es el marco que tenemos para fijarnos, y todavía no han avanzado lo suficiente. Esperamos que este año 2025 sea el año en el que precisamente se desarrollen los reglamentos necesarios de la Ley de Cooperación, la nueva estructura de la Aecid, la nueva estructura de financiación. Estamos esperando por todas esas cuestiones para poder nosotros también avanzar en paralelo con ello.</seg>
+          <seg>En cuanto a las entidades, yo creo que las entidades precisamente han aprobado el plan general, que ahora mismo está en tramitación, cuenta con el visto bueno de las entidades. El plan anual, que se aprobó en 2024 y que hemos desarrollado, también tenía el visto bueno de las entidades y se ha trabajado con ellos. Y precisamente hace como dos semanas acudimos a una reunión acompañando a las entidades al Ministerio de Asuntos Exteriores para tratar los proyectos de ciudadanía global que han sido rechazados y revisados en algunas cuestiones por el propio ministerio y nosotros hemos ido de la mano de las entidades para apoyarles en esta cuestión y para poder trabajar con el ministerio de la mano para ver cómo podemos solucionarlo. Precisamente el ajuste de la financiación de ese tipo de proyectos es por estas cuestiones, y lo saben las entidades y yo creo que ustedes también.</seg>
+          <seg>Respecto a los presupuestos, yo creo que son como todos los presupuestos, es decir, nosotros tenemos que ajustar las cuantías a las capacidades y a las posibilidades que tenemos de responder a todas las necesidades de la ciudadanía. Por lo tanto, efectivamente, nosotros ajustamos el presupuesto de cooperación en función del resto de cuestiones que tenemos que cubrir, como dependencia, como la atención a las personas mayores, y el resto de cuestiones que tiene esta consejería encima de la mesa. Entonces hay un equilibrio que hay que mantener y dentro de ese equilibrio entra también la materia de cooperación.</seg>
+          <seg>El funcionamiento de las subvenciones que me mencionaba en el caso de cooperación se hacen hasta agotar crédito. No hay reformulación porque el que recibe la subvención se lleva el cien por cien de la subvención y es como están formuladas estas convocatorias. En un momento dado, cuando hayamos ajustado este plan general -que, como sabe trae algunas novedades-, intentaremos tratar de tener unas subvenciones más alineadas con otras, como el 0,7 por ciento del IRPF, donde sí que hay una posibilidad de reformulación, pero no todo el mundo recibe el cien por cien de lo que solicita, sino que recibe una fracción o son proyectos cofinanciados. En materia de cooperación, las entidades lo que solicitan no es una cofinanciación pequeña, sino que se le va a apoyar al cien por cien, porque son proyectos muy puntuales, muy delicados en el tiempo y necesitan de un soporte más sólido que en el 0,7, donde hay una continuidad mayor y no ocurre así en este tipo de proyectos, porque se encuentran en zonas que hay situaciones de guerra, de conflictos y otras cuestiones similares que no garantizan que un año después se pueda seguir realizando esa misma acción en el mismo terreno y por lo tanto así están concebidas, pero siempre son susceptibles de ser revisadas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="17742" />
+          <seg>Tiene usted la palabra, señora Paredes, por un tiempo de alrededor de treinta segundos.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u28">
+          <pb n="17742" />
+          <seg>Gracias. Como decíamos sobre la reformulación, el hecho de que no se pueda, usted entenderá que cuando una organización presenta un proyecto, al no lograr la cantidad que solicita, obliga a que otras organizaciones tengan un colchón económico que muchas veces una organización o una asociación no tiene, con lo cual usted está condenando y dejando sin proyecto a organizaciones que hacen además una labor extraordinaria y a la que todos deberíamos estar agradecidos.</seg>
+          <seg>Y con el tema de los presupuestos, el hecho de que me diga de poner en una balanza el tema de la dependencia me parece un argumento bastante malo. No se puede competir, porque son temas diferentes y hay que darles a todos la importancia que merecen, por lo menos desde su dirección.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="17742" />
+          <seg>Muchas gracias, señora Paredes. Tiene usted la palabra, señor Ayres, por un tiempo aproximado de un minuto y un poquito más, si quiere.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u30">
+          <pb n="17742" />
+          <seg>Muchas gracias. Bueno, no es un argumento, es una realidad. Tenemos un presupuesto en la consejería y hay que equilibrar ese presupuesto y, por lo tanto, nuestra obligación como dirección general es proponer un presupuesto equilibrado y que atienda a todas las cuestiones esenciales en la materia de nuestras competencias, y eso es la realidad de unos presupuestos, no son infinitos.</seg>
+          <seg>En cuanto al plan, de todas formas el plan general, como he dicho antes, está en tramitación; a principio de año esperamos tenerlo y que sea un plan que sea atractivo, que pueda canalizar de una forma adecuada las novedades que trae la cooperación y la ley estatal que se aprobó el año pasado y que solucione algunas de las cuestiones del plan general anterior, que fue analizado, y que pueda traer unos proyectos más atractivos, con unos resultados positivos y que podamos presentar, junto con el plan anual para el año 2025, a principios de año. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="17742" />
+          <seg>Muchas gracias, señor Ayres. Pasamos entonces al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-6714/2024 RGEP.26639. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Emilia Sánchez-Pantoja Belenguer, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: planes del gobierno de la Comunidad de Madrid para reducir las tasas de ausencias voluntarias en los centros de menores de su competencia. La Consejería de Familia, Juventud y Asuntos Sociales ha comunicado a los servicios de la Cámara que en representación del Gobierno estará la señora doña Silvia Valmaña, a quien le damos la bienvenida y le pedimos que ocupe su lugar en la mesa. Del escrito ha tenido conocimiento la Mesa de la comisión en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa en este caso corresponde a la diputada señora Sánchez-Pantoja Belenguer, del Grupo Parlamentario Más Madrid. Muchas gracias.</head>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.intervencion" xml:id="u32">
+          <pb n="17743" />
+          <seg>Gracias, presidente. Gracias, señora Valmaña, por venir aquí cada vez que tenemos comisión. Quería preguntarle qué planes tiene el Gobierno de la Comunidad de Madrid para reducir las tasas de ausencias voluntarias en los centros de menores de su competencia. Es más, le quiero preguntar, en concreto, desde que usted es directora general, cuántos niños y niñas le han desaparecido de los centros de menores y cuántos de ellos son niñas, qué ha hecho para saber si están bien y dónde están estos niños y niñas, porque son niños y niñas que están bajo su tutela, la tutela de la Comunidad de Madrid. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="17743" />
+          <seg>Muchas gracias. Tiene la palabra la señora Valmaña.</seg>
+        </u>
+        <u who="#directora-general-de-infancia-familia-y-fomento-de-natalidad-valmana-ochaita" ana="#guest #turno.intervencion" xml:id="u34">
+          <pb n="17743" />
+          <seg>Gracias, señor presidente. Señoría, efectivamente, como un lunes más, vengo a contestar las preguntas, que he contestado por otra parte de forma reiterada tanto en esta comisión como por escrito. Si no me equivoco, usted dispone de esos datos, evidentemente no actualizados porque las cifras van cambiando cada día y hoy no dispongo del número exacto, que le proporcionaré, sin lugar a dudas, cuando usted considere conveniente.</seg>
+          <seg>De todas formas, quiero aprovechar la oportunidad que se me brinda hoy para aclarar una cosa. Ustedes están hablando siempre de desapariciones, nosotros hablamos de ausencias voluntarias, porque los niños normalmente no desaparecen, los niños se ausentan de los centros y la mayor parte de las veces retornan. Mire, los centros de protección tienen un reglamento de régimen interno en el que estipulan los horarios de salida y entrada en el centro para el disfrute de los tiempos de ocio personal; estos horarios están regulados y establecidos de acuerdo con la edad y el proyecto individual de cada menor. Cuando no se produce un retorno al centro después de esta salida de ocio y han transcurrido dos horas, se procede a comunicar la denuncia de estos menores, que se han ausentado voluntariamente del centro. Hay dos tipos de ausencias habitualmente: aquellas que suponen el no retorno de una estancia con las familias y otras en las que los menores se ausentan de forma puntual o de forma reiterada del centro o no han logrado entrar en la rutina del niño, teniendo en cuenta las dificultades de los niños. Esto es algo habitual y cuya corrección procede a través de la intervención educativa que hacen los profesionales. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="17743" />
+          <seg>Muchas gracias. Tiene la palabra la señora Sánchez-Pantoja.</seg>
+        </u>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="17743" />
+          <seg>Señora Valmaña, desde la Operación Xana en 2022 ya hemos aprendido que muchas veces lo que usted llama ausencias voluntarias tienen que ver con situaciones graves para los niños y las niñas: adicciones a las drogas, redes de prostitución..., nada bueno les estaba pasando cuando desaparecían, a veces durante meses, de los centros de la Comunidad de Madrid. Con este aprendizaje no podemos cerrar los ojos cuando los menores que están bajo tutela de la Administración desaparecen de los centros. Por supuesto que en los centros están en régimen</seg>
+          <seg>abierto, por supuesto que deben poder entrar y salir siempre que esté garantizada su seguridad, pero cuando salen y no vuelven a entrar, cuando desaparecen, ahí está pasando algo, no podemos quedarnos de brazos cruzados porque tienen muchas papeletas para estar en peligro y sus responsables deben asegurarse de protegerles. Yo cuando mi hijo adolescente sale de casa y no vuelve, me preocupo bastante.</seg>
+          <seg>¿Ha visto usted la película Las chicas de la estación? Se la recomiendo mucho. Habla precisamente de unas chicas que viven en un centro de menores y que se escapan. Habla de por qué se escapan, habla también del papel que pueden hacer los educadores cuando se preocupan y cuando lo hacen muy bien. Y para eso hacen falta recursos. Para eso no sirve una plantilla con un 70 por ciento de gente de baja como tienen ustedes en el centro de Hortaleza, hacen falta recursos y hacen falta profesionales. La tutela de los menores en situación de desamparo es una competencia de la comunidad autónoma, y en Madrid, si no me equivoco, uno de cada tres menores tutelados vive en centros y otros dos en acogimiento familiar. Me voy a aventurar a decir, para que usted me lo confirme con datos, que estos niños que están en las familias no desaparecen en la misma medida que lo hacen los niños que están en los centros, ¿verdad? Al igual que las denuncias de agresiones sexuales también son mayores entre las niñas y los niños que están en centros -69, según El País, el año pasado- que entre los que están en familias, y me pregunto por qué no hay más niños que estén en familias y siguen estando en centros. Esto me lleva a volver a lo de siempre: el modelo de los centros es un modelo equivocado, los niños y las niñas tienen derecho a tener una familia, a estar una familia, porque cuando están en una familia su bienestar mejora considerablemente, y lo explicaron muy bien las personas de su equipo en el acto de Aldeas Infantiles en el que se habló de acogimiento familiar. Mientras tanto, mientras los niños estén en centros, el problema lo tenemos sobre la mesa y hay que abordarlo. Desaparecen los niños y ustedes no hacen nada. Podría parecer incluso que les viene bien, que, con el nivel de ocupación y hacinamiento de los centros, en vez de ser una preocupación, casi parece que se les anima a los niños a irse a otra comunidad autónoma. Podría parecer que el hacinamiento de los centros es precisamente disuasorio, y eso, si fuese así, sería muy grave.</seg>
+          <seg>La última vez que le he preguntado por escrito sobre las plazas disponibles de los centros de menores, usted me ha dicho que Hortaleza tiene 99 plazas disponibles, y yo es que alucino porque este centro, que era de 35 plazas, pasó a ser de 70 temporalmente por unas circunstancias y ahora usted me dice que son 99 plazas, entiendo que con los mismos baños y con las mismas dos lavadoras que tenían cuando era de 35 plazas. Esto no lo podemos tolerar. Si me dice que no es así, le pregunto cuándo nos va a autorizar a visitar este centro, que llevamos un año pidiéndoselo. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="17744" />
+          <seg>Muchas gracias, señora Sánchez-Pantoja; le informo que, si quiere disponer del último turno de réplica, tendrá aproximadamente un minuto y treinta segundos.</seg>
+        </u>
+        <u who="#directora-general-de-infancia-familia-y-fomento-de-natalidad-valmana-ochaita" ana="#guest #turno.duplica" xml:id="u38">
+          <pb n="17744" />
+          <seg>Gracias, señor presidente. Mire, usted ha dicho muchas cosas y muchas de ellas son muy extravagantes, y además ha mezclado muchos conceptos. Le voy a recordar que el manual de procedimientos del Departamento de Coordinación de Centros de Protección, ante las situaciones en las</seg>
+          <seg>que un menor se encuentra ausente del centro o no regresa a la hora establecida, la dirección de cada recurso residencial -también esto vale para las familias guardadoras-, al margen de tratar de establecer contacto con el menor o la menor que ha desaparecido para valorar si se trata de un retraso o de una ausencia voluntaria, pone en marcha el procedimiento de formalización de las denuncias con orden de búsqueda acordado por el Grupo de Menores de la Policía Nacional. Ese procedimiento es un procedimiento establecido y estandarizado. No sé si su señoría denuncia la desaparición de su hijo si se retrasa dos horas, nosotros estamos obligados a hacerlo, bueno, nosotros no, los guardadores de esos niños, los directores responsables de los centros están obligados a hacerlo. Es decir, no hacen valoraciones, precisamente para atender las situaciones de especial vulnerabilidad y el riesgo en el que se encuentran los menores en el sistema de protección interponen la denuncia. Sin embargo, tengo que decirle que, dependiendo de la demarcación del centro, la denuncia se interpone ante la Policía o la Guardia Civil y el procedimiento es diferente. En el caso de la Guardia Civil no existe un procedimiento unificado para todos los cuarteles, a pesar de que desde la entidad de protección se ha solicitado en reiteradas ocasiones la necesidad de que se establezcan instrucciones mediante un procedimiento unificado similar al existente con la Policía Nacional, porque son ellos y no otros quienes tienen que buscar a esos menores. Es decir, los educadores claro que salen e intentan conectar con el entorno del menor, pero competencialmente no tenemos la posibilidad, no ya la obligación, la posibilidad siquiera de entrar en una casa, de acudir a buscar al menor y llevarlo por la fuerza, esto lo tienen que hacer las fuerzas y cuerpos de seguridad del Estado. Por lo tanto, una parte importante de su pregunta yo creo que debería trasladársela a la Delegación del Gobierno.</seg>
+          <seg>En todo caso, las comunidades autónomas llevamos exigiendo del Gobierno central la necesidad de abordar el borrador del protocolo marco de ausencias no autorizadas y desapariciones, como dice usted, de los centros de protección con el Ministerio del Interior, y así lo hemos comunicado reiteradas veces a la Conferencia Sectorial de Infancia, para lograr una coordinación, dada la desigualdad de las actuaciones según los territorios y la necesidad de fijar criterios comunes. Y ese protocolo necesariamente debe estar participado del Ministerio del Interior, que es a quien corresponde la búsqueda y puesta a disposición de la entidad de protección de esos menores. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="17745" />
+          <seg>Muchas gracias. Tiene la palabra la señora Sánchez-Pantoja.</seg>
+        </u>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.replica" xml:id="u40">
+          <pb n="17745" />
+          <seg>Le voy a hacer la pregunta desde el principio otra vez: ¿qué planes tiene para reducir las desapariciones y las ausencias voluntarias? Porque yo no le estoy hablando de lo que hace la Guardia Civil cuando los niños ya han desaparecido, sino de qué piensa hacer usted para que los niños no se escapen de los centros y no se fuguen. Para eso hacen falta más de educadores, hacen falta más recursos, hace falta conocer mejor a los niños, hace falta establecer esas vías de diálogo para que los niños cuenten sus cosas a los educadores y poder prevenir. O sea, yo le he preguntado por la parte de la prevención: ¿cuál es su plan para intentar reducir esto? Usted no me da cifras, pero en la prensa se han publicado: 170 niños desaparecidos en los últimos cinco años. ¿Cuál es su plan para prevenir que los niños no se escapen de los centros y no desaparezcan de los centros? ¿Y qué hace usted? Porque le desaparecen y son niños que están bajo su tutela. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="17746" />
+          <seg>Muchas gracias, señora Sánchez-Pantoja. Tiene la palabra la señora Valmaña.</seg>
+        </u>
+        <u who="#directora-general-de-infancia-familia-y-fomento-de-natalidad-valmana-ochaita" ana="#guest #turno.duplica" xml:id="u42">
+          <pb n="17746" />
+          <seg>Gracias, señoría. Le he contestado en la primera intervención. Lo que se hace precisamente es la intervención socioeducativa con los menores, ese clima de confianza que se va creando y que se crea poco a poco, no de forma mágica. Usted, señoría, sabe perfectamente que cuando los niños llegan al sistema de protección lo hacen con una mochila terriblemente dura, vienen de situaciones tremendas, vienen probablemente de situaciones en las que se han ausentado de sus casas, algunos están en situación de calle, en algunos casos los padres directamente se han rendido porque no pueden intervenir adecuadamente con sus hijos. Nosotros intentamos recomponer y ayudar a los niños en esa situación de extraordinaria dificultad, esa extraordinaria dificultad que hace -y respondo a su segunda intervención- que esos niños en muchas ocasiones no estén todavía preparados para estar en una familia acogedora. Tenemos que trabajar con ello, y eso se hace, y el trabajo que hacen los educadores de los centros residenciales de la Comunidad de Madrid, de los hogares, es magnífico, en los públicos y en los privados. Lo que sucede es que esto es un camino muy difícil en el que los niños una y otra y otra vez reiteran conductas que son inadecuadas, es más, que son de riesgo para ellos. Cuando hablo de conductas inadecuadas no hablo de conductas inadecuadas para la sociedad en general, sino para ellos mismos, y se ponen en situaciones de peligro.</seg>
+          <seg>También me voy a permitir, precisamente en este clima prenavideño, decirle que yo estoy dispuesta a darles a ustedes toda la información que me requieran, pero hablar sistemáticamente de desapariciones de estos niños les señala como si fueran niños que estuvieran haciendo cosas malas. Estos niños vienen de un historial muy duro y lo que no necesitan es que estemos hablando todo el tiempo de lo que hacen como si fueran los culpables de su propia situación. Le aseguro que el trabajo que se hace es magnífico, que el trabajo que se está haciendo para conseguir que nuestros centros...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="17746" />
+          <seg>Tiene usted que terminar.</seg>
+        </u>
+        <u who="#directora-general-de-infancia-familia-y-fomento-de-natalidad-valmana-ochaita" ana="#guest #turno.duplica" xml:id="u44">
+          <pb n="17746" />
+          <seg>Disculpe, señor presidente, pero me parece que es extraordinariamente importante que termine esta disertación. El trabajo que se está haciendo en los centros, el trabajo de los entornos protectores es un trabajo que se está realizando con los centros, con las entidades de protección, con todas las personas que son realmente especialistas, y lo hacemos por un único motivo: garantizar el bienestar de los niños.</seg>
+          <seg>Simplemente, dos segundos más para desearles a todos una muy feliz Navidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="17746" />
+          <seg>Muchas gracias, señora Valmaña; gracias por sus explicaciones. Pasamos entonces al cuarto punto del orden del día.</seg>
+          <seg>C-104(XIII)/2023 RGEP.5881. Comparecencia del Sr. Gerente de la Agencia Madrileña de Atención Social, a petición del Grupo Parlamentario Socialista, con el siguiente objeto: informar sobre planes de actuación al frente de este organismo. (Por vía del artículo 221 del Reglamento de la Asamblea).</seg>
+          <seg>La comparecencia se sustanciará por don José Manuel Miranda, gerente de la AMAS, a quien... (Pausa.) ¿Sí?</seg>
+        </u>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.replica" xml:id="u46">
+          <pb n="17747" />
+          <seg>Presidente, antes de continuar con el punto siguiente, disculpe, me gustaría que no constase en acta lo que ha dicho la señora Valmaña de que nosotros hemos dicho que los niños estaban haciendo algo malo, porque en ningún momento lo he dicho ni ha sido mi intención decirlo.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="17747" />
+          <seg>Señora Sánchez-Pantoja, si quiere, lo dejamos para ruegos y preguntas y continuamos con el orden normal; luego, en ruegos y preguntas usted exponga lo que vea adecuado. Muchas gracias.</seg>
+          <seg>Señor José Manuel Miranda, puede ocupar su sitio, si es tan amable. Les informo que la tramitación tendrá lugar conforme al artículo 209.2, en concordancia con los artículos 221 y 210 del Reglamento de la Asamblea. Si está usted ya dispuesto, sin más preámbulos, para precisar las razones que motivan la solicitud del Grupo Parlamentario Socialista, le voy a pasar la palabra a la señora Morales Porro, que tendrá un tiempo de tres minutos.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="17747" />
+          <seg>Gracias, presidente. Quiero comenzar mi intervención mandando todo el apoyo a las trabajadoras de ayuda a domicilio, que han iniciado una huelga porque han perpetuado los contratos que las mantienen en unas condiciones laborales muy precarias. Vaya todo mi apoyo desde aquí.</seg>
+          <seg>Ahora comienzo la comparecencia del señor Miranda. Bienvenido. Hoy es la última comisión de este periodo de sesiones de 2024. La iniciamos con usted en enero y hemos activado esta comparecencia porque creo que debe dar usted muchas explicaciones de su gestión a lo largo de este año. Solo tiene 25 residencias públicas de 500 que hay en Madrid, la comunidad con menos plazas públicas, y les debía de parecer mucho porque han reducido para 2025 ese número de plazas y encima están privatizando esas residencias por partes. Comenzó usted con la alimentación, la entregó al peor postor. Sus propios informes son aterradores, señor Miranda: listeria, moho, almacenes que son un atentado a la salud, productos que se entregan sin respetar la cadena del frío día sí y día también porque sus pliegos no lo garantizan... Y ustedes, en lugar de devolver la alimentación a la gestión pública, volvieron a las andadas y sacaron un pliego que fue una chapuza y que permitió que las mismas empresas sancionadas por conformar un cartel volvieran a ganar. Y se acaba de retratar, porque ha prorrogado hasta abril de 2026 este sufrimiento.</seg>
+          <seg>Mire, señor Miranda, sin duda serán recordados la señora Ayuso y usted por ser los artífices de la comida podrida, que ya es desgraciadamente marca Ayuso. Como seguimos para bingo, ahora va</seg>
+          <seg>a por la seguridad, algo tan sensible, especialmente en los centros de menores, y no aprende. Ya están sufriendo a empresas hipercondenadas en varios centros y saca usted un pliego que hasta un sindicato de seguridad le ha impugnado porque es una verdadera miseria. Uno de sus centros, señor Miranda, es Hortaleza, que va en ese pliego, donde día sí y día también superan los 100 niños en un centro que es para 35 plazas y usted no hace nada. Con el frío que hace tiene usted a niños durmiendo en el suelo sin ni siquiera mantas para todos. Y no me haga así, porque usted lo sabe muy bien y este viernes estaban otra vez en la misma situación. No solo les importan a ustedes un pimiento los niños sin familia y las personas mayores, tampoco las trabajadoras, a las que mantienen en unas condiciones precarias, a las que ya cada vez menos gente se presta, pero usted, en lugar de mejorar esas condiciones para que las profesionales se animen a trabajar en sus centros, se dedica a contratar a personas que no tienen la titulación sanitaria para cubrir las bajas o las vacaciones, poniendo en riesgo la vida de los mayores que viven en sus residencias. Mire, como se acercan las Navidades, le hago una pregunta: ¿va a volver a contratar a gente sin titulación. Y, para rematar, tiene a los directores y al personal con el alma en vilo porque pretende, sin ninguna planificación, entre enero y marzo, cambiar el grueso de la plantilla de las residencias, con todo lo que eso conlleva, y a muchas trabajadoras las va a echar de patitas a la calle después de años currando y con una edad en la que lo tienen bien difícil para encontrar un trabajo. Así les agradece usted cómo se han dejado el alma y el cuerpo en las residencias.</seg>
+          <seg>Lo que nos queda claro -y ya acabo- es que después del tiempo que lleva como gerente de la Agencia Madrileña de Atención Social, tiene un único objetivo, como buen seguidor de la señora Ayuso que es, que es desmantelar lo poquito que nos quedaba público en la Comunidad de Madrid para poner las vidas de los niños sin familia y las de las personas mayores en el mercado, porque todo les vale para hacer negocio. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="17748" />
+          <seg>Muchas gracias, señora Morales. A continuación tendrá la palabra el gerente de la AMAS por tiempo máximo de diez minutos. Muchas gracias, señor Miranda.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u50">
+          <pb n="17748" />
+          <seg>Muchas gracias, señor presidente. Señorías, comparezco para informar sobre los planes de actuación al frente del organismo.</seg>
+          <seg>Entiendo que cuando se habla de planes se habla de actuaciones futuras. La Agencia Madrileña de Atención Social gestionará en 2025 la atención diaria a más de 17.000 personas vulnerables en 130 centros, 4 de reciente creación, por parte de más de 10.000 trabajadores públicos; esa es la privatización a la que se refiere la señora Morales. El presupuesto en 2025 supera los 513 millones de euros, 23 millones de euros más de presupuesto ordinario que en 2024, un 5 por ciento por encima; aún más hacia la privatización. El Capítulo Primero, “Gastos de personal”, superará los 371 millones de euros, lo que supone un 72 por ciento del gasto total de la agencia, con un incremento de 18 millones respecto a 2024, un 5,10 por ciento más; la plantilla ordinaria es de más de 9.500 trabajadores. A lo que se refería la señora Morales es que en 2025 en la AMAS van a estabilizar sus contratos más de 4.000 trabajadores públicos, en un esfuerzo enorme por parte de la Comunidad de Madrid y de la propia agencia para adaptarse a la normativa vigente; esto es ir contra la precariedad. En el Capítulo Segundo,</seg>
+          <seg>“Gastos corrientes”, el presupuesto supera los 92 millones de euros, lo que supone un 18 por ciento del gasto total de la agencia, con un incremento del 5,79 por ciento, que incluye suministros, arrendamientos, reparaciones, alimentación, lavandería, transportes, seguridad, programas de atención a usuarios, etcétera. En el Capítulo Sexto, el presupuesto de inversiones es de casi 49 millones de euros en infraestructuras y equipamiento, lo que supone un 9,5 por ciento del gasto de la agencia. Destacan las rehabilitaciones y mejoras de las residencias de Navalcarnero, Fray Bernardino y Alcorcón, que superan los 20 millones de euros. El programa de atención a personas mayores en residencias y centros de día se distribuye en 25 residencias, con 6.127 plazas, de las cuales el 75 por ciento son para dependientes. La señora Morales aludía a una reducción de plazas, concretamente de 62 plazas, que se debe únicamente a que se han eliminado las habitaciones triples y se han reformado centros para adaptarlos a personas dependientes y a módulos convivenciales; las plazas minoradas no han supuesto pérdidas de atención, dado que dichas plazas reducidas se encontraban en centros concretos en los que no eran demandadas.</seg>
+          <seg>En 2025 se ejecutarán en el programa de residencias de mayores 252 millones de euros, un 4,16 por ciento más que en 2024, lo que supone casi un 50 por ciento del gasto total de la agencia. En el programa de atención a personas con discapacidad intelectual se gestionarán 24 centros, 10 residencias y 14 centros diurnos, con un total de 1.728 plazas, de las cuales el 38 por ciento son plazas residenciales y el 33 por ciento son plazas para personas con grandes necesidades de apoyo. Se ejecutarán casi 68 millones de euros en 2025, un 9,29 por ciento más que en 2024, lo que supone un 13,24 por ciento del gasto total de la agencia. El programa atención a la familia y al menor, que atiende a menores tutelados, se desarrolla en 25 centros, 2 residencias de primera infancia, 15 residencias infantiles, 2 residencias específicas de adolescentes, una residencia maternal, 2 pisos tutelados y 3 centros de primera acogida, con un total de 841 plazas. El presupuesto es de más de 67 millones de euros en 2025, un 2,35 más que en 2024, lo que supone un 13 por ciento del gasto total de la agencia. El programa de centros de mayores se concreta en 32 centros, con una asistencia diaria de unas 8.000 personas mayores no dependientes, con un presupuesto que supera los 16 millones de euros. En el programa de comedores sociales, que incluye 4 centros, se sirve comida diariamente a más de 1.000 personas en riesgo de exclusión, con un presupuesto que supera los 4 millones de euros en 2025. Por último, a través del programa de dirección y coordinación se financian los gastos generales, que incluyen el personal y los gastos corrientes de los servicios centrales y las inversiones. El presupuesto superará en 2025 los 105 millones de euros, fondos MRR incluidos.</seg>
+          <seg>A continuación daré alguna información por programas. Los comedores sociales, además de proveer comida, ofrecen a personas vulnerables un espacio de convivencia, evitando el aislamiento y la soledad. El comedor de la calle Canarias presta servicio a personas inmigrantes fundamentalmente, mientras que los comedores de Santa Isabel, Plaza Elíptica y San José atienden a personas mayores con bajos ingresos. Los centros de mayores promueven el envejecimiento activo mediante programas de prevención de la dependencia y de fomento de la integración y la participación. La asistencia media diaria es de unas 8.000 personas, que pueden disfrutar de actividades como podología, excursiones, cafetería, peluquería, cursos y talleres, voluntariado, programa de prevención del deterioro cognitivo y de promoción de la autonomía y bienestar emocional. Las residencias de mayores continuarán prestando</seg>
+          <seg>servicios de alojamiento, manutención, cuidado y aseo personal, apoyo para las actividades básicas de la vida diaria, atención sanitaria, social, psicológica, fisioterapia, terapia ocupacional y animación sociocultural. El personal tiene una buena especialización, experiencia y una buena ratio, superando un trabajador por cada residente, siendo la ratio de atención sociosanitaria de 0,56 y la de técnicos auxiliares en cuidados de enfermería de 0,40, ratios que superan holgadamente las establecidas por la recién aprobada orden de acreditación de centros de la Comunidad de Madrid. Las residencias de mayores de la AMAS cuentan con técnicos auxiliares de enfermería en lugar de gerocultores, lo que le da un mayor valor a la atención sanitaria. En todas las residencias se incorpora la figura del psicólogo. Los centros de atención a personas con discapacidad intelectual continuarán en 2025 orientados al desarrollo de las capacidades individuales. En los centros de atención a personas con grandes necesidades de apoyo se presta atención especializada, mientras que en los centros ocupacionales se desarrollan las habilidades personales y sociales para la integración en la comunidad. Se trabajarán los siguientes programas: cuidado personal, autodeterminación, accesibilidad cognitiva, desarrollo emocional, vida en comunidad y autogestión, destacando actividades como el itinerario individual de empleabilidad, programa deportivo, cultural y vacacional y programas específicos de intervención, como son los de lectura fácil, envejecimiento activo o terapia con animales. La ratio media de los centros de discapacidad de la agencia supera un trabajador por cada usuario. En las residencias infantiles se acoge a los menores tutelados por la Comunidad de Madrid en distintas modalidades. En los centros de primera acogida se hace la primera intervención por el tiempo imprescindible hasta la vuelta con sus familias o la derivación a otros centros de estancia más estable, como las residencias de primera infancia, residencias infantiles o pisos tutelados; en las residencias maternales residen madres con sus bebés o hijos pequeños. Estos centros cumplen su misión mientras no sea posible alcanzar el objetivo de que los niños vuelvan con sus familias biológicas o con familias en adopción o acogimiento. Aquí se cubren las necesidades básicas de los menores: alojamiento, alimentación, vestuario, necesidades sanitarias, escolares, de transporte y todo lo necesario para una vida lo más normalizada posible. El personal fundamental es el titulado medio educador, siendo la ratio global de los centros de 1,6 trabajadores por usuario.</seg>
+          <seg>Además de la actividad que la agencia realiza todos los días, la atención a personas vulnerables, como hemos dicho -mayores, personas con discapacidad, menores y personas en riesgo de exclusión-, destacaré a continuación algunas actuaciones significativas en 2025. Avanza la obra de remodelación integral de la residencia de mayores Navalcarnero, distribuida en nueve unidades convivenciales para un total de 175 plazas, con incremento de 55 sobre las actuales. Está recién iniciada la obra para la creación del centro Fray Bernardino, que será una nueva residencia para 70 personas con discapacidad en fase de envejecimiento prematuro, proyecto pionero en la Comunidad de Madrid. En 2025 se inaugurará una unidad para 14 mayores con alteración de conducta en la residencia Doctor González Bueno, también proyecto pionero en la red pública de residencias madrileñas. También se inaugurará una vivienda comunitaria para personas con discapacidad intelectual en proyectos de autonomía, también primer centro de estas características en la red de centros públicos de discapacidad. Se dispondrá de una nueva planta totalmente reformada, recién finalizada, en el centro de primera acogida Isabel Clara Eugenia, con capacidad para unas 40 plazas. Y también se inaugurará una vivienda</seg>
+          <seg>para madres con bebés o hijos pequeños en el complejo Vallehermoso, cuyas obras están a punto de terminar. Comenzará en 2025 la obra de remodelación de la residencia infantil San Fernando y la de cuatro viviendas para extutelados en el centro Isabel de Castilla. En cuanto a centros ya existentes, están presupuestadas la obra de mejora de la residencia de mayores de Santiago Rusiñol, la remodelación integral del sistema de climatización del centro para personas con discapacidad intelectual de Getafe, la reforma de la cocina de la residencia Francisco de Victoria de Alcalá de Henares...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="17751" />
+          <seg>Tiene usted que finalizar.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u52">
+          <pb n="17751" />
+          <seg>... la modificación de las acometidas de agua y gas de la residencia Villaviciosa, obras de instalaciones técnicas en las residencias de mayores de La Paz -gran residencia-, Alcorcón, Nuestra Señora del Carmen, reestructuración de dormitorios en el centro de discapacidad Reina Sofía y obras en la residencia de mayores González Bueno, entre otras. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="17751" />
+          <seg>Muchas gracias, señor Miranda. Abrimos a continuación el turno para que los representantes de los grupos parlamentarios fijen sus posiciones y hagan observaciones o formulen preguntas. Les recuerdo que las intervenciones se ordenarán de menor a mayor y que cada representante dispone, como máximo, de siete minutos. Por tanto, por el Grupo Parlamentario Vox en Madrid tiene la palabra el señor Arias. Muchas gracias.</seg>
+        </u>
+        <u who="#arias-moreno" ana="#regular #turno.replica" xml:id="u54">
+          <pb n="17751" />
+          <seg>Buenos días. Muchas gracias, señor presidente. Muchas gracias, señor Miranda, por comparecer hoy en esta comisión. Debido al exceso de materia de la comparecencia, creo que tendremos más tiempo en el próximo periodo de sesiones para ir haciendo comparecencias mucho más cortas, que nos permitan profundizar en muchos de los temas que hoy usted ha propuesto y de los que también la señora Morales ha querido hablar.</seg>
+          <seg>Voy a tratar de ser lo más escueto posible. Para la próxima intervención suya simplemente voy a preguntarle por lo siguiente, si me lo puede contestar, más que nada porque venía preparado para estos puntos. ¿Cómo está la creación de la Agencia Madrileña de Calidad de los Servicios Sociales? ¿Cómo va la inversión en los cursos y talleres para mayores? ¿Como va la redacción y actualización de los planes de autoprotección? Y, por último, ¿cómo va la ampliación de inversiones en residencias y centros de día -aunque usted ya ha hecho una pequeña exposición sobre aquellas mejoras e inversiones que se van a realizar-?</seg>
+          <seg>Con respecto a lo que hoy se ha hablado en esta comisión, voy a comentarle lo siguiente. El problema de la alimentación, sobre todo en las residencias de mayores o las residencias de personas dependientes, es muy complicado, y es muy complicado porque muchas veces las personas mayores y las personas con cierta dependencia o discapacidad necesitan una alimentación muy personalizada. Lógicamente, para abaratar costes se hacen compras descentralizadas para tener, pero a mí la compra descentralizada o centralizada no me preocupa tanto, sino que me preocupan los planes de nutrición que tenga cada persona en las residencias, porque realmente ahí está la clave, ahí está donde nos tenemos que mover, y la calidad tiene que estar en proporcionar a cada mayor dependiente o personas</seg>
+          <seg>con discapacidad la alimentación que el nutricionista y el médico determinen. Me gustaría saber cómo está ese tema. Es decir, no tanto si se pueden gastar 6 euros al día o 10 euros al día, porque eso realmente a mí no me dice nada, se puede comer muy bien por 6 euros y se puede comer muy mal por 20, pero lógicamente las personas mayores necesitan un plan específico y también muchas veces algunas patologías que tienen hay que atenderlas en la alimentación.</seg>
+          <seg>Se ha hablado de seguridad en los centros de menores. Vamos a aclarar una serie de puntos. En los centros de protección de menores no puede haber seguridad, es decir, la seguridad tiene que estar fuera, no dentro. Entonces, me gustaría saber por qué en algunos centros de menores la seguridad está dentro cuando la normativa establece que solamente vigilarán el perímetro y el control de acceso a los centros. No pueden estar dentro, ¿por qué están dentro? Esa es mi pregunta.</seg>
+          <seg>Usted también ha mencionado que han aumentado los presupuestos. Es cierto que aumentó el presupuesto, si es más o menos es indiferente. ¿Y por qué le digo esto? ¿Por qué es indiferente? Muy sencillo, porque si prorrogamos o todavía tenemos en vigor los acuerdos marco, se prorrogan los convenios y se prorrogan los contratos, no se va a aplicar absolutamente nada, los precios van a seguir exactamente igual. ¿Por qué van a seguir exactamente igual? Por la Ley de Desindexación. ¿Quién aprobó esa ley en 2015? El Partido Popular. ¿Quién no ha derogado esa ley ni la ha tocado? El Partido Socialista. Estamos en la pescadilla que se muerde la cola; es decir, se tiran ustedes los trastos y está la ley ahí. Muy sencillo: cámbiela, volvamos al sistema anterior. ¿Por qué? Porque esto lo que está haciendo es ahogando, ahogando literalmente, y poniendo en riesgo de desaparición a las entidades sociales que llevan 40 años interviniendo en el sector social. ¡Ah!, salvo que queramos cambiar el sistema, entonces vayamos a las grandes corporaciones. Entonces ya hablaríamos en otra comparecencia de exactamente qué modelo es el que queremos; si las entidades sociales, que llevan cuarenta años interviniendo y dando calidad al sector, o nos vamos a la privatización salvaje y la mercantilización del sector social, no lo sé. Eso sería un debate o una comparecencia que me gustaría tener con todas sus señorías.</seg>
+          <seg>La profesionalización del sector llevo cinco años pidiéndola. Todos los sectores sociales necesitan la profesionalización; es decir, si ya fue pionero el sector de infancia en 2015, cuando profesionalizamos el sector, hay que ir a esa profesionalización.</seg>
+          <seg>La señora Morales dice que faltan sanitarios. Claro, pero aquí volvemos a lo mismo. ¿Qué es primero, el huevo o la gallina? Es decir, si yo pido sanitarios y el Gobierno de la nación no me los da, pues es difícil. Y, luego, lógicamente, hay una parte de la pata muy clara: el convenio de intervención social, que ya vamos por el chorrocientos, y resulta que los salarios ¿son atractivos o no? Pues ahí está la ley de la oferta y la demanda. Si no tenemos médicos y los salarios no son atractivos -señor Miranda, me dará la razón-, si hay un médico en el sector social y de pronto le ofrecen una plaza en sanidad, ¿dónde se va a ir? A donde le paguen más, como cualquiera de nosotros. Eso es muy importante.</seg>
+          <seg>La actualización y la regularización de 4.000 trabajadores, señor Miranda, no me diga que es un gran esfuerzo, es que lo marca la ley. (El Sr. GERENTE DE LA AGENCIA MADRILEÑA DE</seg>
+          <seg>ATENCIÓN SOCIAL: Pero lo es.) Ya, ya, pero lo marca la ley. Podemos hacer lo que queramos, o cumplimos la ley o no la cumplimos, pero no me hable usted de gran esfuerzo, cumplamos la ley, digo yo.</seg>
+          <seg>El presupuesto no da, no da para dar calidad, y eso es así. ¿Por qué? Porque tenemos un mayor incremento de personas mayores y de dependencia que requieren los servicios sociales y no lo hay. Y luego encima tenemos unas listas de espera al 30 de noviembre de 2024 que tampoco... Vamos, no son para que tiremos cohetes.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="17753" />
+          <seg>Tiene usted que finalizar, señor Arias.</seg>
+        </u>
+        <u who="#arias-moreno" ana="#regular #turno.replica" xml:id="u56">
+          <pb n="17753" />
+          <seg>Sí. Luego, si me puede contestar a las cuatro preguntas que le he hecho, haré la réplica y, si no, creo que es suficiente con lo que acabo de comentar. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="17753" />
+          <seg>Muchas gracias. A continuación tiene la palabra el Grupo Parlamentario Socialista, con la señora Morales Porro, por un tiempo de siete minutos.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="17753" />
+          <seg>Señor Miranda, se le ha olvidado decir algunas cosillas. Habla usted de centros de mayores y saca pecho, pero se le ha olvidado decir que no aumentan ni uno el número de usuarios y que se han desplomado la mayoría de las actividades, como las de promoción cultural, la podología, el comedor, la peluquería... Estamos en cifras que todavía están por debajo de lo de años anteriores. O sea, que pecho no puede sacar ninguno, todo lo contrario, el mayor que quiera ocio y cultura, para ustedes, que se lo pague de su bolsillo.</seg>
+          <seg>Creo que tiene que explicar muchas cosas de lo que está haciendo. Por ejemplo, tendría que explicarnos por qué se mantienen sistemáticamente decenas de plazas suyas vacías mientras que la lista de espera de dependientes, de personas que no pueden esperar porque tiene un gran grado de dependencia, no deja de aumentarles -en estos momentos más de 2.000-. El porcentaje de sus plazas vacías es siempre muy superior al de las residencias de gestión indirecta y concertada. Yo sospecho que es porque prefieren tener a los mayores esperando a ver si se queda alguna plaza libre de las privadas, que son mucho más baratas que las suyas, en concreto, 60 o 70 euros, frente a sus 110 por usuario por día, que, insisto, son insuficientes y su presupuesto aumenta, porque aumenta el salario de los trabajadores porque les obliga el convenio, no porque ustedes estén haciendo una mejora en la inversión real y que vaya a repercutir en la vida de los usuarios de sus centros.</seg>
+          <seg>Es por ese mismo motivo por el que usted, siguiendo a su jefa, está desmantelando poco a poco los pocos centros de menores que tiene -porque ha cerrado alguno, va recortando plazas- y las pocas residencias que tenía. Comenzó usted hace dos años con la alimentación; insisto, ¿por qué privatizó la alimentación? ¿Y por qué la ha vuelto a prorrogar, cuando los informes de la empresa que usted mismo contrató para supervisar las empresas que sirven la comida son demoledores? Quizá por eso no me permite ver los nuevos informes, que lleva meses haciéndome esperar, porque no quiere que vea la realidad de la que usted es muy consciente, y es que siguen recibiendo comida podrida, como denuncian los trabajadores y los usuarios, que, insisto, es marca Ayuso. Usted era y es muy</seg>
+          <seg>consciente del moho, de que se rompe constantemente la cadena del frío, las cucarachas, la listeria, los almacenes insalubres, que son un clamor, pero las sanciones fueron ridículas. ¿Por qué, señor Miranda? Fueron ridículas, pero es que ahora directamente son inexistentes las sanciones a esas empresas. Y es que usted prefiere mirar hacia otro lado y que las empresas maltrabajen tranquilamente mientras que se pone en grave riesgo la vida de niños y mayores; le recuerdo que hace poco ha habido una intoxicación en uno de los centros de menores. Y en lugar de devolver la alimentación a la gestión pública, usted, después de sacar una nueva subasta, la ha prorrogado hasta abril de 2026. ¿Está usted tan satisfecho, señor Miranda, como para prorrogar la alimentación de las residencias y centros de menores hasta 2026? Pues yo creo que debería sentarse a hablar con los sindicatos y con los trabajadores y usuarios y que le cuenten o que vaya usted a comer todos los días allí a ver qué le parece, porque el resultado es que las tres empresas que conforman el cártel se han hecho con toda la alimentación, que depende de usted, y además les debía de parecer tan poco que a estas tres empresas que conforman un cártel las están regando de contratos, muchos de ellos a dedo, desde la Consejería de Sanidad, para que los pacientes de los hospitales también disfruten de su comida de miseria. Y como le debía de parecer poco la subasta de la alimentación -no me ha contestado-, va a por la seguridad de sus centros de niños, residencias de mayores y comedores, y algunos especialmente delicados como es el centro de adolescentes de Hortaleza. Ya denunciamos la situación por la que usted atravesaba con la seguridad en los centros de Vista Alegre y Vallehermoso y fue esa denuncia y esa presión la que le obligó a iniciar dos penalidades contra la empresa Alcor, empresa que está hipercondenada, pero, como a usted parece que le da igual todo, acaba de sacar un pliego de miseria y cuando uno saca un pliego de miseria, se le presentan empresas de miseria, como Alcor. Y lo de miseria no se lo digo yo, es que se lo ha dicho un sindicato de seguridad -Alternativa Sindical-, que se lo ha impugnado porque su oferta está por debajo de los precios de mercado, que eso es ilegal, señor Miranda. Así que a ver si ahora me responde, a futuro, como dice usted, esos planes. ¿Qué plan tiene usted con estos pliegos que está sacando de seguridad?</seg>
+          <seg>Mire, si de su gestión, que eso no le interesa -y por cierto no ha nombrado ni 1 euro para Hortaleza-, hay algo especialmente doloroso es la situación que tiene usted en Hortaleza. Le voy a leer el mensaje de los trabajadores de este mismo viernes: Hola Lorena. Hoy tenemos 103 chicos y 28 chicas; asisten a clase 45 más o menos. ¿Qué podemos hacer? Y este es otro, de hace solo unos días: Lorena, tenemos chicos que van a cumplir la mayoría de edad en un mes. Hoy sale un chico tutelado con 18 años y no se le va a gestionar nada más. Están saliendo chicos mayores después de llevar tiempo en el centro, se van sin nada. Usted tiene ahora mismo a más de 100 chicos y chicas en un centro para 35 plazas, hacinados, con literas en el aula, durmiendo en el suelo, sin mantas con el frío que hace, sin higiene, comiendo en cinco turnos. ¿Pero en qué condiciones indignas tiene la región más rica de España a pobres niños y niñas que no tienen familia? En el fondo, usted está persiguiendo su objetivo y su objetivo es que se marchen, y lo está consiguiendo. Ahora mismo hay dos chicos durmiendo en la calle, en el parque que está al lado de Hortaleza, con temperaturas bajo cero. Le animo a que se pase por allí o a que duerma usted una noche con ellos, a ver si le parece adecuado lo que están haciendo. Su objetivo es que se marchen y por eso cuando desaparecen usted no hace nada, y estará muy satisfecho porque las ausencias voluntarias en Hortaleza se han cuadruplicado en 2024, señor Miranda. Usted</seg>
+          <seg>tiene hijos y estoy segura de que para ellos no querría las condiciones que tienen en Hortaleza, pues para estos niños y niñas usted y la señora Valmaña son su familia, así que compórtense de una vez como tal.</seg>
+          <seg>Vive usted espaldas a la realidad, a la pobreza severa, sobre todo la infantil, que se les ha disparado en un año, y lo que se le ha olvidado decir de los comedores sociales es que por primera vez tiene usted lista de espera en los comedores, como si el hambre pudiera esperar. Y su solución, aparte de no aumentar en ni una sola plaza los comedores sociales -son sus datos oficiales los de la lista de espera, señor Miranda-, ha sido endurecer las condiciones para acceder a los comedores o permanecer en ellos. Ni una plaza más, pero, eso sí, la gestión se la ha dado a los Legionarios de Cristo, que le sale muy baratita, que con lo que se ahorraba usted podría haber aumentado alguna plaza, porque tienen 1.152 plazas cuando hay 600.000 personas en pobreza severa en Madrid. Señor Miranda, tela marinera.</seg>
+          <seg>Como ya estamos casi en fiestas y comienzan las vacaciones, insisto: ¿va a ofrecerles otra vez doblar turnos para que terminen de romperse el cuerpo a las trabajadoras? ¿Va a contratar en sus residencias personal sanitario sin titulación, como ya está acostumbrado a hacer para cubrir vacaciones y bajas? ¿O por una vez ha previsto algo para que no le colapsen las residencias y los centros de menores durante los periodos vacacionales? Porque es gravísimo lo que está haciendo usted, se juega la salud de las personas mayores y de los niños. ¿Cómo va a acometer esos 4.000 de personal de estabilización? Porque están los directores de las residencias espantados, no hay ninguna previsión, no se sabe lo que va a ocurrir y lo único que se sabe -y ya acabo- es que se van muchas trabajadoras a la calle después de años dejándose la piel en sus residencias, con una mano delante y otra detrás.</seg>
+          <seg>Señor Miranda, a futuro, ¿me va a dejar ver las residencias o me va a tener como este año, que llevo desde mayo pidiéndole visitas, como a su residencia de Manoteras, y todavía estoy esperando? Porque si nada tiene que ocultar, déjeme ir a sus residencias. Lo único que me queda claro es que es usted un alumno aventajado de Ayuso, está deteriorando a marchas forzadas lo poco público que quedaba para luego decir que no funciona y ponerlo en el mercado. Nada les importa si sufren los más vulnerables. Pues me va a tener enfrente como un martillo pilón, porque esos niños y esas niñas no son los hijos de nadie, son los hijos de Madrid...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="17755" />
+          <seg>Señora Morales, tiene que terminar.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u60">
+          <pb n="17755" />
+          <seg>Las personas mayores, que tanto lucharon, merecen dignidad al final de su camino y usted no se la está dando, así que basta ya y pónganse de verdad a trabajar.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="17755" />
+          <seg>Muchas gracias. Le informo de que también tiene después otro turno de réplica más pequeño, si lo quiere utilizar. A continuación tiene la palabra el Grupo Parlamentario Más Madrid, la señora Paredes Choquehuanca, por un tiempo de siete minutos. Muchas gracias.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u62">
+          <pb n="17755" />
+          <seg>Gracias, señor presidente. Bueno, señor director, ¡qué le qué le puedo decir! Llevan ustedes prometiendo año tras año exactamente lo mismo, no pueden salir del verbo del futuro y no pueden entrar en el presente, simplemente porque saben ustedes muy bien</seg>
+          <seg>que sus presupuestos para el año que viene no llegan ni a ser un parche tras décadas de desmantelamiento de lo público. Y esto es un peligro, porque usted gestiona servicios fundamentales, muy pocos, pero muy importantes, como residencias de mayores, centros de día, centros de menores, se encarga de cuidar a personas mayores, menores, vulnerables, y sabemos que lo del cuidado todavía ustedes no lo acaban ni de reconocer ni de entender, pero nuestro grupo parlamentario sí lo hace. Usuarios y trabajadores maltratados diariamente por un sistema que prioriza el recorte en servicios fundamentales como la comida. Recordemos: Ayuso da 5 euros para desayuno, comida y cena en las residencias de mayores, esa es la forma en que la derecha reconoce y agradece a una generación de madrileños que lo dieron todo, pero que para la señora Ayuso no significan nada. Decía la señora consejera de Economía y Hacienda, la señora Albert, sobre la comida que no entendía de qué se quejaban los trabajadores y trabajadoras, los usuarios y usuarias, que ella había estado un mes acompañando a su tía y que todo había ido de maravilla. Yo le invitaría desde aquí a la señora Albert a que dé un paso más y que coma durante un mes en una de sus residencias, y si acaso luego nos cuenta. Quizás así logre entender por qué se quejan tanto los residentes, los trabajadores y trabajadoras, por qué las familias cuentan que sus familiares bajaron de peso sistemáticamente o por qué perdieron movilidad tras entrar en una residencia.</seg>
+          <seg>Sabe muy bien también que el número de trabajadores de las plantillas es insuficiente para el número de residentes; trabajadores que no solamente tienen que despertar a las personas mayores, también tienen que asearlas, trasladarlas a las actividades programadas que tengan ese día, limpiar habitaciones, llevarles a comer, etcétera. Las ratios tramposas que ustedes manejan no solamente es que sean mentira, es que saben muy bien que además ni los traslados ni las bajas se llegan a cubrir y que esto les tiene a los trabajadores y trabajadoras al límite. ¡Qué ganas de hacer las cosas mal!, como incluir en las ratios desde la persona que se dedica a hacer las labores de jardinería y lavandería hasta el conserje, como si trabajaran 24 horas los siete días de la semana sin descanso, e incluirlos a todos dentro de la ratio de asistencia a los usuarios y usuarias. Que sigan intentando engañar con esto cuando sindicatos y las mismas asociaciones de familiares en residencias les están pidiendo que rectifiquen es una vergüenza y les deben una explicación no solamente aquí a los grupos parlamentarios de la oposición, sino también a las familias, a los trabajadores y sobre todo a los usuarios y usuarias, porque es sobre ellos sobre los que recae su mala gestión.</seg>
+          <seg>Los centros infantiles, otros de los centros de su gestión, también están totalmente olvidados por ustedes. Ejemplo de esto fue la Casa de los Niños, que los trasladaron tanto a ellos como los trabajadores, sin ni siquiera hacer su trabajo de buscar una familia de acogida primero, trabajadores y trabajadoras que ya en su momento denunciaron por activa y por pasiva sus malas prácticas. De verdad que cuánta falta de reconocimiento a la labor de estos trabajadores y trabajadoras y qué poco cuidado y atención tienen ustedes hacia los niños y niñas que están bajo su tutela; cero cuidado y cero protección. Ha habido 41 niños y niñas intoxicados en Torrelodones por la comida en mal estado que sirven, porque eso es lo que a ustedes les importa la infancia, y, como siempre, mienten y ni siquiera fueron capaces de reconocer esta cifra. Lo peor de todo es que les hemos preguntado qué medidas han tomado para que esto no vuelva a pasar y su respuesta ha sido nada. Y no hablemos de Hortaleza. Les recuerdo que tienen un expediente administrativo abierto por la Fiscalía, gracias a la labor de Comisiones</seg>
+          <seg>Obreras, por haber puesto de forma permanente y sostenida en el tiempo el número de plazas permitidas por el centro a más de 100 menores en un centro habilitado en su origen para 35; en verano ustedes eliminaron el única aula educativa que existía en el centro para meter, en su línea, ocho literas más, es decir, dieciséis menores más en una sola habitación, y cuando no hacen eso meten ustedes esterillas directamente para que duerman allí los menores. Y si esto les parece normal, supongo que también para ustedes será normal que haya solamente dos duchas y tres lavabos para cuarenta y seis niños.</seg>
+          <seg>Por supuesto, como es común en las residencias de mayores, las trabajadoras de los centros de menores desde el año 2020 han ido viendo como ustedes aumentaban plazas de forma indiscriminada mientras que para ellas la plantilla solamente aumentaba en trece puestos laborales, trabajadoras que llevan ya años quejándose de los niveles de estrés con los que están trabajando, que les están diciendo que esos niveles no son sanos ni soportables, y síntoma de esto es que gran parte de la plantilla se encuentra de baja y que además ustedes, para mayor vergüenza, ni siquiera cubren esas bajas y sobrecargan aún más al personal. De verdad que no es tolerable ni permisible que ustedes tengan al personal laboral en estas condiciones. Le pregunto: ¿dicen algo sus presupuestos sobre aumentar la plantilla laboral del centro?, ¿sobre aumentar la plantilla también del equipo laboral de mantenimiento, formado solamente por dos personas, sobre las que recae el trabajo de limpieza diaria -camas, habitaciones, lavado y secado de ropa-? No dicen nada. Niños que tienen que comer en cinco turnos porque el centro no tiene ni las mesas ni las sillas para que todos puedan comer a la vez y ni siquiera pueden repetir un plato de comida porque el centro no puede garantizarlo, ni el cambio diario de ropa íntima porque no tienen material o que el servicio de enfermería no pueda ni siquiera dar Yodocefol a una menor embarazada o que no puedan derivar al hospital a que les hagan las debidas pruebas ante un caso de un menor con síntomas parecidos a la tuberculosis o que a un niño con pie de atleta no puedan ni siquiera darle la medicación respectiva porque no gestionan de manera correcta la derivación sanitaria de estos menores. Pero también, por ejemplo, porque la única médica de este centro, cuando estuvo de baja, ustedes, en lugar de cubrir este puesto, lo que han hecho es trasladar solamente diversos días y diversas horas a la doctora de otro centro infantil a dar servicio a Hortaleza; ustedes, en lugar de contratar a personal sanitario para cubrir esta baja, lo que han hecho es quitar este servicio básico de otro centro para trasladarlo al centro de Hortaleza. De verdad que es lamentable.</seg>
+          <seg>Y también es lamentable que, cuando viene aquí la señora Silvia Valmaña, diga que todo está bien, que todo funciona perfectamente, que ella considera que los menores reciben una atención muy buena y adecuada. Lo acaba de decir ahora con el tema de las desapariciones de niños y niñas, que para ella ni siquiera son eso, son ausencias voluntarias. Lamentablemente, ustedes ahora mismo no pueden ni dar unas condiciones de acogida dignas para los niños ni un trato digno para las trabajadoras, para terminar con los comedores sociales, teniendo en cuenta el aumento de la pobreza, el aumento de la pobreza infantil en nuestra comunidad...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="17757" />
+          <seg>Tiene usted que terminar, señora Paredes.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u64">
+          <pb n="17758" />
+          <seg>Sí, termino ya. 140.000 niños en pobreza severa, el aumento de la desigualdad, que sus becas comedor no llegan ni cubren a todos, cuatro comedores que tiene la Comunidad de Madrid, la mayoría con una media de 220 plazas, a nuestro parecer se queda bastante corto en incidencia, en impacto y en alcance.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="17758" />
+          <seg>Muchas gracias, señora Paredes. A continuación tiene la palabra el Grupo Parlamentario Popular, señora Platero, por un tiempo máximo de siete minutos.</seg>
+        </u>
+        <u who="#platero-san-roman" ana="#regular #turno.replica" xml:id="u66">
+          <pb n="17758" />
+          <seg>Gracias, presidente. Buenas tardes, señorías. Gracias, señor Miranda, por venir a comparecer y a traernos lo que realmente importa: los datos reales. Es una pena que todos los señores de la izquierda, una vez más, no le hayan escuchado nada de lo que les ha contado.</seg>
+          <seg>Comisión tras comisión, vemos cómo la izquierda de este país, no solo en Madrid sino en España, se da golpes en el pecho de ser los defensores de lo público y lo único que hacen es boicotearlo, destruirlo y politizarlo. Pero mientras la izquierda está en eso, Madrid, como bien ha explicado usted, destinará en 2025 el 90 por ciento del presupuesto total de la Comunidad de Madrid a gasto social, porque mientras la izquierda está en destruir, nosotros estamos en ayudar y en cuidar a los que más lo necesitan. Es sorprendente que sean los señores del Partido Socialista y de Más Madrid los que vengan a hacer demagogia con estos temas tan sensibles, cuando son los que han llevado a España a la incertidumbre constante de todas las políticas del Gobierno del Estado. Se atreven a criticar los centros de menores y nos hablan de que está saturado el centro de Hortaleza. Señores de la izquierda, creo que se les olvida que son ustedes los que han generado esta grave crisis migratoria. La Comunidad de Madrid está desplegando todos los recursos para garantizar la protección de los menores que llegan a nuestra región, y a quien deberían quejarse de esta gestión es al Gobierno nacional del señor Sánchez. Porque, señora Morales Porro, él y solo él, el número uno, es quien está poniendo en peligro el sistema de acogida, seguimos sin tener ni información ni planificación ni nada. Queremos acoger a los menores no acompañados que llegan, pero para poder proporcionarles la atención adecuada necesitamos saber cómo llegan y con qué necesidades específicas.</seg>
+          <seg>Pero, señor Miranda, frente a la inacción del Gobierno de España, nosotros a lo nuestro, e igual que vamos a continuar apostando por una mayor integración de los inmigrantes, como dijo la señora consejera, también tenemos nuevos retos, como el modelo de atención social de Madrid, cien por cien centrado en la persona y basado en la libertad de elección. Cabe recordar que es un modelo donde la persona y sus familias serán quienes decidan si vivir en una residencia o mantenerse en su propio domicilio; en ambos casos, decidan lo que decidan, contarán con todos los recursos y las ayudas que se necesitan.</seg>
+          <seg>Señorías, como no han debido de escuchar bien al director general, se lo repito yo. La Agencia Madrileña de Atención Social gestiona 130 centros en 2025, con más de 18.000 personas atendidas, incluyendo los tres nuevos centros -Getafe, Móstoles y Torrejón de Ardoz-, y con un presupuesto para 2025 de 513 millones de euros, es decir, más de 23 millones de euros que en las partidas de 2024.</seg>
+          <seg>Además, también los señores de la izquierda mienten cuando hablan del personal, porque en las residencias que nos competen hoy, de su dirección general, señor Miranda, tienen una dotación de personal adecuada, por encima de la media y muy por encima de todo lo que se establece legalmente. Y todas las residencias de mayores de gestión pública disponen de atención médica en horario diurno y atención sanitaria 24 horas. En concreto, para 2025 también, como les dijo la señora consejera y hoy el director general, el gasto de personal es de 371 millones de euros, que financian a más de 9.500 trabajadores, lo que supone el 72 por ciento del gasto total de la agencia, con un incremento de 18 millones de euros respecto a 2024. Y para afrontar los gastos corrientes de los centros, el presupuesto es de 92 millones de euros, lo que supone un incremento casi del 6 por ciento. Como se dijo también en la Comisión de Presupuestos, se van a invertir casi 50,5 millones en infraestructuras y equipamientos, destacando, como ha destacado usted, Navalcarnero, Fray Bernardino o Alcorcón.</seg>
+          <seg>También nos mienten cuando nos hablan de la calidad de las comidas, porque tenemos que recordar que su dirección general, ya en este año 2024, incrementó el contrato en vigor la pasada primavera -no recuerdo si fue en marzo o en abril- en el precio del menú un 42 por ciento, suponiendo una inversión de más de 26 millones de euros. Además, su dirección general creó una unidad interna de supervisión integral del proceso alimentario, desde el suministro hasta la elaboración y el servicio de los comensales. La comida que se ofrece a los residentes es buena, es de calidad y cumple todos los estándares, pero eso no significa que nos conformemos y que no vayamos a implementar todas las acciones necesarias para que nuestros mayores tengan la mejor alimentación y los mejores cuidados. Señora Morales Porro, ¿por qué ustedes privatizan la alimentación en las comunidades donde gobiernan? Señora Morales Porro, ¿por qué nos habla de la intoxicación en un centro, pero no le hemos oído hablar nada de las 124 intoxicaciones en un centro de acogida de refugiados en Pozuelo? ¿Ese centro no lo gestionan ustedes? ¿Por qué no nos hablan de esos intoxicados?</seg>
+          <seg>Como anunció también la consejera, también se extenderá el servicio de atención y apoyo a las familias a las residencias de personas mayores dependientes de la Agencia Madrileña de Atención Social y algunas de gestión indirecta. Esto posibilitará prestar servicio durante los fines de semana, que es cuando están los familiares de visita. Y, además, lo he dicho en otras ocasiones -y con esto termino- , estamos de acuerdo en que faltan profesionales, también lo ha dicho el compañero de Vox, así que, como estamos de acuerdo, desde aquí, una vez más les pido que dejen la pancarta y comiencen a trabajar para solucionar el gran problema del relevo generacional, porque solo en 55 por ciento de las personas que trabajan en enfermería tiene menos de 45 años. Y son ustedes, señores socialistas y de Más Madrid en el Gobierno nacional, los que pueden tomar esas medidas. En la parte de formación sanitaria, de 45.300 aspirantes que había, solo se ofertaron 9.600 plazas en las universidades. Así que, por favor, no vengan a darse golpes en el pecho, pónganse a trabajar en el Gobierno de España y dejen de poner palos en las ruedas a las comunidades autónomas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="17759" />
+          <seg>Muchas gracias, señora Platero. A continuación tiene otra vez la palabra el señor gerente de la AMAS por un tiempo máximo de siete minutos. Muchas gracias.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u68">
+          <pb n="17760" />
+          <seg>Después tengo otros cinco, ¿no?</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="17760" />
+          <seg>Al final, en el último turno.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u70">
+          <pb n="17760" />
+          <seg>Muchas gracias, señor presidente. La verdad es que me hubiera gustado tener muchísimo más tiempo para contestar, porque es superinteresante todo, pero intentaré llegar a donde pueda.</seg>
+          <seg>Por empezar con el Grupo Parlamentario Vox, con algunas de las preguntas muy concretas que ha hecho el diputado, en cuanto a la Agencia Madrileña de Calidad, es competencia de la Dirección General de Calidad, que en ello está muy avanzada; yo no puedo responderle, pero se lo puede preguntar al director general. En cuanto a planes de autoprotección, le digo que todos los centros de la Agencia Madrileña de Atención Social disponen de planes de autoprotección y, por supuesto, a su disposición. Habla de menús personalizados en cada residencia. Por supuesto que sí, en cada residencia, en cada centro de la AMAS, hay menús personalizados para cada persona, con las diferentes casuísticas sociosanitarias de cada usuario, elaborados por médicos y nutricionistas. Y, en cuanto a que faltan sanitarios, coincido completamente con usted, en España faltan sanitarios, pero eso no es competencia de la Comunidad de Madrid ni de Andalucía ni de Castilla-La Mancha, es competencia del Estado español y de los colegios profesionales, que deben poner los medios para producir más sanitarios, muchos más.</seg>
+          <seg>Después, por continuar con alguna de las afirmaciones que han hecho tanto el Grupo Más Madrid como el Grupo Socialista, que algunas de ellas son similares, por ejemplo, en cuanto a la intoxicación en la residencia de Nuestra Señora de Lourdes, hay que decir que fue una intoxicación leve que tuvo repercusión en algunos menores, pero no fue, como se ha dicho tendenciosamente, por la materia prima servida por el proveedor, en absoluto, según los informes de salud pública, fue por una incorrecta elaboración y manipulación posterior al cocinado, tal como se desprende de los informes, como digo, de salud pública. Y respondiendo a Más Madrid, lo que le digo es que claro que se está investigando, se está investigando y se depurarán las responsabilidades en caso de haberlas.</seg>
+          <seg>En cuanto al contrato de materia prima alimentaria, que parece el caballo de batalla de la izquierda y que nunca acaba este tema, en 2005, año en el que se prorrogará el contrato de esta materia prima alimentaria de centros, será el primer año entero que cuente con un incremento del 42 por ciento del precio adjudicado, 42 por ciento. La trazabilidad, mantenimiento de la cadena de frío, etcétera, señora Morales, son requisitos de seguridad alimentaria que están en el PPT, no es necesario que sean criterios de adjudicación. El precio medio diario de la materia prima en residencias de mayores es de 7,51 euros/día por comensal, lo que supone 228 euros al mes por comensal, equivalente a un gasto de 1.142 euros en una familia de cinco personas. Haga los números. En centros de menores el precio es aún mayor, es 9,6 euros al día por comensal, equivalente a 292 euros al mes por persona, recordemos, solo en materia prima. Aquí no se privatiza nada, nunca los centros de la AMAS, que yo sepa, han ido a coger las manzanas a los árboles ni a criar las gallinas, el ganado, etcétera, siempre se ha comprado a profesionales. La diferencia es que, a partir de la normativa que existe, hay que comprar</seg>
+          <seg>centralizadamente y, por tanto, desapareció la Junta Central de Compras y hay que elaborar un contrato de aprovisionamiento, que es lo que hemos hecho, por cierto, con el que estamos bastante satisfechos una vez hemos ido evolucionando y mejorando.</seg>
+          <seg>En cuanto a algunas otras preguntas de Más Madrid, dicen que hay un número insuficiente de trabajadores y que las ratios son tramposas. No son tramposas, nosotros no hablamos de que la ratio es uno por cada residente, no, hablamos de la ratio de atención sociosanitaria, que es 0,56, eso es ratio solo de atención directa y es una ratio que no va a encontrar usted en ningún centro prácticamente de toda España, 0,56 por cada residente. Y en cuanto a las bajas, que dice usted que las bajas no se cubren, las bajas se cubren continuamente y la plantilla sube también, claro que sube, ya le he dicho antes que sube 18 millones de euros con respecto al año anterior.</seg>
+          <seg>Sobre los contratos que preguntaba la señora Morales de empresas de seguridad, le diré que no hay ninguna empresa que esté inhabilitada para contratar, en absoluto; no hay empresas, como usted ha dicho, que estén condenadas, fraudulentas, no hay precios por debajo de mercado, que sean ilegales, etcétera. Se siguen los procedimientos de contratación por parte de las mesas de contratación, compuestas por funcionarios, Intervención, la Abogacía, etcétera. Mientras no tengamos una empresa inhabilitada, nosotros no podemos dejarla fuera. Ustedes, el Partido Socialista, han contratado con estas empresas repetidamente.</seg>
+          <seg>Dice que se contratan personas sin titulación. Eso es completamente falso. Las personas que se contrataron, en muy baja cuantía, son de la categoría técnico auxiliar, que es una categoría que el convenio laboral de la Comunidad de Madrid tiene perfectamente establecida y es una categoría perfectamente legal y se puede contratar. No obstante, se contrataron muy pocas ante la necesidad de completar en algunas labores muy concretas la carencia de ciertos técnicos en cuidados de enfermería en los periodos vacacionales. Les repito, señoras diputadas de la izquierda, hablen con el Estado, el Estado y los colegios profesionales son los grandes responsables de que no tengamos sanitarios en España y las comunidades autónomas lo sufrimos.</seg>
+          <seg>En cuanto a los comedores, que dice que en los comedores se reducen plazas, que no se aumentan plazas, se han aumentado plazas en los comedores de Santa Isabel y de Plaza Elíptica. Y no se privatiza la atención. Yo esa afirmación de que la atención la hacen los Legionarios de Cristo... Yo no sé lo que son los Legionarios de Cristo, yo lo que sé es que en nuestros comedores sociales, en los cuatro, hay atención cien por cien pública llevada a cabo exclusivamente por personal público de la Comunidad de Madrid.</seg>
+          <seg>Sobre Hortaleza... Bueno, primero vamos a finalizar con el tema de la provisión alimentaria...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="17761" />
+          <seg>Tiene usted que ir finalizando, señor Miranda.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u72">
+          <pb n="17761" />
+          <seg>Tengo después...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="17762" />
+          <seg>Tiene usted después un último turno de cierre de cinco minutos, según lo establecido.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u74">
+          <pb n="17762" />
+          <seg>Perfecto. Muchas gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="17762" />
+          <seg>Muchas gracias. A continuación tiene la palabra el Grupo Parlamentario Vox por un tiempo de tres minutos.</seg>
+        </u>
+        <u who="#arias-moreno" ana="#regular #turno.replica" xml:id="u76">
+          <pb n="17762" />
+          <seg>Gracias, señor presidente. Gracias, señor Miranda, por haberme contestado a las preguntas que le he efectuado. Escuchando hoy aquí esta comisión quedo un poco perplejo, un poco atónito, porque estamos criticando el sistema público, estamos criticando el sistema público. El sistema público no funciona. Claro, si el sistema público no funciona, ¿cómo vamos a hacer todo público? Es un poco una dicotomía, ¿no? Miren, el sistema público o el sistema privado no funciona por una sencilla razón, porque no se están haciendo bien los costes, no se están haciendo bien las RPT. Y, claro, hay una cosa que la izquierda no entiende, que esto no es barra libre y que hay unos límites, unos límites presupuestarios. Es decir, si no entendemos estas tres variables, va a ser difícil que nos pongamos de acuerdo en si el sistema público funciona, si el sistema privado funciona, si el otro o el mediopensionista. Yo creo que hay mucha demagogia y poco rigor a la hora de hablar de los temas.</seg>
+          <seg>En cuanto al sistema de protección, hemos hablado de los niños. Por desgracia, yo llevo hablando de la crisis del sistema de protección más de doce años. El sistema de protección en España ha fracasado, ha quebrado. Y ha quebrado sinceramente por una sencilla razón: por unas políticas migratorias brutales que han llevado... No, no, no haga usted así, es que es así, porque es así, es que es verdad. La crisis migratoria ha hecho que se multiplique exponencialmente la entrada de niños - bueno, algunos niños y otros no tan niños- necesitados de protección que las comunidades autónomas tienen que asumir que es inasumible con el sistema que había. Es un sistema que se creó o empezó en 1982, se profesionalizó en 2005 y ha llegado un momento en el que ha quebrado. ¿Quién pactó esas políticas migratorias? Muy sencillo: Partido Socialista, Partido Popular, Partido Liberal y Partido Verde en Europa. Bueno, pues quien lo ha roto que nos dé la solución. Es decir, no vale con abrir los brazos y todo eso.</seg>
+          <seg>Luego, dice que hay sobreocupación en los centros de protección de menores. Bueno, ¿y los ayuntamientos qué hacen? ¿Facilitan las licencias para abrir centros de menores?, ¿no las facilitan?</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="17762" />
+          <seg>Tiene que finalizar, señor Arias.</seg>
+        </u>
+        <u who="#arias-moreno" ana="#regular #turno.replica" xml:id="u78">
+          <pb n="17762" />
+          <seg>Acabo, señor presidente. ¿No hay médicos? Hay una señora que se llama Mónica García -creo que es bien conocida en esta Asamblea-, que es ministra de Sanidad; en su mano está abrir el MIR y abrir las plazas para todas las comunidades autónomas, no solo para Madrid, para todas las comunidades autónomas. ¿Por qué no se hace? ¿Qué quieren, un monopolio de médicos? ¿O que los chicos, que tenemos muy buenos y muy bien formados en medicina y enfermería, se vayan</seg>
+          <seg>a otros países, incluso a otras comunidades autónomas? Que la izquierda lo decida; ahí está la señora ministra. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="17763" />
+          <seg>Muchas gracias, señor Arias. A continuación tiene la palabra Grupo Parlamentario Socialista, señora Morales, por un tiempo de tres minutos.</seg>
+        </u>
+        <u who="#morales-porro" ana="#regular #turno.replica" xml:id="u80">
+          <pb n="17763" />
+          <seg>Gracias, señor presidente. Señora Platero y señor Miranda, vamos a ver, con respecto al tema de los sanitarios, si ustedes ofrecieran unas condiciones laborales dignas, no tendrían un auténtico éxodo de sanitarios hacia otras comunidades autónomas, algunas gobernadas también por el Partido Popular, porque les están ofreciendo muchos mejores salarios y mejores condiciones. Incluso tiene usted un éxodo desde el sistema de servicios sociales hacia la sanidad, porque su consejera ofrece muchas mejores condiciones. Así que aplíquese el cuento y cópiela aunque sea a ella, ya no le digo las de Castilla y León o las de Castilla-La Mancha, sino las de su compañera, la consejera de Sanidad, y así no tendrá tantos problemas para encontrar personal.</seg>
+          <seg>Señora Platero, me llama la atención que usted me dice que habla de lo que realmente importa, que son los datos. No, señora Platero, lo que realmente importa son las personas mayores en residencias y los niños sin familia. Y no le he oído ni una sola palabra de los niños y las niñas de Hortaleza, que tendrían que ser nuestra principal preocupación, los niños y niñas sin familia, porque son los más vulnerables, pero a ustedes les importan un pimiento. Y les importan un pimiento porque este centro lleva colapsado desde que gobernaba su compañero Mariano Rajoy, que ya había crisis migratoria en aquella época y no hicieron absolutamente nada, porque estos niños les importan lo mismo que las personas mayores: un pimiento. Y, si no, la animo a que vaya usted a visitarlo, que seguro que le dejan ir -no como me pasa a mí-, y luego me cuenta si le parece digno cómo están allí viviendo los niños. Y si quieren ustedes saber cómo llegan los niños migrantes, vayan ustedes y acuerden entre todos, como les llevan pidiendo el Gobierno de España y sus compañeros de Canarias - que se lo volvieron a pedir esta semana-, firmar el acuerdo de reparto de los niños para acogerlos entre todas las comunidades autónomas. Porque fueron ustedes los que rompieron el pacto y dejaron a sus compañeros de Canarias completamente tirados.</seg>
+          <seg>Señor Miranda, me dice usted que es mi caballo de batalla el tema de la alimentación en residencias y centros de menores y que nunca acaba. Claro que nunca acaba, hasta que usted sirva comida en condiciones. Porque pasar de 4,40, que era una auténtica miseria, a 6,48, que es un poquito menos miseria, sigue siendo miseria, señor Miranda, sigue siendo miseria. Y así le pasa, que solo se prestan empresas que forman parte de un cártel y usted sigue dándoles toda la gestión de la alimentación. Ahí tiene sus propios informes, señor Miranda, ¿por qué no los trae?, ¿por qué no nos deja verlos? Lea, señora Platero, los informes de la empresa Quimicral, que son demoledores. No vamos a parar hasta que usted sirva la comida que se merecen las personas mayores y los niños y nos deje ver los informes; o hágalos públicos mejor, cuélguelos, a ver qué le parece a la población madrileña lo que usted está sirviendo.</seg>
+          <seg>En cuanto al pliego de seguridad, señor Miranda, es que usted saca pliegos que son una auténtica subasta, lo que tendría que hacer es contratar el personal de seguridad directamente y, si saca pliegos, por lo menos sáquelos en condiciones, que yo no le estoy diciendo que sea ilegal, se lo está diciendo un sindicato de seguridad, que es el que ha impugnado el pliego, no se lo estoy diciendo yo. Usted es experto en sacar pliegos que son chapuzas, ya vimos lo que le pasó también con el pliego de la alimentación. Entonces, no saque pecho... Y yo no he dicho que esté inhabilitada Alcor, he dicho que está hipercondenada, usted mismo la está penalizando por su gestión en otros dos centros de menores, y otra vez se presenta porque saca pliegos a los que solo se presentan este tipo de empresas.</seg>
+          <seg>Ya acabo. Sobre sus comedores, hombre, señor Miranda, ni una plaza más en el presupuesto 2025, eso es así, son datos. Y que usted ha entregado la gestión a dos entidades vinculadas a los Legionarios de Cristo está en sus propios convenios. Sí, señor Miranda, sí, así que menos entregárselo a los Legionarios de Cristo y más sacar plazas, porque tener 1.152 plazas cuando tiene 600.000 personas en pobreza severa es una auténtica vergüenza. Como una vergüenza está siendo su gestión, de la que seguro se sentirá muy orgullosa la señora Ayuso porque está siendo su mejor esbirro, desde luego; desmantelar lo público para ponerlo en el mercado.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="17764" />
+          <seg>Muchas gracias, señora Morales. A continuación tiene la palabra el Grupo Parlamentario Más Madrid, señora Paredes Choquehuanca.</seg>
+        </u>
+        <u who="#paredes-choquehuanca" ana="#regular #turno.replica" xml:id="u82">
+          <pb n="17764" />
+          <seg>Gracias, señor presidente. Al señor Arias Navarro le digo que pida a la Comunidad de Madrid, primero, que solicite más plazas MIR y, segundo, que ofrezca buenos sueldos para que estos valiosos profesionales de los que usted está hablando no se vayan a otras comunidades que paguen mejor.</seg>
+          <seg>La señora Platero decía que no ha recibido ninguna información del Gobierno central. Entiendo que intenta de esta manera justificar así que la Comunidad de Madrid no haya acogido ni un menor de Canarias o que estén boicoteando la acogida de menores, pero les recuerdo algo que sí han recibido, el dinero del Gobierno central, eso sí que lo han recibido. También han recibido el dinero de los MRR, que supone casi la mitad de lo que dedica esta Comunidad a dependencia. Cuando vienen aquí a hablar de migración y a hacerse los preocupados por las personas migrantes, nadie les cree. Les recuerdo que ustedes convocaron un pleno monográfico sobre migración en el Congreso para hablar de ETA; de verdad, hay que tener jeta para venir aquí a hablar de eso. Si se preocupan tanto por las personas migrantes, la Comunidad de Madrid y sus ayuntamientos pueden hacer muchas cosas, por ejemplo, dejar de poner trabas administrativas para que estas personas reciban atención sanitaria, o pueden trabajar para que el derecho al empadronamiento sea un derecho efectivo en la Comunidad de Madrid. Justamente la semana que viene se iniciará la campaña de organizaciones migrantes refugiadas, súmese a esa campaña y apóyela, señora Platero. Ya no es que necesiten ustedes aplicar unas medidas que ni siquiera hacen, es que tienen que cambiar por completo su modelo de atención y cuidado, que llevan poniendo en práctica durante décadas y que solamente ha generado dolor, desatención y maltrato a las personas mayores y menores a su cargo. Tal es el maltrato -se lo recuerdo-, que las 17.000 trabajadoras</seg>
+          <seg>y trabajadores del SAD -servicio de atención a domicilio- han decidido ir a la huelga ante su inacción y sus largas a actualizar unos nuevos pliegos dignos y por su derecho a la subida salarial.</seg>
+          <seg>En definitiva, la Comunidad de Madrid, dentro de los pocos centros que gestiona, porque lo privatizan todo, además gestiona mal y tarde.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="17765" />
+          <seg>Muchas gracias. Tiene la palabra... ¿Sí, señor Arias?</seg>
+        </u>
+        <u who="#arias-moreno" ana="#regular #turno.replica" xml:id="u84">
+          <pb n="17765" />
+          <seg>Simplemente es una cuestión formal. Es que mi apellido es Arias Moreno no Arias Navarro, a efectos de que no aparezca en el acta, más que nada porque si no mi madre se va a enfadar, porque es Moreno y no Navarro. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="17765" />
+          <seg>Bueno, ha sido un fallo...</seg>
+        </u>
+        <u who="#arias-moreno" ana="#regular #turno.replica" xml:id="u86">
+          <pb n="17765" />
+          <seg>No, ha sido la señora Paredes en la intervención; es que si no mi madre se va a enfadar y no quiero tener un problema familiar. (Risas).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u87">
+          <pb n="17765" />
+          <seg>Bueno, no creo que tenga ningún problema en rectificar en ese sentido. Ha sido un fallo comprensible también en este momento del año que nos encontramos finalizando. Arias Moreno.</seg>
+          <seg>Vamos a continuar. Tiene la palabra la señora Platero por un turno máximo de tres minutos.</seg>
+        </u>
+        <u who="#platero-san-roman" ana="#regular #turno.replica" xml:id="u88">
+          <pb n="17765" />
+          <seg>Señores de la izquierda, respecto a lo que hablaban antes de las plazas de extutelados, que decían que hay pocas, ya se lo contó el director general, Nacho Ayres, en la comisión. En las dos conferencias sectoriales, la de Infancia y la de Derechos Sociales, se pasan la pelota de un ministerio a otro y ponen por escrito en los órdenes del día de las conferencias que está prohibido hablar de quién va a cargar con el coste de los extutelados, pasándose la pelota entre los ministerios, a ver si ya cae por suerte y solucionan las comunidades autónomas el problema.</seg>
+          <seg>Señora Paredes, ¿de verdad que nos puede decir que no hemos traído ni un solo menor de Canarias? Si hemos atendido más de 2.000 en lo que va de año, un 50 por ciento más de lo que se atendió en 2023. ¿De verdad está diciendo eso? Miren, a ustedes no les interesa lo que venía a contar el director general, ustedes van a casos puntuales en momentos puntuales, porque así consiguen un rédito político.</seg>
+          <seg>Mire, señora Morales, le insisto, no la he visto a usted ni a nadie del Partido Socialista de Madrid ni una sola declaración de los 142 intoxicados, pero, eso sí, es mejor pedirnos que prevariquemos saltándonos la Ley de Contratos y que no dejemos que las empresas se presenten libremente a los contratos, porque usted misma dice -lo acaba de decir- que la empresa no está inhabilitada. Si nosotros a una empresa que no está inhabilitada no la dejamos presentarse, estamos prevaricando, pero nosotros no lo vamos a hacer. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u89">
+          <pb n="17765" />
+          <seg>Señora Morales, señora Morales.</seg>
+        </u>
+        <u who="#platero-san-roman" ana="#regular #turno.replica" xml:id="u90">
+          <pb n="17766" />
+          <seg>Lo que es muy fuerte es que ustedes lo pidan abiertamente. Pero es que, claro, ya vemos cómo presuntamente se gasta el Partido Socialista de Sánchez el tema de los contratos... (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u91">
+          <pb n="17766" />
+          <seg>A ver, señora Morales, por favor.</seg>
+        </u>
+        <u who="#platero-san-roman" ana="#regular #turno.replica" xml:id="u92">
+          <pb n="17766" />
+          <seg>¡A ver hoy que sale de los juzgados! Señora Morales, usted dice que tiene algo que ocultar el señor Miranda porque no le deja acudir a las visitas que tiene pedidas. ¿Qué tiene que ocultar el Gobierno de España? Porque la señora portavoz y yo hemos solicitado hace más de un año visitar los centros de Carabanchel y de Alcalá, hace más de un año -y nunca nos lo ha oído en esta comisión-, y llevamos un año esperando que el delegado del Gobierno nos autorice a visitar esos centros, y no se lo habíamos dicho nunca. ¿Qué pasa, ustedes también tienen algo que ocultar? Son ustedes los que los gestionan. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u93">
+          <pb n="17766" />
+          <seg>Muchas gracias, señora Platero. Para cerrar tiene el turno el señor Miranda por un tiempo máximo de cinco minutos.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u94">
+          <pb n="17766" />
+          <seg>Muchas gracias, señor presidente. Sobre los centros de menores, no se cierran, no bajan las plazas, no se privatiza la atención, continúan prestando atención los 25 centros de menores que yo heredé cuando entré en la agencia. La Agencia Madrileña de Atención Social ha finalizado, en esa operación de reestructuración, la actividad en la residencia infantil Acacias, en la finca Vista Alegre, aunque sigue siendo un centro público de gestión indirecta que está prestando servicio a menores. No ha habido ni bajaba presupuestaria en atención a menores -de hecho, ha subido el presupuesto 1,5 millones- ni desatención a los menores, simplemente ha habido una reestructuración de centros para adaptarse a la demanda existente, con esos 25 centros que le comentaba, igual que en 2024, y todo el personal en los mismos. Lo cierto es que se invierten 67 millones en menores en 2025 en nuestras residencias.</seg>
+          <seg>En cuanto a la Casa de los Niños, que se ha hablado antes, en coordinación con la Dirección General de Infancia, se llevó a cabo en 2023 una reorganización de los centros de primera infancia como respuesta a la necesidad de evolución desde el modelo residencial hacia un modelo de acogimiento familiar. De los tres centros que había de primera infancia solo son necesarios dos. Ello no supone pérdida de atención en absoluto, dado que las 63 plazas que suman los dos centros existentes exceden con holgura el número de niños de 0 a 3 con necesidad de residencia, afortunadamente porque cada vez hay más acogimientos. El centro Casa de los Niños finalizó su proyecto con niños de 0 a 3 habiendo sido reformado y alberga ya una residencia de menores de edad de 6 a 12 años. Tras esta reorganización, la residencia infantil Rosa se convirtió en un centro especializado en mediación para el acogimiento, mientras que El Valle es un centro de estancia más estable especializado en atención sanitaria.</seg>
+          <seg>En cuanto a Hortaleza, el centro de primera acogida de Hortaleza invierte en torno a 5 millones de euros, con más de 100 trabajadores que prestan una magnífica atención a todos los menores a los</seg>
+          <seg>que estamos obligados a atender mientras el Estado desatiende completamente la política de menores migrantes y hacina a inmigrantes en lo que, esos sí, son macrocentros. Educadores, mediadores interculturales, personal de seguridad, un médico, dos enfermeros, un psicólogo, personal de servicios y atención sanitaria siempre, Hortaleza siempre tiene atención sanitaria. Claro que cuando un médico está de baja hay que hacer órdenes de servicio de otros lugares donde haya más capacidad de médicos, pero es un movimiento de personal para conseguir esa gestión. Hortaleza no ha tenido en ningún momento la ocupación de 140 plazas, tal como ustedes han dicho tendenciosamente. (Rumores.) 140 tendenciosamente usted ha comunicado a algunos medios, usted y algún sindicato.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u95">
+          <pb n="17767" />
+          <seg>Por favor.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u96">
+          <pb n="17767" />
+          <seg>Para lo que suman ustedes la ocupación de tres centros que son distintos completamente: Hortaleza, Norte e Isabel Clara Eugenia. El centro está perfectamente dotado con equipamiento de cocina -por cierto, lavadoras suficientes-, gimnasio, enfermería, salas de estar en cada grupo de convivencia, recientemente hemos incrementado en 100 metros cuadrados los espacios con dos salas que albergaban la escuela -que ahora Educación la ha ubicado en otro centro más próximo-, tiene buenos patios con canchas de deporte y se ha instalado una pérgola en uno de ellos, pérgola que cuando usted estuvo ya estaba planificada. (Rumores.) Hay una dotación suficiente de camas, colchones, ropa personal... (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u97">
+          <pb n="17767" />
+          <seg>A ver, por favor, no vayan comentando.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u98">
+          <pb n="17767" />
+          <seg>Son absolutamente falsas las desinformaciones que ustedes transmiten a ciertos medios de que no hay colchones, que no hay sábanas, que no hay mantas, que no hay ropa personal. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u99">
+          <pb n="17767" />
+          <seg>Perdone un segundo...</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u100">
+          <pb n="17767" />
+          <seg>Es completamente falso. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u101">
+          <pb n="17767" />
+          <seg>Director, disculpe un segundo, paro el tiempo. Por favor, les pido que no vayan comentando cada dato, porque ustedes ya han tenido el turno de réplica. Vamos a terminar, queda un minuto y el director tiene que terminar. No vayan comentando porque si no se va creando un ambiente..., y vamos a llevar la fiesta en paz, que ya estamos al final de la última comisión; adelante.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u102">
+          <pb n="17767" />
+          <seg>La educación y el respeto es fundamental, señora Morales. (Rumores).</seg>
+          <seg>Sobre que no se le dejan ver los centros, el Reglamento de la Asamblea establece que hay que facilitar información a los diputados, pero no expresamente que haya que facilitar visitas a centros que son la vivienda de personas vulnerables, sobre todo cuando estas visitas se hacen no de una forma constructiva para obtener información y sin alterar la vida de los centros -que usted ha visitado muchas</seg>
+          <seg>conmigo-. Cuando usted no quiere obtener información, sino que lo que pretende es organizar un acto de escarnio público hacia la Comunidad de Madrid, un espectáculo político, muchas veces con medios en la puerta, habiendo convocado a grupos de familiares y trabajadores dentro de algunas residencias, comprenderá que, cuando se transgrede la buena fe, no se puedan conceder visitas en estas circunstancias.</seg>
+          <seg>Por último, respecto al famoso acceso a la información de la PI 3950, señora Morales, de los informes de supervisión y control higiénico-sanitaria del suministro de productos alimenticios, esta petición es referente al contrato de suministro del año 2024, que usted ha pedido en amparo ahora, pero ya se le dio acceso por consulta de transparencia open tanto a la del contrato de 2021 como a la del contrato de 2024, habiendo venido usted a la Agencia Madrileña de Atención Social, a nuestra sede, dos días -no uno, sino dos-, los días 24 y 5 de julio. (Rumores.) (Palabras que no se perciben al no estar encendido el micrófono.) Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u103">
+          <pb n="17768" />
+          <seg>Muchas gracias, señor Miranda.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u104">
+          <pb n="17768" />
+          <seg>No, no, es que pensé que... Creo que se me ha oído.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u105">
+          <pb n="17768" />
+          <seg>Tiene usted que finalizar, porque le he dejado un poquito más de tiempo.</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u106">
+          <pb n="17768" />
+          <seg>Por tanto, no se le niega la información, ya le hemos dado acceso a todo el tiempo que solicitó, pero lo que la AMAS no puede hacer es destinar recursos públicos para que usted repetitivamente y de forma reiterada vaya a ver información que ya le hemos facilitado. Por cierto... (Rumores.) Sí, pero se le ha dado. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u107">
+          <pb n="17768" />
+          <seg>A ver, señora Morales...</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u108">
+          <pb n="17768" />
+          <seg>Días 24 de junio... (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u109">
+          <pb n="17768" />
+          <seg>A ver, señora Morales...</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u110">
+          <pb n="17768" />
+          <seg>Por favor, señora Morales... (Rumores.) Días 24 de junio... (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u111">
+          <pb n="17768" />
+          <seg>Un segundo, por favor. (Rumores.) A ver, está hablando... (Rumores.) Bueno, él está usando su turno de réplica y usted tiene el derecho también; si es mentira o no, pues se... (Rumores.) Bueno, él tiene derecho a hacerlo, ¿de acuerdo?</seg>
+        </u>
+        <u who="#gerente-de-la-agencia-madrilena-de-atencion-social-miranda-de-las-heras" ana="#regular #turno.replica" xml:id="u112">
+          <pb n="17768" />
+          <seg>Días 24 de junio y 5 de julio, cinco horas cada mañana estuvo usted ahí. (Rumores.) Y le</seg>
+          <seg>hubiéramos dado lo que hubiera querido: tres, cinco, diez. Por cierto, no sacó nada en concreto. Muchas gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u113">
+          <pb n="17769" />
+          <seg>Muchas gracias, señor Miranda. (Rumores.) A ver, señora Morales, por favor, que ya queda poco para terminar. (Rumores.) Ya, señora Morales. ¿Me va a hacer que la llame al orden terminando ya esta última comisión antes de Navidad? (Rumores.) Vamos ya a finalizar. Pasamos al último punto del orden del día, ahora sí.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u114">
+          <pb n="17769" />
+          <seg>(Pausa.) Adelante, señora Sánchez-Pantoja.</seg>
+        </u>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.intervencion" xml:id="u115">
+          <pb n="17769" />
+          <seg>Como le he dicho antes, en mi intervención ni he dicho que los niños de los centros cuando se escapan estén haciendo nada malo ni ha sido mi intención ni se deduce de ninguna de las cosas que he dicho que yo esté sugiriendo que los niños que están en los centros hacen nada malo. Puesto que la señora Valmaña ha hecho esa interpretación, le rogaría que no esté en el Diario de Sesiones. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u116">
+          <pb n="17769" />
+          <seg>Miren, el punto ya se ha cerrado, ella ya no está aquí, lo que sí le puedo...</seg>
+        </u>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.intervencion" xml:id="u117">
+          <pb n="17769" />
+          <seg>Ya, bueno, yo se lo he dicho cuando todavía no se había cerrado y, según el artículo 114, como es un juicio de valor que me parece que no es correcto, le ruego que no aparezca en el Diario de Sesiones.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u118">
+          <pb n="17769" />
+          <seg>Yo recojo su petición, así lo hago, la petición sin más. El punto se cerró en cuanto... La señora Valmaña se fue, o sea que ni siquiera ha habido la oportunidad de decirle...</seg>
+        </u>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.intervencion" xml:id="u119">
+          <pb n="17769" />
+          <seg>Yo cuando lo he dicho no se había ido todavía...</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u120">
+          <pb n="17769" />
+          <seg>Estaba saliendo por la puerta, no la voy a detener.</seg>
+        </u>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.intervencion" xml:id="u121">
+          <pb n="17769" />
+          <seg>Sí, pero todavía no se había ido.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u122">
+          <pb n="17769" />
+          <seg>Sí, pero entiéndame...</seg>
+        </u>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.intervencion" xml:id="u123">
+          <pb n="17769" />
+          <seg>Y usted me ha dicho que lo íbamos a hablar ahora.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u124">
+          <pb n="17769" />
+          <seg>No, yo le he dicho...</seg>
+        </u>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.intervencion" xml:id="u125">
+          <pb n="17770" />
+          <seg>Entonces, lo que no puede ser es que me diga que lo hablemos ahora y ahora me diga que lo tenía que haber dicho cuando lo he dicho.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u126">
+          <pb n="17770" />
+          <seg>Perfecto. (Rumores).</seg>
+        </u>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.intervencion" xml:id="u127">
+          <pb n="17770" />
+          <seg>Por eso; precisamente de eso me quejo.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u128">
+          <pb n="17770" />
+          <seg>Recojo su petición, y así queda recogida por esta Mesa. ¿Algún punto más?</seg>
+        </u>
+        <u who="#sanchez-pantoja-belenguer" ana="#regular #turno.intervencion" xml:id="u129">
+          <pb n="17770" />
+          <seg>Mi petición aparecerá también en el Diario de Sesiones, entiendo.</seg>
+        </u>
+        <u who="#presidente-comision-de-familia-y-asuntos-sociales" ana="#chair #turno.intervencion" xml:id="u130">
+          <pb n="17770" />
+          <seg>Aparece la petición, sí, pero no lo que usted está pidiendo, sino su petición, ¿de acuerdo? Yo no voy a retirar eso del Diario de Sesiones porque la señora Valmaña se ha retirado. Yo recojo su petición, pero no lo que está usted demandando.</seg>
+          <seg>¿Algún ruego o pregunta más? (Pausa.) Pues nada más. Decirles que les felicito a todos la Navidad, que ojalá tengan unas felices fiestas con su familia, que disfruten mucho y que todo vaya bien. Nos vemos, si Dios quiere, a la vuelta de las sesiones parlamentarias; que tengan buen día. Se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 12 horas).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

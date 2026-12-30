@@ -1,0 +1,412 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2024-12-03-comision-de-digitalizacion-368" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 368, Comisión de Digitalización, 2024-12-03 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Digitalización</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Digitalización, 2024-12-03</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="56" xml:lang="es">56 intervenciones</measure>
+        <measure unit="words" quantity="8660" xml:lang="es">8660 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 368</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2024-12-03">2024-12-03</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="7">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="7">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="54">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="118">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="56">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Digitalización</name>
+          <date when="2024-12-03">2024-12-03</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 2 minutos).</note>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, señorías. Damos comienzo a la sesión de la Comisión de Digitalización del día de hoy, 3 de diciembre de 2024. Como cuestión preliminar, solicito a los grupos, de conformidad con el artículo 64.2, párrafo tercero, del Reglamento, comuniquen las sustituciones de diputados. ¿Vox? (Pausa.) ¿PSOE? (Pausa.) ¿Más Madrid? (Pausa.) ¿Partido Popular? (Pausa.) Gracias, señorías.</seg>
+          <seg>Cumplido este trámite, abrimos el primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-4764/2024 RGEP.19092. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Santiago José Rivero Cruz, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué trabajos se están llevando a cabo desde la Consejería de Digitalización para agilizar las citas sanitarias y reducir las listas de espera sanitarias? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por la directora general de Salud Digital, doña Nuria Ruiz Hombrebueno, a quien agradecemos su presencia, damos la bienvenida y solicitamos que se incorpore a la mesa. Del referido escrito ha tenido conocimiento la Mesa de la comisión en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. Esta y las restantes preguntas que figuran en el orden del día se tramitarán con arreglo al artículo 196.1 del Reglamento. La iniciativa corresponde al señor Rivero Cruz... (Rumores.) ¡Ah, perdón!, Tatiana, del Grupo Parlamentario Socialista; tiene la palabra.</head>
+        <u who="#jimenez-liebana" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Gracias, presidente. Buenos días, señoría. Directora general, buenos días; bienvenida y gracias por acudir a comparecer, a contestar esta pregunta sobre agilizar las citas sanitarias y reducir las listas de espera sanitarias, algo que en la sanidad pública de la Comunidad de Madrid se ha convertido en un problema estructural que está afectando a un millón de personas en nuestra región, y es una realidad que trasciende lo meramente administrativo y que hace evidentes las grietas de un modelo de gestión que no está a la altura de las necesidades de la ciudadanía, representa un auténtico desafío que tiene implicaciones directas en la salud y en el bienestar de los pacientes y que además deterioran la confianza en el sistema de salud pública y generan desigualdades ya que quien tiene recursos económicos suele optar por el sistema privado como alternativa.</seg>
+          <seg>La digitalización se presenta como una herramienta con un potencial transformador para abordar algunas de las ineficiencias del sistema de salud, y es ahí donde entra su dirección general, que es una pata muy importante del sistema, tan importante como para que dentro de la nueva Consejería de Digitalización exista una dirección general específica para salud digital, y en ese sentido está dirigida nuestra pregunta, aunque, evidentemente, tenía que contextualizarla dentro de todo el proceso de las listas de espera.</seg>
+          <seg>Estamos escuchando discursos y promesas del Gobierno de la Comunidad de Madrid sobre la reducción de listas de espera gracias a la digitalización y a la inteligencia artificial, y nos gustaría poder analizar cómo se está implementando esta estrategia y si realmente puede cumplir con las expectativas. Parece evidente que la tecnología por sí sola no va a solucionar un problema que tiene un origen mucho más profundo y que todos conocemos, que es también la falta de recursos económicos, humanos, la saturación de los servicios y una planificación deficiente que contribuyen enormemente a las listas de espera, y que, obviamente, no desaparecerán únicamente con la implementación de herramientas tecnológicas; aunque la digitalización pueda facilitar la asignación de citas y mejorar la comunicación entre los pacientes y los profesionales de la salud, no puede compensar la escasez de médicos especialistas o la insuficiencia de quirófanos y equipos médicos.</seg>
+          <seg>También nos preguntamos si la Consejería de Digitalización está trabajando en sinergia con otras áreas del sistema de salud para garantizar que la infraestructura digital se complemente con inversiones en recursos humanos o materiales, o si les da la sensación de que les están trasladando todo el peso de solucionar este problema tan grave y esperan que desde su dirección general hagan una especie de magia y lo resuelvan todo. En ese sentido, es esencial que las autoridades de salud comprendan que reducir las listas de espera no debe ser un objetivo aislado sino parte de una estrategia integral para garantizar la accesibilidad, la calidad y la equidad en los servicios sanitarios; la digitalización puede y debe ser un pilar de esta estrategia, pero no debe convertirse en una cortina de humo que distraiga la atención de los problemas fundamentales.</seg>
+          <seg>No obstante, queremos escucharla para esa evaluación de la estrategia que se está implementando hasta ahora y si tiene alguna novedad que contarnos o alguna evaluación que deseen compartir con nosotros desde su consejería. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u3">
+          <pb n="17059" />
+          <seg>Gracias, señoría. Para responder tiene la palabra la directora general de Salud Digital; adelante.</seg>
+        </u>
+        <u who="#directora-general-de-salud-digital-ruiz-hombrebueno" ana="#guest #turno.intervencion" xml:id="u4">
+          <pb n="17059" />
+          <seg>Gracias, señor presidente. Buenos días, señorías. Comenzaré diciendo que las líneas de actuación son las definidas funcionalmente por la Consejería de Sanidad.</seg>
+          <seg>Voy a ir muy rápida porque traigo mucha información. Una de las medidas estratégicas en las que se está trabajando desde esta dirección general es precisamente la accesibilidad, buscando mejorar el acceso de los ciudadanos a los distintos servicios de salud, y, dentro de esta línea, los distintos servicios y herramientas utilizados tienen un impacto directo o indirecto en la disminución de las listas de espera. Destacar, en primer lugar, la tarjeta sanitaria virtual, con más de tres millones de usuarios activos, como uno de los canales de contacto entre los ciudadanos y servicios prestados en la Consejería de Sanidad de la Comunidad de Madrid, ya que a través de la tarjeta sanitaria los madrileños pueden acceder a información sobre su salud para la que hasta ahora solicitaban una consulta con su médico o enfermera, evitando consultas que pueden resolverse por este canal.</seg>
+          <seg>La Comunidad de Madrid también ha contemplado recientemente -hemos finalizado en noviembre de 2024- la digitalización del sistema de recepción de pacientes y gestión de turnos en 418 centros de Atención Primaria, con la instalación de una infraestructura tecnológica integrada por 781 dispensadores de tickets y 2.363 pantallas de información multimedia; esto nos va a permitir, entre otras cosas, organizar la circulación de los usuarios en el interior de los centros y consultorios locales, optimizar los tiempos de espera y mejorar la información y accesibilidad para las personas con algún tipo de discapacidad. Con estos avances se agiliza la recepción de pacientes en el centro, su direccionamiento, y son medidas que mejoran los tiempos de espera y la información que reciben los ciudadanos en su visita a la sanidad madrileña.</seg>
+          <seg>También con el objetivo de disminuir la lista de espera en Atención Primaria se desplegó el centro de atención telefónica de Atención Primaria, el CAT, que cuenta con personal administrativo y profesionales sanitarios, médicos y enfermeras, como un servicio adicional al ciudadano para consultas sobre trámites administrativos, información sanitaria o problemas de salud que pueden resolverse telefónicamente en coordinación con los centros de Atención Primaria. A este servicio, como saben, se accede a través de la opción 1 de la IVR cuando el ciudadano llama al centro de salud, y lo que buscamos es resolver consultas que se puedan atender telefónicamente, evitando coger una cita en los centros de salud presencialmente.</seg>
+          <seg>Actualmente también existen dos proyectos piloto que buscan disminuir la lista de espera: por una parte, un bot que contacta telefónicamente con el paciente 48 horas antes de la cita que tenga agendada con un profesional de su centro de salud, de forma que pueda confirmarla o cancelarla y dejar esta cita disponible para otro profesional 48 horas antes para que no quede libre. Por otra parte, también hay otro piloto con un asistente virtual de gestión de la demanda, que está ahora mismo en cuatro centros de la Comunidad de Madrid y que ayuda a los profesionales de las unidades administrativas a gestionar la cita del paciente con el profesional que puede dar una respuesta más eficiente a este paciente, de forma que se cite en la agenda del facultativo solo a aquellos pacientes cuyo motivo de consulta lo requiera, descargando la agenda de estos profesionales y disminuyendo su lista de espera.</seg>
+          <seg>En cuanto a actuaciones orientadas a disminuir la lista de espera en Atención Hospitalaria, destacar el proyecto de consulta de comunidad. Es un sistema de consulta remota entre profesionales que actualmente permite la realización de consultas clínicas desde profesionales de Atención Primaria a distintos servicios hospitalarios, evitando el desplazamiento del paciente o la solicitud de citas en el ámbito hospitalario, y este sistema incluye tanto consultas médicas como de enfermería y está disponible en todos los hospitales públicos de la Comunidad de Madrid.</seg>
+          <seg>A través del centro de atención personalizada también se trabaja en colaboración con el Sermas para la gestión de las citas en Atención Primaria, la primera consulta en Atención Especializada y tratando cada caso con los servicios de admisión de los hospitales cuando no pueden citar al paciente por un problema de huecos en las agendas y la disminución de la lista de espera quirúrgica, ofertando</seg>
+          <seg>a los pacientes incluidos en el registro único de lista de espera quirúrgica la posibilidad de ser atendido en alguno de los hospitales con menor demora.</seg>
+          <seg>Y, desde el punto de vista de la gestión sanitaria, desde la dirección general se trabaja con los profesionales del Sermas proporcionando los datos y cuadros de mando específicos, como el de planificación y gestión sanitaria del Sermas, seguimiento de agendas o el cuadro de mando de Gerencia Asistencial de Hospitales, que permite monitorizar las listas de espera para poder tomar las decisiones estratégicas.</seg>
+          <seg>Y, por último, resaltar que el Servicio Madrileño de Salud considera un objetivo prioritario la transparencia en la información a la ciudadanía, que puede consultar los datos de situación de lista de espera quirúrgica, de consultas externas y de pruebas diagnósticas o terapéuticas de los hospitales de la red pública de la Comunidad de Madrid, tanto los datos globales como por hospitales, especialidades y procesos y patologías. Y los pacientes también pueden conocer su situación particular a través de la consulta on line personalizada que se ofrece.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u5">
+          <pb n="17061" />
+          <seg>Muchas gracias, directora general. Tiene la palabra, señoría; un minuto y cuarenta y cinco le quedan.</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.replica" xml:id="u6">
+          <pb n="17061" />
+          <seg>Gracias, directora general. Ha expuesto un número importante de actividades, y hay algunas que vemos cuando conseguimos llegar al centro de salud. Sí hemos visto cómo están funcionando los gestores de turnos, y algunos de los usuarios estamos viendo algunas de las modificaciones y de las novedades que están introduciendo en este sentido.</seg>
+          <seg>Quería hacerle alguna pregunta concreta adicional, en la medida en la que pueda: si nos puede indicar qué porcentaje de presupuesto se ha destinado específicamente a este ámbito, dentro de la digitalización, para reducir las listas de espera; si tienen algún impacto medible sobre las medidas implementadas hasta ahora, y si se está asegurando, de alguna manera, la equidad en el acceso a las herramientas digitales de gestión sanitaria. Hablo también por parte de los pacientes, que no siempre están capacitados para acceder, y por parte de algunos facultativos, si están recibiendo alguna formación adicional, porque, en todo caso, según los distintos niveles de las herramientas que tengan que utilizar, necesitarán una formación más o menos específica; por tanto, ¿qué grado de implementación hay también con esta formación para los facultativos? Por mi parte, ninguna pregunta más. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="17061" />
+          <seg>Gracias, señoría. Para terminar, tiene la palabra; treinta segundos.</seg>
+        </u>
+        <u who="#directora-general-de-salud-digital-ruiz-hombrebueno" ana="#guest #turno.duplica" xml:id="u8">
+          <pb n="17061" />
+          <seg>Bueno, a nivel de presupuesto específico, no hay un presupuesto específico que esté orientado a disminuir las listas de espera; hay presupuestos específicos para determinadas partidas y determinados proyectos que van a afectar de forma directa o indirecta a esta disminución.</seg>
+          <seg>En cuanto a la formación de facultativos, respecto a cualquier herramienta, trabajamos en estrecha colaboración con el Sermas, con Continuidad Asistencial, con los distintos departamentos, y siempre se hace un plan de despliegue de cada una de las herramientas, se trabaja con ellos, y luego, en cuanto a la formación a los profesionales, se les acompaña en todo momento y se da formación desde los distintos ámbitos: si es Atención Primaria, desde la Gerencia Asistencial de Atención Primaria, y, si es en Atención Especializada, desde los distintos departamentos del Sermas, fundamentalmente Continuidad Asistencial.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="17062" />
+          <seg>Muchas gracias, directora general; finalizada la tramitación de la pregunta agradecemos su presencia hoy aquí y la información facilitada, así que hasta la próxima. Sin más, abrimos el segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-6381/2024 RGEP.24658. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Santiago José Rivero Cruz, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas está poniendo en práctica la Comunidad de Madrid para promover la ciberseguridad entre las personas mayores de nuestra región? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por el consejero delegado de la Agencia de Ciberseguridad, don Alejandro las Heras. Del referido escrito ha tenido conocimiento la Mesa de la comisión en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa corresponde al señor Rivero Cruz, así que tiene la palabra, señoría.</head>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u10">
+          <pb n="17062" />
+          <seg>Muchas gracias, presidente. Gracias, consejero delegado, por acompañarnos hoy para responder a esta pregunta, que creo que es un tema que debería preocupar y ocupar tanto a la Agencia de Ciberseguridad, a la que usted representa, como a la consejería y al Gobierno de la Comunidad de Madrid, y no es otro que el de proteger a las personas mayores frente a los ataques en el entorno digital y promover la cultura y la educación en ciberseguridad. Y a este respecto quería preguntarle qué está haciendo la consejería -el Gobierno en este caso-, a través de la Agencia de Ciberseguridad, para promover precisamente esta cultura.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="17062" />
+          <seg>Gracias, señoría. Tiene la palabra para contestar el representante del Gobierno; adelante.</seg>
+        </u>
+        <u who="#consejero-delegado-de-la-agencia-de-ciberseguridad-de-la-comunidad-de-madrid-las-heras-vazquez" ana="#guest #turno.intervencion" xml:id="u12">
+          <pb n="17062" />
+          <seg>Gracias, señor presidente. Buenos días, estimados miembros de la Comisión de Digitalización. Bueno, en primer lugar, quiero agradecer la oportunidad de dirigirme a ustedes hoy para informar sobre las medidas que estamos implementando para promover la ciberseguridad entre las personas mayores de nuestra región.</seg>
+          <seg>Como pilar estratégico de la agencia en materia de formación y concienciación, para este año 2025 ya hemos arrancado y estamos desarrollando un servicio que hemos denominado Servicio de Impulso y Sensibilización en Ciberseguridad, que tendrá su centro de operaciones en el centro de innovación Digitaliza Madrid. Este servicio tiene dos objetivos principales: por un lado, fomentar la investigación y el desarrollo de nuevas tecnologías, y, por otro lado, impulsar la formación y la concienciación en materia de ciberseguridad. Para este segundo objetivo vamos a desarrollar un plan de concienciación en ciberseguridad integral que abarcará diversos ámbitos y grupos objetivos; este plan incluye programas específicos de formación en ciberseguridad para empleados públicos, con especial atención a aquellos ayuntamientos con menos de 20.000 habitantes, y también para empresas.</seg>
+          <seg>Adicionalmente contemplamos campañas de concienciación dirigidas a ciudadanos en general, con un enfoque especial a colectivos sensibles, como son las personas mayores. Los temas clave que abordaremos incluyen la gestión segura de contraseñas, la identificación de amenazas y fraudes por correo electrónico, como es el phishing, y por el canal telefónico, como es el vishing, y también el uso adecuado de medios electrónicos.</seg>
+          <seg>En cuanto a más medidas específicas para personas mayores, desde la consejería, y en particular desde la Dirección General de Estrategia, en coordinación con la agencia, se han diseñado programas de formación adaptados a las necesidades de estos colectivos y a sus contextos, desarrollando materiales accesibles, incluyendo guías impresas y recursos audiovisuales para fácil comprensión. Además, este año 2024, en colaboración con las entidades locales que lo han solicitado, se han ofrecido talleres y charlas sobre banca digital en diez municipios y ciberseguridad en otros diez municipios pensados para este colectivo de personas mayores. Esta iniciativa también está previsto que se mantenga para el ejercicio 2025.</seg>
+          <seg>Adicionalmente, desde la formación permanente que ofrece la plataforma Aula Digital, que contiene doce itinerarios de ciberseguridad, se han formado este año 1.973 alumnos del colectivo de mayores de 55 años.</seg>
+          <seg>Por otro lado, reconociendo la cada vez mayor importancia de los canales digitales para este grupo demográfico de personas mayores -para que tengamos datos-, aproximadamente el 60 por ciento de los mayores de 50 años utilizan redes sociales a diario, y el 72 por ciento de los usuarios mayores de 50 utilizan Facebook. Por eso estamos arrancando actualmente una campaña específica en Facebook enfocada principalmente a estos usuarios mayores de 50 años; este colectivo constituye aproximadamente la tercera parte de los usuarios de Facebook en España. Además, concretamente en España, se ha observado que el crecimiento de participación de mayores de 65 años en Facebook ha aumentado de 10,24 a 11,8 entre 2023 y 2024, o sea que está creciendo continuamente; por eso, Facebook -además por el tipo de plataforma y de red social que es- ofrece ventajas de comunicación, porque tiene un ritmo más pausado de interacción, más familiaridad y mayor control sobre el contenido que visualizan. Estas son, digamos, las acciones que estamos tomando.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="17064" />
+          <seg>Muchas gracias, consejero delegado. Tiene la palabra, señoría del Partido Socialista.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="17064" />
+          <seg>Muchas gracias, consejero delegado. Yo creo que ustedes tienen una oportunidad muy buena y tienen los recursos para llegar, porque a mí me preocupa especialmente cómo van a llegar a las personas mayores, porque muchas personas mayores... Está muy bien que haya un itinerario o varios itinerarios sobre ciberseguridad en el Aula Digital, pero el problema que tenemos es que no llegamos muchas veces al público objetivo, que son las personas mayores; entonces, en este plan de concienciación en ciberseguridad -que entiendo que es una parte pequeñita la que se dedica a las personas mayores-, ¿tienen planteado cómo van a llegar a las personas mayores?, porque yo creo que ustedes tienen los recursos, que son sobre todo a través de las residencias y centros de día. Es verdad que no todas las personas mayores están en residencias o en centros de día, pero sí que hay muchas personas mayores en residencias y en centros de día.</seg>
+          <seg>Ha resaltado usted los datos de personas mayores que están en redes sociales, y yo creo que precisamente por eso, porque muchas de las estafas vienen a través también de las propias redes sociales, de tuits que te llevan a un enlace engañoso o que estás entrando en un enlace, le das a aceptar y te están robando ciertos datos; yo creo que ahí es donde hay que hacer mayor hincapié.</seg>
+          <seg>Luego, sí quería también preguntarle cómo lo va a hacer, porque, claro, usted tiene para el año que viene 3 millones de euros de presupuesto, pero es que la consejería se gasta a través de Madrid Digital, de la Agencia para la Administración Digital de Madrid, creo que 34 millones de euros en dos años para la ciberseguridad. Yo no conseguí que el consejero me respondiera a esto en la comisión, y yo le he hecho una enmienda en los presupuestos que yo estoy seguro de que a usted le va a encantar porque es pasar esos 34 millones de euros de la parte de Madrid Digital a su agencia, precisamente para que, si tenemos una agencia de ciberseguridad en la Comunidad de Madrid, sea la Agencia de Ciberseguridad de la Comunidad de Madrid la que coordine, la que controle y la que dirija todas las políticas de ciberseguridad de la Comunidad de Madrid, y que no tengamos a cuatro empresas, además de la Agencia de Ciberseguridad, dirigiendo las políticas de ciberseguridad de la Comunidad de Madrid. Como estoy seguro de que esa enmienda le va a encantar y estoy seguro de que su Gobierno y el grupo que sustenta al Gobierno en el proceso de presupuestos la van a aceptar, va a tener usted más presupuesto el año que viene para poder gestionar la ciberseguridad y hacer un plan específico, y no una parte dentro de un plan mucho más global, para formar en la cultura de ciberseguridad a los mayores en la Comunidad de Madrid. Muchas gracias... No sé cuánto me queda, presidente, o si ya he acabado...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="17064" />
+          <seg>Gracias, señoría. Tiene la palabra el consejero delegado; dos minutos le quedan.</seg>
+        </u>
+        <u who="#consejero-delegado-de-la-agencia-de-ciberseguridad-de-la-comunidad-de-madrid-las-heras-vazquez" ana="#guest #turno.duplica" xml:id="u16">
+          <pb n="17064" />
+          <seg>Bueno, por ser breve, voy a empezar por las tres cuestiones que me ha planteado. La primera es cómo llegar. Evidentemente, para llegar a las personas</seg>
+          <seg>mayores también hay que ver que, dentro de las personas mayores, hay muchos colectivos de personas mayores; entonces, hay que tener varias estrategias, y las que usted ha comentado son realmente las que estamos trabajando. Hay que ver si trabajamos desde el punto más on line, como estamos comentando, y, luego, desde el punto de vista más presencial. Tendremos que intentar buscar cuál es el camino para intentar llegar al máximo posible de personas y utilizaremos redes sociales, comunicación en medios, incluso el presencial, que también..., lo que pasa es que necesitamos siempre el respaldo y estamos en colaboración con las entidades locales, y ahí tenemos que trabajar de una manera más reactiva. Como dice, no todas las personas mayores están en centros de día, pero, bueno, vamos a hacer un plan y tocaremos todos los parámetros que podamos.</seg>
+          <seg>Por otro lado, nos está preguntando cómo lo vamos a hacer, y la parte, digamos, presupuestaria. Yo quiero recordarle también que la parte importante de la agencia es que está para dirigir y para coordinar, no hace falta que tengamos el...; necesitamos presupuesto, en eso estamos totalmente de acuerdo, y por eso están ampliando y duplicando, pero realmente no necesitamos..., la agencia no necesita que el presupuesto esté en la agencia como tal; puede estar en los entes que ya existen, como, por ejemplo -un ejemplo que estamos diciendo-, en la propia Dirección General de Estrategia Digital, porque lo importante es que colaboremos y que tengamos una estrategia común; y ahí el medio que hemos puesto ha sido, aparte de la propia consejería, que hemos estado coordinando y organizando, el comité de seguridad de la información, y ahí es donde vamos nosotros a movilizar y a coordinar todos los recursos. Evidentemente iremos absorbiendo los recursos y los medios y los presupuestos, estamos generando también un plan estratégico para los próximos tres años, en los que también iremos organizando los marcos presupuestarios, pero digamos que el objetivo realmente, como dice la ley de creación, no es que tengamos nosotros los presupuestos, sino que coordinemos la estrategia y que cada uno, cada ente, haga su responsabilidad.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="17065" />
+          <seg>Tiene que ir terminando.</seg>
+        </u>
+        <u who="#consejero-delegado-de-la-agencia-de-ciberseguridad-de-la-comunidad-de-madrid-las-heras-vazquez" ana="#guest #turno.duplica" xml:id="u18">
+          <pb n="17065" />
+          <seg>He terminado.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="17065" />
+          <seg>Muchísimas gracias, consejero delegado. Tiene la palabra.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u20">
+          <pb n="17065" />
+          <seg>Sí. Voy a ser breve, pero sí quiero hacer dos apreciaciones: la primera, quizás sería interesante que desde la consejería se promoviera un estudio sobre cómo está el asunto de la ciberseguridad entre las personas mayores, entre otras cosas porque el proceso de elaboración de políticas públicas empieza con el estudio de la realidad y termina con la evaluación de las políticas públicas, y, en esta región, ¡ni el principio ni el final! Normalmente ustedes lo que hacen es hacer la política pública; si sale bien... No le digo a usted en particular, que lleva además poco tiempo -no lo quiero personalizar-, pero hacen la política, no la evalúan, tampoco la planifican, y luego tampoco sabemos..., y esto lo digo porque pasa con cincuenta mil planes de la Comunidad de Madrid en políticas sociales, por ejemplo, que no tenemos las evaluaciones o que salen cuatro años después y no somos capaces de evaluar esas políticas para reformularlas, que es el proceso circular de políticas públicas.</seg>
+          <seg>Y, luego, una reflexión. Todos sabemos que, en política, lo más importante es el dinero, porque dónde se pone el dinero público es lo que define la orientación política de cualquier gobierno, y, claro, usted dice: “lo importante es coordinar”. Sí, estamos de acuerdo, pero el problema es que se van a destinar treinta y tantos millones de euros a cuatro empresas, que me da igual que sean cuatro o que sea una, y se va a generar un conocimiento, se va a generar un capital humano que dentro de dos años, si la misma empresa no vuelve a ganar el concurso, se va a perder; no sé si entiende la reflexión...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="17066" />
+          <seg>Tiene que ir terminando, por favor.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u22">
+          <pb n="17066" />
+          <seg>Sí, termino, presidente. Por eso nosotros creemos y apostamos porque tiene que haber un equipo de investigadores, un equipo propio de la Comunidad de Madrid, para que ese talento y esa información que se genere quede dentro de la comunidad, que al final es lo que tenemos como propio todos los madrileños y madrileñas.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="17066" />
+          <seg>Muchas gracias, señoría. Finalizada la tramitación de la pregunta, agradecemos al señor consejero delegado de la Agencia de Ciberseguridad su presencia y la información facilitada hoy a esta comisión; esperamos verle pronto. Pues pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-5473/2024 RGEP.21389. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Santiago José Rivero Cruz, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Considera que las ayudas que se otorgarán en la convocatoria de subvenciones a entidades sin ánimo de lucro para la capacitación digital de los ciudadanos recogidas en la Orden 104/2024 llegarán a todas las entidades que pueden prestar este servicio? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por el director general de Estrategia Digital, don Ignacio Azorín, a quien agradecemos su presencia y damos la bienvenida. Del referido escrito ha tenido conocimiento la Mesa de la comisión en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa corresponde al señor Rivero Cruz; tiene la palabra.</head>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u24">
+          <pb n="17066" />
+          <seg>Gracias, presidente. Director general, gracias por venir, que hacía tiempo que no cruzábamos debate entre usted y yo. Quería preguntarle por la convocatoria de subvenciones que sacaron ustedes para el Tercer Sector, que entendíamos -y así se entendía- que era para llegar a colectivos vulnerables. La pregunta específica era si creían ustedes que iba a llegar a toda la población o a todas las entidades que necesitaban ese dinero, no que lo necesitaban como pervivencia de la entidad, sino que lo necesitaban por el tipo de personas a las que atienden y, por lo tanto, el tipo de personas a las que iban a ir dirigidos esos cursos o esa formación en digitalización. Además -y lo enlazo un poco con la pregunta anterior-, el colectivo de los mayores es uno de los afectados, pero se ha puesto aquí de manifiesto también, y el compañero de Más Madrid, Escudero, también ha puesto otros colectivos en otras intervenciones; quería preguntarle si creen que van a llegar, porque por las</seg>
+          <seg>asociaciones o entidades que se han presentado hasta la fecha, que ustedes nos pasaron hace poco - no sé si habrá alguna más-, tampoco tenemos la sensación de que vayan a llegar -precisamente esta fue una cosa que le dijimos al viceconsejero- específicamente a los colectivos que realmente más lo necesitan, y, entonces, no sé si ustedes van a reorientar de alguna manera esto, van a hablar también con algunas entidades o con algunas plataformas de entidades para que lleguen precisamente a estas entidades que están más en el territorio con las personas, digamos, más vulnerables en materia social, pero también, en este caso, en materia de digitalización.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="17067" />
+          <seg>Gracias, señoría. Tiene la palabra el señor director general.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u26">
+          <pb n="17067" />
+          <seg>Muchísimas gracias por invitarme hoy; también echaba de menos poder compartir con usted. Al final, en esta línea, por enmarcarla dentro de las acciones que está tomando el Gobierno dentro del componente 19, “Capacitación digital”, sabemos que tenemos Madrid Aula Digital. No tengo los números hoy aquí, pero es verdad que hay una mayor presencia y mayor consumo de la plataforma tanto en su modalidad presencial como on line por parte del colectivo de mayores de 55 años; ese desglose se lo puedo dar después.</seg>
+          <seg>En lo que nos atiene hoy, de la orden de subvenciones a las entidades sin ánimo de lucro, la previsión ahora mismo -por actualizarle los números, porque creo que se los dimos a fecha de septiembre- es de 23.853 personas a las que llegaríamos con las 27 solicitudes que tenemos por parte de las diferentes fundaciones -esto es información en tiempo real, señoría-; ahora mismo el crédito solicitado es de 2,5 millones, y de momento vemos en esos 23.853 ciudadanos que van a formar que sí que realmente dan respuesta a lo que habíamos planteado. Cuando leía la pregunta, no ha habido ninguna denegatoria de momento, o sea que, en ese sentido, ninguna de las que se han presentado ha quedado excluida. Entonces, será una cuestión también de aumentar la difusión, pero creo que, como está funcionando, lo vamos a valorar positivamente o por lo menos vamos a pensar bastante en extender el crédito a esta línea.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="17067" />
+          <seg>Gracias, director general. Tiene la palabra, señoría.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u28">
+          <pb n="17067" />
+          <seg>Muchas gracias, presidente. Gracias, director general. Los datos que yo tengo son a fecha 31 de octubre, y hay 24 entidades; me faltan tres, que supongo que se habrán presentado.</seg>
+          <seg>Pero, fíjese, no se trata de que ustedes denieguen la subvención a las entidades, se trata -y yo creo que en esto ustedes tienen que hacer un ejercicio interesante- de identificar o de ver cuáles faltan o por qué hay ciertas entidades que no se presentan a esta convocatoria, y le voy a decir algunas de las razones por las que creo que ciertas entidades o que entidades quizás más pequeñas, pero que son muchas veces las que trabajan en el territorio, en zonas rurales o en barrios con mayor número de personas vulnerables, no se presentan: una de las razones es que, mientras que en otras convocatorias -por ejemplo, del área de políticas sociales de la Comunidad de Madrid- se adelanta el 50 por ciento de la subvención para poder realizar el trabajo, ustedes adelantan el 25 por ciento, es decir, la entidad</seg>
+          <seg>tiene que asumir el 75 por ciento del coste inicialmente; esto lo que significa es que ustedes tienen a una asociación haciendo el trabajo que tendría que hacer la Comunidad de Madrid, lo cual no nos parece mal porque es un modelo de colaboración social que se usa en todas partes, pero además le están haciendo a ustedes de banco, porque les están adelantando el 75 por ciento de lo que les va a costar un proyecto, que no es que sea un proyecto de la asociación, es un proyecto de la propia Comunidad de Madrid aunque se haga a través de una asociación.</seg>
+          <seg>Otro de los motivos quizá sea que ustedes no adjuntan ningún tipo de modelo de presentación de solicitud de la convocatoria, y esto no suele ser habitual en las convocatorias de subvenciones, al menos en el Tercer Sector, porque esta parte sí la conozco bien. Normalmente se adjunta un modelo para facilitar el trabajo a los propios funcionarios y funcionarias, porque es más fácil evaluar con un modelo que con proyectos totalmente diferentes que cada entidad presentará como buenamente considere, y yo creo que ahí ustedes deberían adjuntar un modelo, primero, para eso, y, segundo, para que las propias entidades presenten los proyectos en función de los criterios de la propia consejería para que luego no se denieguen, no den lugar a peticiones de información, de documentación..., que luego eso alarga mucho más el proceso, simplemente eso.</seg>
+          <seg>Decirle que, por ejemplo, no hemos visto ninguna entidad que trabaje específicamente con el pueblo gitano; quizás me falta en el listado y la tengan. Tampoco hemos visto entidad, por ejemplo, que trabaje con personas migrantes específicamente; quizá esté y a mí me falte, pero son colectivos que sabemos que tienen mayor, digamos, vulnerabilidad en materia de digitalización.</seg>
+          <seg>Y, luego, también quería preguntarle si han sacado ustedes esta subvención, que además viene de fondos europeos, como el 80 por ciento de su dirección general..., que yo espero que, cuando se acaben los fondos europeos, el consejero y la presidenta le suban el presupuesto para que usted pueda seguir trabajando..., bueno, ¡espero que no!, porque espero que estemos nosotros gobernando, pero, en el caso de que no, por lo menos que le suban el presupuesto.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="17068" />
+          <seg>Tiene que ir terminando, por favor.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="17068" />
+          <seg>Sí, termino ya, presidente. Pero sí que me gustaría saber si ustedes tienen algún tipo de estudio de cómo afecta la digitalización por distintos sectores vulnerables en la Comunidad de Madrid, o simplemente van ustedes viendo lo que va saliendo, porque al final tenemos que tener esa información de la que hablábamos antes. Muchas gracias, presidente. Gracias, director general.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="17068" />
+          <seg>Gracias, señoría. Tiene la palabra, señor director general; tres minutos treinta le quedan.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="17068" />
+          <seg>Perfecto; muchísimas gracias. Estaba viendo lo del modelo, que es lo bueno de tener el ordenador delante... Hay un modelo de presentación de solicitudes, lo que no hay es un modelo de memoria del proyecto -por matizar-; entonces, eso lo habíamos planteado así para dar esas facilidades, digamos, y que cada uno</seg>
+          <seg>utilice su modelo de proyecto formativo, porque muchas, como ya lo tienen, lo reaprovechan y presentan esa solicitud.</seg>
+          <seg>Luego, lo que dice es verdad. Estaba revisando las solicitudes y ese tipo de colectivo no está de momento recogido en ninguna de ellas, pero tiene una fantástica opción y oportunidad usted de hacer difusión a ese tipo de ONG, ya que ha hablado con ellas para saber que no se han presentado, y animarles a presentarse a esta línea, que yo creo que es bastante exitosa y que realmente nos va a ayudar a cerrar esa brecha digital que estamos persiguiendo y a alcanzar el objetivo que tenemos de formar a 78.000 ciudadanos en esas habilidades digitales básicas; así que con su ayuda y colaboración seguro que llegamos a esos colectivos. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="17069" />
+          <seg>Muchas gracias. Finalizada la tramitación de la pregunta, abrimos el cuarto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-6133/2024 RGEP.23971. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo Gómez Perpinyà, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo valora el Gobierno el Convenio firmado entre la Comunidad de Madrid y Google, recientemente anunciado por el Consejero de Digitalización? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por el director general de Estrategia Digital. Del referido escrito ha tenido conocimiento la Mesa de la Comisión en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa corresponde a la señora Arce, del Grupo Parlamentario Más Madrid; tiene la palabra.</head>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u34">
+          <pb n="17069" />
+          <seg>Buenos días. Gracias, presidente. Gracias, director general. Desde Más Madrid queremos analizar lo que significa el convenio de Google anunciado por el consejero, que es una continuación pero que está ampliado a inteligencia artificial generativa por las aplicaciones que tiene este convenio para la innovación, la protección de datos y soberanía tecnológica. Digitalizar no significa solo firmar acuerdos con multinacionales, significa fortalecer a nuestras empresas locales, garantizar la privacidad de los ciudadanos y contribuir a una Europa más competitiva.</seg>
+          <seg>La Comunidad de Madrid anuncia -siento decírselo así- a bombo y platillo este convenio con Google, que ya venía de antes, pero nos surgen serias dudas sobre sus objetivos reales. Se nos dice que este acuerdo busca mejorar la digitalización de los centros educativos -que parece que eso está ocurriendo-, pero no se explica qué resultados concretos esperan ni cómo se va a implementar la inteligencia artificial generativa en las aulas que han anunciado. Si ya sabemos que el 82 por ciento del alumnado ya usa estas herramientas, ¿por qué no lideramos un debate pedagógico sobre sus beneficios y riesgos en lugar de limitarnos a adoptarlas sin un plan concreto?</seg>
+          <seg>Además este convenio no es un caso aislado, es un patrón. La Comunidad de Madrid siempre favorece acuerdos con gigantes tecnológicos como Google, Microsoft o Amazon, ignorando sistemáticamente a empresas locales que podrían desarrollar soluciones similares e incluso más adaptadas a nuestras necesidades; por ejemplo, OpenNebula, que tiene sede en Torrejón aunque es extranjera, o iniciativas europeas, como la suite numérique en Francia. ¿Por qué no se promueve la participación de estas empresas? El informe Draghi, ampliamente reconocido en el ámbito europeo, subraya que, para competir con bloques como Estados Unidos y China, Europa necesita desarrollar su propia capacidad tecnológica; sin embargo, la Comunidad de Madrid siempre va en dirección contraria, reforzando la posición dominante de grandes multinacionales que no necesitan el apoyo público para prosperar en nuestro mercado, y esto plantea algunas preguntas fundamentales: ¿este convenio realmente es un compromiso con la innovación o simplemente un nuevo anuncio vacío que beneficia más a Google que a los madrileños? ¿Cómo está contribuyendo esto a la soberanía tecnológica europea, que debería ser una prioridad estratégica? Y por eso le preguntamos: ¿cómo valora el Gobierno el convenio firmado entre la Comunidad de Madrid y Google, recientemente anunciado por el consejero de Digitalización? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="17070" />
+          <seg>Gracias, señoría. Tiene la palabra el señor director general.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u36">
+          <pb n="17070" />
+          <seg>Muchísimas gracias por la pregunta. Estaba mirando justo dónde estaba ubicada la última empresa a la que hemos adjudicado un pliego de educación, de robótica, y está en Hortaleza, se llama Prodel SA, de equipamiento didáctico y científico, y es una empresa madrileña, por lo que no encaja con lo que decía usted; entonces, estaba un poco..., por eso estaba buscando mientras hablaba, discúlpeme.</seg>
+          <seg>Efectivamente, creo que ha apuntado una cosa que es muy relevante: si Madrid quiere ser también líder europeo, por supuesto tiene que apoyarse en las grandes tecnológicas, en un Google, en un Amazon, en un Microsoft, pero no exclusivamente. Por ejemplo, todo el proyecto de escuela código 4.0, que ya digo que es de aprovisionamiento de kits robóticos y está dentro -es verdad que es un poco ampliar la pregunta que ha planteado; le seré justo-, el proveedor va a ser una empresa entre la de Hortaleza que le digo y de Alcalá de Henares, o sea que en ese sentido también hay un gran incentivo dentro del Gobierno regional para que, cuando saquemos esas licitaciones, permee en el tejido productivo madrileño y que sean las pymes también las que se puedan beneficiar.</seg>
+          <seg>Por ejemplo, EducaMadrid es otro gran ejemplo. Dentro de EducaMadrid tenemos todos los proveedores tanto de ciberseguridad, de toda la parte de los racks, de los servidores, de la operación y el mantenimiento. Estamos hablando de proveedores españoles y estamos hablando de pymes.</seg>
+          <seg>Es verdad que también colaboramos con Google, por supuesto, pero, bueno, quería destacar que no es una cosa o la otra; entonces, creemos que en el mix ahora mismo está la forma acertada de acometer este tipo de proyectos. Por ejemplo, son también algunos de software libre, y tengo a la gente..., en el trabajo tengo un equipazo que está picando código y desarrollando soluciones ellos, y no son norteamericanos, son gente que vive en Alcobendas o en Arroyomolinos.</seg>
+          <seg>Por entrar al tema del convenio más en concreto, en 2020 se establecieron varios convenios, con Microsoft y con Google particularmente, dentro de la pandemia. Nuestro ecosistema está formado por la plataforma de Google Workspace, la de Microsoft, y también EducaMadrid; entonces, lo que queremos..., esos convenios permiten a los coles, digamos, utilizar sus herramientas con los usuarios de EducaMadrid.</seg>
+          <seg>Más allá de eso, para el tema del que hablaba, el debate sobre..., bueno, creo que le voy a dejar contestar. Muchísimas gracias. Y discúlpeme, que si no me quedo sin tiempo.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="17071" />
+          <seg>Gracias, director general. Tiene la palabra, señoría.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u38">
+          <pb n="17071" />
+          <seg>Muchas gracias. Me alegro de que me diga que a una empresa de Hortaleza, de donde soy yo, la han contratado, ¡no me lo puedo creer!, ¡increíble!; supongo que será pequeña comparado con los convenios que tienen con Google o Microsoft.</seg>
+          <seg>A nosotros nos preocupa realmente otra cosa: los datos. Ya sabemos que Google ha sido objeto de sanciones y expedientes en Europa por prácticas anticompetitivas, y también sabemos que tenemos la famosa puerta de atrás de Google. A mí personalmente, a nuestro grupo, y creo que a todos, lo que nos debería preocupar es qué hacen con los datos, porque podemos entender que luego, igual que nos van a enseñar -se supone- inteligencia artificial, ellos mismos pueden hacer inteligencia artificial con los datos de nuestro alumnado y profesorado, y a mí eso realmente me preocupa; entonces, ¿qué medidas están llevando a cabo para proteger a nuestro alumnado de estas herramientas?</seg>
+          <seg>Además, por otro lado, yo creo que siempre estamos con lo mismo. Por mucho que me diga, son pequeñas empresas, pero siempre tenemos esa dependencia con las grandes multinacionales; entonces, yo creo que hay que hacer una estrategia más responsable y ambiciosa.</seg>
+          <seg>Le voy a plantear unos puntos. Yo creo que usted -creo que tiene cabeza- puede, a lo mejor, tomarlos; son promover la innovación local europea. Me ha dicho un par de empresas, pero creo que hay que hacerlo más; de hecho, EducaMadrid debería ser una referencia. Creo que a lo mejor no deberían ser tanto Google y Microsoft, sino que realmente debería invertirse en EducaMadrid para que fuese realmente la empresa que llevase toda la educación de Madrid, porque es verdad que después de la pandemia yo entiendo que haya que recurrir a algo externo, pero ya han pasado unos años desde después de la pandemia y, si se supone que vamos a ser líderes en innovación y en digitalización, creo que debemos ser nosotros, y, como estábamos repitiendo antes, si solo se nutren de fondos europeos, me preocupa también el desarrollo de estas plataformas; tenemos que hacer un plan mucho más ambicioso.</seg>
+          <seg>Lo segundo es la regulación de los datos. ¿Qué hacemos con ellos? Necesitamos algo externo, una auditoría pública que supervise cómo se recopilan y se almacenan esos datos, que es muchísima información y muy valiosa para lo que estábamos hablando antes del phishing, de todo este tipo de ciberseguridad.</seg>
+          <seg>Luego, como decíamos también, el fomento de estas herramientas pedagógicas propias, EducaMadrid. Y, por último, también me gustaría que tuviésemos una participación activa en la soberanía digital europea, tenemos que huir un poco de los gigantes tecnológicos extranjeros...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="17072" />
+          <seg>Tiene que ir terminando, por favor.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u40">
+          <pb n="17072" />
+          <seg>... y realizar nuestra propia soberanía digital. Era solo eso.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="17072" />
+          <seg>Gracias, señoría. Tiene la palabra para concluir este punto el señor director general; dos minutos y diez le quedan.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u42">
+          <pb n="17072" />
+          <seg>La verdad es que todo el tiempo que yo pierdo en convencer a mi consejero de que me aumente el presupuesto ordinario voy a dejar de emplearlo, porque entre usted y su señoría del PSOE me van a hacer la... (Rumores.) ¡Perfecto, me van a pintar los presupuestos del año que viene!; muchísimas gracias por preocuparse, señorías, de la composición presupuestaria de mi dirección general.</seg>
+          <seg>En ese sentido, todos los desarrollos de EducaMadrid son con fondos propios -o sea, son contra nuestras tripas, por así decirlo- y no dependen de los fondos europeos en su totalidad. No hay... (Rumores.) Bueno, podemos aumentarlo, ¡todo es aumentable en esta vida!</seg>
+          <seg>En ese sentido, cuando hablamos de los convenios, es importante saber que tanto el convenio de Google como el de Microsoft no tienen una componente económica; entonces, eso desmonta el resto del discurso, porque realmente la plataforma sobre la que se apoya la educación madrileña es EducaMadrid, y, luego, sí que hay algunos centros que tienen la libertad de elegir qué herramientas - porque eso no se impone- pueden y quieren utilizar, y, entonces, lo que yo tengo que asegurar..., y esos convenios realmente lo que utilizan -por seguir contestando a lo que comentaba- es que utilicen las cuentas de EducaMadrid, de los usuarios que hemos creado, y, sobre todo, que esos datos estén protegidos. ¿Por qué? Porque, efectivamente, no es lo mismo un Google comercial que un Google educativo, no es lo mismo un Microsoft comercial que un Microsoft educativo; entonces, por ejemplo, respecto a Google -obviamente es por una cuestión de desconocimiento, pero yo se lo voy a hacer llegar-, los centros tienen una carta de cómo ha de utilizarse. ¿Por qué? Porque Google, por ejemplo, sí que tiene una componente, que es que sus centros de datos no están necesariamente en Europa; entonces, sí que puede haber tráfico de datos hacia Estados Unidos, y eso ¿a qué me obliga a mí como Administración?, pues a restringir los usos que puede hacer un colegio con esa plataforma. Al contrario, Microsoft, por ejemplo, tiene todos los centros de datos y tiene una región cloud en España -en Madrid, de hecho-, y eso nos permite saber que vas a cumplir con todas las garantías de la ley de protección de datos. Eso, por supuesto, vaya por delante, y tenemos a unos delegados de protección de datos que no me dejarían moverme si realmente fuese contra la ley de protección de datos...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="17072" />
+          <seg>Tiene que ir terminando, por favor.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u44">
+          <pb n="17073" />
+          <seg>¡Por supuesto! Entonces, en ese sentido, reafirmarle que, obviamente, los datos son mi prioridad, porque es que si no ¡voy p’alante!, por decirlo un poco bruto, es decir, que mi máxima prioridad es que esos datos estén en una nube protegida y que los datos de los alumnos se cuiden.</seg>
+          <seg>Ya termino. Y, luego, en cuanto al proyecto educativo, efectivamente, ahora estamos iniciando esa conversación tanto con universidades como con empresas y dentro de los coles para ver cuál es el modelo a cinco años vista. Discúlpenme. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="17073" />
+          <seg>Muchas gracias, señor director general. Finalizada la tramitación de la pregunta, abrimos el quinto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-6611/2024 RGEP.25936. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Samuel Escudero León, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué planes está impulsando y/o tiene planeado impulsar el Gobierno de la Comunidad de Madrid para la prevención de delitos de odio en las redes sociales? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será también respondida por el director general de Estrategia Digital. Del referido escrito ha tenido conocimiento la Mesa de la comisión en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa corresponde al señor Escudero León, del Grupo Parlamentario Más Madrid; tiene la palabra.</head>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u46">
+          <pb n="17073" />
+          <seg>Buenos días. Antes de nada, permitidme la licencia para hablar de la pregunta -diez segundos- del compañero Santi Rivero al director de Estrategia Digital. Cuando hablaba de que no conocía entidades, por lo que me toca del pueblo gitano, y que animara..., le animo a investigar sobre... este año, el 24 y 25 de enero, tenemos el tercer encuentro Digitalizando Generaciones Gitanas, pero es que la propia Asamblea tiene una Mesa de Diálogo con la Comunidad Gitana que, aunque se formó por parte de la consejería, estará encantada -y me consta- de reunirse con usted para cualquier cuestión. Y, dentro de esas propias entidades, hay algunas que también tienen proyectos de digitalización; usen esa herramienta, que es muy buena y que es de la propia Asamblea.</seg>
+          <seg>Entrando en la pregunta, estamos en un contexto donde las redes sociales se han convertido en un espacio esencial de comunicación, socialización e interacción social, un espacio donde proliferan los discursos de odio que afectan a las personas siempre más vulnerables, y en esta Comunidad de Madrid, por desgracia, no paran de aumentar las denuncias por delitos de odio.</seg>
+          <seg>Según el informe de delitos de odio de 2023 del Ministerio del Interior, la distribución porcentual de hechos conocidos establece el 41 por ciento atribuyéndolo al racismo y a la xenofobia y el 23 por ciento a la orientación sexual o identidad de género en los hechos conocidos, registrados, con</seg>
+          <seg>un total de 2.268 delitos, de los cuales son 856 por racismo y xenofobia y 552 por razón de orientación sexual o identidad de género. Entre los delitos de odio que más han aumentado en el periodo de 2022 a 2023 se encuentra el 68 por ciento de aumento hacia el antigitanismo, el 76 por ciento hacia el antisemitismo, y el odio que más ha aumentado -además teniendo en cuenta el día de hoy- es, en un 113 por ciento, el odio hacia las personas con discapacidad, y es justo en las redes sociales donde más se cometen y, a la vez, los más difíciles de erradicar; hablamos de amenazas, de lesiones, de promoción de odio, de injurias, de daños, de trato degradante, coacción y humillación..., una verdadera brutalidad por la cual espero compartamos todos la preocupación. Por eso mismo le pregunto al director qué medidas está impulsando o tiene planeado impulsar para prevenir los delitos de odio en las redes sociales.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="17074" />
+          <seg>Gracias, señoría. Para contestar tiene la palabra el señor director general.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u48">
+          <pb n="17074" />
+          <seg>Muchísimas gracias. Primero, como ha aprovechado usted para aclarar una cosa y apostillar lo que comentaba su señoría del PSOE, decir que la conversación que estaba teniendo aquí, que era fruto de que antes he dicho que no tenía conocimiento sobre una cosa, era sobre la carta en cuestión, no el conocimiento; quería aprovechar para resarcirme con el micrófono, para ser igualmente justos, así que discúlpeme, señora Arce, y muchas gracias.</seg>
+          <seg>En este sentido, recuerdo perfectamente que hace unos meses tuvimos una conversación superbreve en el pasillo, así que, más lejos de lo que le voy a comentar sobre la formación -que aprovecharé los minutos finales-, me gustaría conocer, porque me comentaba usted que era su campo de expertise, cuáles son los elementos que usted denota que faltan y que son relevantes.</seg>
+          <seg>Pero en ese sentido, efectivamente, apoyándome en el informe sobre la evolución de los delitos de odio en España que ha actualizado -veía los datos de 2021; los suyos son más recientes-, el enfrentamiento ideológico suponía el 34,9 por ciento de las motivaciones, digamos, por estos delitos de odio, la xenofobia y el racismo eran el 30,2, y la orientación sexual o identidad de género el 16,3, o sea que muy similares en cuanto a..., pero son del año 2021, del Ministerio del Interior. Entonces, primero, aquí lo que se está haciendo es muchísima componente formativa, tanto en los centros como con los papis y con las mamis, para que se entienda que, cuando se detecta, digamos, ese tipo de discurso..., bueno, lo mejor, obviamente, es que no se genere, pero, cuando se detecta, lo fundamental es no alimentarlo al comentarlo o compartirlo, porque todos conocemos un poco cómo funcionan esos algoritmos, que lo que más interacción tiene es lo que más destaca dentro de la propia red; entonces, en ese sentido, es vital formar e informar, y hay que decirles eso, que cuando surge un vídeo de un delito de odio -esto está en los cursos que damos tanto en los coles como en Madrid Aula Digital y en los cursos formativos que se hacen- que atenta contra la dignidad de las personas, por ejemplo, no lo busquen, no lo visualicen, porque al final, como decía, esos algoritmos lo van a destacar dentro de la propia red.</seg>
+          <seg>Y, luego, otra cosa que también enseñamos es que es fundamental también denunciar, es otra opción para frenar los perfiles más tóxicos; entonces, el usuario debe conocer esas opciones y vías para denunciar esos contenidos y ponerlos en conocimiento de las propias plataformas -que creo que es algo que me va a comentar después-, y que puede intervenir eliminando contenidos y sosteniendo perfiles. Eso, por un lado.</seg>
+          <seg>Y, luego, lo importante es que frenarlos evita esas consecuencias peores, es decir, ya que estamos en una sociedad en la que lo digital influye en lo real y los mensajes de odio afectan a la gente en la vida real, pues eso, frenarlos, que no se den en origen; si se dan en origen, a través de formación, saber que no hay que alimentarlos, y, cuando se dan, también saber cómo denunciarlo para que se puedan eliminar de las redes. Pero, bueno, en este caso estoy interesado en escuchar su propuesta. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="17075" />
+          <seg>Gracias, director general. Tiene la palabra, señoría de Más Madrid.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u50">
+          <pb n="17075" />
+          <seg>Me gustaría concretar un poco en datos de Madrid. En los hechos conocidos desagregados por provincias, ¿saben en qué nivel nos encontramos en la Comunidad de Madrid en delitos de odio? ¡En el segundo!, es la segunda comunidad autónoma con más delitos de odio, solo a doce casos de la número uno. En datos de victimización -y aquí es importante-, por provincias, somos la primera, ¡la primera!</seg>
+          <seg>Por otro lado, un estudio de la Universidad Complutense de Madrid señala también que el 40 por ciento de los jóvenes madrileños han sido expuestos a contenido discriminatorio en las redes sociales, y la evidencia de su ineficacia y de su inacción se refleja por sí sola. Por ejemplo, según el Observatorio de la Homofobia, Transfobia y Fobia de Madrid, el 65,3 por ciento de los incidentes no fue denunciado, ¡y es que dar la seguridad también para denunciar es competencia y debería ser competencia de las Administraciones! Ya en otras comunidades autónomas, como Cataluña, se han lanzado programas específicos -y aquí voy con las propuestas- que incluyen alianzas con empresas tecnológicas y redes sociales para identificar patrones de discursos de odio y actuar rápidamente, y también lo hace el Gobierno a nivel nacional con el Oberaxe; mientras tanto, en la Comunidad de Madrid, en el presupuesto de 2023, los recursos destinados contra los delitos de odio suponían menos del 0,01 por ciento del presupuesto. Que me van a decir que es caro, que no se los pueden permitir..., pero yo creo que lo que no se pueden permitir es que la tecnología se convierta en el refugio del racismo, de la homofobia y de la intolerancia, porque los mensajes de odio en las redes sociales tienen una intención y un poder destructivo, y esas palabras muchas veces sobrepasan la pantalla y se convierten en realidades muy dolorosas.</seg>
+          <seg>Ante toda esta realidad, es una irresponsabilidad tremenda no ofrecer una respuesta contundente, que no esté basada solo en iniciativas educativas, como comentaba, sino en un mecanismo efectivo de regulación, de prevención, de sanción de esos delitos de odio, porque, como usted decía, lo importante es denunciar, pero es que cada denuncia no presentada es un grito de</seg>
+          <seg>desesperación que ustedes siguen ignorando, y su inacción también es una forma de violencia que ustedes están perpetuando ahora mismo.</seg>
+          <seg>Y, bueno..., tengo tres turnos, ¿no?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="17076" />
+          <seg>Has consumido prácticamente el tiempo ya; diez o quince segundos te quedarán. (Rumores.) ¡Ah!, bueno, vale. Tiene la palabra, señor director general.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u52">
+          <pb n="17076" />
+          <seg>Estoy atento y quiero saber ¡qué va a decir en los diez segundos!, pero es verdad que ¡quién soy yo para decirlo!, porque yo escurro los segundos también. Vale, perfecto. En ese sentido, refrendar lo que comentaba antes, que seguiremos ahondando en esos programas formativos, es decir, formar, informar, y sobre todo también en la capa de denuncia, como comentaba.</seg>
+          <seg>Y ya que ha recordado, por ejemplo, lo de las alianzas con tecnológicas, la detección de patrones de delitos de odio será algo a investigar, así que cualquier información que tenga al respecto ¡encantado de que me la haga llegar!, pero yo creo que de momento se está probando bastante efectiva la parte formativa y la intervención, digamos, tanto en centros como para los padres y las madres, a través de Madrid Aula Digital, entre otros, obviamente; entonces, en ese sentido -repetirlo-, formación para que no se dé en origen, formación para saber que si se da no hay que alimentarlo, y formación para que si se da sepas cómo denunciarlo para que las plataformas puedan actuar. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="17076" />
+          <seg>Gracias, director general. Tiene la palabra para terminar, señoría.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u54">
+          <pb n="17076" />
+          <seg>Regulación, prevención y sanción. En cuanto hoy termine esta comisión, pienso registrar una proposición no de ley para la creación de una oficina de delitos de odio digital.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="17076" />
+          <seg>Gracias, señoría. Finalizada la tramitación de la pregunta, agradecemos al director general de Estrategia Digital, don Ignacio Azorín, su presencia y la información facilitada a la comisión en el día de hoy, así que esperamos tenerle por aquí nuevamente. Abrimos el sexto y último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u56">
+          <pb n="17076" />
+          <seg>¿Ruegos y preguntas a esta Mesa? (Pausa.) Nada, ¿no? Pues nada, se levanta la sesión. Muchas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 10 horas y 58 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

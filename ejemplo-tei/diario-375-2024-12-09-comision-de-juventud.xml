@@ -1,0 +1,460 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2024-12-09-comision-de-juventud-375" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 375, Comisión de Juventud, 2024-12-09 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Juventud</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Juventud, 2024-12-09</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="71" xml:lang="es">71 intervenciones</measure>
+        <measure unit="words" quantity="9464" xml:lang="es">9464 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 375</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2024-12-09">2024-12-09</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="7">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="7">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="61">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="129">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="71">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Juventud</name>
+          <date when="2024-12-09">2024-12-09</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 15 horas y 33 minutos).</note>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenas tardes a todos. Damos comienzo a la sesión. Y, antes de dar paso a los puntos del orden del día, les pido a sus señorías, a los portavoces, que me indiquen las sustituciones, por favor. ¿Por el Grupo Vox?</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Sí, yo, Javier Pérez Gallardo, sustituiré a Isabel Pérez Moñino.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>¿Por el Grupo Socialista?</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Ninguna.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Gracias. ¿Por el Grupo Más Madrid?</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Tampoco.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>¿Por el Grupo Popular?.</seg>
+        </u>
+        <u who="#pasaron-gonzalez" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Sí, Lorenzo Pérez sustituirá a Jonatan Arroyo.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Muchas gracias. Pues, sin más dilaciones, pasamos al punto número uno del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-4936/2024 RGEP.19897. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Beatriz Borrás Vergel, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué valoración hace el Gobierno regional de la inversión presupuestaria dedicada a las políticas de Juventud en la Comunidad de Madrid? Para ello, pedimos a la directora de Juventud, señora Castilla, que tome su sitio. (Pausa.) Muchas gracias; bienvenida una tarde más, señora directora. Y tome la palabra, señora Borrás.</head>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u10">
+          <seg>Gracias, presidente. Buenas tardes, directora general. Hoy quería preguntarle por su valoración sobre la inversión presupuestaria dedicada a las políticas de juventud. En primer lugar, quería mostrarle nuestra preocupación porque en su dirección general han hecho literalmente un copipega de la memoria económica del año pasado y de los anteriores. Tampoco es que esperásemos gran cosa, la verdad, pero el copipega es tan evidente que incluso hablan de implementar unos premios que llevan ya ocho ediciones.</seg>
+          <seg>También nos llama la atención que dicen considerar prioritarias las ayudas a los municipios menos poblados, algo que decían también en el presupuesto del año pasado, y, sin embargo, cuando vemos la resolución de las ayudas que su dirección general da a los municipios, vemos que han dejado fuera al 67 por ciento de los municipios con menos población, todo porque, según dicen, les faltan</seg>
+          <seg>128.000 euros; dicen que no tienen 128.000 euros para poder dar ayudas a los municipios más pequeños; dicen que 200.000 euros para el Consejo de la Juventud no es eficiente. ¿Le parece a usted eficiente gastar, sin embargo, 413.000 euros en productos alimenticios, medio millón de euros de una sola dirección general, mientras abandonan a los municipios y a las asociaciones juveniles?</seg>
+          <seg>También mencionan que van a fomentar la participación en programas como Erasmus+ para que más jóvenes puedan irse de Erasmus. Directora general, la Comunidad de Madrid es la única comunidad autónoma que aún no tiene una beca Erasmus autonómica. Hace justo un año ustedes prometieron crear esa beca, una beca para que más jóvenes madrileños pudiesen irse de Erasmus, pero a día de hoy, un año después, ni un solo joven madrileño ha recibido ni un solo euro. Señora Castilla, ¿cómo espera que confiemos en unos presupuestos que dicen una cosa y, luego, hacen la contraria? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="17278" />
+          <seg>Muchas gracias, señora Borrás. Toma la palabra la directora general, la señora Castilla.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u12">
+          <pb n="17278" />
+          <seg>Muchas gracias, presidente. Buenas tardes, señoría. Respondiendo a su pregunta, la inversión en las políticas juveniles es adecuada, suficiente y eficaz y está centrada en no dejar a nadie atrás y, sobre todo, en los problemas reales que tienen los jóvenes en nuestra región.</seg>
+          <seg>Respecto a lo que comentaba de las subvenciones, la partida presupuestaria se aumentó en estas nuevas subvenciones y se creó una nueva línea de subvenciones, la de actividades juveniles. Debido a esta nueva línea y también a la promoción y al seguimiento previo que hemos hecho de las subvenciones para municipios y entidades juveniles, las solicitudes para estas subvenciones han crecido un 200 por ciento respecto al año anterior. El presupuesto destinado a las subvenciones se tiene que hacer siempre en base a las solicitudes de años anteriores, por lo que para 2025 vamos a adecuar este aumento de solicitudes que ha tenido lugar en 2024 para que no se queden entidades juveniles y municipios fuera de las subvenciones, con esta nueva línea que ya te digo que ha tenido una gran acogida, por lo que ahora se han visto fuera entidades y municipios que en años previos no se habían quedado fuera porque no había sucedido esto.</seg>
+          <seg>También quiero comentar que, efectivamente, hay unos puntos específicos dentro de las subvenciones a los municipios para aumentar el número de puntos a los municipios más pequeños, de menos de 5.000 habitantes. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="17278" />
+          <seg>Gracias, señora directora. Toma la palabra la señora Borrás.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="17278" />
+          <seg>Entonces, señora Castilla, ¿están contentos ese 67 por ciento de municipios menos poblados que se han quedado fuera?, porque la verdad es que no es lo que a nosotros nos está llegando. Pero, bueno, mire, en mi anterior intervención le he hecho varias preguntas y no me ha respondido a muchas de ellas. Ahora le voy a hacer una valoración un poco más política.</seg>
+          <seg>No hablan de vivienda, no hablan de educación, no hablan de empleo, no hablan ni un poquito en serio de salud mental. Yo entiendo que hay materias que tienen que ir a través de otras consejerías. Nosotros mismos, como portavoces de Juventud, hemos presentado enmiendas relacionadas con la vivienda, el empleo, la educación o la salud mental en otras consejerías. ¿Me puede decir usted una sola propuesta que haya salido de su dirección general para que los jóvenes madrileños puedan acceder a una vivienda? En Madrid, los jóvenes se van de casa con más de 30 años. Esto es inaceptable, y usted como directora general de Juventud debería estar exigiendo a su propio Gobierno medidas ambiciosas de verdad. Y no lo hace porque en realidad le da igual que haya jóvenes en casa de sus padres con 35 años, o teniendo que volver a casa porque les han subido el alquiler, o compartiendo piso con otras cinco personas. Usted lo sabe y lo permite.</seg>
+          <seg>Necesitamos urgentemente que regulen el precio del alquiler, que acaben con los pisos turísticos ilegales, que construyan vivienda pública de verdad y que acaben con los abusos que muchos caseros ejercen sobre sus inquilinos, especialmente sobre los más jóvenes. Si mira nuestras propuestas a estos presupuestos, les pedimos todo esto y además les reclamamos que pongan más inspectores para acabar con los abusos de los caseros y que sea la Comunidad de Madrid quien pague la fianza de los jóvenes que se emancipan y la deposite en la Agencia de la Vivienda Social.</seg>
+          <seg>En materia de empleo estamos en las mismas, pero aquí por lo menos sí le reconozco que realizan unos premios sobre emprendimiento juvenil. Nosotros no creemos que el problema del desempleo y la precariedad se solucione fomentando el emprendimiento, por eso hemos presentado una batería de propuestas a la Consejería de Economía para reindustrializar la Comunidad de Madrid y poder crear empleos de calidad. Pero, además, como sabemos que eso del emprendimiento sí que lo escuchan, también en estos presupuestos le hemos planteado directamente a usted varias enmiendas para ayudar al emprendimiento social en los jóvenes. ¿Nos va a aceptar estás enmiendas, señora Castilla?</seg>
+          <seg>En materia de educación, más de lo mismo. ¿Cómo puede hablar en sus presupuestos sobre formación mientras tienen a las universidades públicas asfixiadas? Inviertan; presione usted misma para que se invierta de verdad o, como mínimo, lo que piden los propios rectores; inviertan y presione usted misma para que se creen más plazas de FP y que ningún joven se quede sin plaza, señora Castilla, que es usted directora general de Juventud.</seg>
+          <seg>Y, por último, si de verdad quiere promover la participación juvenil, que es lo único que realmente menciona en sus presupuestos, ¿por qué les cierra su único órgano de participación? ¿Por qué les siguen cerrando espacios de participación como La Atalaya, de Vallecas? Eche un vistazo, valore nuestras enmiendas para crear espacios gestionados por los propios jóvenes por todo Madrid; que hablan de libertad, pero en cuanto se les pide que los jóvenes tengan un mísero espacio para que ellos mismos gestionen ya se asustan. Y estos, por cierto, son los únicos espacios que hasta ahora han demostrado que funcionan de verdad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="17279" />
+          <seg>Gracias, señora Borrás. Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u16">
+          <pb n="17280" />
+          <seg>Muchas gracias, presidente. Señoría, como siempre, quieren colectivizar a los jóvenes, y es su forma de hacer política: enfrentar a jóvenes como si de un colectivo se tratara, y ustedes piensan que la manera en la que se puede hacer política es a través de su visión única.</seg>
+          <seg>También, hablando de las políticas de juventud, ustedes comentan que no hay presupuesto suficiente para todas las políticas y hacen un barullo de todas las políticas, las de vivienda con las de empleo, con las de mi Dirección General de Juventud. En fin, yo sinceramente creo que son muchos los programas que se llevan a cabo para poder solucionar los problemas reales de los jóvenes. Todas estas políticas se llevan a cabo desde las diferentes consejerías, con las que nos coordinamos constantemente, y teniendo también en cuenta que muchas políticas son de todos y para todos y que en el Gobierno de la Comunidad de Madrid, como ya he dicho, trabajamos de manera coordinada por una etapa vital que es esencial pero que no se trata de un colectivo específico.</seg>
+          <seg>En cuanto a lo que me ha comentado sobre Erasmus+, se trata de un complemento que ya se da por parte de la Comunidad de Madrid a las universidades. Por ejemplo, en concreto la Universidad Complutense de Madrid recibirá 504.000 euros, o la Rey Juan Carlos 393.000 euros, por lo que, por favor, le pido que no mienta, porque sí se están dando ayudas a Erasmus+.</seg>
+          <seg>También le digo que tenemos una educación libre, plural y de calidad que está a la altura de todos los jóvenes, para la que se van a invertir 115.000,9 millones de euros -un 8,7 por ciento más que en 2024- en Secundaria y en FP, para poder llevar a cabo programas que son acertados y necesarios, como la figura de los mentores de FP para la orientación y acompañamiento de los estudiantes. También el presupuesto de las universidades se ha incrementado en un 4 por ciento, llegando a 1.100 millones de euros, como las becas y ayudas al estudio no universitario, con una asignación récord de 254 millones de euros. Y por supuesto que en mis presupuestos también se habla de formación, pero de formación no reglada, una formación totalmente diferente a la reglada, que se lleva a cabo desde la Consejería de Educación y por la que nosotros vamos a seguir trabajando y por eso se va a aumentar el número de cursos de formación que se dan a las escuelas; se van a abrir nuevas escuelas de ocio y tiempo libre que complementen esta educación no reglada.</seg>
+          <seg>Usted hablaba también de empleo. No sé si usted habrá tenido la oportunidad de leerse ni más ni menos que las 50 medidas del Plan de Empleo Joven, que van a conllevar una inversión de 200 millones de euros, entre las que se encuentran medidas como la priorización de acceso a la formación en nuevas convocatorias y teorización...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="17280" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u18">
+          <pb n="17280" />
+          <seg>Vale; muchas gracias. O los incentivos a jóvenes sin estudios; medidas que están a la altura de todos los jóvenes y que por supuesto trabajan por no dejar a nadie atrás.</seg>
+          <seg>En fin, son muchísimas las medidas que de manera transversal se llevan a cabo en todas las consejerías que se coordinan desde la Dirección General de Juventud. Nosotros tenemos un presupuesto con nuestras competencias, que está a la altura de los jóvenes de la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="17281" />
+          <seg>Gracias, directora general... (Pausa.) Sí, cuarenta y dos segundos.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u20">
+          <pb n="17281" />
+          <seg>Muy rápido. ¡Barullo no, señora Castilla!, es que la vivienda, el empleo y la educación son las principales preocupaciones de los jóvenes, y usted es la directora general de Juventud, así que me parece que debería mostrar un poquito más de respeto, sobre todo a la oposición y también a la juventud madrileña.</seg>
+          <seg>Y, por último, solo comento lo que ha dicho sobre los Erasmus. El presupuesto era del año pasado y todavía no ha llegado ni un solo euro a ni un alumno, que, por cierto, ya están en sus países de destino; así que infórmese un poquito mejor, porque no ha llegado todavía ni una sola beca. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="17281" />
+          <seg>Gracias, señora Borrás. Pasamos al punto número dos del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-4949/2024 RGEP.19923. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Beatriz Borrás Vergel, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: medidas para promover la emancipación juvenil en la Comunidad de Madrid. La va a realizar el señor Escudero; toma la palabra el señor Escudero.</head>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u22">
+          <pb n="17281" />
+          <seg>Muy buenas tardes. En el último semestre de 2023, la tasa de emancipación juvenil se situaba en un 17 por ciento, lo que representa un incremento de 1,6 puntos porcentuales respecto al mismo periodo de 2022, cuando era de 15,4. Este aumento, aunque indica una recuperación casi parcial tras las caídas observadas de años anteriores, no alcanza los niveles previos a la pandemia, ni de la crisis económica de 2008. El acceso a la vivienda continúa siendo uno de los principales obstáculos de la independencia de los jóvenes madrileños. El coste de alquilar una vivienda en solitario en la Comunidad de Madrid te supone más del cien por cien de tu salario; entonces, si tienes 20 años, tienes varias opciones: te quedas en tu casa viviendo con tus padres hasta los 30, compartes piso con cinco completos desconocidos, o, la menos probable, que la Comunidad de Madrid imponga medidas efectivas de la vivienda. Comparativamente, la edad media de emancipación en España es a los 30,5 años, una de las más altas de Europa, donde la media se sitúa en 26,3. Pero es que países como Finlandia, Suecia o Dinamarca presentan edades de emancipación por debajo de los 22 años, lo que refleja una brecha significativa en las oportunidades y condiciones que facilitan la independencia juvenil en España y, en concreto, a los jóvenes madrileños. Además, los precios del</seg>
+          <seg>alquiler aumentaron en un 7,7 por ciento en un año, posicionando a Madrid como la segunda comunidad autónoma con los alquileres más altos de España.</seg>
+          <seg>En resumen, aunque se ha observado una ligera mejora en la tasa de emancipación juvenil en la Comunidad de Madrid, los jóvenes continúan enfrentando serias dificultades para acceder a una vivienda de forma independiente, principalmente debido a los elevados costes del alquiler, que superan sus ingresos medios. Esta realidad retrasa su independencia y contrasta una situación en otros países europeos donde los jóvenes logran emanciparse a edades más tempranas. Por eso mismo, le pregunto qué medidas está tomando para promover la emancipación juvenil.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="17282" />
+          <seg>Gracias, señor Escudero. Toma la palabra la señora Castilla.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u24">
+          <pb n="17282" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Las medidas llevadas a cabo por el Gobierno para que los jóvenes se puedan independizar están siendo todo un éxito, pues la Comunidad de Madrid ha aumentado, a finales de 2023, en 3 puntos porcentuales la tasa de emancipación respecto a 2022, y esto frente al solo 1 punto que incrementó el conjunto de la nación. A finales de 2023 éramos la tercera comunidad autónoma con mayor tasa de emancipación, un 18,4 por ciento, pero la primera comunidad autónoma elegida por los jóvenes para venir a vivir, y, además, con gran diferencia, ya que en 2022 Madrid atrajo a 12.000 jóvenes entre los 16 y los 34 años, frente a los 3.000 de Barcelona; esto indica que el 50 por ciento de los jóvenes que se mueven lo hacen a Madrid por ser una región llena de oportunidades y sumamente acogedora. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="17282" />
+          <seg>Gracias, directora general. Le quedan tres minutos ocho segundos, señor Escudero; tome la palabra.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u26">
+          <pb n="17282" />
+          <seg>Como usted ha dicho, el Gobierno de Madrid ha implementado diversas políticas para abordar esta problemática. Ha aumentado el presupuesto de la Consejería de Familia, Juventud y Asuntos sociales un 3,2 por ciento, pero ese incremento presupuestario no se ve traducido en una mejora significativa de las tasas de emancipación. Además han anunciado varias veces que el plan Vive prometía la construcción de 25.000 viviendas públicas en alquiler. El dato que tengo es que hasta la fecha habían entregado 483 y tenían unas 6.500 en construcción, reduciendo el objetivo de 25.000 para 2025 a 10.500 para 2027; esta reducción en las metas iniciales y la lenta ejecución de los proyectos si reflejan algo es la falta de eficacia de la implementación en políticas de vivienda.</seg>
+          <seg>El Gobierno regional también ha expresado su rechazo a la regulación de los precios de los alquileres y a la declaración de las zonas tensionadas, argumentando que estas medidas atacan al derecho de la propiedad e invaden competencias; sin embargo, esta postura limita herramientas disponibles para controlar el aumento desmesurado de los precios del alquiler, que es uno de los principales impedimentos para la emancipación juvenil, y de ahí le vuelvo a preguntar qué medidas efectivas está realizando para promover la emancipación.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="17282" />
+          <seg>Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u28">
+          <pb n="17283" />
+          <seg>Gracias, presidente. ¡Es abrumadora su incapacidad para ver todo lo bueno que tiene esta región! Le he dicho que hemos mejorado en 3 puntos la tasa de emancipación juvenil, está siendo la ciudad elegida por muchísimos jóvenes para llevar aquí a cabo su proyecto de vida, pero a usted le da igual porque lo único de lo que viven es de enfrentar a la gente. En este tema lo demuestran, y ahora la culpa es de los propietarios, a los que enfrentan ustedes con los inquilinos, pero nosotros continuaremos trabajando para seguir atrayendo a los jóvenes porque, como decía antes, somos la ciudad que más atrae a los jóvenes por estar llena de oportunidades, porque la gente viene aquí a utilizar los mejores servicios públicos, gratuitos o al mejor precio, y con una seguridad en las calles y una seguridad jurídica que da muchas oportunidades a la gente para estudiar y para emprender y trabajar, evidentemente. Madrid, por lo tanto, es un polo de atracción, y este gran éxito, evidentemente, crea nuevas dificultades que ustedes quieren vender como maldiciones.</seg>
+          <seg>Sabemos la dificultad de acceder a una vivienda en las grandes ciudades, no solo en Madrid; por eso, la Comunidad de Madrid ha puesto en marcha numerosos programas que permiten a los jóvenes la libertad de decidir entre la propiedad y el alquiler, facilitando que así sea sin tener que intervenir el mercado, que es lo que ustedes proponen. Este intervencionismo ya se está dejando ver en Barcelona, por ejemplo, donde se cancelan más contratos de alquiler de los que se firman porque ha caído la oferta de manera abrumadora desde que intervinieron los precios con la ley de vivienda de su Gobierno, señoría, ¡esta es la pobreza a la que nos quieren abocar aquí!, y lo peor es que, ¡sorpresa!, también ha aumentado el número de pisos temporales de alquiler en el centro de Barcelona; a lo mejor es que no funcionan tanto sus políticas intervencionistas.</seg>
+          <seg>Nosotros, en la Comunidad de Madrid, nos centramos en lo que está demostrado que sí funciona, y, en 2025, las políticas de vivienda, que dependen de la Consejería de Vivienda y no de la de Familia, Juventud y Asuntos Sociales, contarán con 669 millones de euros, un 34 por ciento más respecto a 2024; con ello seguiremos impulsando todos los planes específicos que llevamos a cabo para los jóvenes, como es el plan Vive para el alquiler asequible, que va a suponer una inversión de 1.250 millones de euros, o el programa Mi Primera Vivienda, de la Comunidad de Madrid, al que se dedican 25 millones, o también las ayudas del 50 por ciento de la renta a las personas jóvenes menores de 35 años, con los planes de alquiler de la Comunidad de Madrid que explicará a continuación la directora general de Vivienda.</seg>
+          <seg>Señoría, vamos a seguir trabajando por la vivienda joven para dar una mayor seguridad jurídica y para aumentar la oferta. Ustedes hablaban de las edades de emancipación y tenemos que saber el reto al que nos enfrentamos en España, que no es el de otros países sajones, como ya he dicho en anteriores ocasiones; la forma de vivir que tenemos aquí es sumamente diferente, y nuestra forma de vida, más humana, donde la edad media de terminación de los estudios es de 25 años, es algo que nos hace radicalmente diferente a otros países europeos, y con la realidad es con la que hay que trabajar, que por eso ha mejorado la emancipación en la Comunidad de Madrid. Ustedes siguen queriendo poner cara de agraviados y dicen que somos un infierno, pero la vida en las calles, en las</seg>
+          <seg>universidades, en las empresas y por toda la Comunidad de Madrid desmiente su falacia, porque tenemos la suerte de vivir en una gran ciudad. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="17284" />
+          <seg>Pues la directora general ha consumido su tiempo, y a usted le quedan dos minutos uno.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="17284" />
+          <seg>Perfecto; no los gastaré. Quería decirle algo muy simple, y es que yo le he hecho una pregunta a la cual no me ha contestado en ningún momento. Le he preguntado por las medidas de emancipación. Usted me habla de datos, de lo que ha crecido la emancipación, de lo que..., pero no me dice medidas concretas. Me ha hablado del plan Vive, pero no me ha dicho ni a cuántos jóvenes ha llegado. O sea, hábleme de medidas; me hubiera gustado que me hablara de medidas, le he dejado dos turnos para que interviniera. O hábleme del plan Mi Primera Vivienda, que me habla pero no me dice a cuántos jóvenes ha llegado. O sea, que sigue sin contestarme a la pregunta que yo le había hecho; me da datos, pero no contesta a la cuestión que estamos trayendo.</seg>
+          <seg>La ejecución de los planes de vivienda ha sido lenta y con objetivos reducidos. La negativa que ustedes dicen de regular los precios del alquiler limita las opciones para facilitar el acceso a la vivienda a los jóvenes. Es necesario adoptar una perspectiva progresista que incluye la regulación de los precios de alquiler, las zonas tensionadas, la construcción de viviendas asequibles, y solo a través de un enfoque integral y coordinado se puede abordar eficazmente la problemática de la emancipación juvenil en la Comunidad de Madrid. La emancipación juvenil en la Comunidad de Madrid enfrenta desafíos significativos, reflejando una problemática que afecta a toda España y que, en comparación con otras comunidades autónomas y otras ciudades europeas, muestra una situación preocupante, aun con el cambio de paradigma de que tengamos que acabar de estudiar a los 25. La dificultad de los jóvenes para independizarse no solo se limita a su desarrollo personal y profesional, sino también tiene implicaciones sociales y económicas. Ustedes no regulan el precio de los alquileres, no regulan los pisos turísticos, no cumplen el plan Vive, no declaran zonas tensionadas, pero es que tampoco responden a las preguntas ni tampoco dan los datos. Usted no me ha sabido defender ninguna medida efectiva, porque no me ha dado ningún dato específico sobre medidas, pero, claro, o esto es un ejemplo de su ineficacia personal, o es que el Gobierno de Madrid no los tiene ni le interesa saberlos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="17284" />
+          <seg>Gracias, señor Escudero. Pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-4960/2024 RGEP.19945. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Beatriz Borrás Vergel, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué políticas se van a llevar a cabo para prevenir el acoso en redes sociales entre la juventud madrileña? La va a hacer el señor Escudero.</head>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u32">
+          <pb n="17285" />
+          <seg>Según un estudio de la Universidad Complutense de Madrid, alrededor del 40 por ciento de la juventud madrileña ha sido expuesta a contenido discriminatorio en las redes sociales. Según el informe de 2023 del Ministerio de Interior, la distribución porcentual de hechos conocidos establece el 41 por ciento debido al racismo y la xenofobia y el 23 por ciento por orientación sexual o identidad de género. En los hechos conocidos registrados, con un total de 2.268 casos, 856 son por racismo y 552 son por identidad de género u orientación sexual.</seg>
+          <seg>La causa de los delitos de odio -de 2022 a 2023- que más ha aumentado, en un 68 por ciento, es el antigitanismo, en un 76 por ciento el antisemitismo y en un 113 por ciento los mensajes de odio dirigido a personas con discapacidad, y son justo en las redes sociales donde más se cometen. Hablamos de amenazas, lesiones, promoción de odio, injurias, daño, trato degradante, coacción, humillación, porque los mensajes de odio en las redes sociales tienen una intención de poder destructivo, y hay palabras que sobrepasan la pantalla y se convierte en realidades muy dolorosas. En una comunidad autónoma donde la mayor causa de muerte no natural entre la juventud es el suicidio es una verdadera brutalidad, que espero compartamos la preocupación por esto; por eso mismo le pregunto qué políticas se van a llevar a cabo para prevenir el acoso en las redes sociales a la juventud madrileña.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="17285" />
+          <seg>Muchas gracias, señor Escudero. Toma la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u34">
+          <pb n="17285" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Evidentemente, compartimos la preocupación. La medida más pionera y eficaz entre las muchas que ha llevado a cabo la Comunidad de Madrid para prevenir el acoso en las redes ha sido la prohibición de los teléfonos móviles en las aulas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="17285" />
+          <seg>(Palabras que no se perciben al no estar encendido el micrófono).</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="17285" />
+          <seg>Remitiéndome al informe, Madrid, en los hechos conocidos desagregados por provincias, ¿sabes en qué nivel se encuentra?, ¡en el segundo!, solo 12 casos menos que la comunidad con mayor número. En datos de victimizaciones por provincias somos el primero. Ustedes, para recursos en contra de delitos de odio, destinaron la friolera de 0,01 por ciento del presupuesto. Y permítanme decirles que la semana pasada llevé una pregunta similar a la Comisión de Digitalización, a la que me respondió el señor Arias, director de Estrategia Digital, y dudaba de si me iban a responder algo diferente, pero ustedes tampoco han cometido mucho más fallos, porque, ante toda esta realidad, alardean, pero es que me parece una responsabilidad tremenda no ofrecer una respuesta contundente que no esté basada solo en medidas educativas, sino en medidas y en mecanismos efectivos de regulación, de prevención y de sanción de estos casos. Me pueden decir que no es competencia suya. En otras comunidades autónomas ya lo han hecho y se trabaja en este ámbito, como, por ejemplo, en Cataluña, donde se han lanzado programas específicos que incluyen alianzas con empresas tecnológicas y redes sociales para identificar patrones de discursos de odio y actuar rápidamente ante ellos. Mientras tanto, la Comunidad de Madrid, sabiendo, como he dicho antes, que</seg>
+          <seg>es la provincia con mayor número de afectación por delitos de odio, según el informe del Ministerio de Interior, se limita a las medidas educativas. Ya está.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="17286" />
+          <seg>Gracias, señor Escudero. Directora general, tome la palabra, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u38">
+          <pb n="17286" />
+          <seg>Gracias, presidente. Señoría, debemos tener claro que no hay mayor prevención y protección frente al acoso en las redes sociales que la reducción de los usos tempranos e inadecuados de la tecnología y la prohibición de las redes sociales en menores. Esto es capital y por eso la medida más eficaz, como le he explicado antes, que ha llevado a cabo este Gobierno de la Comunidad de Madrid dentro de sus competencias es la prohibición del móvil en las aulas, que ya se hace desde 2020, una medida que protege a los jóvenes y a los adolescentes del acoso en las redes sociales durante el tiempo que pasan en los colegios. Y, no solo eso, una vez más nos adelantamos al iniciar el proyecto de decreto que regulará por primera vez el uso de dispositivos digitales en colegios para limitar el tiempo de ordenadores y tabletas que se utilizan durante las clases, siempre en función de la edad de los escolares y el curso que estudian. Son medidas que protegen de las posibles exposiciones constantes que pueden darse en las redes sociales.</seg>
+          <seg>Y, por supuesto, vamos más allá, porque el colegio también es una herramienta muy importante y tiene un papel esencial para la detección y la prevención de posibles casos de acoso, y esto se hace gracias a los protocolos de acoso escolar. En estos protocolos, señorías, se recogen las instrucciones que deben desempeñar los centros docentes no universitarios en caso de sospecha de una situación de acoso. En el protocolo se especifica el ciberacoso como un tipo de acoso que se concreta de la siguiente forma: hablan de insultos reiterativos por redes sociales, vejaciones y humillaciones por mensajes de texto o redes sociales, amenazas o coacciones por mensajes de texto o redes sociales, difusión de imágenes o vídeos sin consentimiento y con intención ofensiva y difusión de bulos o rumores insidiosos; esto conlleva la estrecha coordinación con la familia, la derivación del caso a Inspección Educativa y a los servicios sociales, si se precisa.</seg>
+          <seg>En este Gobierno apostamos además por que la vida se viva con respeto y que en aquellos casos en los que se cometan delitos contra otra persona esté siempre el Poder Judicial como garantía de la igualdad ante la ley, pero, evidentemente, no solo se detecta y se previene a través de los protocolos, también es fundamental que los escolares entiendan, a través de la historia y los contenidos del currículo, los retos del mundo actual, y por eso se han añadido en la asignatura Geografía e Historia específicamente los delitos de las redes como parte obligatoria dentro del currículo, así como otros muchos contenidos como pueden ser: la libertad y la igualdad ante la ley y el respeto a los demás, el respeto a las minorías, el fanatismo, las sectas y el terrorismo o las mafias y las bandas juveniles. Estos contenidos ¿por qué son tan vitales? Porque, por un lado, hace que se respete uno mismo y a los demás y, por supuesto, también a través de las redes sociales, así como para entender que muchos de estos males, como decía, están detrás de estas redes. Y la prevención del acoso también pasa, por supuesto, por prevenir la delincuencia de los grupos organizados a través, por ejemplo, de los cursos que llevamos a cabo desde la Dirección General de Juventud, que se imparten en aquellos colegios en los que se</seg>
+          <seg>detecta esta problemática y se enseña cómo se articulan estas bandas juveniles para captar a menores a través de las redes sociales.</seg>
+          <seg>También se previene el acoso en las redes cuando se realiza educación para la salud de los trastornos de la conducta alimentaria y se trata de cómo las redes sociales y el aislamiento del mundo real que producen son sumamente dañinas en la autoestima y en el control de impulsos. Y, por otro lado, recientemente, además de toda esta formación que se da desde los colegios y toda esta prevención y protección, también se ha llevado a cabo una campaña para prevenir de lo nocivo de las redes sociales en jóvenes, en la que se trataba de alertar de que la adicción a las redes sociales distorsiona el sentido de la realidad, puede llegar a destruir las relaciones personales y la vida de cada uno y llega a consumir internamente a la persona utilizando el eslogan “No es lo que consumes, es lo que te devora”, para concienciar de que las redes sociales, incluso a una edad de mayor madurez, pueden ser la causa de grandes problemas.</seg>
+          <seg>Además, como ustedes sabrán, aquí, en la Asamblea, se creó la Comisión de estudio para abordar el uso de la tecnología por parte de la infancia y la adolescencia para poder escuchar a expertos; estamos esperando a que hagan el dictamen final y poder escuchar lo que alertan y aconsejan, que es la prohibición de las redes sociales en menores de edad.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="17287" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u40">
+          <pb n="17287" />
+          <seg>Ya termino. Entonces, ahora lo que queda es que haya una legislación estatal que pueda regular en el marco estatal y que esté a la altura de los tiempos, de lo que los niños y los adolescentes necesitan, que sea rigurosa y que no la invada la ingeniería social. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="17287" />
+          <seg>Gracias, señora directora general. Señor Escudero, le quedan dos minutos veinticinco; tome la palabra.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="17287" />
+          <seg>De verdad, no quiero sonar condescendiente, pero es que sigue sin haberme respondido a nada de lo que le he preguntado; o sea, le he preguntado sobre juventud, y me habla sobre la época educativa en los colegios, donde hay niños menores de edad; hablo de juventud, y solo me habla de medidas educativas, cuando le he reiterado ya dos veces que no se trata solo de medidas basadas en la educación. Si realmente están comprometidos con el acoso, con el odio digital, con el sufrimiento que provoca..., si ustedes realmente quieren hacer algo, pueden hacerlo; no solo tienen las competencias, sino que sea así. Yo vengo a criticar aquí la cuestión cuando creo que es mala, cuando es ineficiente, cuando los usuarios de esos servicios demandan que son insuficientes o escasos, como en este caso inexistente, y luego con valor propositivo.</seg>
+          <seg>Entre nuestras enmiendas a los presupuestos podrán ver la creación de una oficina de odio digital, que permitirá poder afinar qué odio se vierte, en qué nivel se vierte, quién más lo vierte y, sobre todo, cuáles son las víctimas más potenciales. La información es poder y presentar informes sobre delitos de odio y violencia digital permite dirigir campañas específicas de concienciación y de</seg>
+          <seg>sensibilización, ofrecer información necesaria para los procesos de denuncia, de sanción y, sí, de prevención, porque lo que no pueden permitir es que la tecnología se convierta en el refugio del racismo, de la homofobia, la intolerancia y el odio; si es así, demuéstrenlo, y no a mí, sino con datos. Y no hablo de que de aquí a dos o tres años disminuyan los datos de victimización, ¡que estaría genial!, sino que se aumenten los datos en campañas de concienciación, que se establezcan alianzas con empresas tecnológicas; de los datos de las denuncias presentadas también, porque cada denuncia no presentada solo es un grito de desesperación que ustedes y su ineficacia sigue ignorando, y es que la inacción también es una forma de violencia que ustedes mismos están perpetuando. Usted me habla también del post, de cuando ya se tiene el problema. Se ha hablado aquí del proyecto AdCom de la Comunidad de Madrid, de las adicciones a las tecnologías, de las apuestas on line..., pero estamos en lo mismo, eso es el post. Yo hablo de mecanismos de regulación, de prevención, de sanción... (Rumores.).</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="17288" />
+          <seg>¡Ya, ya le veo! (Risas.) Muchas gracias, señor Escudero. Pasamos al punto número cuatro del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-4994/2024 RGEP.20068. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué acciones de coordinación está llevando a cabo la Dirección General de Juventud con la Consejería de Educación, Ciencia y Universidades para fomentar la educación afectivo-sexual de los y las jóvenes de la región? Tome la palabra, por favor.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u44">
+          <pb n="17288" />
+          <seg>Muchas gracias, presidente. Buenas tardes, señora Castilla. ¿Qué acciones de coordinación está llevando a cabo la Dirección General de Juventud con la Consejería de Educación, Ciencia y Universidades para fomentar la educación afectivo-sexual de los y las jóvenes en la región? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="17288" />
+          <seg>Gracias, señora Bonmati. Tiene la palabra la señora Castilla.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u46">
+          <pb n="17288" />
+          <seg>Muchas gracias, presidente. Señoría, en la Comunidad de Madrid la educación afectivo-sexual la imparten quienes la tienen que impartir: profesionales cualificados de los ámbitos educativos y sanitarios, nunca activistas, ni políticos, ni propagandistas de ningún tipo. Y por eso la iniciativa y las competencias están en las consejerías que tienen que estar, en la de Educación y en la de Sanidad, que en esto, en los últimos tiempos, precisamente, colaboran estrechamente con todo tipo de programas formativos, de charlas y talleres.</seg>
+          <seg>A ustedes, entiendo que les duele, como siempre, que estas charlas y talleres no estén en manos de activistas, sino de quienes tienen que estar y que se están dedicando a proteger la infancia y la juventud desde la ciencia y la autoridad de los docentes. Lo que corresponde a la Dirección General</seg>
+          <seg>de Juventud es escuchar a los jóvenes y asegurarse de que esta educación afectivo-sexual se imparta de manera rigurosa, y levantar la voz si no es así. Pero es que es así y me consta que cada día se hace mejor. Lo sé porque yo misma he trabajado como enfermera con personas y jóvenes en situaciones muy difíciles y sé que cada día mejoran los recursos que se ofrecen en todos los ámbitos y en todo tipo de situaciones, desde los recursos de calle hasta las aulas, la necesaria formación de los padres y las campañas de difusión pública. Y fíjese que precisamente yo, por mi profesión, podría estar tentada de arrojarme estas competencias en mi dirección general, pero sería un error, porque estas corresponden -e insisto en que, si se quiere hacer bien, debe ser así- a los profesionales del ámbito sanitario y educativo; cualquier otra cosa sería contraproducente. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="17289" />
+          <seg>Gracias, directora general. Toma la palabra la señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="17289" />
+          <seg>Gracias, presidente. Bueno, pues la verdad es que se equivoca profundamente en su valoración inicial, pero, bueno, vamos a dejarlo pasar.</seg>
+          <seg>Si atendemos a los diferentes planes o acciones que desarrolla el Gobierno regional sobre este asunto, encontramos el programa Saludatuvida, una acción conjunta de la Consejería de Educación y la Consejería de Sanidad y que, según ustedes mismos reseñan, se trata de un programa de prevención y promoción de la salud dirigido a todos los centros educativos de la Comunidad de Madrid, que se lleva a cabo en tres etapas educativas: en segundo ciclo de Educación Infantil, en Educación Primaria y en Educación Secundaria. En el programa se abordan cinco áreas elementales: la alimentación, la actividad física, la salud y el bienestar emocional, la salud afectivo-sexual y la prevención de las adicciones, siendo el objetivo principal fomentar el desarrollo de un buen estilo de vida saludable y el bienestar emocional de la infancia y la adolescencia como parte primordial de una educación integral.</seg>
+          <seg>Le adelanto que el Partido Socialista consideramos que esta iniciativa es muy positiva; sin embargo, una vez más nos parece que carece de ambición en su ejecución, y es que, según los datos de la cuenta general, en el año 2023 han participado solo 402 docentes de 105 centros y se han recibido y atendido a 1.457 consultas a través de un e-mail, un alcance que entendemos muy menor teniendo en cuenta el número de centros educativos del conjunto de la región. En consecuencia, podemos concluir que no se trata de una actividad que busque introducir estos asuntos en el conjunto de las aulas, sino que nos encontramos ante una actividad que podríamos denominar complementaria, ya que pueden o no realizarla los docentes que así lo consideren en las aulas y que les reporta 3 créditos en caso de realizarla. En el Partido Socialista entendemos que la educación afectivo-sexual, así como los demás temas que recoge este programa -la alimentación, la actividad física, el bienestar emocional y la prevención de adicciones-, son asuntos de la suficiente entidad como para que su tratamiento fuera obligatorio en todas las etapas educativas y en todas las aulas y no quedara, por tanto, a la consideración de crear conciencia de hábitos saludables por parte del profesorado.</seg>
+          <seg>Y centrándonos en el asunto sobre el que estamos preguntando, consideramos que dar información y formación sobre cuestiones afectivo-sexuales es imprescindible tanto desde una perspectiva sanitaria como desde una perspectiva relacional. En noviembre del año pasado sacaron una</seg>
+          <seg>campaña para fomentar el uso del preservativo dirigida a jóvenes y a adolescentes. Nuevamente le muestro nuestro apoyo a este tipo de campañas que buscan la prevención de infecciones de transmisión sexual y de embarazos no deseados, pero también le indicamos que creemos que la sexualidad no puede abordarse exclusivamente desde una perspectiva profiláctica, de ahí que recalquemos la importancia de una educación afectivo-sexual mucho más integral. Lo mismo podemos decir del curso El placer de una sexualidad saludable, impulsado por la Escuela Madrileña de Salud. En primer lugar, esta acción no está dirigida específicamente a jóvenes y adolescentes en las aulas, sino que está dirigida a la población en general. En cualquier caso, hablemos un poquito de este curso. Acumula un total de 511 alumnos a lo largo de los tres años que lleva desarrollándose, es decir, una media de 170 personas por año. Y les reitero que está dirigido al público en general, así que 170 personas por año no parece un dato muy exitoso; tampoco lo es que solo el 52 por ciento de estas personas matriculadas acaben dicha formación. Como ya hemos indicado en otras ocasiones, la sexualidad alberga aspectos complejos que solo a través de la educación afectivo-sexual se pueden comprender; abordar la identidad y su diversidad, el autoconocimiento, las emociones, el deseo mutuo, el consentimiento y tantos otros aspectos indispensables exigen tiempo. Por eso, una campaña o un taller puntual consideramos que son insuficientes. La educación, por tanto, es un instrumento clave para prevenir el acoso y las agresiones sexuales, así como la violencia de género; además nos permite dotar a los más pequeños de las herramientas para defenderse de potenciales amenazas en este campo.</seg>
+          <seg>Me atrevo a afirmar que todos los grupos políticos, con independencia de nuestra ideología, coincidimos en la seria preocupación porque cada vez se adelante más la edad a la que los menores acceden al porno y demás contenidos explícitos, principalmente a través de internet; este acceso condiciona sus relaciones presentes y futuras, comprometiéndolas gravemente en muchos casos y quebrando su bienestar y desarrollo. Por todo esto es importante que interioricemos que o la escuela habla de salud sexual a los niños y a los jóvenes o la pornografía será su escuela.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="17290" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u50">
+          <pb n="17290" />
+          <seg>En este sentido, entendemos que su Dirección General de Juventud puede y debe cumplir un papel fundamental junto con las consejerías de Educación y de Sanidad.</seg>
+          <seg>Y una última cuestión. El Partido Socialista les instamos a implementar estas acciones en todos los centros educativos, en todos los cursos y acciones formativas, para dar las herramientas emocionales suficientes a todos los jóvenes de la región. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="17290" />
+          <seg>Gracias, señora Bonmati. Directora general, tres minutos dieciséis.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u52">
+          <pb n="17290" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Respecto de lo que acaba de decir cabe destacar varias afirmaciones. La educación para la salud, incluida la afectivo-sexual, es un contenido transversal con el que, entre otros, los centros complementan el currículo de todas las materias. Esto se recoge en el artículo 12.3 del Decreto 65/2022, que dice lo siguiente: “En todo caso se fomentará de manera transversal la educación</seg>
+          <seg>para la salud -y específica-, incluida la afectivo-sexual, la formación estética, la educación ambiental y para el consumo, la educación vial, los derechos humanos, el respeto mutuo y la cooperación entre iguales”. Por tanto, es de carácter obligatorio, pues está recogido en la norma que regula los contenidos educativos para todos, por lo que efectivamente ya está regulado en base a una norma y es obligatorio que todos los colegios de la Comunidad de Madrid impartan este tipo de formación.</seg>
+          <seg>Como le venía diciendo, lo que más nos importa, por encima de todo, es que se haga bien. Y para que no se instrumentalice la sexualidad y la educación sexual de los jóvenes esta debe impartirse siempre a partir de la primera adolescencia, durante la adolescencia y la juventud, con un contenido adecuado a cada una de las etapas vitales, pero nunca antes; nunca debe hacerse en la infancia esta educación afectivo-sexual, porque si no caeremos en lo que sus señorías de la izquierda pretenden y es un medio de convertir la educación sexual en una pretendida autodeterminación sexual, en cómo se han de tener relaciones personales, según su pensamiento, o en una iniciación a la masturbación temprana vestida de autoexploración y curiosidad. Por lo que creo firmemente en que hay que hacer una formación afectivo-sexual, pero esta tiene que ser adecuada a las etapas vitales que se viven.</seg>
+          <seg>Además esta educación deberá tener como pilar fundamental el respeto a la intimidad de uno, sin trivializar nunca las prácticas sexuales, y para ello debe hacerse desde el mayor cuidado y rigurosidad, teniendo siempre en cuenta el papel que la familia ejerce en los menores cuando hablamos de lo más personal de cada uno. También, como usted bien ha dicho, se deben tratar las enfermedades de transmisión sexual, que son capitales debido al gran aumento que se está produciendo en la población joven; también tratar la maternidad y la paternidad como parte de esta educación; hablar de la libertad, de la convivencia y la pluralidad de todos, y también es esencial hablar de las drogas y de todo el daño que producen en las relaciones con el otro y en las sexuales; la prevención y el abordaje del chemsex y del daño que el mal uso de las redes sociales tiene en la percepción de la sexualidad en jóvenes y adolescentes.</seg>
+          <seg>A todo esto cabe añadir la gran labor que se realiza desde la Dirección General de Salud Pública para la prevención de enfermedades de transmisión sexual, así como la asistencia y educación que se realiza a través del magnífico centro Sandoval, que lleva ya setenta y cinco años luchando contra esta epidemia, por lo que, debido al aumento de estas enfermedades de transmisión sexual, el Gobierno de la Comunidad de Madrid, como bien sabrán, se ha puesto a la altura del problema y, además de aumentar el horario de atención en Sandoval, va a abrir otros dos centros más, uno en la zona sur de la región, que fue inaugurado el pasado mes de noviembre, y un segundo en la calle Andrés Mellado, que se abrirá a lo largo de 2025; todo esto hace que la educación sexual se mantenga fuera de toda posible manipulación, una educación sexual a una edad adecuada que proteja a la infancia y que no socialice lo más íntimo de cada uno, que es la sexualidad y las relaciones íntimas con el otro. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="17291" />
+          <seg>Gracias, directora general; muchas gracias por acudir a la llamada de esta comisión, le deseamos felices fiestas, y nos veremos en febrero. Para el siguiente punto del orden del día vamos a llamar a la señora María José Piccio-Marchetti Prado, directora general de Vivienda y</seg>
+          <seg>Rehabilitación de la Comunidad de Madrid; tome asiento donde los invitados. (Pausa.) Gracias; bienvenida, directora general.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-4997/2024 RGEP.20071. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué acciones de coordinación está llevando a cabo la Dirección    General      de   Juventud     con    la   Consejería     de   Vivienda,     Transportes      e Infraestructuras para fomentar el acceso al alquiler de vivienda entre la población joven? Tome la palabra, por favor.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u54">
+          <pb n="17292" />
+          <seg>Gracias, presidente. Buenas tardes, directora general. Quería preguntarle qué acciones de coordinación está llevando a cabo la Dirección General de Juventud con la Consejería de Vivienda, Transportes e Infraestructuras para fomentar el acceso al alquiler de viviendas entre la población joven.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="17292" />
+          <seg>Gracias, señora Bonmati. Directora general, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-vivienda-y-rehabilitacion-piccio-marchetti-prado" ana="#guest #turno.intervencion" xml:id="u56">
+          <pb n="17292" />
+          <seg>Buenas tardes. En contestación a su pregunta, le indico que la Comunidad de Madrid viene realizando un importante esfuerzo para facilitar el acceso de los ciudadanos a la vivienda en condiciones asequibles y adaptadas a sus necesidades. Todas las políticas que lleva a cabo el Gobierno de la Comunidad de Madrid se hacen en coordinación con todas las consejerías y, en concreto, en materia de juventud se han adoptado múltiples medidas, entre ellas las destinadas a facilitar el acceso al alquiler de vivienda por parte de la población joven de la Comunidad de Madrid como forma, fundamentalmente, de fomentar su emancipación. Dentro de estas medidas podríamos destacar, en primer lugar, las destinadas a incrementar la oferta de vivienda disponible y el refuerzo de la seguridad jurídica como mejor manera de reducir los precios. Destacan el plan Vive, que está permitiendo la puesta en el mercado de 8.500 viviendas con alquileres asequibles, con precios inferiores a los medios del mercado, al que se sumarán 2.000 nuevas viviendas adicionales destinadas exclusivamente a jóvenes correspondientes al plan Vive, que supondrá un total de 10.500 nuevas viviendas en alquiler asequible. Y también destaca el plan Alquila, como servicio de intermediación en el alquiler de la Comunidad de Madrid, sin coste ninguno para los jóvenes y que ofrece seguros de impago de renta gratuitos y asistencia jurídica para los arrendatarios, para facilitar así la firma de los contratos de alquiler con toda la información necesaria y con todas las garantías por parte de los jóvenes.</seg>
+          <seg>En segundo lugar, un grupo de medidas destinadas a reducir el impacto de la renta en forma de ayudas directas, como son las ayudas al alquiler para jóvenes, que se convocan anualmente y que permiten el pago de hasta el 50 por ciento de la renta, así como el, que tiene una cuantía de 250 euros mensuales durante dos años. Ambas son bono alquiler joven compatibles y no pueden superar el 75 por ciento de la renta.</seg>
+          <seg>Y, finalmente, quiero destacar el tercer grupo de medidas: importantes bonificaciones y deducciones fiscales ligadas a las cantidades pagadas en concepto de alquiler de vivienda. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="17293" />
+          <seg>Gracias, directora general. Señora Bonmati, tome la palabra.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="17293" />
+          <seg>Gracias, presidente. Efectivamente, el plan Alquila y el plan Vive son dos de los programas de los que siempre sacan pecho. En esta ocasión me gustaría profundizar un poco más en el primero. Según las palabras del Gobierno de Ayuso, el plan Alquila pretende fomentar el alquiler de vivienda de la Comunidad de Madrid a través de la intermediación para facilitar el acceso de los ciudadanos a la vivienda en condiciones asequibles y adaptadas a sus necesidades, atendiendo especialmente a determinados colectivos, entre los que se encuentran los jóvenes. Hasta aquí lo que ustedes dicen.</seg>
+          <seg>Pero vayamos a la realidad. Ustedes esperaban que por este programa se inscribieran 3.000 viviendas en el conjunto de la Comunidad de Madrid, por cierto, una cifra absolutamente ridícula si lo que se pretende es aliviar el precio del alquiler; pero es que, de esas 3.000 viviendas, en el año 2023 solo consiguieron que finalmente se inscribieran 836. Resulta curioso que en la cuenta general se intente justificar que esta desviación a la baja entre la previsión de las viviendas inscritas y los nuevos contratos viene fundamentalmente motivada por el incremento de los alquileres para uso turístico, y le digo que resulta curioso porque hablan de la proliferación de pisos turísticos como si este fenómeno fuera producto de una fuerza de la naturaleza y no de lo que es, que es fruto de sus políticas. Para ustedes, la vivienda es, en el mejor de los casos, un bien de mercado susceptible de explotación y rentabilidad económica y, en el peor de los casos, un bien básico para su política de especulación; en cualquier caso, lo que está claro es que para ustedes lo que no es la vivienda es un derecho.</seg>
+          <seg>El otro motivo que argumentan es la aprobación de la Ley 12/23, de 24 de mayo, por el derecho a la vivienda, que, según ustedes, ha ocasionado un marco de inseguridad jurídica para los propietarios, reticentes a poner en el mercado de alquiler sus inmuebles. Y aquí les ciega una vez más su confrontación con el Gobierno de España. Pero, pese a lo que digan, los datos les desmienten, ya que la ley estatal se aprobó en el año 2023. Si fuera cierto lo que dicen, se vería una variación respecto del año anterior. Y lo cierto es que, de nuevo, si nos vamos a los datos de la Intervención General, comprobamos que en el año 2022, cuando no había ley estatal, ustedes consiguieron que 832 viviendas se inscribieran en este plan, y ya con la ley aprobada han conseguido 836. ¿Dónde está la inseguridad de la que hablan? Más aún, ¿dónde está la inseguridad de una ley que ustedes no aplican por levantarse en rebeldía?</seg>
+          <seg>Otra muestra de su desinterés es que en el borrador de presupuestos que han presentado ya ni siquiera esperan a que estas 3.000 viviendas se inscriban, sino que han reducido drásticamente este indicador, ya solo esperan poder contar con 1.200 viviendas, y es que, cuando se disipa el humo de sus anuncios, la realidad que queda es esta. ¿Puede indicarnos a qué se debe esta reducción de previsión cuando el número de solicitantes es cada vez mayor?</seg>
+          <seg>Pero continuemos. Señalan que el plan Alquila supone una rebaja respecto a los precios de mercado; pero esto no es que no sea cierto, es que directamente es mentira. Pongamos algunos ejemplos sacados de la web ayer mismo: en Colmenar Viejo, el precio medio es de 1.100 euros; en Barajas y Tetuán, 1.200; en Hortaleza, 1.300; en Arganzuela, 1.400; en Carabanchel, 1-600, o los 1.800 en Chamartín o en Las Rozas. ¿Qué me dice de un piso de 35 metros cuadrados por 1.250 en Chamberí o de 77 metros cuadrados por 2.500 euros en Carabanchel? ¿Considera que estos precios son asequibles para facilitar la emancipación del conjunto de los jóvenes de la región?</seg>
+          <seg>Por otro lado, esperaban 18.000 solicitantes, pero solo en el año 2023 se inscribieron casi 40.000 personas. ¿Van a hacer algo para ayudar realmente a los jóvenes a poder emanciparse? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="17294" />
+          <seg>Gracias, señora Bonmati. Tome la palabra, directora general; le quedan dos minutos cincuenta y cuatro segundos.</seg>
+        </u>
+        <u who="#directora-general-de-vivienda-y-rehabilitacion-piccio-marchetti-prado" ana="#guest #turno.duplica" xml:id="u60">
+          <pb n="17294" />
+          <seg>Bien, pues voy a tratar de contestarle a todas las cuestiones que usted ha señalado. En primer lugar, en relación con la Ley 12/2023, por el acceso a la vivienda, por los datos que también se han ofrecido en otra intervención anterior, desde su entrada en vigor en mayo de 2023, se ha reducido en torno a un 30 por ciento la oferta de viviendas en alquiler y ha producido que gran parte de estas viviendas se deriven al mercado del alquiler temporal o a pisos turísticos para poder ir contra la limitación de precios que ha establecido esta ley y, sobre todo, para luchar contra la inseguridad jurídica que ha generado para muchos propietarios. Y precisamente por eso la Comunidad de Madrid hemos reforzado nuestro plan Alquila incluyendo medidas adicionales, ampliando las coberturas de los seguros de impago de dos a tres años, para que puedan llegar a más jóvenes; además, incluyendo un seguro de hogar, que estamos tramitando, para generar confianza en los propietarios, y eliminando el coste que tiene para de esta manera poder incorporar cada vez más viviendas a las que se ofrecen en alquiler. Además ofrecemos la mediación del consejo arbitral para poder recuperar con más facilidad las viviendas en caso de impago. Y se puso en marcha el año pasado un nuevo plan Alquila Comparte para generar también y posibilitar el alquiler por habitaciones en condiciones de seguridad jurídica. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="17294" />
+          <seg>Gracias, directora general. Un minuto tres, señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u62">
+          <pb n="17294" />
+          <seg>Muchas gracias, presidente. Señora directora general, no aplican la ley estatal; entonces, todo lo demás que me ha contado..., pues, bueno, me resulta un poco fantasioso, la verdad. En cualquier caso, está muy bien, porque vamos pasando ya de compartir piso, la posibilidad de emanciparse, a ya ir a un plan alquila de habitaciones, que, como ambición pública, la verdad es que, ya digo, es todo un hit, ¿no?</seg>
+          <seg>Lo cierto es que como política de vivienda el Partido Popular solo entiende el ladrillazo; su única propuesta es la liberalización del suelo. Lo que está claro es que Madrid es lugar para inversores inmobiliarios, pero no para los madrileños y las madrileñas. En este sentido, la demanda se incrementa año tras año sin que ustedes hagan otra cosa que aprobar la enésima modificación de la Ley del Suelo.</seg>
+          <seg>La necesidad de vivienda sigue aumentando año tras año mientras el Gobierno de Ayuso pone la alfombra a los especuladores extranjeros.</seg>
+          <seg>No tengo nada más que decir, salvo que felices fiestas a todos y que paséis un buen final de año. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="17295" />
+          <seg>Gracias, señora Bonmati; ha consumido todo su tiempo. Y a la directora general le queda un minuto dieciséis.</seg>
+        </u>
+        <u who="#directora-general-de-vivienda-y-rehabilitacion-piccio-marchetti-prado" ana="#guest #turno.duplica" xml:id="u64">
+          <pb n="17295" />
+          <seg>En primer lugar, respecto a lo que usted ha señalado, no le quepa a usted ninguna duda de que este Gobierno aplica la ley de vivienda en todos sus términos, porque si algo nos caracteriza es que cumplimos la ley en todos sus artículos.</seg>
+          <seg>En segundo lugar, son muchas las medidas que tiene este Gobierno destinadas a incrementar la oferta de vivienda y a facilitar el acceso a ella. El plan Alquila Comparte es una parte del plan Alquila para fomentar la seguridad jurídica en el mercado del alquiler, pero nuestras principales medidas se dirigen, como ya he indicado, a incrementar la oferta, con más de 10.500 viviendas en alquiler asequible, viviendas de gran calidad y con precios muy inferiores a los del mercado, además de ofrecer ayudas directas al alquiler.</seg>
+          <seg>Quiero también mencionar, a pesar de que no se relaciona con el contenido de la pregunta y se ha comentado en una intervención anterior, que otra medida es posibilitar el acceso a los jóvenes a la vivienda en compra con el plan Mi Primera Vivienda, en el que ofrecemos hipotecas por hasta el cien por cien del importe de la casa a la que quieran acceder los jóvenes; hay ya convenio firmado con más de ocho entidades bancarias y ya se ha beneficiado a más de 3.000 jóvenes de nuestra región. Estas son parte de las medidas que tenemos en marcha y no dejaremos de implantar ninguna de las que pueda fomentar el acceso a la vivienda de nuestros jóvenes. Muchas gracias, y feliz Navidad.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="17295" />
+          <seg>Gracias, directora general; simplemente agradecerle su asistencia a esta comisión, y el próximo año, si tenemos el placer de tenerla aquí invitada, pues la recibiremos igual.</seg>
+        </u>
+        <u who="#directora-general-de-vivienda-y-rehabilitacion-piccio-marchetti-prado" ana="#guest #turno.duplica" xml:id="u66">
+          <pb n="17295" />
+          <seg>Muchas gracias, y encantada de venir.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="17295" />
+          <seg>Y, al resto de señorías, lo dicho anteriormente, feliz Navidad, santa Navidad a todos, que nos traiga salud, que es lo más importante, y nos vemos en las otras comisiones o en el pleno. Gracias. (Pausa).</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.replica" xml:id="u68">
+          <pb n="17295" />
+          <seg>¡Una pregunta!</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="17295" />
+          <seg>¡Uy, es verdad, el punto número seis, de ruegos y preguntas!</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>Ruegos y preguntas</head>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u70">
+          <pb n="17296" />
+          <seg>Simplemente comentar que, como la Mesa de la Asamblea nos ha censurado una comparecencia para que a esta comisión venga un representante de Revuelta para contarnos la actividad de los jóvenes madrileños en Valencia, pues les invitamos a todos a un acto que tendremos aquí, a las 5 de la tarde, donde van a venir a contarlo.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="17296" />
+          <seg>Vale; de todas maneras, señor Gallardo, le aseguro que en esta comisión no se ha activado ninguna comparecencia de la gente de Revuelta, ¿vale? Simplemente era eso. Muchas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 16 horas y 34 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
