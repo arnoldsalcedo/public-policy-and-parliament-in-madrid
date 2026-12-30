@@ -1,0 +1,619 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-09-15-comision-de-presidencia-justicia-y-administracion-local-562" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 562, Comisión de Presidencia, Justicia y Administración Local, 2025-09-15 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Presidencia, Justicia y Administración Local</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Presidencia, Justicia y Administración Local, 2025-09-15</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="113" xml:lang="es">113 intervenciones</measure>
+        <measure unit="words" quantity="12016" xml:lang="es">12016 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 562</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-09-15">2025-09-15</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="8">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="8">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="107">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="155">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="113">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Presidencia, Justicia y Administración Local</name>
+          <date when="2025-09-15">2025-09-15</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 15 horas y 35 minutos).</note>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Muy buenas tardes a todos. Se abre la sesión. Señorías, vamos a dar comienzo a la comisión y, antes de empezar con el primer punto del orden del día, como siempre, solicito a los portavoces que nos trasladen si hay alguna sustitución. Por parte del Grupo Parlamentario Vox no hay ninguna...</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Buenas tardes. Ninguna, presidenta. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Por parte del Grupo Parlamentario Socialista.</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Ninguna. Buenas tardes.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Tampoco. Por parte del Grupo Parlamentario Más Madrid. (Pausa.) Tampoco. Y por parte del Grupo Parlamentario Popular (Pausa.) Tampoco.</seg>
+          <seg>Muy bien. Entonces, como cuestión preliminar, propongo a la comisión alterar el orden del día a fin de que las dos preguntas que van a ser sustanciadas por el viceconsejero de Presidencia puedan pasar al primer y segundo lugar, toda vez que él, al tener, como todos los lunes, la reunión preparatoria del Consejo de Gobierno, tiene más prisa por salir; con lo cual, es una alteración solamente en el orden de las preguntas.</seg>
+          <seg>Y, antes de pasar al primer punto del orden del día y de conformidad con el artículo 196, les recuerdo que el tiempo máximo para la tramitación de una pregunta es de diez minutos a repartir entre el diputado autor de la pregunta y el representante del Gobierno que la contesta, teniendo así cinco minutos cada uno, aunque sé que no es necesario, pero bueno, el verano a veces hace estragos. Muy bien, pues, ilustrísimo señor don José Antonio Sánchez Serrano, viceconsejero de Presidencia y Administración Local, bienvenido una vez más a esta comisión. Y pasamos a sustanciar la primera pregunta del ilustrísimo señor don Pablo José Padilla Estrada, del Grupo Parlamentario Más Madrid.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-595/2025 RGEP.1775. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo José Padilla Estrada, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Considera que, en lo que llevamos de legislatura, la publicidad institucional de la Comunidad de Madrid ha logrado sus objetivos? Cuando quiera, señoría, tiene la palabra.</head>
+        <u who="#padilla-estrada" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Muchas gracias, presidenta. Queríamos saber si considera que la inversión de publicidad institucional de la Comunidad de Madrid está cumpliendo sus objetivos. Queríamos saber qué objetivos se han planteado ustedes y si usted está de acuerdo con las palabras que dijo la presidenta Ayuso en el año 2019, asegurando que la publicidad institucional estaría regida por criterios de servicio público, que utilizaría criterios claros y que se repartiría en base a la audiencia</seg>
+          <seg>y no a dedo. Además, aseguró que se reduciría la inversión. Los últimos datos que nosotros tenemos corroboran que esto es radicalmente falso: ni se ha reducido el importe de la inversión en materia de publicidad institucional ni se ha repartido por criterios de audiencia, sino que se ha repartido en base a la afinidad de los diferentes medios de comunicación con el proyecto político de Isabel Díaz Ayuso. Así que me gustaría que contestara a si cree que se están cumpliendo los objetivos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="25710" />
+          <seg>Muchas gracias. Para su contestación tiene la palabra, en representación del Gobierno, el ilustrísimo señor don José Antonio Sánchez Serrano, viceconsejero; cuando quiera.</seg>
+        </u>
+        <u who="#viceconsejero-de-presidencia-y-administracion-local-sanchez-serrano" ana="#guest #turno.intervencion" xml:id="u8">
+          <pb n="25710" />
+          <seg>Gracias, presidenta. Gracias a todas las señorías por, una vez más, dejarme alterar el orden del día, por permitir que pueda ausentarme lo antes posible para ir a esa preparatoria del Consejo de Gobierno. Y gracias, señor Padilla, por su pregunta.</seg>
+          <seg>Creo que es la segunda vez que vengo a hablar de publicidad institucional, también a otra pregunta de su señoría. Creo que en la anterior ocasión -si no recuerdo mal- hablamos del reparto de criterios en la adjudicación de ese contrato y probablemente me repita en algunas de las cosas que dije en esa pregunta anterior. Empiezo contestando a su pregunta final: sí, estoy de acuerdo totalmente con esas palabras de la presidenta, y le voy a repetir algo que usted ha dicho en su pregunta y que ya le dije la otra vez, y vuelvo a repetirle que aquí no se reparte por afinidad política ninguna publicidad institucional. La publicidad institucional, como sabe su señoría, es un instrumento al servicio público, de servicio público, que permite informar a los ciudadanos de todos los recursos, servicios y derechos que la Comunidad de Madrid desde su Gobierno pone a su disposición. Todas las campañas que hacemos de publicidad institucional responden a esos criterios de utilidad pública y su planificación -como creo que le dije en la anterior ocasión- se realiza bajo criterios técnicos que suelen estar instaurados y son habituales en el mercado publicitario. Si me permite su señoría, le diré que, por ejemplo, en el ámbito cultural se han difundido programaciones de los Teatros del Canal o de festivales internacionales que sitúan a Madrid como un referente de las artes escénicas y musicales. En Turismo, la consejería competente lanza campañas de promoción, tanto del mercado nacional como del internacional. Los datos de llegadas de visitantes, que como sabe baten récords año tras año, avalan la publicidad, que está siendo efectiva y que está contribuyendo directamente al crecimiento económico y al empleo. En esto estoy seguro de que su señoría coincide conmigo. En el área de Familia y Asuntos Sociales, se han desarrollado campañas de concienciación contra la violencia sexual, que yo creo que también es muy interesante dar a conocer todo esto a los ciudadanos; de difusión de nuevos servicios, como la teleasistencia avanzada, que permite que miles de madrileños puedan conocer y solicitar este tipo de prestaciones para mejorar la calidad de vida. En medio ambiente, por ejemplo, campañas de reciclaje, de economía circular o de los distintos planes Renove, que son fundamentales, como sabe, para que la ciudadanía participe en esa sostenibilidad y ahorro energético. En Sanidad, las campañas como el Plan Regional contra las Drogas o el Plan de Prevención de Infecciones de Transmisión Sexual, o de Promoción de Hábitos Saludables. Todo ello repercute directamente en la salud pública. En Educación</seg>
+          <seg>y Digitalización, se difunde la oferta de cursos de formación, de iniciativas para fomentar el buen uso de las tecnologías, mejorando la capacidad de la población en competencias claves para el futuro.</seg>
+          <seg>Como puede comprobar, señoría, todas estas campañas lo que buscan no es otra cosa que informar, prevenir, sensibilizar y facilitar el conocimiento a todos los ciudadanos. Todas estas acciones, además, como ya le dije en la anterior ocasión, se someten a los principios de transparencia y control, están en el Portal de Transparencia, que me consta que usted observa con cautela muy habitualmente, y están publicados ahí no solo todos los gastos, sino también el desglose, “campaña”, el “planes de medios”. Y en el Portal de Contratación, como su señoría sabe, están también todas las adjudicaciones, donde cualquier ciudadano puede consultar cómo, cuándo y en qué condiciones adjudican los contratos.</seg>
+          <seg>En definitiva, la publicidad institucional de la Comunidad de Madrid, respondiendo a su pregunta, ha logrado sus objetivos en lo que llevamos de legislatura para nosotros, para el Gobierno, que es informar a los ciudadanos, dar a conocer servicios y derechos, proteger la salud y la seguridad, fomentar la cultura, el turismo y hacerlo siempre con rigor, profesionalidad y total transparencia. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="25711" />
+          <seg>Muchas gracias, viceconsejero. En su turno de réplica, tiene la palabra el ilustrísimo señor don Pablo José Padilla Estrada.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u10">
+          <pb n="25711" />
+          <seg>Gracias, presidenta. Si usted está de acuerdo con las palabras que dijo Isabel Díaz Ayuso en 2019, con lo que no estará de acuerdo es en cómo está funcionando a día de hoy el reparto de la publicidad institucional en la Comunidad de Madrid. Usted me asegura que el objetivo es que los ciudadanos estén informados y dar a conocer los servicios y los derechos. Entonces, ¿por qué ustedes dedican más dinero a medios que tienen poca audiencia que a los medios que más audiencia tienen? Usted asegura que son transparentes. Bueno, pues varios periodistas tienen que hacer un trabajo bastante concienzudo para tener que desglosar 4.284 pagos, 94 archivos, 63 campañas. Y desde aquí agradecer a los periodistas Ignacio Carrascón y Sergio Sanguiao, de infoLibre, y también a Yago Álvarez, de El Salto, que han hecho un trabajo expeditivo de ir mirando gasto a gasto.</seg>
+          <seg>Pero usted me aseguraba que la Comunidad de Madrid no reparte dinero por afinidades, sino que lo hace por cuestiones técnicas. Entonces, explíquenos por qué el periódico más leído, con más tirada de este país, o la radio con mayor difusión tienen menos inversión que la radio que tiene menos audiencia. Se lo digo abiertamente: si la SER tiene 4,2 millones de oyentes y la COPE 3,4 millones de oyentes, es decir, la SER tiene un 17,49 por ciento más de audiencia, ¿cómo puede ser que la COPE tenga únicamente un 3,4 por ciento menos de ingresos publicitarios por parte de la Comunidad de Madrid? Si vamos a El País, ocurre un poco parecido: imagínese que El País tiene menos inversión publicitaria de la Comunidad de Madrid que El Mundo, cuando tiene un 71,73 por ciento más de audiencia en papel. Permítame sospechar que la Comunidad de Madrid, además de utilizar algún criterio técnico, porque sería un poco desajustado que le dieran todo el dinero a El Debate, que eso ya lo hacen invitándole a la tertulia de Telemadrid, ustedes, además de utilizar algunos criterios técnicos, utilizan el criterio de la afinidad, y por eso Radio Intereconomía, que no está ni siquiera entre las treinta emisoras</seg>
+          <seg>más escuchadas de este país, recibe 200.000 euros de la Comunidad de Madrid, o por eso medios cuya línea editorial no gusta a la señora Ayuso, no gusta al Gobierno de la Comunidad de Madrid, porque son progresistas, quedan totalmente excluidos del reparto de la publicidad institucional aunque tienen más publicidad que otros medios pequeños y, además, que otros medios truchos de derecha y de extrema derecha que reciben más dinero. Mire, le voy a poner otro ejemplo de un medio de corte progresista que no se ve excluido del reparto de publicidad institucional de la Comunidad de Madrid, que es El Diario: recibe 83.000 euros de publicidad institucional. ¿Y sabe cuánto recibe El Debate? 175.000. ¿Sabe cuánto recibe el Vozpópuli? 176.000. Y eso que El Diario tiene no le voy a decir más audiencia, sino sustancialmente más audiencia que estos medios. Si ahora me va a responder respecto al reparto de la publicidad institucional del Gobierno de España, ya le adelanto que a mí me parece mal que no haga público el desglose, pero lo que sí le digo es que invierte muchísimo menos que la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="25712" />
+          <seg>Muchas gracias. Es su turno de dúplica, señor viceconsejero; cuando quiera, tiene la palabra.</seg>
+        </u>
+        <u who="#viceconsejero-de-presidencia-y-administracion-local-sanchez-serrano" ana="#guest #turno.duplica" xml:id="u12">
+          <pb n="25712" />
+          <seg>Gracias, presidenta. Decía su pregunta que si estaba de acuerdo con los objetivos que había logrado la publicidad institucional y yo me ciño a lo que me quería preguntar: para nosotros, sí están logrados los objetivos. Y en su réplica lo que hace es decirme un montón de medios -que yo no sé si he apuntado todos-, como El Mundo, ABC, El País, la SER, Intereconomía, El Diario, El Debate, Vozpópuli, entre otros, entre los que la Comunidad de Madrid ha repartido dinero, inversión para dar esa publicidad institucional. Como veo que no está de acuerdo con el dinero que se reparte a cada medio, lo que sí podemos decir es que la Comunidad de Madrid es plural y no cierra la publicidad a ningún medio porque no sea de sus ideas; para nosotros la publicidad institucional de la Comunidad de Madrid no se está utilizando con fines partidistas, sino con fines de servicio público, y a los medios a los que usted hace referencia me remito.</seg>
+          <seg>Las campañas que lanzamos, desde la prevención de adicciones hasta la concienciación en materia medioambiental y la difusión de teleasistencia, son campañas que afectan directamente al día a día a los ciudadanos y no a la promoción de ningún partido político. Además, como le he explicado, el Gobierno regional no decide -se lo expliqué en la anterior ocasión- a qué medios se adjudican los espacios públicos; esta labor corresponde a las agencias especializadas seleccionadas por un proceso abierto y competitivo, con criterios técnicos objetivos, como ya le respondí la otra vez, y bajo la fiscalización de los órganos de control.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="25712" />
+          <seg>Viceconsejero, su tiempo ha concluido.</seg>
+        </u>
+        <u who="#viceconsejero-de-presidencia-y-administracion-local-sanchez-serrano" ana="#guest #turno.duplica" xml:id="u14">
+          <pb n="25712" />
+          <seg>Acabo. Muchas gracias, presidenta.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="25712" />
+          <seg>Para su segundo turno de réplica, tendría cincuenta segundos.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="25713" />
+          <seg>Gracias, presidenta. Sí, sí, la Comunidad de Madrid excluye a medios de comunicación del reparto de la publicidad institucional por motivos ideológicos. Es así. Igual que ustedes dan más dinero a ESdiario, Estado de Alarma o El Debate, porque son afines y le bailan el agua a la señora Ayuso, hay otros medios a los que, como son progresistas, ustedes no les dan dinero.</seg>
+          <seg>Y la última pregunta. Yo no sé si usted se ha dado cuenta, pero en verano hemos visto múltiples noticias que hablaban sobre el look de la señora Ayuso: que si llevaba unos pantalones que conjugaban bien con su camiseta, unas zapatillas... Se lo digo, ¿eh?: el tercer medio que más dinero recibe de la Comunidad de Madrid, 20 Minutos, en verano ha hecho seis noticias hablándonos del maravilloso look de Isabel Díaz Ayuso. Si eso no es comprar voluntades y eso no es repartir dinero por afinidades políticas, que venga aquí Ayuso y lo vea. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="25713" />
+          <seg>Muchas gracias. Pasamos a sustanciar la siguiente pregunta, también para el viceconsejero de Presidencia y Administración Local.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-4046/2025 RGEP.18028. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo José Padilla Estrada, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué criterios ha utilizado para la elaboración del DECRETO 59/2025, de23 de julio? Es igualmente del ilustrísimo señor don Pablo José Padilla Estrada, del Grupo Parlamentario Más Madrid. (Rumores.) ¿La va a sustanciar el señor Martínez? (Pausa.) Muy bien.</head>
+        <u who="#martinez-abarca" ana="#regular #turno.intervencion" xml:id="u18">
+          <pb n="25713" />
+          <seg>Sí, preguntamos por los criterios que han llevado al decreto que han aprobado, lógicamente en verano, para poner un sueldo a los expresidentes, a la expresidenta, y a los exconsejeros una vez cesen. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="25713" />
+          <seg>Muchas gracias. Tiene la palabra, para su contestación y en representación del Gobierno, el ilustrísimo señor don José Antonio Sánchez Serrano. Cuando quiera, viceconsejero.</seg>
+        </u>
+        <u who="#viceconsejero-de-presidencia-y-administracion-local-sanchez-serrano" ana="#guest #turno.intervencion" xml:id="u20">
+          <pb n="25713" />
+          <seg>Gracias, presidenta. Gracias, señoría, por su pregunta. Lo primero que hoy conviene recordar es un dato que seguro que su señoría conoce bien, y es que Madrid y Cantabria eran las únicas comunidades autónomas que no tenían regulación en esta materia y este vacío -creo que estará de acuerdo conmigo- no era razonable. Por eso la Comunidad de Madrid, efectivamente, ha aprobado, el 23 de julio, el Decreto 59/25, que ya lo debatimos con su señoría y que, de hecho, Más Madrid hizo algunas enmiendas en la ley anterior que aprobamos el año pasado, a finales del año pasado, que regula, este decreto, el régimen aplicable a los miembros del Consejo Gobierno tras su cese. La exposición de motivos del decreto creo que lo dice con bastante claridad: se trata de una norma necesaria por razones de interés general, de seguridad jurídica y de proporcionalidad. Por eso, quizá le</seg>
+          <seg>dé una pista que los criterios a los que usted se refiere en su pregunta los hemos regulado con precisión: ¿qué medios se ponen a disposición de quienes han ejercido la máxima representación institucional de la Comunidad de Madrid?, ¿durante cuánto tiempo y con qué limitaciones? Y todo ello, obviamente, lo hemos hecho con arreglo a los principios de necesidad, proporcionalidad, transparencia y eficiencia. ¿Qué significa esto en la práctica? Pues mire, primero, que los expresidentes tendrán medios materiales y personales únicamente de forma temporal, entre dos y cuatro años, según la duración del mandato; en ningún caso se trata de reconocimientos vitalicios, como sí hacen otras comunidades autónomas que su señoría conoce, como por ejemplo Cataluña o País Vasco. Segundo, que la compensación económica tras el cese esté limitada a un máximo de 24 meses, en las mismas condiciones que los ministros del Gobierno central y como consecuencia de las incompatibilidades legales, que su señoría también conoce, que limitan su desempeño profesional tras el ejercicio del cargo. Tercero, que en la Comunidad de Madrid no existan pensiones vitalicias ni hereditarias ligadas al cargo, al contrario de lo que sucede en otras autonomías. Cuarto, que los expedientes puedan incorporarse a la Comisión Jurídica Asesora, aprovechando su conocimiento, que coincidirá conmigo, seguro, que es muy valiosa su experiencia acumulada en beneficio de nuestra comunidad.</seg>
+          <seg>Por tanto, señoría, hablamos de una norma seria, austera y equilibrada que regula con rigor lo que hasta ahora estaba en el limbo. En definitiva, el decreto dota a la Comunidad de Madrid de un marco claro y comparable con el resto de España, con una diferencia fundamental: aquí no hay beneficios indefinidos ni pensiones heredables; aquí lo que hay son plazos concretos, condiciones claras e incompatibilidades estrictas. Este decreto es orden, es seguridad jurídica y es respeto institucional. Y quizá lo que realmente les pueda incomodar a sus señorías es que la Comunidad de Madrid legisle con rigor mientras que en otras comunidades autónomas, muchas de ellas gobernadas con formaciones próximas a ustedes, los expresidentes disfrutan de coche oficial y de personal de por vida. Aquí no, aquí lo que hay es un marco serio temporal y responsable. Señoría, lo que aprobamos es lo que corresponde a una comunidad que se toma en serio sus instituciones, claridad en las reglas, límites en el tiempo y respeto a quienes están sirviendo y han servido a la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="25714" />
+          <seg>Muchas gracias. En réplica, interviene el ilustrísimo señor don Hugo Martínez Abarca.</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u22">
+          <pb n="25714" />
+          <seg>Pues muchas gracias. La verdad es que este verano ha sido muy bueno para un colectivo vulnerable de la Comunidad de Madrid, que somos los cargos políticos: se produjo la tercera subida de sueldo en un año de los diputados ¡para dignificar esta Asamblea!, se dijo. Claro, uno luego ve al señor Díaz-Pache en el debate pasado y dice: Igual nos pueden rebajar un poco el sueldo, y se dignifica con un discurso un poco menos cómplice del genocidio. Se ha hecho este decreto para añadir sueldos y prebendas... (Rumores.) Bueno, veis lo que decíamos de que, efectivamente, cuando interviene Más Madrid se puede aquí interrumpir, y de todo, porque no pasa nada. Se han aprobado sueldos y prebendas para exconsejeros y expresidentes, se han autoasignado los consejeros y la presidenta un chalet en Rascafría que en teoría era para ampliar el parque de Guadarrama. Nosotros esto incluso le pediríamos que lo usara más; que lo usaran más, porque vemos que la señora Ayuso hoy ha dicho que Madrid parece Sarajevo y que se persigue a los judíos, así que</seg>
+          <seg>creo que necesita un descanso para dejar de decir barbaridades, que eso sí que da mala imagen de Madrid, tener una presidenta que dice estas zafiedades para poder tapar su complicidad con el genocidio de Netanyahu. Han aprobado ustedes que a los consejeros y a la presidenta hay que llamarles excelencia. A mí esto ya, la verdad, me causa más risa que otra cosa. Bueno, pues excelencia, ¡fenomenal! Si Ayuso quiere que la llamemos... Yo estoy dispuesta a llamarla buena persona a cambio de que deje de apoyar genocidios y asesinatos de niños. ¿Se van a poner coche oficial? Yo esto lo extendería... Claro, yo entiendo que la señora Ayuso...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="25715" />
+          <seg>Señoría, un momentito, voy a parar el tiempo. Tienen toda la libertad del mundo para expresar sus manifestaciones...</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="25715" />
+          <seg>Perfecto, pues ahora sigo.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="25715" />
+          <seg>Pero no para acusar de delitos a nadie. Usted ha dicho que es cómplice, en grado de complicidad, del gravísimo delito de genocidio. Yo le ruego que usted... O que apoya asesinatos. Entonces, yo le ruego que usted manifieste todas las ideas que crea oportunas, pero sin acusar de un grado de participación de ningún delito a nadie. Muchas gracias.</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u26">
+          <pb n="25715" />
+          <seg>En esta Asamblea, el jueves pasado se nos dijo que teníamos que dar gracias a Netanyahu por los crímenes que está perpetrando. Eso lo dijo el señor Díaz-Pache. Creo que a partir de ahí, a partir de ahí...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="25715" />
+          <seg>No voy a hablar...</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u28">
+          <pb n="25715" />
+          <seg>A partir de ahí se nos ha llamado... A nosotros se nos ha llamado cómplices...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="25715" />
+          <seg>Señoría, permítame que yo no entre en un debate sobre lo que se dijo o no se dijo en el pleno...</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="25715" />
+          <seg>Bueno, ha entrado usted en el debate, no...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="25715" />
+          <seg>Solamente le estoy diciendo que, como presidenta de esta comisión, le ruego que exprese todas sus opiniones sin acusar de ningún delito, en el grado de participación que sea, a ninguna persona, ni a la presidenta ni a nadie. Muchas gracias.</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u32">
+          <pb n="25715" />
+          <seg>Pues no son cómplices sino propagandistas del genocidio y de los asesinatos de niños que estamos viendo día a día en Gaza.</seg>
+          <seg>Entiendo que la señora Ayuso no se baja del coche oficial ni para ir a la vuelta de la esquina y, por lo tanto, no quiere perder esta costumbre. Yo esto incluso lo extendería. Nos daría bastante tranquilidad que Miguel Ángel Rodríguez también tuviera un coche oficial, sobre todo por el conductor, que sería el que lo llevara en vez de él mismo. Pero es que la señora Ayuso se viene aquí quejando sistemáticamente de que su sueldo -entiendo que el de presidenta, porque el que ha tenido ella a lo</seg>
+          <seg>largo de su vida política ha sido muy amplio, pero no el de presidenta- está congelado, pero lo que no suele decir es que tiene más sueldo que el presidente del Gobierno y que como expresidenta se ha puesto un sueldo mayor que un expresidente del Gobierno, si bien es cierto que, obviamente, solo por dos años. Desde luego, nos parece excesivo. Nos parece que se están centrando ustedes en algo que no es un problema de los madrileños, que es que la señora Ayuso y ustedes vivan mucho mejor. Yo, quizás, humanamente me podría alegrar por ustedes, pero, desde luego, no es un problema de la sociedad madrileña y es un problema que están ustedes creando con dinero de los madrileños que estaría mucho mejor dedicado a otras cosas. Yo entiendo que algunos consejeros van a tener problemas después para encontrar una ubicación laboral. Otros no, porque la señora Matute lo va a tener muy bien en Quirón, seguro que va a ser recibida con los brazos abiertos. La propia señora Ayuso; a la propia señora Ayuso Quirón seguro que le tiene aún más agradecimientos de los que ya le ha dado, o sabemos que las asociaciones de propaganda de Netanyahu están financiando muy bien las opiniones afines, como supimos del señor Girauta, eurodiputado de Vox, que cobraba 3.000 euros al mes por hacer propaganda de Netanyahu. Por lo tanto, seguro que la señora Ayuso no tiene problema. Otros, yo qué sé, el señor Viciana, pues igual tiene algún problema para reubicarse; esto puede ser. Pero, desde luego, ustedes han dedicado este verano a conseguir un chalé, para el que nos hemos gastado todos los madrileños 4 millones de euros para que lo disfruten consejeros y presidentes en esto que han llamado las guardias; subirnos el sueldo a los diputados por tercera vez en un año y que los expresidentes y exconsejeros vivan muy bien a la salida de su cargo. Lo que está claro en los últimos años es que estamos viendo para qué llegó a Ayuso a la Presidencia, que es para vivir a todo trapo, que esa es su principal prioridad: vivir a todo trapo e incendiar la comunidad con odio y fanatismo. (Rumores).</seg>
+        </u>
+        <u who="#menendez-medrano" ana="#regular #turno.replica" xml:id="u33">
+          <pb n="25716" />
+          <seg>Presidenta... Presidenta, presidenta, por favor. (Rumores.) Presidenta... (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u34">
+          <pb n="25716" />
+          <seg>A ver. (Rumores.) Ha pedido la palabra el portavoz del Grupo Parlamentario Popular.</seg>
+        </u>
+        <u who="#menendez-medrano" ana="#regular #turno.replica" xml:id="u35">
+          <pb n="25716" />
+          <seg>Presidenta, le ruego que exija al diputado Martínez Abarca, que sé que ayer le dio mucho el sol en la cabeza, pero que deje de descalificar a todo bicho... (Rumores.) A toda persona... (Rumores.) A toda persona, a todo bicho viviente que se te ocurre, porque hay que insultar a todo aquel que no es de vuestro partido. Ruego, por favor, que se utilice una cortesía parlamentaria, a la vez que agradezco que hayan renunciado al sueldo, el que dicen que han subido aquí en la Asamblea, y que lo haya donado.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u36">
+          <pb n="25716" />
+          <seg>Gracias. Creo, señoría, que la cortesía parlamentaria no se debe perder nunca. Se ha descalificado a miembros del Gobierno que no están presentes y no creo... (Rumores.) O al jefe del Gabinete de la presidenta, y no creo que la exposición de unas ideas políticas lleve a la descalificación de nadie.</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u37">
+          <pb n="25716" />
+          <seg>Señora presidenta, el jefe de Gabinete de la presidenta...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u38">
+          <pb n="25717" />
+          <seg>Creo que todos podemos guardar una cortesía y una elegancia parlamentaria en la exposición.</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u39">
+          <pb n="25717" />
+          <seg>Que tiene condenas penales por cómo conduce. ¿Pero qué descalificación he hecho, por Dios? Que estuvo condenado por cometer delitos al volante. ¡Por Dios! O sea, es que aquí oímos cualquier barbaridad... (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u40">
+          <pb n="25717" />
+          <seg>No. (Rumores).</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u41">
+          <pb n="25717" />
+          <seg>¡Pues ya está! (Rumores.) Y no puedo... (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u42">
+          <pb n="25717" />
+          <seg>Bueno, un momento, por favor. ¡Un momento, por favor! (Rumores).</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u43">
+          <pb n="25717" />
+          <seg>¿Y no puedo comentarlo?</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u44">
+          <pb n="25717" />
+          <seg>¡Un momento, por favor, vamos a seguir! (Rumores).</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u45">
+          <pb n="25717" />
+          <seg>¿Y no puedo comentarlo? ¡Vamos hombre! ¡Por Dios!, que os pensáis que esto es... (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u46">
+          <pb n="25717" />
+          <seg>¡Señorías, por favor! (Rumores).</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u47">
+          <pb n="25717" />
+          <seg>¡Que no he insultado a nadie!</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u48">
+          <pb n="25717" />
+          <seg>¡Señorías, por favor! (Palabras que no se perciben al no estar encendido el micrófono.) Como debemos llevarla a cabo. En su turno de dúplica, viceconsejero, tiene la palabra.</seg>
+        </u>
+        <u who="#viceconsejero-de-presidencia-y-administracion-local-sanchez-serrano" ana="#guest #turno.duplica" xml:id="u49">
+          <pb n="25717" />
+          <seg>¿Cuánto tiempo me queda? (Rumores.) Gracias, señoría. (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u50">
+          <pb n="25717" />
+          <seg>Señorías, por favor, tiene la... Está en el uso de la palabra... (Rumores.) Señorías, por favor, les llamo al orden, está en el uso de la palabra el viceconsejero para contestar, en dúplica, al señor Martínez Abarca. Viceconsejero, por favor, cuando quiera.</seg>
+        </u>
+        <u who="#viceconsejero-de-presidencia-y-administracion-local-sanchez-serrano" ana="#guest #turno.duplica" xml:id="u51">
+          <pb n="25717" />
+          <seg>Señor Abarca... (Rumores).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u52">
+          <pb n="25717" />
+          <seg>Por favor. (Rumores.) Por favor, vamos a dar... Tiene el uso de la palabra el viceconsejero.</seg>
+        </u>
+        <u who="#viceconsejero-de-presidencia-y-administracion-local-sanchez-serrano" ana="#guest #turno.duplica" xml:id="u53">
+          <pb n="25717" />
+          <seg>Señor Abarca, permítame que le diga a su señoría antes de contestarle que he debatido con usted en muchas ocasiones en esta Asamblea, desde el año 2019 que llevo aquí, y usted está desde un poco antes que yo, y yo creo que siempre se prepara bien las cosas y hablamos de la materia, usted</seg>
+          <seg>con sus ideas y, del otro lado, cuando me ha tocado a mí, con las mías, y siempre ha sido con respeto y hablando de las ideas. Es que no solo ha descalificado, como le están diciendo sus señorías, a miembros del Gobierno, al jefe de Gabinete, a la presidenta, sino que me habla de Rascafría, de Quirón, de genocidio, de Netanyahu. Hemos venido a hablar del Decreto 59/25, y su señoría se prepara bien las cosas, así que hablemos del decreto. Dígame su opinión, que yo sé que tenían opinión porque hicieron enmiendas. Vamos a hablar de esa diferencia de criterios y deje, creo, de faltar al respeto y de irse por otro lado.</seg>
+          <seg>Permítame que le diga que este decreto no está hecho para favorecer a nadie, sino que está hecho para dotar a Madrid de unas reglas claras y temporales para siempre, porque no existían. Hasta ahora, como sabe, no había nada y ahora tenemos ya un marco que establece con precisión qué medios, durante cuánto tiempo y bajo qué condiciones. Yo puedo estar con su señoría, que no está de acuerdo ni en los medios, ni en el tiempo, ni en las condiciones, pero había que regularlo y esto es lo que hemos puesto nosotros, porque pensamos que es lo que debe ser: dos años, o cuatro como máximo; una compensación económica limitada a 24 meses; incompatibilidades estrictas y la posibilidad de que los expresidentes aporten su experiencia a la Comisión Jurídica Asesora, sin sueldo fijo. Esto es lo que hemos puesto. Y créeme, señoría, que mientras que en otros territorios se han multiplicado los beneficios sin límite, aquí en Madrid lo que hacemos es, al contrario, fijar tiempos, fijar límites y la responsabilidad. Esa es la diferencia, y por eso este decreto creemos que fortalece a nuestra comunidad, la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u54">
+          <pb n="25718" />
+          <seg>Muchas gracias. Tiene la palabra, en su segundo turno de réplica, el ilustrísimo señor don Hugo Martínez Abarca, y le restan veintinueve segundos.</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u55">
+          <pb n="25718" />
+          <seg>No, si he dicho lo que quería decir. Realmente, me he remitido a lo que es el decreto, y el decreto impone unas... Dice: ha limitado las condiciones. No, no; ha creado unas condiciones beneficiosas para la expresidenta cuando sea expresidenta, que felizmente será pronto. Y simplemente decir una cosa: en esta Asamblea se nos llama de todo, se dicen barbaridades atroces sistemáticamente, no hay absolutamente ningún límite, y no creo que a la señora Ayuso le ofenda que digamos que hace propaganda de todo lo que hace Netanyahu; no le puede ofender, porque lo hace sistemáticamente. Se nos ha pedido que le demos las gracias por lo que está perpetrando en Gaza. Luego, no creo que eso sea ningún insulto...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u56">
+          <pb n="25718" />
+          <seg>Señor Martínez Abarca, ha concluido su tiempo...</seg>
+        </u>
+        <u who="#martinez-abarca" ana="#regular #turno.replica" xml:id="u57">
+          <pb n="25718" />
+          <seg>Están ustedes defendiendo a alguien que supongo que está muy orgullosa de las cosas que está diciendo, aunque a ustedes les...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u58">
+          <pb n="25718" />
+          <seg>Finaliza, contestando a lo solicitado, el ilustrísimo señor don José Antonio Sánchez Serrano, a quien le quedan quince segundos exclusivamente.</seg>
+        </u>
+        <u who="#viceconsejero-de-presidencia-y-administracion-local-sanchez-serrano" ana="#guest #turno.duplica" xml:id="u59">
+          <pb n="25718" />
+          <seg>Muchas gracias, presidenta. Pues yo solo utilizar los quince segundos que me quedan para</seg>
+          <seg>decir que si ustedes no ven este decreto es que piensan que, efectivamente, Más Madrid nunca va a ser quien presida esta comunidad, porque, efectivamente, piensan que es para los demás, y esto está marcado para la Comunidad de Madrid y para los futuros presidentes que también estén por venir.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u60">
+          <pb n="25719" />
+          <seg>Muchas gracias, viceconsejero de Presidencia. Ruego al ilustrísimo señor don Javier Carazo Gil, director general de Reequilibrio Territorial, que suba a responder a la siguiente pregunta. (Pausa.) Buenas tardes, director, bienvenido. Pasamos a la siguiente pregunta.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-4589/2024 RGEP.18263. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Juan Ignacio Varela-Portas Orduña, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: objetivos que se pretenden alcanzar con la creación de una Comisión de Coordinación Territorial. Cuando quiera, señoría.</head>
+        <u who="#varela-portas-orduna" ana="#regular #turno.intervencion" xml:id="u61">
+          <pb n="25719" />
+          <seg>Gracias, presidenta. Bienvenido, señor director general, al nuevo año político, un curso político que empezamos como el anterior, porque, si recordará, hace un año le hice la misma pregunta, o una pregunta muy parecida, acerca del decreto para crear una comisión de coordinación territorial que estaba previsto en el plan normativo de esta legislatura. Repasando el Diario de Sesiones, se ve claramente que usted tiró sin recato balones fuera, sin dar ninguna información relevante acerca de las intenciones, o falta de ellas, sobre esa comisión. Vino a decir, entre elogios a la cantidad de dinero con el que estaban graciosamente regando a los municipios, que las funciones de coordinación las hacía su dirección general y con eso era suficiente. Bueno, algo así, porque tampoco es muy fácil entender sus palabras. Cito algunas: “los grupos de trabajo son una herramienta y la herramienta, evidentemente, es clara”; “esta dirección ha venido para coordinar esas políticas territoriales y desarrollarlas, bueno, pues lo trabajaremos con todas las herramientas posibles con un fin claro.” Sí, sí, todo clarísimo. Se supone que cuando un gobierno ofrece un plan normativo lo hace porque tiene una estrategia y que en esa estrategia lo que se propone legislar, en este caso la comisión, tiene un fin preciso. Estamos a año y medio del fin de la legislatura y seguimos sin saber nada de esa comisión de coordinación territorial. ¿Van realmente a crearla, señor Carazo? Denos alguna información relevante -contra su costumbre en esta comisión-, díganos si van a crearla o no y por qué y para qué.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u62">
+          <pb n="25719" />
+          <seg>Muchas gracias. Para su contestación, tiene la palabra, en representación del Gobierno, el ilustrísimo señor don Javier Carazo Gil, director general de Reequilibrio Territorial. Cuando quiera, director.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorial-carazo-gil" ana="#guest #turno.intervencion" xml:id="u63">
+          <pb n="25719" />
+          <seg>Hola, buenas tardes a todos en el nuevo ciclo político e, igualmente, darle la bienvenida y, efectivamente, reiterar lo que usted ha dicho: era una de las medidas que estaban previstas en el plan normativo como una de las múltiples herramientas para el desarrollo de las nuevas medidas en la Administración local. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u64">
+          <pb n="25720" />
+          <seg>En réplica, interviene el ilustrísimo señor don Juan Ignacio Varela- Portas Orduña. Cuando quiera, señoría.</seg>
+        </u>
+        <u who="#varela-portas-orduna" ana="#regular #turno.replica" xml:id="u65">
+          <pb n="25720" />
+          <seg>Ya veo que no está muy por la labor de dar información. En principio, una comisión que coordina municipios, empresas, organizaciones del Tercer Sector, asociaciones y colectivos no parece mala idea. El misterio que me encantaría resolver aquí es por qué terminó ahí, en el plan normativo; por qué surgió; quién tuvo la ingeniosa idea. Porque lo que parece evidente a estas alturas de la legislatura es que no era una intención seria lo que la llevó ahí, fruto de una voluntad sincera de reunirse con las gentes de los territorios y diseñar juntos y juntas, o al menos coordinar, políticas públicas. Más bien parece lo que ahora se llama una “ideaca”, una ocurrencia.</seg>
+          <seg>El problema, señor Carazo, es que a su Gobierno todo lo que sea coordinar a diferentes actores le da urticaria. Le da urticaria todo lo que suponga sentarse a dialogar, llegar a consensos, como le da urticaria planificar y diseñar estrategias en cualquier ámbito y, sobre todo, en lo referente a la ordenación territorial. Ustedes son más de manu militari, de lanzar, de arriba abajo, programas de ayudas y subvenciones más o menos ingeniosos sin que se sepa a qué finalidad estratégica responden ni si realmente parten de las necesidades de la población en los diferentes territorios. El único objetivo parece ser que con esas ayudas y subvenciones se puedan hacer grandes anuncios en bien regadas ruedas de prensa, para que luego los medios propagandísticos que ustedes financian, de los que hablaba mi compañero, les pongan servilmente las medallas. El resultado de eso es una Comunidad de Madrid cada vez con más segregación, cada vez con más desigualdades sociales que se traducen en desigualdades territoriales, en la que cada vez más personas se tienen que ir de su lugar de origen, de su vida social y familiar y perder más vida en desplazamientos interminables. ¿Y sabe qué sucede? Que no se van a alguno de los pueblos de menos de 5.000 habitantes de la Comunidad de Madrid, lo cual podría ser incluso deseable, sino a Toledo o a Guadalajara. Y eso, señor Carazo, demuestra el fracaso de sus políticas y que estamos perdiendo una gran oportunidad de reequilibrar territorialmente la Comunidad de Madrid.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u66">
+          <pb n="25720" />
+          <seg>Muchas gracias. Tiene la palabra, en dúplica, el ilustrísimo señor don Javier Carazo Gil, director general de Reequilibrio Territorial.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorial-carazo-gil" ana="#guest #turno.duplica" xml:id="u67">
+          <pb n="25720" />
+          <seg>Bueno, como ha hecho bastantes referencias hacia mí y lo que le expreso y sobre la Comunidad de Madrid, pues dejaré el último turno para contestarle a eso.</seg>
+          <seg>Respecto de la comisión, efectivamente, como usted sabe, las previsiones normativas que se hacen al principio de la legislatura son previsiones. Esta comisión estaba planteada como una de las múltiples herramientas para elaborar todas las medidas que ya estamos implementando, que están en torno al 92 por ciento todas estas nuevas medidas en Administración local, y se declinó su desarrollo, finalmente, en aras de la simplificación, como usted sabe, la simplificación administrativa y la agilidad al ciudadano. Se están, por parte de la Comunidad de Madrid, reorganizando todas las comisiones para evitar la burocracia administrativa y uno de los planteamientos que se hizo fue plantearlo en esta</seg>
+          <seg>comisión, y el cauce de tratamiento con los municipios lo estamos viendo perfectamente eficaz con la FMM, perfectamente eficaz con los todos los municipios a los que se hace consulta de todas las subvenciones. Además, le puedo informar de que, sobre la nueva estrategia de municipios que se planteará en breve, se ha hecho una consulta extensa a los 179 municipios sobre la calidad de los servicios, sobre la calidad de las infraestructuras, sobre cómo ven los ciudadanos de sus municipios las citadas necesidades que van a tener en el futuro, y han contestado en torno a 110 municipios de una manera bastante desarrollada.</seg>
+          <seg>Por tanto, participan, y creemos que esas son las medidas, que tenemos que contar, por supuesto, con la FMM y con los municipios, y contaremos siempre, pero también hay que hacer una política ágil y eficaz para el ciudadano. El ciudadano lo que quiere son servicios y que todos los trámites sean lo más ágiles posible, y en eso es en lo que cree este Gobierno y eso es en lo que está trabajando. Entonces, eso es lo que yo le puedo decir al respecto. Pero que también tiene que estar tranquilo, porque se está desarrollando, como le digo, una política en permanente contacto, como no puede ser de otra manera, con los municipios. Además, tenemos, por primera vez desde hace muchísimos años, actualizada la encuesta de infraestructuras y servicios y, por lo tanto, le contestaré después en base a qué se toman las políticas de la Comunidad de Madrid. En definitiva, la escucha activa la estamos haciendo permanentemente con los municipios y con la FMM y, luego, la escucha del análisis del territorio, que es saber cómo están las infraestructuras y los servicios. Espero que el idioma lo haya entendido. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u68">
+          <pb n="25721" />
+          <seg>Muchas gracias, director. Para su segundo turno de réplica, tiene la palabra el ilustrísimo señor don Juan Ignacio Varela-Portas.</seg>
+        </u>
+        <u who="#varela-portas-orduna" ana="#regular #turno.replica" xml:id="u69">
+          <pb n="25721" />
+          <seg>Gracias, presidenta. Bueno, hemos sacado algo en claro, y es que no van a hacer esa comisión sino que andan dialogando, así, sin que se sepa públicamente, sin que haya un debate y sacando informaciones o dando informaciones directamente a los municipios. A nosotros nos parece una nueva demostración de la escasa importancia que la coordinación territorial, que no es solamente hablar de tú a tú, tiene para su Gobierno. Lo cual confirma la impresión que, por ejemplo, sacamos el otro día en el debate del estado de la región, en el que, de las dos horas y cuarto que duró el discurso de la señora Díaz Ayuso, dedicó a Administración local exactamente dos minutos; una página y media de sus ochenta páginas. Vamos, que dedicó a los pueblos de Madrid como un 1 por ciento de lo que dedicó a Sánchez y a Cataluña. Es evidente que el reequilibrio y la coordinación territorial no son para el Gobierno un aspecto estructural, sino meramente decorativo. De hecho, es muy significativo que, en la réplica del viernes, la señora Díaz Ayuso dijo que su programa estrella, Pueblos con Vida, “es una monada”, ¡dijo! No me quedó claro si se refería a que es una acción propia de un mono, como dice la RAE, o acción graciosa de los niños, pero lo que sí fue evidente es el paternalismo, la distancia, la presuntuosa superioridad con la que la presidenta ve a los pueblos de Madrid, que para ella son como unos niños “graciosetes” a los que hay que contentar con monerías, con las chuches, en forma de ayudas y subvenciones. Una coordinación territorial seria y adulta, con comisión o sin ella, ni está ni se la espera, señor Carazo.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u70">
+          <pb n="25722" />
+          <seg>Muchas gracias. Finaliza, contestando a lo solicitado, el ilustrísimo señor don Javier Carazo Gil. (Rumores.) Le quedan dos minutos.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorial-carazo-gil" ana="#guest #turno.duplica" xml:id="u71">
+          <pb n="25722" />
+          <seg>Bueno, señor Varela, pues empezamos las nuevas sesiones de la Asamblea faltando a un director general. Dice que vengo aquí a no contar nada, que no se me entiende, que nuestras políticas son hacer subvenciones con ocurrencias. Bueno, pues yo le voy a intentar... Por supuesto, no le voy a faltar al respeto, ni mucho menos, y le voy a intentar hacer ver las políticas que hacemos y por qué las hacemos.</seg>
+          <seg>Las subvenciones, evidentemente, hubo un primer momento en el que usted no decía que eran ocurrencias, sino que decía que se hacían a dedo. Ya, tras dos años, ya se ha dado cuenta de que son con criterios objetivos, lo cual le agradezco que lo haya... Quizás, como no lo hablaba en el idioma que dice que usted habla, pues veo que ya sí. Lo hacemos con criterios objetivos, y cuando decimos con criterios objetivos es que, por supuesto, no son a dedo. Pero también con un criterio territorial y, por supuesto, participativo de los municipios, sobre qué necesidades tienen. Y se obtienen tanto de lo que los municipios plantean, que es lo que hay que hacer porque hay que hacerles partícipes de las nuevas creaciones de las políticas públicas, como de la FMM. Y, por otro lado, saber cómo están las infraestructuras y los servicios. ¿Cómo se hace eso? Con una encuesta de infraestructuras y servicios que ya tenemos presente para el futuro PIR y para, en las futuras generaciones, saber cómo lo tenemos que desarrollar.</seg>
+          <seg>Usted dice que no está creciendo. Bueno, pues yo le vuelvo a decir que es falso: desde que está la presidenta Ayuso en el Gobierno, los municipios de la Comunidad de Madrid crecen, pero es que crecen más los más pequeños; los de menos de 2.500 habitantes crecen un 13 por ciento. Por tanto, es mentira: con las políticas públicas que ejercemos hay un dato objetivo, que, efectivamente, crecen los ciudadanos y crecen más en los más pequeños. ¿Sabe usted qué pasa, además? Que es la única comunidad autónoma en la que ocurre eso. Entonces, yo le vuelvo a dar otro dato objetivo.</seg>
+          <seg>Luego nos dice que la presidenta Ayuso dijo que era una monada Pueblos con Vida. Pues, efectivamente, yo entiendo que no le guste que causen éxito las políticas públicas nuestras, pero es que, efectivamente, se creó de la nada un programa de pueblos con vida, con embellecimiento, nuevas obras, vivienda, comercio, hostelería, apoyo a la farmacia, cajeros en todos los municipios, cosa que tampoco hay ninguna comunidad.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u72">
+          <pb n="25722" />
+          <seg>Director, vaya concluyendo, por favor.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorial-carazo-gil" ana="#guest #turno.duplica" xml:id="u73">
+          <pb n="25722" />
+          <seg>Y estamos en torno al 92 por ciento de ejecución. Eso hace que los municipios sean mejores, más bonitos -por tanto, una monada-, y hace que la gente vaya a vivir allí y a visitarlos. Y ese es el objetivo. Que usted diga que...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u74">
+          <pb n="25722" />
+          <seg>Director, ha concluido.</seg>
+        </u>
+        <u who="#director-general-de-reequilibrio-territorial-carazo-gil" ana="#guest #turno.duplica" xml:id="u75">
+          <pb n="25723" />
+          <seg>Ya concluyo, perdone. Que usted diga que la presidenta no habla de los municipios es que usted no conoce la Comunidad de Madrid. ¿Usted sabe que hay ocho consejerías que se dedican a ejercer las competencias en todos sus municipios? Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u76">
+          <pb n="25723" />
+          <seg>Muchas gracias, director. Para sustanciar la siguiente pregunta, ruego a la ilustrísima señora doña Alejandra Alonso Bernal, directora general de Recursos Humanos en Relaciones con la Administración de Justicia, que ocupe su lugar en la Mesa. (Pausa.) Buenas tardes, directora, bienvenida. Pues pasamos a la siguiente pregunta.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-841/2025 RGEP.2495. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Raquel Barrero Alba, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: informar sobre qué medios materiales sanitarios disponen los médicos forenses en las sedes judiciales penales para reconocimiento de detenidos que pasan a disposición judicial. Cuando quiera, señoría, puede formular su pregunta.</head>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u77">
+          <pb n="25723" />
+          <seg>Gracias, presidenta. Buenas tardes y muchas gracias, doña Alejandra. Gracias, nuevamente, porque yo creo que por mi culpa viene usted muy a menudo aquí, con lo cual, bueno, pues le agradezco que esté aquí, por supuesto.</seg>
+          <seg>Cuando ustedes asumen las competencias de justicia asumen, evidentemente, todo lo que son las infraestructuras y los medios materiales de la Administración de justicia. Entonces, dentro de asumir todos estos medios materiales, yo en mi pregunta he hecho referencia fundamentalmente a los medios que se necesitan según el artículo 350 de la Ley de Enjuiciamiento Criminal, donde se explica que, dentro de las múltiples funciones que tiene que tener un médico forense, hay una bastante desconocida por la generalidad, que es la asistencia facultativa como médicos, no pericial, no una valoración de lesiones, sino el seguimiento y valoración facultativa de aquellos detenidos que están a disposición judicial. Como para realizar esta labor es necesario contar con una serie de medios, también es imprescindible, y es una labor deontológica de todo médico, que si no puede ejercer adecuadamente estas funciones debe ponerlo en conocimiento. Por eso a mí me gustaría que usted me explicase y me contase de qué medios materiales ha dotado a todas esas dependencias de los juzgados de detenidos que hay en la Comunidad de Madrid, de qué medios materiales ha dotado a los médicos forenses. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u78">
+          <pb n="25723" />
+          <seg>Muchas gracias. Tiene la palabra, para su contestación y en representación del Gobierno, la ilustrísima señora doña Alejandra Alonso Bernal, directora general de Recursos Humanos y Relaciones con la Administración de Justicia.</seg>
+        </u>
+        <u who="#directora-general-de-recursos-humanos-y-relaciones-con-la-administracion-de-justicia-alonso-bernal" ana="#guest #turno.intervencion" xml:id="u79">
+          <pb n="25724" />
+          <seg>Muchas gracias, señora presidenta. Buenas tardes, señorías. Señora Barrero Alba, para mí siempre es un placer venir, aunque sea asiduamente, pero siempre es un placer. Y es cierto que hay veces que, como le comentaba en el anterior periodo de sesiones -¿se acuerda de que se lo comenté?-, me sorprenden un poco sus preguntas en tanto en cuanto usted tiene una dilatada carrera como médico forense y ha estado en los juzgados de Plaza de Castilla, pero, por supuesto, le contesto. Sabrá usted que tenemos 28 delegaciones de servicios de clínica médico forense repartidos entre área 1, que es el área de Madrid capital, y el resto de los partidos judiciales de la región que componen el área 2. Para, como usted muy bien dice, realizar todas estas actuaciones que deben realizar los médicos forenses, no solo en relación al perjudicado, sino, como también muy bien dice usted, en cuanto al detenido, les hemos provisto, efectivamente, de los medios materiales y de los suministros necesarios para que puedan realizarlo. No voy a hacer tampoco una relación extensiva de todos los que tienen, porque aburriríamos aquí a sus señorías, pero sí, quizás, voy a hablarle de los más importantes, que serían: vasos para la administración de fármacos; kits de hisopos; botes de orina; botes para la inclusión de muestras en base primaria; neveras portátiles; acumuladores de frío; goniómetros; linternas médicas; pulsioxímetros; glucómetros; cámaras de fotos; martillos de reflejos; tensiómetros; fonendoscopios; fármacos, que se encuentran específicamente en Madrid Instrucción Penal, en Violencia sobre la Mujer y en Fuenlabrada y, si es necesario, desde la sede central de los juzgados de Plaza de Castilla se envían al resto de sedes judiciales; desfibriladores externos semiautomáticos. Y al mismo tiempo, no ya de suministro, sino a los efectos de consulta tanto del perjudicado como del detenido, pueden acceder a la plataforma Horus para consultar la información clínica que hay allí disponible. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u80">
+          <pb n="25724" />
+          <seg>Muchas gracias, directora. En turno de réplica, tiene la palabra la ilustrísima señora doña Raquel Barrero Alba.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.replica" xml:id="u81">
+          <pb n="25724" />
+          <seg>Sí, muchas gracias. Precisamente, por mi trabajo como médico forense hago esta pregunta, porque hemos vivido, o por lo menos vivimos los médicos forenses, este tema con muchísimos problemas, y de ellos son testigos los servicios de emergencia a los que muy frecuentemente hay que llamar desde la sede judicial. Evidentemente, cuando un detenido está en una sede de una comisaría no hay problema, porque ahí ustedes han tenido un acuerdo con el Sermas y, cada vez que un detenido pide una asistencia médica, la Policía traslada a ese detenido a la urgencia de un centro sanitario, más frecuentemente que a un centro de salud. Allí, se le hace una buena exploración; se hace un informe; se le da la medicación, si la precisa, de rescate; se mete en un sobre y se entrega entre sus pertenencias.</seg>
+          <seg>El tema es que cuando estos detenidos pasan a disposición judicial y están en los calabozos, en la lectura de derechos se les dice si quieren o precisan de un médico forense. Mire, un tanto por ciento elevadísimo -y yo estoy segura de que usted lo tiene, aunque no lo sé, porque realmente no tenemos estadísticas porque no todos se suben a ninguna plataforma- de los detenidos que pasan a disposición judicial solicitan ser reconocidos por el médico forense porque tienen una patología aguda o crónica. Y no estoy refiriéndome a los kits de tomas de muestras, que eso nos lo pide el juez, o a una</seg>
+          <seg>valoración de una lesión antes, durante o después de la detención, me estoy refiriendo a gente que dice ser epiléptica, que dice ser diabética. Me estoy refiriendo a personas con alteraciones conductuales que dan impresión de tener una patología mental. Me estoy refiriendo a intoxicaciones, porque las situaciones más graves son cuadros de intoxicaciones donde no tenemos nada para valorar si esa persona está bajo los efectos de una determinada sustancia y siempre hay que acabar llamando a los servicios de emergencia. Tengo que decir, efectivamente, que tenemos el problema del idioma; se quiera o no siquiera, un tanto por ciento elevadísimo de las personas que pasan a disposición judicial ni siquiera hablan español, con lo cual, utilizamos, evidentemente, esos traductores que tiene la comunidad para el ámbito judicial. Afortunadamente, llevamos unos años en los que, por fin, la Comunidad de Madrid dio acceso a los médicos forenses a la plataforma sanitaria Horus, porque hasta ese momento el médico era totalmente ajeno a si esa persona tenía o no tenía una patología. Pero es que un tanto por ciento, y le puedo asegurar que más del 50 por ciento, no está en la plataforma Horus, porque no son de Madrid, que es otro de los inconvenientes que tenemos, porque es mentira, porque los datos sanitarios no se comparten en España y yo no puedo ver las patologías que tiene un señor de Toledo, ni de Galicia, ni de ningún sitio, sino que solo puedo ver los de Madrid. Es decir, primero tiene que ser de Madrid y, segundo, tiene que ser una persona que esté dada de alta y que tenga una cartilla sanitaria, y un tanto por ciento elevadísimo no tiene cartilla sanitaria, con lo cual el sistema Horus, lamentablemente, no nos sirve para todos. Pero de todas...</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u82">
+          <pb n="25725" />
+          <seg>Señoría, ha traspasado los cinco minutos.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.replica" xml:id="u83">
+          <pb n="25725" />
+          <seg>Sí, ya termino. Solo pido la aplicación del Real Decreto 650/23, del 18 de julio, que detalla exactamente los medios y, sobre todo, la formación continuada y la creación de unas guías para las patologías más frecuentes, que es lo que se ve entre los detenidos. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u84">
+          <pb n="25725" />
+          <seg>Muchas gracias. Tiene la palabra, en dúplica, la señora doña Alejandra Alonso Bernal. Le comunico que le quedan tres minutos y diez segundos para cerrar la pregunta.</seg>
+        </u>
+        <u who="#directora-general-de-recursos-humanos-y-relaciones-con-la-administracion-de-justicia-alonso-bernal" ana="#guest #turno.duplica" xml:id="u85">
+          <pb n="25725" />
+          <seg>Muchas gracias, señora presidenta. Señoría, le pido, entonces, que, en el ejercicio de las competencias del Ministerio de Sanidad, pida a la señora ministra Mónica García que fomente la interoperabilidad del sistema Horus para que todos podamos tener acceso a la situación clínica. Por lo tanto, la Comunidad de Madrid llega hasta donde llega, que es disponer de la información clínica en Madrid, y los que están dados de alta, pero me encanta, recogemos el guante y le invito a que a la ministra Mónica García le indique que trabaje por esa interoperabilidad.</seg>
+          <seg>En segundo lugar, le he contestado que, en relación con los fármacos, se proveen desde el servicio de la Clínica Médico Forense de Plaza de Castilla a allí donde haya falta, y también existen en la Delegación de Violencia. Por lo tanto, esos fármacos para enfermedades crónicas existen y, si se requieren de urgencia y por cualquier cosa no se disponen, es entonces cuando ya se acude al Summa o al 112, pero se suministran desde allí.</seg>
+          <seg>Tercero, hace poco en el Consejo de Gobierno -creo que fue de la semana pasada- aprobamos un convenio junto con el Ayuntamiento de Madrid que se hacía precisamente para encargarnos de estos detenidos en el caso de que necesitasen la metadona; es decir, específicamente para darles los fármacos mientras se encuentran en calabozos. Por lo tanto, también hemos cubierto ese suministro.</seg>
+          <seg>Señora Barrero, nosotros hemos invertido, y más concretamente mis compañeros de la Dirección General de Infraestructuras Judiciales, desde el año 2020, más de 7 millones de euros en dotar a los médicos forenses de los suministros, del material y de los medios necesarios para realizar su trabajo. Y, es más, no solamente se han preocupado y ocupado de suministrarles todos esos medios, sino que también, por la especial complejidad de su trabajo, han invertido muchísimo en la política de prevención de riesgos laborales de los médicos forenses, se han adecuado todos y cada uno de los planes de actuación, se ha velado por proteger la salud de los médicos forenses. Por lo tanto, señoría, creo que a día de hoy el IML es uno de los institutos médicos forenses -lo decía hace poco la presidenta con toda la razón del mundo- más avanzados de Europa, disponemos de una cámara de bioseguridad que no tiene nadie en Europa, invertimos y seguiremos invirtiendo no solo en fomentar los medios necesarios, sino en proteger y cuidar la salud de nuestros médicos forenses. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u86">
+          <pb n="25726" />
+          <seg>Muchas gracias, directora. Para pasar al siguiente punto del orden del día, ruego al ilustrísimo señor don José Tortosa de la Iglesia, director general de Inversiones y Desarrollo Local, que se incorpore a la Mesa a sustanciarla. (Pausa.) Buenas tardes, director, y bienvenido. Pasamos a la siguiente pregunta.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-1794/2025 RGEP.6236. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª María Tatiana Jiménez Liébana, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué valoración hacen de las obras pendientes de ejecutar actualmente dentro del Programa de Inversión Regional 2016- 2019? Cuando quiera, señoría.</head>
+        <u who="#jimenez-liebana" ana="#regular #turno.intervencion" xml:id="u87">
+          <pb n="25726" />
+          <seg>Gracias, presidenta. Buenas tardes, señorías. Director general, buenas tardes, gracias por comparecer una vez más en esta comisión. El pasado 21 de abril estuvo usted compareciendo para dar cuenta de la ejecución del Programa de Inversión Regional 2016-2019. Nos dio muchos datos y, en concreto, nos informó de que tenían 138 actuaciones activas, pendientes de modificaciones o de actualizaciones por parte de los ayuntamientos o pendientes de informes sectoriales de entidades ajenas, como el Canal de Isabel II o la Confederación Hidrográfica. Nos gustaría que hoy pudiera actualizar esta información, centrándose sobre todo en las inversiones pendientes de ejecutar; es decir, cuántas actuaciones siguen pendientes, cuántas están en fase de ejecución. En el mes de abril nos hablaba de 138 actuaciones y de un importe de 103 millones y medio de euros pendientes, y queríamos preguntarle si hemos avanzado en este sentido y si nos puede actualizar la información. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u88">
+          <pb n="25727" />
+          <seg>Muchas gracias, señoría. Para la contestación tiene la palabra, y en representación del Gobierno, el ilustrísimo señor don José Tortosa de la Iglesia, director general de Inversión y Desarrollo Local. Cuando quiera, director.</seg>
+        </u>
+        <u who="#director-general-de-inversiones-y-desarrollo-local-tortosa-de-la-iglesia" ana="#guest #turno.intervencion" xml:id="u89">
+          <pb n="25727" />
+          <seg>Gracias, presidenta. Buenas tardes a todos, señorías. En contestación a su pregunta respecto a la valoración que realizamos de las actuaciones del Programa de Inversión Regional 2016-2019 que están pendientes de finalizar o terminar, decirle que consideramos que ahora mismo tienen un progreso positivo, que se están finalizando y se están orientando todas a su finalización. Hace prácticamente cuatro meses que he comparecido aquí, los datos sí han mejorado bastante, porque hay más de treinta actuaciones desde entonces y sesenta desde el inicio de la legislatura que ya se pueden dar por finalizadas en cuanto a su ejecución, o bien de obra o bien de suministro, y, por lo tanto, le reitero que consideramos que vamos progresando adecuadamente a pesar de la complejidad y las dificultades que plantea este Programa de Inversión Regional. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u90">
+          <pb n="25727" />
+          <seg>Muchas gracias, director. Para la réplica, tiene la palabra la ilustrísima señora doña María Tatiana Jiménez Liébana.</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.replica" xml:id="u91">
+          <pb n="25727" />
+          <seg>Gracias, director general. Bueno, nos dice, si le he entendido bien, que más de sesenta están ya finalizadas desde que estuvo usted aquí el pasado mes de abril o que se están ejecutando. Si puede aclararlo, por favor, porque creo que no le he entendido bien. También nos ha dicho que el progreso es positivo y que se están orientando a su finalización. Bueno, me alegro, porque grave sería que no se estuvieran orientando a ser finalizadas.</seg>
+          <seg>A ver si tengo más suerte con alguna información adicional que le voy a pedir, que queremos conocer: si tienen ya claro qué proyectos y qué obras va a ejecutar Planifica Madrid, si ha habido ya algún encargo formal y, si no es así, cuándo tienen previsto que se inicien los primeros encargos y qué criterios van a seguir para priorizarlos; es decir, quién va a ir primero. Y ¿los van a hacer uno a uno o tienen pensado hacer un encargo que incluya varias actuaciones, por áreas, por zonas, por tipo de proyecto? En fin, nos gustaría que nos aportara un poco de luz.</seg>
+          <seg>Hemos hecho una pregunta escrita a este respecto y desde su dirección general se nos informa de que, sobre las actuaciones anteriores al Programa de Inversión Regional 2022-2026 que Planifica Madrid va a pasar a gestionar, su ejecución de obras serán aquellas que desde su dirección general se trasladen a la citada empresa pública una vez se disponga, respecto de cada actuación, del correspondiente proyecto redactado, actualizado en precios y a la normativa vigente de aplicación, ya que las actualizaciones tienen posibles variantes. Bien, me gustaría que fuera un poco más claro y nos pudiera aclarar, para que lo entendamos todos, de qué depende que una actuación pase a Planifica Madrid y de qué depende la temporalidad de ese encargo a Planifica Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u92">
+          <pb n="25727" />
+          <seg>Muchas gracias, señoría. En turno de dúplica, interviene el ilustrísimo señor don José Tortosa de la Iglesia. Cuando quiera, director.</seg>
+        </u>
+        <u who="#director-general-de-inversiones-y-desarrollo-local-tortosa-de-la-iglesia" ana="#guest #turno.duplica" xml:id="u93">
+          <pb n="25728" />
+          <seg>Gracias, presidenta. Por aclararle el dato, lo que he dicho es que más de sesenta actuaciones han finalizado desde el inicio de esta legislatura y desde mi comparecencia aproximadamente unas treinta; ese es el dato que le he facilitado.</seg>
+          <seg>Preguntaba usted por -digamos- el sistema que se va a seguir para la terminación de las actuaciones en ejecución. Pues decirle, como le dije en la comparecencia y como le ha dicho también mi compañero, el consejero delegado de Planifica Madrid, que las actuaciones que estén en disposición de poder pasar a la fase de ejecución previa contratación de la ejecución de la obra son las que van a ir a Planifica, una vez que la dirección general y el Ayuntamiento hayan dado por aprobado el proyecto de ejecución de esa actuación. Por lo tanto, el criterio que se va a seguir va a ser exclusivamente el de tener la actuación en disponibilidad de poder ser contratada por Planifica Madrid para ya pasar directamente a la fase de la ejecución de obra, para lo cual Planifica Madrid -como ya les he explicado a sus señorías aquí, en comparecencia- está cerrando y adjudicando ya unos acuerdos marco que permitirán la ejecución de estas actuaciones, tanto del PIR 2016-2019 como aquellas de Prisma que les vayamos trasladando con proyecto actualizado, adaptado a normativa y aprobado por el ayuntamiento correspondiente.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u94">
+          <pb n="25728" />
+          <seg>Muchas gracias. Tiene la palabra, en su segundo turno de réplica, la ilustrísima señora doña María Tatiana Jiménez Liébana. Le restan, señoría, dos minutos.</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.replica" xml:id="u95">
+          <pb n="25728" />
+          <seg>Muchas gracias. Gracias, señor Tortosa. Por lo menos algo nos ha quedado claro Y, por lo tanto, Planifica Madrid se encarga solo de la ejecución de la obra y el resto de la tramitación corresponde a los ayuntamientos y a la dirección general. Al menos conocemos ya este paso. También le agradezco que me haya dado el número específico de las treinta actuaciones que se han finalizado desde su comparecencia hasta aquí. No es un mal número, pero nos sigue pareciendo insuficiente y le adelanto que le cursaremos una pregunta escrita para que nos pueda dar un listado actualizado con estas actuaciones que han sido finalizadas. Y bueno, realmente, señor director general, esperemos que esta nueva forma de gestionar, encargando a Planifica Madrid la gestión, pueda darle un poco de vida a este Programa de Inversión Regional, porque son ya muchos años y es un programa que es la herramienta que mejor puede corregir las desigualdades y los desequilibrios territoriales en nuestra región, pero realmente no está cumpliendo con su misión, porque sigue habiendo muchas inversiones pendientes desde hace muchos años. Por mucho que ahora le den el acelerón, tienen paralizadas inversiones desde el periodo 2016-2019, y estamos ya en 2025, señor director general, y, por lo tanto, les pedimos que dejen de hacer anuncios, carteles y fotos, que dejen de tomar el pelo a los madrileños y que cumplan con sus obligaciones de cooperación económica y de garantía de los principios de solidaridad y de equilibrio territorial. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u96">
+          <pb n="25728" />
+          <seg>Muchas gracias, señoría. Finaliza, contestando a lo solicitado, el ilustrísimo señor don José Tortosa de la Iglesia, y le adelanto, director, que le restan dos minutos y cuarenta segundos.</seg>
+        </u>
+        <u who="#director-general-de-inversiones-y-desarrollo-local-tortosa-de-la-iglesia" ana="#guest #turno.duplica" xml:id="u97">
+          <pb n="25729" />
+          <seg>Gracias, presidenta. Una vez más, veo que viene usted con su relato preconcebido y parcial, demasiado parcial, porque, claro, habla solamente de estas actuaciones que quedan, menos del 15 por ciento de todo el Programa de Inversión Regional 2016-2019, por finalizar, y muchas de ellas ya están en fase de ejecución de obra o en licitación de la ejecución de la obra. Sin duda, deja bien clarito cuál es su relato, pero, desde luego, no es el relato de la Comunidad de Madrid ni es el relato real. Hay aquí muchísimo esfuerzo, por parte de los ayuntamientos, en primer lugar, y por parte de la dirección general, para que a los vecinos de estos municipios que todavía tienen actuaciones por distintas causas -ya que son muchísimas las causas por las que estas actuaciones están sin finalizar- podamos asegurarles en lo posible la inversión y, sobre todo, la no pérdida de esa cantidad que se le asignó a esa actuación. La problemática es tan diversa que nos ha llevado a que los ayuntamientos -porque le recuerdo que en este Programa de Inversión Regional la gran mayoría de las actuaciones comienzan con la aportación de un proyecto por parte del ayuntamiento- ahora se vean con la necesidad de tener que actualizar los precios o adaptar a normativa o simplemente dar una solución técnica, porque la que plantearon inicialmente es inviable técnicamente o depende de otras actuaciones que las hacen inviables técnicamente. Después lleva muchos trámites administrativos, como es la supervisión de estos nuevos proyectos, modificados en algunos casos o proyectos nuevos en otros casos. Y también lleva no solamente la supervisión, sino la aprobación municipal, la aprobación autonómica, así como todos los trámites de resoluciones de modificación del importe del alta, resolver las financiaciones hablando con los ayuntamientos, para lo cual les recuerdo que se han hecho modificaciones de la normativa que ha permitido darle una viabilidad tanto técnica como económica a estas actuaciones que antes no existían, y gracias a estas modificaciones hemos conseguido, de la mano de los ayuntamientos, poderle dar estas viabilidades. Seguimos trabajando en ello. Creemos que se está progresando gracias también a los ayuntamientos, que son los primeros afectados junto con sus vecinos, y, por lo tanto, insistir en que no comparto su relato, que es absolutamente parcial y preconstituido antes de esta comparecencia.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u98">
+          <pb n="25729" />
+          <seg>Muchas gracias, director. Para sustanciar la última de las preguntas que integran el orden del día, ruego al ilustrísimo señor don Ángel San Gregorio Marinas, director general de Atención al Ciudadano y Transparencia, que ocupe su lugar en la Mesa. (Pausa.) Buenas tardes, señor San Gregorio, bienvenido a esta comisión.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>PCOC-3089/2025 RGEP.11457. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª María Tatiana Jiménez Liébana, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas ha implementado el Gobierno para garantizar la transparencia y la participación ciudadana en los asuntos públicos de la Comunidad de Madrid durante esta legislatura según establece la Ley 10/2019, de 10 de abril, de Transparencia y de Participación de la Comunidad de Madrid? Y, para formular la pregunta, tiene la palabra la ilustrísima señora doña María Tatiana Jiménez de Liébana, del Grupo Parlamentario Socialista. Cuando quiera, señoría.</head>
+        <u who="#jimenez-liebana" ana="#regular #turno.intervencion" xml:id="u99">
+          <pb n="25730" />
+          <seg>Gracias, presidenta. Buenas tardes, director general, gracias por comparecer de nuevo ante esta comisión para contestar a esta pregunta, a esta iniciativa. La transparencia y la participación ciudadana -creo que todos coincidimos- son pilares fundamentales en las democracias modernas. En la Comunidad de Madrid contamos con una norma específica, la Ley 10/2019, de 10 de abril, de Transparencia y Participación, que tiene como objetivo garantizar que la ciudadanía tenga acceso a la información pública y que pueda implicarse en el proceso de toma de decisiones. Bien, ya tenemos la ley, pero ahora lo relevante es conocer cómo se aplica y cómo se está llevando a la práctica. Porque la ciudadanía demanda, cada vez más, instituciones más abiertas, más accesibles, más corresponsables, que tengan procesos de consulta y de participación que además sean reales y que sean efectivos y que no sean meramente una formalidad. Queremos, por tanto, conocer las medidas concretas que se han adaptado durante esta legislatura o que tienen pensado implementar para garantizar la transparencia en la gestión pública y fomentar la participación activa de la ciudadanía en los asuntos públicos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u100">
+          <pb n="25730" />
+          <seg>Muchas gracias, señoría. Tiene la palabra para su contestación, y en representación del Gobierno, el ilustrísimo señor don Ángel San Gregorio Marinas, director general de Atención al Ciudadano y Transparencia. Cuando quiera, director.</seg>
+        </u>
+        <u who="#director-general-de-atencion-al-ciudadano-y-transparencia-san-gregorio-marinas" ana="#guest #turno.intervencion" xml:id="u101">
+          <pb n="25730" />
+          <seg>Muy buenas tardes, presidenta. Señorías, señora Jiménez Liébana, a continuación le presentaré, para su conocimiento y valoración, un resumen de las medidas implementadas y sus resultados clasificados por las áreas principales de la ley, más o menos como me ha pedido. En materia de publicidad activa, ya sabe que tenemos un Portal de Transparencia, que está vivo y en constante evolución. Desde su creación, que fue en enero de 2020, ha recibido más de 8 millones de visitas y los ciudadanos han descargado más de 1,8 millones de documentos. Este espacio está organizado ahora mismo en cinco secciones para facilitar su consulta: Entender la transparencia, con siete apartados; Organización y recursos, con diez; Servicios y procedimientos, con ocho; Presupuestos, contratos y subvenciones, con once y Normativa y planificación, con diez. Toda esta información se ofrece en formatos reutilizables y de manera actualizada. Además, para fomentar el derecho a entender de la ciudadanía -que hablaba de accesibilidad-, hemos revisado cómo estábamos facilitando esta información, y estamos sustituyendo contenidos con un lenguaje más sencillo y accesible, siguiendo las pautas de la norma UNE-ISO 24495-1 para crear documentos en lenguaje claro. Asimismo, publicamos preguntas frecuentes, buscadores, visores, infografías e interactivas que permiten localizar mejor la información, entenderla y utilizarla.</seg>
+          <seg>En materia de derecho de acceso, tramitamos anualmente unas 1.400 solicitudes de acceso a la información pública, con un grado de reconocimiento cercano al 80 por ciento y resolviendo el 92 por ciento dentro de los plazos que marca la ley. Impulsamos el ejercicio de este derecho facilitando la presentación de solicitudes sin necesidad de certificado electrónico, incluso de manera oral en las oficinas de atención al ciudadano, e incluso ofrecemos un registro de solicitudes y reclamaciones en datos abiertos y, además, publicamos el contenido íntegro de todas aquellas resoluciones en las que, por algún motivo de los previstos por la ley, no se facilita esa información.</seg>
+          <seg>En materia de participación, contamos, como sabe, con un registro de lobbies, desde septiembre de 2020 -mañana cumple cinco años-, con un total de 1.780 inscripciones. Usted misma lo puede comprobar hoy entrando en el portal. Eso sí, seguimos esperando a que la Administración General del Estado cree el suyo y promueva la interoperabilidad entre los ya existentes para así reducir cargas administrativas. Nosotros contamos ya con veintitrés ayuntamientos adheridos. Este registro también tiene un visor en datos abiertos que se actualiza a diario para acceder a la información sobre las entidades y las personas inscritas, con veinte campos de datos, que también puede usted consultar. Y los formularios para la inscripción, modificación y cancelación en el registro vienen acompañados de guías en lenguaje claro para facilitar las gestiones. Además, como no puede ser de otra manera, impulsamos la formación y la concienciación en materia de transparencia, Gobierno abierto y participación, organizando y apoyando proyectos. Desde 2023, hemos formado a un total de 569 empleados públicos de todas las consejerías de Administración autonómica y de diferentes entidades locales.</seg>
+          <seg>En materia de concienciación, hemos organizado dos jornadas con motivo de la Semana de Administración Abierta, una de Transparencia y grupos de interés, y otra de Transparencia, comunicación clara e inteligencia artificial, organizada con la Federación de Municipios de Madrid y el Ayuntamiento de Madrid. Apoyamos el Congreso Internacional de Transparencia de Gobierno Abierto que promueve la Asociación Centro de Investigación de la Transparencia, que este año se celebra a finales de septiembre, donde participamos en mesas de debate y de trabajo, en una específica de huella normativa, y financiamos las inscripciones de todas las entidades locales interesadas en asistir. Y a principios de octubre participaremos en la IX Cumbre Global de la Alianza para el Gobierno Abierto, que sabe que es en Vitoria, y ahí coorganizaremos con la OCDE -la Organización para la Cooperación y el Desarrollo Económico- una mesa de buenas prácticas sobre justicia centrada en las personas y tendremos la oportunidad de compartir la puesta en marcha de una medida fundamental que puso este Gobierno, que es la figura del facilitador judicial. Este es un resumen de las principales actuaciones que estamos acometiendo, que espero que sean de su agrado. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u102">
+          <pb n="25731" />
+          <seg>Muchas gracias, director. En turno de réplica, tiene la palabra la ilustrísima señora doña María Tatiana Jiménez Liébana.</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.replica" xml:id="u103">
+          <pb n="25731" />
+          <seg>Gracias por su respuesta, director general. Me alegra saber que van a participar en el Congreso de Vitoria. Me ha sorprendido, se lo tengo que decir, que iban a participar en un... (Palabras que no se perciben al no estar encendido el micrófono).</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u104">
+          <pb n="25731" />
+          <seg>Señoría, encienda el micrófono; no se graba bien.</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.replica" xml:id="u105">
+          <pb n="25731" />
+          <seg>Perdón. Estábamos hablando de las buenas prácticas en materia de transparencia y acceso a la información, y sí tengo que compartir con usted que, a pesar de que me ha sorprendido que fueran a participar, a compartir alguna buena práctica en materia de transparencia, sí he de compartir con usted que la figura del facilitador judicial sí nos parece algo muy positivo, que es importante compartirlo y que ojalá se implante en más administraciones. Pero tenemos que seguir</seg>
+          <seg>avanzando, porque da la sensación, señor director general, que la Comunidad de Madrid se implica solamente en lo que le pide la ley y no va más allá. Es decir, cuando nos hablaba de cómo se presenta la información, de la información activa directa, y nos hablaba de un lenguaje claro, ¡claro!, esa es una clave fundamental, pero también tiene que reconocer que los formatos son importantes. Y es que el formato en el que se presenta la información también es importante para poder conocer. Por ejemplo, en esta comisión se ha hablado también de los gastos en publicidad institucional, y el formato en el que se presenta la información no es muy accesible; por mucho que ustedes digan que está toda la información publicada, depende mucho de la pericia y del tiempo del que uno disponga para abrir carpetitas y formularios Excel, y esto no es la primera vez que lo denunciamos.</seg>
+          <seg>Cuando hablamos de portales de transparencia o de canales de participación, está bien, pero resulta insuficiente si no conocemos los resultados concretos que están teniendo esas herramientas en la legislatura. También me gustaría saber si tienen indicadores para evaluar, por ejemplo, la calidad y la rapidez en la respuesta a las solicitudes de acceso a la información pública, o qué medidas se han adoptado para garantizar la participación que no sea solo digital, sino también que sea accesible a quienes carecen de competencias tecnológicas. Porque, además, la Ley de Transparencia exige compromisos verificables y medibles, y entendemos que la Comunidad de Madrid no puede quedarse en meras declaraciones de intenciones o en el cumplimiento estricto de lo que marca la ley, sino que tiene que dar garantías a la ciudadanía de que sus aportaciones de verdad influyen y forman parte de la acción de gobierno. Por ello, le pedimos que nos concrete más alguna acción específica y evaluable que permita afirmar que, ciertamente, como ustedes dicen en esta legislatura, se está avanzando hacia una Comunidad de Madrid más abierta y transparente. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u106">
+          <pb n="25732" />
+          <seg>Muchas gracias. Para el turno de dúplica, tiene la palabra el ilustrísimo señor don Ángel San Gregorio Marinas. Le resta un minuto.</seg>
+        </u>
+        <u who="#director-general-de-atencion-al-ciudadano-y-transparencia-san-gregorio-marinas" ana="#guest #turno.duplica" xml:id="u107">
+          <pb n="25732" />
+          <seg>Bueno, primero, yo creo que estamos hablando de una ley de 2019, que tiene ochenta artículos, que son más o menos el doble que tiene la ley de la Administración General del Estado, que estamos a ver si se renueva. Quiero decir: la Comunidad de Madrid, en materia de dar información sobre, por ejemplo, el personal eventual o los gastos, ¡vamos!, es ejemplar; ¡compárela con el Portal de Transparencia de la Administración General del Estado!</seg>
+          <seg>¿Por qué se publica en Excel? Porque la información tiene que ser reutilizable, que es lo que piden, lo que está pidiendo el sector. ¿Para qué? Para que la gente, si quiere utilizar esa información, la pueda utilizar. Pero es tan sencillo como acceder a la sección, acceder al apartado de altos cargos - en este caso-, entrar en la ficha y acceder a los gastos que pueda tener cualquier alto cargo, que lo va a ver usted trimestralmente. Yo creo que es ejemplar. Le invito a darse una vuelta. Sí que es cierto que estamos intentando que esos textos cada vez sean mucho más sencillos, para que acceda quien acceda lo entienda. En eso estamos invirtiendo muchísimo tiempo, en clarificar la información que hay, y en ordenarla.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u108">
+          <pb n="25733" />
+          <seg>Vaya concluyendo.</seg>
+        </u>
+        <u who="#director-general-de-atencion-al-ciudadano-y-transparencia-san-gregorio-marinas" ana="#guest #turno.duplica" xml:id="u109">
+          <pb n="25733" />
+          <seg>Y bueno, le agradezco que nos haga estas aportaciones y le invito a visitar más el portal, porque, como le digo, estamos poniendo mucho empeño en que cualquier persona que acceda a él pueda entender la información que colgamos en él. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u110">
+          <pb n="25733" />
+          <seg>Muchas gracias. Para su segundo turno de réplica, tiene la palabra la ilustrísima señora doña Tatiana Jiménez Liébana. Le restaría como medio minuto.</seg>
+        </u>
+        <u who="#jimenez-liebana" ana="#regular #turno.replica" xml:id="u111">
+          <pb n="25733" />
+          <seg>Bien, pues muy rápido. Señor director general, la visito mucho, créame. Y cuando le hablo de la información en formato reutilizable, claro, en eso estamos de acuerdo, claro que la queremos en excel. Y no le hablo en concreto de los gastos de los altos cargos, que eso sí aparece, sino que le hablo, por ejemplo, de los gastos en la publicidad institucional, que es un galimatías de carpetas y de archivos de Excel y lo que les pedimos es que consoliden la información para que sea más accesible.</seg>
+          <seg>En definitiva, lo que queremos decirle es que la ley, con sus ochenta artículos, obliga al Gobierno de la Comunidad de Madrid a rendir cuentas y a abrir canales efectivos de participación. Y lo que hoy se pone de manifiesto es que queda todavía mucho camino por recorrer para que la Comunidad de Madrid sea una administración verdaderamente abierta y cercana a la ciudadanía. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u112">
+          <pb n="25733" />
+          <seg>Muchas gracias, señoría. Pasamos al último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidenta-comision-de-presidencia-justicia-y-administracion-local" ana="#chair #turno.intervencion" xml:id="u113">
+          <pb n="25733" />
+          <seg>¿Algún ruego? ¿Alguna pregunta? (Pausa.) Pues se levanta la sesión. Muchas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 16 horas y 51 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
