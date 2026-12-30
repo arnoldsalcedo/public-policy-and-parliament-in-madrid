@@ -1,0 +1,374 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-09-16-comision-de-digitalizacion-564" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 564, Comisión de Digitalización, 2025-09-16 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Digitalización</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Digitalización, 2025-09-16</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="50" xml:lang="es">50 intervenciones</measure>
+        <measure unit="words" quantity="6100" xml:lang="es">6100 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 564</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-09-16">2025-09-16</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="6">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="6">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="48">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="101">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="50">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Digitalización</name>
+          <date when="2025-09-16">2025-09-16</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 32 minutos).</note>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Señorías, buenos días. Damos comienzo a la sesión de la Comisión de Digitalización del día de hoy y de este nuevo periodo de sesiones, así que desear la bienvenida a todos y que sigamos trabajando y construyendo desde aquí, desde esta comisión, este Madrid de todos.</seg>
+          <seg>Como cuestión preliminar, solicito a los grupos que comuniquen sustituciones. ¿Vox? (Pausa.) Nada. ¿PSOE? (Pausa.) Nada. ¿Más Madrid? (Pausa.) Muy bien. ¿PP? (Pausa.) Ninguna; muy bien.</seg>
+          <seg>Cumplidos los trámites previos, abrimos el primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-3393/2025 RGEP.13078. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Mariana Paula Arce García, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo está abordando la Consejería de Sanidad los problemas de interoperabilidad entre los sistemas de atención primaria y hospitalaria? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por la directora general de Salud Digital, doña Nuria Ruiz Hombrebueno, a quien agradecemos su presencia, damos la bienvenida y solicitamos que se incorpore a la mesa. Del referido escrito ha tenido conocimiento la Mesa de la comisión, en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. Esta y las restantes preguntas que figuran en el orden del día se tramitarán con arreglo al artículo 196.1 del Reglamento. La iniciativa corresponde a la señora Arce García, del Grupo Parlamentario Más Madrid. Tiene la palabra, señora Arce.</head>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Muchas gracias, presidente. Buenos días a todos; bienvenidos. Empezamos una nueva etapa. Buenos días, señora directora, Nuria; un placer tenerla aquí. Creo que usted y yo podemos tener una buena conversación, pero esta vez, lo siento, pero seguimos teniendo problemas en esta interoperabilidad sanitaria. Sabemos que han sacado un contrato -del que ahora hablaremos también-, pero primero me gustaría hacer la intervención y, luego, a ver si usted me puede dar algunos datos.</seg>
+          <seg>Porque, para que todo el mundo lo entienda -porque a veces estas preguntas sobre digitalización creo que fuera de aquí no las entienden-, cuando hablamos de interoperabilidad sanitaria nos referimos a algo muy sencillo, para quien no sepa -no usted, por supuesto-, que es que, por ejemplo, el médico o la enfermera del centro de salud pueda mirar los informes y meterse en los informes; no solo que sea un PDF, que es lo que pasa actualmente. Por ejemplo, si tú vas a tu médico de cabecera y luego vas a hacer una prueba en un hospital, no puede ni siquiera añadir “hágame ver cómo tiene la tiroides”. Entonces, sería mucho más práctico que tanto el médico de cabecera como el médico del hospital pudiesen trabajar en ese mismo informe.</seg>
+          <seg>Y el problema es que no está resuelto, pero tampoco lo está en los hospitales. Sabemos que los centros de salud funcionan como si fuesen distintos y desconectados, pero es que los hospitales tampoco se entienden entre sí. Sabemos que los que son más antiguos tienen un software diferente - podemos decir los nombres, pero yo creo que a la ciudadanía tampoco es ahora lo que le interesa-, y el resultado es que, al final, ¿qué pasa? Que, si tú vas del Hospital de La Princesa a La Paz, de repente el de La Paz no puede leer lo de la Princesa y viceversa. Incluso le piden al paciente que les lleve el informe. Pueden ver las analíticas, pero, a lo mejor, si están viendo un ecocardiograma o una ecografía, no pueden ver los detalles. Por lo tanto, lo que ocurre es que se gasta más dinero público, porque a veces incluso se repiten pruebas, y se pone en riesgo la seguridad de los pacientes.</seg>
+          <seg>Y también me gustaría destacar una cosa que me ha saltado ayer. Si hablamos de retrasos, lo de las ecografías es sencillamente indignante. Se están dando citas para el año 2027 para pruebas preferentes, señorías del PP. Tengo aquí -ahora se lo voy a enseñar- una cita para el 3 de diciembre de 2027, pedida desde hoy, cuando ya ha terminado la legislatura. No puede ser que una cita que se pide ahora, una ecografía preferente, sea para diciembre de 2027. Es decir, está claro que esto no es un problema solo de digitalización, pero, por supuesto, también contribuye.</seg>
+          <seg>Mientras tanto, lo que nos está pasando es que en los centros de salud la situación es desesperante. Médicos cuentan que, para derivar a dermatología, que era el gran programa, han tenido que hacer fotos con su propio móvil y enviarlas porque el sistema no les da medios; es decir, que al final se está utilizando el móvil particular del médico. En la sierra de Madrid, los profesionales relatan que la red se cae con frecuencia -sobre esto ya hemos hablado aquí- y las consultas se bloquean durante horas, los ordenadores tardan entre cinco y diez minutos en arrancar, el programa de bajas se cuelga y en la historia clínica no se puede hacer una búsqueda por palabras, algo mínimo si tienes problemas con pacientes de alta edad con muchas enfermedades, cuando quieres buscar algo en concreto.</seg>
+          <seg>Y, además, lo más grave no es que no se resuelvan los problemas, sino que hay proyectos de modernización respecto a los que me están saltando alarmas. El primero, el contrato de inteligencia artificial en Atención Primaria para transcribir automáticamente la conversación entre médico y paciente. Es un proyecto de 1,8 millones financiado con fondos europeos, pensado para 2.500 consultas, para el que deberíamos tener un administrativo; pero no: ustedes han decidido poner un programa de inteligencia artificial que tome notas de la conversación que tienen... o para el médico. Pues el problema es que ha saltado una bandera roja por riesgo de corrupción en ese contrato porque, de 8 empresas, 7 obtuvieron cero puntos y solo una sacó la máxima puntuación. Y es que nadie se engaña: la bandera roja saltó porque este contrato dependía de fondos europeos y estaba sometido a controles antifraude. Si no llega a ser por Europa, ese contrato opaco hoy estaría adjudicado y funcionando con nuestros datos médicos. En Madrid, la transparencia no la garantiza el Gobierno de Ayuso sino que la garantiza Bruselas, y eso no puede ser.</seg>
+          <seg>Y tenemos otro: ¿qué está pasando con el de Atención Primaria sobre la plataforma Génesis, que está adjudicado? Se supone que eran 2,5 millones para la plataforma Génesis y la interoperabilidad -justamente lo que estábamos diciendo- en Atención Primaria. Aquí se decidió de inicio no dividir en</seg>
+          <seg>lotes -quiero que me explique por qué-, concentrando todo en una sola empresa y reduciendo la competencia, y en pocos meses, ¡sorpresa!, ya se había aprobado una modificación para añadir 435.000 euros más, justo hasta casi el 20 por ciento máximo que permite la ley, con la excusa, ¡cómo no!, de urgencias sobrevenidas, como ha sido todo el Zendal. Es decir, un contrato millonario financiado también con fondos europeos que crece al límite legal para que no salte bandera roja en apenas meses; otro ejemplo de cómo gestionan la digitalización sanitaria. Suerte que la mayoría de los fondos de esta consejería vienen de fondos europeos y así tenemos el control de Bruselas.</seg>
+          <seg>Por eso le pregunto qué está haciendo la consejería para garantizar un sistema interoperable, transparente y seguro. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u3">
+          <pb n="25781" />
+          <seg>Muchas gracias, señoría; le informo de que le quedan veinte segundos. Tiene la palabra el representante del Gobierno.</seg>
+        </u>
+        <u who="#directora-general-de-salud-digital-ruiz-hombrebueno" ana="#guest #turno.intervencion" xml:id="u4">
+          <pb n="25781" />
+          <seg>Gracias, señor presidente. Buenos días, señorías. Desde la Dirección General de Salud Digital, dentro de toda la estrategia de transformación digital del Sermas, estamos trabajando para proporcionar herramientas, servicios y nuevos circuitos de atención a los ciudadanos orientados a conseguir una sanidad centrada en el paciente, optimizada y personalizada; y dentro de esa estrategia de transformación digital, la interoperabilidad es un pilar fundamental.</seg>
+          <seg>Para potenciar la continuidad asistencial, estamos trabajando en la implantación de una historia clínica unificada e integrada de cada ciudadano que contemple su información clínico-asistencial, hábitos de salud, pruebas diagnósticas o tratamientos, independientemente de dónde haya sido atendido. La historia clínica única de la Comunidad de Madrid avanza según lo planificado y la puesta en producción se llevará a cabo una vez superadas las pruebas técnicas que garanticen su correcto funcionamiento. Este proyecto constituye la base que permite dar respuesta efectiva a los retos de interoperabilidad entre Atención Primaria y Hospitalaria, al posibilitar que la información clínica de los pacientes se comparta en tiempo real de forma estructurada y accesible para todos los profesionales implicados en su atención. Así, cualquier profesional que intervenga en el proceso asistencial dispone siempre de la misma información, actualizada y organizada.</seg>
+          <seg>De forma complementaria, se están desarrollando e implantando aplicaciones transversales comunes a ambos niveles, como la plataforma de telemonitorización domiciliaria basada en IoMT, cuyo objetivo es mejorar la atención de las personas con enfermedades crónicas y permitir a los pacientes controlar la salud desde su hogar. Con este proyecto lo que se busca es dotar a la Comunidad de Madrid de una plataforma de IoMT que alimente a los sistemas sanitarios corporativos con datos que puedan ser integrados y consultados desde la historia clínica electrónica en los distintos ámbitos asistenciales, de forma que permita a los profesionales realizar una gestión y un seguimiento transversal de las patologías de los pacientes incluidos en los programas de telemonitorización. A través de esta plataforma, que dé soporte a los servicios de telemonitorización de pacientes, se recogerá toda la</seg>
+          <seg>información proporcionada desde los distintos ámbitos, desde los distintos dispositivos de monitorización electrónica, así como información reportada por el propio paciente.</seg>
+          <seg>Otro de los proyectos es el proyecto Consulta de Comunidad. Se trata de un sistema de consulta remota entre profesionales que permite la realización de consultas clínicas entre profesionales de Atención Primaria a distintos servicios hospitalarios, evitando el desplazamiento del paciente o la solicitud de citas en el ámbito hospitalario. Este sistema incluye tanto consultas médicas como de enfermería y está disponible en todos los hospitales públicos madrileños para distintas consultas de cada especialidad. Como parte de la evolución de este sistema de consulta, se ha activado el nuevo proyecto de teledermatología, que posee un módulo de gestión de adquisición de imagen y permite adjuntar distintos archivos de forma segura, rápida y sencilla. Con este sistema se resuelven muchas de las demandas dermatológicas sin necesidad de que el paciente tenga que desplazarse al hospital.</seg>
+          <seg>El proyecto Sistema de Gestión de la Imagen Médica Digital de la Comunidad de Madrid tiene la finalidad de facilitar la visualización de la imagen médica digital para profesionales y ciudadanos desde cualquier punto de la red sanitaria, independientemente del lugar en el que se haya realizado la prueba y obtenido la imagen, así como el intercambio y compartición con otros servicios de salud dentro del proyecto historia clínica del sistema nacional de salud, o la historia clínica resumida europea, el patient summary. Se trata de una solución informática común para la Comunidad de Madrid que permite trabajar a los profesionales asistenciales en red en el área de los estudios de imagen médica tanto radiológica como no radiológica, tanto de hospitales como de Atención Primaria, de manera interoperable, de forma que los estudios sean accesibles para los profesionales de la salud y los pacientes. Es un sistema integral de gestión de imagen e información médica que incluye la posibilidad de la gestión documental clínica asociada e incorporará además un visor diagnóstico con todas las funcionalidades para la realización de informes, un visor clínico y un visor para el ciudadano embebido en la tarjeta sanitaria virtual, para que pueda acceder a todas sus pruebas realizadas.</seg>
+          <seg>Hay otro proyecto, que es el proyecto de gestión de imagen e información de Atención Primaria del Servicio Madrileño de Salud. El objetivo es la instalación de un servicio de gestión completa del almacenamiento, acceso y posible distribución de todas las imágenes e información clínica generada desde los centros de Atención Primaria, y que permite una compartición y un acceso más eficiente, inmediato, privado y seguro, con acceso de forma transversal, garantizándose la interoperabilidad a todos los niveles, integrándose en la VNA centralizada una vez acabada la implantación y despliegue en los centros de Atención Primaria.</seg>
+          <seg>Por último, mencionar el centro de atención personalizada de la Comunidad de Madrid, el CAP Sermas, como punto de atención a los ciudadanos del sistema sanitario público madrileño, favoreciendo la accesibilidad a los servicios sanitarios. Entre las distintas acciones que están llevando a cabo desde el CAP Sermas dentro del ámbito de la continuidad asistencial entre Primaria y Hospitalaria, podemos destacar la gestión de primera consulta en Atención Hospitalaria indicada por el profesional sanitario de Atención Primaria, tratando cada caso con los servicios de admisión de los hospitales cuando existe alguna incidencia en la citación, o la gestión de las citas y comunicaciones derivadas de los procesos de</seg>
+          <seg>cribado oncológico, como el programa de detección de cáncer de mama, cáncer colorrectal o el programa de detección precoz del cáncer de cérvix.</seg>
+          <seg>Todas estas herramientas garantizan la continuidad asistencial y consolidan un modelo de atención integral y de calidad y, en definitiva, con estas actuaciones, los retos de interoperabilidad ya se están transformando en logros concretos al servicio de los profesionales y de los pacientes.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u5">
+          <pb n="25783" />
+          <seg>Muchas gracias; veinte segundos le quedan para el segundo turno, sí. Tiene la palabra, señora Arce.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u6">
+          <pb n="25783" />
+          <seg>Muchas gracias. Señora directora, lo único que quiero saber, por favor, es si me puede decir... la historia clínica me ha dicho que avanza, pero que me diese una fecha. ¿Para cuándo podría estar hecho? Y también, que me explique cuál ha sido la urgencia para tener que invertir más dinero en este proyecto de interoperabilidad que le he comentado.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="25783" />
+          <seg>Gracias, señora Arce. Tiene la palabra la representante del Gobierno.</seg>
+        </u>
+        <u who="#directora-general-de-salud-digital-ruiz-hombrebueno" ana="#guest #turno.duplica" xml:id="u8">
+          <pb n="25783" />
+          <seg>La historia clínica unificada es un proyecto que ya comenzó hace un tiempo. Se ha estado ya ingestando toda la información de Atención Primaria; está ingestada dentro de la historia clínica unificada, y ahora están haciéndose todas las pruebas técnicas para poder volcar toda la información que está disponible en los GIS que hay actualmente en la Comunidad de Madrid, que, como sabe, son diversos, y estamos hablando de 35 hospitales. Entonces, hay que hacer una labor técnica bastante importante para que se pueda volcar toda esta información. Se están haciendo los... A ver, como fechas, no puedo mojarme en fechas porque es un proyecto a medio/largo plazo. Solo puedo decir que está iniciado y que está evolucionando según lo esperado.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="25783" />
+          <seg>Muchas gracias. Finalizada la tramitación de la pregunta, agradecemos a la directora general de Salud Digital su presencia esta mañana y la información facilitada a esta comisión; esperamos verla nuevamente. Abrimos el segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-1410/2025 RGEP.4729. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Bernardo Llorente, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Cuáles han sido los resultados de las políticas de digitalización en términos de eficiencia, ahorro de costes y mejora de la calidad de los servicios? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por la consejera delegada de la Agencia de la Administración Digital, doña Elena Liria Fernández, a quien agradecemos su presencia, damos la bienvenida y solicitamos que se incorpore a la mesa. Del referido escrito ha tenido conocimiento la Mesa de la comisión, en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa corresponde al Partido Socialista y será formulada por su señoría Prados. Tiene la palabra.</head>
+        <u who="#prados-vega" ana="#regular #turno.intervencion" xml:id="u10">
+          <pb n="25784" />
+          <seg>Buenos días a todos. Mi pregunta es cuáles han sido los resultados de las políticas de digitalización en términos de eficiencia, ahorro de costes y mejora de calidad de los servicios. Esa es mi pregunta.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="25784" />
+          <seg>Muy bien; muchas gracias, señoría. Tiene la palabra para responder la representante del Gobierno.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.intervencion" xml:id="u12">
+          <pb n="25784" />
+          <seg>Muchas gracias, señor presidente, y buenos días. Las políticas de digitalización que se están llevando a cabo en la Comunidad de Madrid desde la Consejería de Digitalización están teniendo un impacto muy, muy positivo en cuanto a facilidad de acceso para los ciudadanos, mejora de la calidad de los servicios, eficiencia en la Administración, y están reduciendo los costes y, por tanto, mejorando la calidad de los servicios.</seg>
+          <seg>Como dispongo de poco tiempo, me voy a centrar, sobre todo, en los que mejoran la calidad de los servicios para nuestros ciudadanos, que básicamente son, por un lado, el proyecto de Cuenta Digital, todo lo que es la integración de Cuenta Digital en la sede digital, que está aligerando y simplificando la relación de los ciudadanos con la Administración. Estamos reduciendo los tiempos en los que los ciudadanos pueden presentar las solicitudes.</seg>
+          <seg>Y, por otro lado, en la parte de la Administración, de los empleados públicos, les estamos dotando de herramientas tecnológicas que facilitan que los empleados públicos desempeñen sus funciones y mejoren la eficiencia administrativa, resolviendo los procedimientos administrativos en un menor tiempo.</seg>
+          <seg>La Cuenta Digital del Ciudadano ha transformado la relación de los ciudadanos con la Administración. Hay más de 900.000 ciudadanos que ya están utilizando Cuenta Digital y esto ha supuesto un incremento de un 33 por ciento en la tramitación digital de la Comunidad de Madrid. El objetivo final de Cuenta Digital es incorporar todos los trámites y todos los procedimientos administrativos y dotar de todos los servicios a los ciudadanos desde Cuenta Digital en la Comunidad de Madrid, empezando por los que más demanda tienen, para poder acometer en la legislatura más del 85 por ciento de la volumetría de los procedimientos administrativos. Esos son los trámites en los que nos hemos centrado. Actualmente, en Cuenta Digital disponemos de 163 trámites, 25 de los cuales son los que denominamos servicios en un clic, que en menos de tres minutos puedes hacer el trámite y están completamente rediseñados y automatizados, y esperamos llegar en 2026 a cubrir ese 85 por ciento.</seg>
+          <seg>Por otro lado, usamos distintas metodologías y tecnologías para ayudar a los empleados públicos, como RPA, como el uso de inteligencia artificial, para ser más eficientes. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="25785" />
+          <seg>Muchas gracias, representante del Gobierno. Tiene la palabra, señora Prados.</seg>
+        </u>
+        <u who="#prados-vega" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="25785" />
+          <seg>Muchas gracias. Una vez escuchada su intervención, ¿esto en qué se traduce? En un ejercicio de optimismo institucional y autobombo. Nos presenta una realidad edulcorada, plagada de cifras y de titulares grandilocuentes, pero alejada de la experiencia real de los ciudadanos madrileños.</seg>
+          <seg>Hoy no venimos a debatir promesas, no venimos a celebrar anuncios. Venimos a hablar de lo que realmente importa: lo que se entrega, no lo que se proclama. Y en ese sentido, debemos señalar tres carencias graves: la brecha digital, los sobrecostes y la opacidad en la contratación, y la pérdida de calidad humana en los servicios públicos.</seg>
+          <seg>Primero, el supuesto ahorro. El Gobierno presume de eficiencia, pero, señorías, ¿ahorro para quién? La externalización masiva de los servicios digitales a grandes consultoras ha generado contratos millonarios difíciles de auditar y con escasa transparencia. Se vende como eficiencia, pero en realidad son adjudicaciones cerradas que impiden la participación de nuestras pymes madrileñas. Estos sistemas externalizados crean una dependencia crónica y costosa. El ahorro inicial se diluye en mantenimientos y prórrogas y, lo más grave, al externalizar el núcleo de la Administración digital, la comunidad pierde soberanía tecnológica. No puede auditar ni modificar sus sistemas sin depender de terceros. Eso, señorías, es una grave irresponsabilidad institucional.</seg>
+          <seg>Segundo, la calidad de los servicios. La digitalización no está mejorando la atención: la está condicionando y, en demasiados casos, excluyendo. Cada avance digital ha servido de excusa para recortar servicios presenciales, cerrar oficinas y reducir horarios. Se obliga a los ciudadanos a usar canales digitales quieran o no, sepan o no. Eso excluye a mayores, a personas con discapacidad, a vecinos de zonas rurales o a familias con recursos limitados. Para ellos, llamar a la eficiencia se traduce en barreras infranqueables para acceder a sanidad, a dependencia o a ayudas sociales. Mientras tanto, la inversión en aplicaciones como la app de Sanidad o EducaMadrid no compensa en resultados. Caídas frecuentes, errores y usabilidad deficiente convierten estas herramientas en un laberinto digital que genera más frustración que solución.</seg>
+          <seg>Tercero: eficiencia burocrática. Se han digitalizado formularios, sí, pero no procesos. El ciudadano introduce sus datos on line, pero luego estos datos se imprimen y circulan manualmente por los despachos. La supuesta eficacia se queda en la fachada. La interoperabilidad entre consejerías sigue siendo una promesa incumplida. Sanidad no comparte datos con servicios sociales, y el ciudadano debe presentar una y otra vez los mismos documentos. Una digitalización real significaría una Administración única e interconectada. De eso, señorías, no hay rastro.</seg>
+          <seg>En transparencia, el contrato para transcribir consultas médicas con inteligencia artificial es un ejemplo grave: de 8 empresas licitadoras, 7 fueron excluidas. El contrato, financiado con fondos europeos, fue suspendido tras detectarse riesgos de corrupción; y aun así, el Gobierno anuncia que retomará el proyecto en 2026 sin corregir fallos estructurales.</seg>
+          <seg>Y sobre los supuestos éxitos, la Cuenta Digital del Ciudadano ha permitido cientos de miles de trámites, pero ¿cuántos fueron realmente más rápidos y útiles? La tarjeta sanitaria virtual, con millones de usuarios, ha sufrido caídas en momentos críticos.</seg>
+          <seg>Y sobre la brecha digital, silencio. El 30 por ciento de los mayores de 65 años en Madrid no utiliza internet. En municipios como Cadalso de los Vidrios o Buitrago del Lozoya, la conectividad sigue siendo insuficiente. Y mientras tanto, se cierran oficinas y se obliga a muchos usuarios a utilizar canales digitales que no dominan.</seg>
+          <seg>Por todo ello, nosotros planteamos una rectificación profunda en las políticas de digitalización del Gobierno regional. No bastan cifras, no bastan titulares: hacen falta evaluaciones independientes de cada proyecto, indicadores públicos de impacto real, contratación abierta y fiscalizada, una estrategia digital que priorice inclusión, transparencia y eficacia real y, sobre todo, una visión que entienda que la tecnología debe complementar, no sustituir la atención humana.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="25786" />
+          <seg>Tiene que ir terminando, señora Prados, por favor.</seg>
+        </u>
+        <u who="#prados-vega" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="25786" />
+          <seg>Termino ya. La digitalización no puede ser un eslogan de campaña ni una vía rápida para adjudicaciones opacas. Debe ser una herramienta para mejorar la vida de las personas, y de eso estamos muy lejos.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="25786" />
+          <seg>Tiene que terminar, por favor.</seg>
+        </u>
+        <u who="#prados-vega" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="25786" />
+          <seg>Muchas gracias. Disculpe.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="25786" />
+          <seg>Señora Prados, le informo que ha consumido todo su tiempo. Tiene la palabra la representante del Gobierno.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="25786" />
+          <seg>Muchas gracias. Yo creo que le faltan datos para poder hacer las afirmaciones que está haciendo, porque, por ejemplo, en el ámbito de brecha digital, yo le doy datos de números de presentaciones dentro de Cuenta Digital. En beca de comedor, de más de 181.000 solicitudes, el 85,5 por ciento entraron en Cuenta Digital, en las cuales se pedía cero documentación; es decir, la interoperabilidad funcionaba a la perfección y se ha reducido el tiempo en la presentación a menos de cinco minutos en presentar una beca de comedor. Si no, le invito a que lo pruebe. Beca de escolarización en centros privados de Infantil: 38.000 alumnos solicitantes, 85,8 por ciento en Cuenta Digital. Beca de Bachillerato: 24.000 alumnos solicitantes, 80 por ciento en Cuenta Digital. Beca de FP: más de 13.000 -no doy la cifra exacta- alumnos solicitantes, 91,4 por ciento en Cuenta Digital. Incluso la solicitud de dependencia -hablando de brecha digital- está metida en Cuenta Digital y tiene un 40 por ciento de presentaciones en Cuenta Digital. Se reduce muchísimo el tiempo y tampoco hay que entregar documentación.</seg>
+          <seg>Y lo que pretende la digitalización es que aquellos que queramos utilizar la digitalización utilicemos los servicios públicos madrileños a través de medios digitales y canales digitales y dejemos</seg>
+          <seg>los canales presenciales para todas las personas que lo necesitan. En ningún caso se están cerrando oficinas ni atención presencial.</seg>
+          <seg>Sobre las pymes, que comentaba, nuestro acuerdo marco de factoría digital tiene homologadas más de 147 empresas que son pymes y startups, con lo cual tampoco está bien informada sobre el tipo de empresas con el que trabajamos.</seg>
+          <seg>Y respecto a la pérdida de conocimiento, se acaban de incorporar a Madrid Digital más de 92 personas para dotarnos de ese conocimiento funcional en todo el tema de digitalización, con lo cual yo no veo dónde hay descapitalización del conocimiento en la Administración pública.</seg>
+          <seg>Respecto a que los datos se imprimen, en Cuenta Digital no se imprime ni un papel. El ciudadano que quiera imprimirlo y presentar el papel en el registro lo puede hacer, porque no se han cerrado los registros ni las oficinas. Son los ciudadanos que quieran los que lo pueden presentar en papel. El resto que no quiera y que quiera hacerlo digital yo creo que tiene un buen producto donde puede presentar todos los servicios, y cuantos más servicios tengamos disponibles en Cuenta Digital, mejores servicios de calidad daremos a los ciudadanos.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="25787" />
+          <seg>Vaya terminando.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u22">
+          <pb n="25787" />
+          <seg>Termino con esto. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="25787" />
+          <seg>Muchas gracias, representante del Gobierno. Finalizada la tramitación de la pregunta, abrimos el tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-3287/2025 RGEP.12360. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Bernardo Llorente, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Cuál es el plan estratégico de digitalización de la Comunidad de Madrid para los próximos años? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por la consejera delegada de la Agencia de la Administración Digital, a quien agradecemos que siga aquí con nosotros. La iniciativa corresponde a la señora Bernardo Llorente, del Grupo Parlamentario Socialista. Tiene la palabra.</head>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u24">
+          <pb n="25787" />
+          <seg>Gracias, presidente. Buenos días, señora Liria. Siguiendo con la pregunta anterior, ¿cuál es el plan estratégico de digitalización de la Comunidad de Madrid para los próximos años?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="25787" />
+          <seg>Muchas gracias, señoría. Tiene la palabra la representante del Gobierno.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.intervencion" xml:id="u26">
+          <pb n="25788" />
+          <seg>Yo creo que la estrategia de digitalización, el plan estratégico de la Comunidad de Madrid, está publicado. Tiene cuatro objetivos: el primero, situar a las personas en el centro para la transformación de la sociedad y la región; el segundo, la transformación digital de empresas; el tercero, dotar a la región y a la propia Administración de infraestructuras digitales sostenibles, seguras y eficaces para promover la transformación digital, y el cuarto, digitalizar los servicios públicos para lograr una Administración plenamente digital, con servicios digitales sencillos, eficientes y accesibles para todos aquellos que los deseen utilizar.</seg>
+          <seg>A 30 de junio, ya se han puesto en marcha 62 de las 63 medidas contempladas en la estrategia, es decir, más del 98 por ciento de las medidas están en marcha. Así, por destacar alguna, dentro del ámbito de personas y derechos digitales, el CitizenLab está en marcha dentro del centro de innovación; Cuenta Digital supera ya los 900.000 ciudadanos y contará con más de 200 trámites disponibles, y la conectividad y 5G se impulsa en toda la región: hay un 99,6 por ciento de la población que ya cuenta con 5G y existe una oficina de impulso de la conectividad que ha asistido a más de sesenta municipios.</seg>
+          <seg>En competencias digitales, hemos alcanzado más de 79.000 certificaciones; se han puesto en marcha veinte centros de capacitación digital; se ha puesto en marcha Madrid Aula Digital, con más de 150 cursos disponibles, y estamos trabajando en una educación digital donde se han entregado 13.500 kits de robótica a los más de 2.000 centros educativos públicos. Estamos impulsando el plan de talento digital, la formación en inteligencia artificial y hay más de 1.000 estudiantes de Formación Profesional y de universidades que van a participar en programas de Google Cloud en inteligencia artificial, ciberseguridad y analítica de datos.</seg>
+          <seg>En cuanto a la digitalización de los procesos productivos, estamos poniendo en marcha el laboratorio de IA, la factoría de España más avanzada, el hub digital del sur de Europa, con el European Digital Innovation Hub, que ha prestado más de 900 servicios a pymes y oficinas, y trabajando por la inteligencia artificial y las startups dentro de la región y, como decía, buscando ese cien por cien de Administración digital para todos aquellos ciudadanos que lo deseen. Con esto, espero a la siguiente intervención.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="25788" />
+          <seg>Muchas gracias, consejera delegada. Tiene la palabra, señora Bernardo.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u28">
+          <pb n="25788" />
+          <seg>Muchas gracias, presidente. Gracias, señora Liria, pero la pregunta es sobre el plan estratégico de digitalización de la Comunidad de Madrid para los próximos años. Yo entiendo que ustedes se basan en el plan estratégico de digitalización que presentaron ya en el año 2022, pero hablaba de los próximos años.</seg>
+          <seg>Usted nos ha relatado aquí, entre otras muchas cosas, parte de lo que pone en ese plan estratégico de hace cuatro o cinco años; incluso ha añadido algo que no estaba en ese plan, sino en los anuncios que nos hizo la presidenta el otro día en el debate sobre el estado de la región, que no deja de ser un poco más de lo mismo. Entiendo que usted quiera cerrar este debate, pero, claro..., si usted</seg>
+          <seg>no me dice el futuro de la digitalización en los próximos años, es complicado lo que yo le pueda decir a usted.</seg>
+          <seg>Hablando del debate sobre el estado de la región del otro día, la presidenta expuso lo que se iba a hacer en esta área y, realmente, poco o nada se ha hecho. Le digo esto por decir algo de lo que ella dijo, que eran, al final, palabras y frases huecas y proyectos que se alargan en el tiempo, en 2022, 2023, 2024, 2025 y parece ser que 2026, porque no tienen más proyectos. Lo que anunció como novedad son proyectos, como le digo, que ya se han vendido en varias ocasiones. Frases que dijo en el discurso, como “la Comunidad de Madrid lidera la transformación digital en España y en Europa. Es el proyecto que los madrileños han elegido: menos burocracia innecesaria, más libertad, más futuro y más tiempo...” Realmente, si usted la analiza, esta frase está totalmente vacía de contenido y, además, no es verdad; pero bueno... frases como esta dijo muchas en sus más de dos horas de exposición.</seg>
+          <seg>Los avances en los proyectos, señora Liria, me tiene que admitir que son bastante escasos. Aquí hemos hablado en varias ocasiones de ellos y tampoco nos han dado contestación a muchas de las preguntas que le hemos hecho en esta sede, centrándonos en tiempos, fechas... Porque, claro, hablar de que este proyecto está en vías, de que este proyecto se está realizando, de que este proyecto terminará, que es un proyecto que terminará o posiblemente sea en 2026... Yo creo que no es algo muy tangible, que no pueden decir: “el 27 de octubre de 2026 va a estar terminado”; pero, ¡hombre!, una orientación, cuando llevan años y años intentando realizar algunos de los proyectos, yo creo que sí nos podrían dar.</seg>
+          <seg>Ya se ha hablado aquí del contrato fallido sobre el proyecto de inteligencia artificial, que no voy a volver a nombrar; pero, por ejemplo, el otro día también se volvió a hablar otra vez de: “en colaboración con las entidades locales, ponemos en marcha la plataforma eAgora, que permite a los ayuntamientos transformar la relación con los vecinos”. Bueno, este tema lo traje yo aquí, precisamente a esta comisión, y ya hablamos de lo que era realmente el programa eAgora, que lo volvió a anunciar el otro día la presidenta. Sabemos lo que es. Sabemos que hay municipios que están trabajando con ustedes en un programa piloto; incluso hay otros municipios que han comprado directamente esta app -y ya lo hablamos aquí- al mismo proveedor, con lo cual... pues eso, vacío de contenido. Sí, le digo nombres de municipios, que ya salió aquí, como el caso de Velilla de San Antonio. Ya se habló aquí de esto.</seg>
+          <seg>Mire, la digitalización en la Administración sigue siendo lenta. Usted habla de un clic, de cinco minutos. Son frases que le oigo decir aquí cada vez que viene y yo lo entiendo, pero sabemos que la realidad no es así. Los ciudadanos tienen muchos problemas a la hora de entrar en cada una de las webs de diferentes consejerías: primero, que la unión de ellas no está, como le ha dicho mi compañera antes respecto al tema de políticas sociales; no están unidas Sanidad y políticas sociales. Pero es que tampoco está unido dentro de la misma sanidad. Todo lo que prometieron en su momento que iba a ser ya efectivo en 2025 tampoco está hecho. O sea, un hospital no puede ver lo que el médico de Primaria está haciendo. Todo eso ustedes lo prometieron y ya tenía que haber estado terminado creo que en el año 2025.</seg>
+          <seg>Al final, es una tramitación que es farragosa, en la que los usuarios tienen problemas con estos trámites on line...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="25790" />
+          <seg>Tiene que ir terminando, por favor.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="25790" />
+          <seg>Y muchos de ellos, muchos ciudadanos, se quejan porque realmente no son efectivos al cien por cien. Falta la interoperabilidad real. Los diferentes departamentos de las consejerías no siguen el mismo ritmo de sus palabras y de sus promesas.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="25790" />
+          <seg>Tiene que terminar, por favor.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u32">
+          <pb n="25790" />
+          <seg>Termino. Y la transparencia y la evaluación clara tampoco existen. ¿Dónde está el dinero? ¿Dónde están los presupuestos?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="25790" />
+          <seg>Tiene que terminar, por favor.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u34">
+          <pb n="25790" />
+          <seg>Termino, presidente. Ese presupuesto que ustedes hacen y que ahora -ya hablaremos de eso aquí otro día- se está tirando de otras partidas presupuestarias de otras consejerías... Como le digo, ya hablaremos de ello otro día.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="25790" />
+          <seg>Muchas gracias, señora Bernardo; le informo que ha agotado todo su tiempo. Tiene la palabra la representante del Gobierno; adelante.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u36">
+          <pb n="25790" />
+          <seg>Muchas gracias. Yo quería resaltar, ya que ha mencionado el debate sobre el estado de la región, que los grupos de la oposición en ningún momento ni nombraron las palabras “digitalización” ni “tecnología”, con lo cual el interés de la oposición por la digitalización, desde mi punto de vista, fue absolutamente nulo.</seg>
+          <seg>En cuanto al plan estratégico, yo creo que usted se ha liado un poco con los números de los años, porque se publicó en marzo de 2023 para abordar la digitalización de los siguientes años. Un plan estratégico siempre tiene que abordar al menos cuatro años para poder realmente ejecutar su estrategia. El de Madrid Digital comenzó antes, comenzó en 2022, pero finaliza en 2026 y lo vamos a prorrogar con nuevos programas; lo publicaremos próximamente.</seg>
+          <seg>Está equivocada: la Comunidad de Madrid lidera la digitalización -estoy convencida-; si no, mire los indicadores europeos y españoles y todas las reuniones que tenemos con todas las comunidades autónomas donde quieren copiar nuestro modelo, copiar nuestros productos. De hecho, he tenido muchas reuniones para poder compartir los productos tanto con Canarias como con País Vasco, con Cataluña, con Andalucía y con Valencia; o sea, que yo creo que debería informarse y ver exactamente los indicadores y cómo están avanzando los proyectos. El proyecto eAgora va a avanzar y lo verá en los próximos meses.</seg>
+          <seg>Y ya que hace referencia a la interoperabilidad, la interoperabilidad que falta es con el Estado. Nosotros hemos pedido en repetidas ocasiones la Carpeta Ciudadana, que se pueda acceder a los datos de Carpeta Ciudadana. La Comunidad de Madrid entrega en interoperabilidad todos los datos, que los puede consultar usted en la Carpeta Ciudadana, y no han querido darnos la interoperabilidad para que desde Cuenta Digital podamos disponer de los datos del Estado, con lo cual quizá debería revisar un poco las políticas de interoperabilidad. Por mi parte, he terminado.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="25791" />
+          <seg>Muchas gracias, consejera-delegada. Finalizada la tramitación de la pregunta, abrimos el cuarto punto que figura en el orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-3363/2025 RGEP.13023. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo Gómez Perpinyà, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo valora el Gobierno la colaboración institucional de la Comunidad de Madrid en materia de transformación digital con el Estado de Israel? Esta pregunta será respondida también por la consejera delegada de la Agencia de Administración Digital. La iniciativa corresponde al señor Gómez Perpinyà, aunque se comunicó a la presidencia que sería formulada por el señor García García, del Grupo Parlamentario Más Madrid; así que, señor García, para la formulación de la pregunta, tiene la palabra.</head>
+        <u who="#garcia-garcia" ana="#regular #turno.intervencion" xml:id="u38">
+          <pb n="25791" />
+          <seg>Gracias, presidente. Señora Liria, la pregunta hoy es la siguiente: ¿cómo valora el Gobierno la colaboración institucional de la Comunidad de Madrid en materia de transformación digital con el Estado de Israel?</seg>
+          <seg>En mayo pasado, el consejero se reunió con la encargada de negocios de la embajada israelí para compartir experiencias y buscar cooperación tecnológica, pero no podemos analizar esta reunión como un mero intercambio técnico porque el modelo israelí de digitalización está muy ligado a la ocupación militar, la vigilancia masiva, la represión y el asesinato de civiles palestinos. La industria tecnológica israelí se presenta como puntera, pero, en gran parte, sus avances se desarrollan gracias a herramientas probadas en Gaza y Cisjordania: sistemas de reconocimiento facial en checkpoints; tecnologías como Pegasus para el espionaje; Lavanda, una IA con machine learning que otorga puntaje a los ciudadanos en función de su potencial terrorista; Gospel, una IA que clasifica edificios sospechosos para la destrucción; “¿Dónde está papi?” -se llama así-, una herramienta de localización de objetivos humanos para su eliminación en remoto; drones, armas teledirigidas...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="25791" />
+          <seg>Señor García..., perdón, perdón..., lleva más de un minuto hablando y no entra en la cuestión de la pregunta que ha hecho. Entonces, le pido por favor que se atenga a la pregunta.</seg>
+        </u>
+        <u who="#garcia-garcia" ana="#regular #turno.replica" xml:id="u40">
+          <pb n="25791" />
+          <seg>¡Hombre! Estoy hablando de herramientas digitales.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="25792" />
+          <seg>No. La pregunta es: “¿cómo valora el Gobierno la colaboración institucional de la Comunidad de Madrid en materia de transformación digital con el Estado de Israel?” Todo lo demás que nos está contando no sé qué tiene que ver con esto. Entonces, por favor, le pido que se atenga a la cuestión.</seg>
+        </u>
+        <u who="#garcia-garcia" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="25792" />
+          <seg>He mencionado todo tipo de herramientas digitales que usa el Gobierno de Israel. ¿Sigo? Vale.</seg>
+          <seg>Por eso, la contradicción es evidente. Si la comunidad habla de una digitalización para mejorar la vida de los ciudadanos pero, al mismo tiempo, se inspira en un modelo construido sobre represión, apartheid y violencia, hay algo que no cuadra. Reunirse con Israel en este contexto es un gesto político; es legitimar un Estado que ha sido denunciado por crímenes de guerra y que hoy ejecuta lo que esta misma mañana...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="25792" />
+          <seg>Señor García, señor García... le voy a tener que volver a llamar a la cuestión, por favor. Usted ha traído aquí una pregunta que la Cámara ha calificado y que usted está ejerciendo, pero no nos haga el engaño o el fraude. Aténgase a la pregunta, por favor.</seg>
+        </u>
+        <u who="#garcia-garcia" ana="#regular #turno.replica" xml:id="u44">
+          <pb n="25792" />
+          <seg>Sigo. Entonces, cómo valora..., cómo fue esa reunión, la cooperación que están contemplando y si van a seguir en esa línea.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="25792" />
+          <seg>Muchas gracias, señoría. Tiene la palabra la representante del Gobierno.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.intervencion" xml:id="u46">
+          <pb n="25792" />
+          <seg>Muchas gracias, señor presidente. Buenos días. A su pregunta de cómo valora el Gobierno la colaboración institucional de la Comunidad de Madrid en materia de transformación digital con el Estado de Israel, lo único que puedo decirle es que la Comunidad de Madrid no mantiene colaboración institucional con el Estado de Israel en materia de transformación digital, y aquí acaba mi respuesta.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="25792" />
+          <seg>Muchas gracias, representante del Gobierno. Tiene la palabra el portavoz de Más Madrid.</seg>
+        </u>
+        <u who="#garcia-garcia" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="25792" />
+          <seg>Yo aquí diría que, si no hay ningún tipo de cooperación, no sé por qué en mayo el consejero se reunió en la embajada de Israel para tratar estos temas o tomar café o justificar y blanquear un Gobierno que hoy, esta misma mañana, la comisión de investigación de la ONU ha calificado como genocida.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="25792" />
+          <seg>¿Ha terminado? (Pausa.) Muy bien; muchas gracias. Terminado este punto, despedimos a nuestra consejera delegada y agradecemos la información facilitada a esta comisión esta mañana; esperamos tenerla nuevamente por aquí. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u50">
+          <pb n="25793" />
+          <seg>¿Ruegos y preguntas? (Pausa.) ¿Nada más? (Pausa.) Muchas gracias. Se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 13 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
