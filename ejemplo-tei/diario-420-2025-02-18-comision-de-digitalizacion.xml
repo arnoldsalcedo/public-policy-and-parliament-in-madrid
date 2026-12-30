@@ -1,0 +1,325 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-02-18-comision-de-digitalizacion-420" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 420, Comisión de Digitalización, 2025-02-18 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Digitalización</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Digitalización, 2025-02-18</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="41" xml:lang="es">41 intervenciones</measure>
+        <measure unit="words" quantity="7223" xml:lang="es">7223 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 420</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-02-18">2025-02-18</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="5">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="5">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="34">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="87">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="41">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Digitalización</name>
+          <date when="2025-02-18">2025-02-18</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 32 minutos).</note>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Señorías, buenos días. Damos comienzo a la sesión de la Comisión de Digitalización del día de hoy. Como cuestión preliminar, solicito a los grupos que comuniquen las sustituciones. ¿En Vox?</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>No, simplemente quiero decir que la pregunta de Ana Cuartero la sustanciará Raquel Barrero, como ya indicamos al correo de las comisiones.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Muy bien, gracias. ¿En el PSOE? (Pausa.) No hay sustituciones. ¿En Más Madrid?</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Sí, dos sustituciones: a Samuel Escudero le va a sustituir Diana Paredes y a Mariana Arce la va a sustituir Alicia Torija. Y si me permite, presidente, aprovecho para justificar particularmente la ausencia de Samuel de forma repentina -lo comuniqué anoche tan pronto como pude- y, por tanto, nos hemos visto obligados a retirar su pregunta, como ya les informé anoche.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Muchas gracias. Desde aquí deseamos que se recupere pronto. ¿En el Partido Popular?</seg>
+        </u>
+        <u who="#navarro-morales" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Buenos días, presidente. No hay sustituciones y la PNL la defenderá Jonathan Arroyo.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Muy bien, muchas gracias. Les traslado que, con fecha de ayer, el portavoz del Grupo Más Madrid solicitó la retirada de la PCOC 6610/2024 del orden del día, de conformidad con lo establecido por el artículo 107.3 del Reglamento; la pregunta decae y será archivada sin ulteriores trámites.</seg>
+          <seg>Seguidamente, abrimos el primer punto del orden del día, que es el segundo que figura en el orden.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-6919/2024 RGEP.28232. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo Gómez Perpinyà, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo valora el Gobierno los resultados de las Evaluaciones de Impacto Algorítmico llevadas a cabo sobre las aplicaciones que emplean sistemas de Inteligencia Artificial de alto riesgo por parte de la Comunidad de Madrid durante la presente Legislatura? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por el director de Estrategia Digital, don Ignacio Azorín, a quien agradecemos su presencia, damos la bienvenida y solicitamos que se incorpore a la mesa. Del referido escrito ha tenido conocimiento la Mesa de la comisión en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa corresponde al señor Gómez Perpinyà, del Grupo Parlamentario Más Madrid. Tiene la palabra, señor Gómez Perpinyà.</head>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u8">
+          <pb n="19472" />
+          <seg>Muchas gracias, señor presidente. Muy buenos días una semana más, señor director general. Como usted sabe seguro -y como sus señorías yo creo que también-, las evaluaciones de impacto algorítmico son procesos diseñados para identificar y reducir los riesgos asociados a los sistemas algorítmicos, especialmente aquellos que tienen un impacto significativo en los derechos fundamentales de los ciudadanos. Básicamente, lo que se hace con estas evaluaciones es identificar los riesgos, analizar su impacto, intentar reducirlos -por ejemplo a través de ajustes en el diseño de los algoritmos, adoptando medidas de transparencia y también en algunas ocasiones adoptando sistemas de supervisión continuada- y, por último, lo que se hace normalmente es documentar, documentar esta evaluación y hacer públicos los resultados para reforzar la confianza de los ciudadanos en este sistema.</seg>
+          <seg>En estos momentos, todas las administraciones públicas estamos en una especie de carrera sin cuartel para incorporar herramientas de inteligencia artificial a nuestros servicios públicos y yo creo que esto no es necesariamente malo, pero a veces la obsesión por el anuncio, la foto, la enésima píldora informativa con el consejero del ramo presentando la nueva adquisición que pone a la comunidad de turno a la vanguardia de la innovación tecnológica a nivel mundial en ocasiones provoca que este desarrollo no esté acompañado de un desarrollo equivalente en términos de protección y garantía de los derechos fundamentales de los ciudadanos, que indudablemente es el bien jurídico que mayor atención y mayor protección merece, en este caso, por parte del Gobierno de la Comunidad de Madrid. Yo sé, señoría, que esto vende menos -quiero ser muy honesto-, quizá no se presta una presentación en la sede del Gobierno en la que el director general hace una simulación en directo con la nueva aplicación para asombro del público asistente. Reconozco que fijar como objetivo la protección de los derechos fundamentales de los usuarios de ciertas aplicaciones en un momento de eclosión mundial de esta tecnología puede convertirnos un poco en el Pepito Grillo que te advierte de unos riesgos que, en realidad, muchos no quieren escuchar; creo que se nos puede convertir de alguna manera en el tipo que para la música en la fiesta y te dice que al día siguiente hay que madrugar. Pero nosotros yo creo que no estamos aquí solamente para decir aquellas cosas que agradan, sino fundamentalmente para decir la verdad, y la verdad es que hay un crecimiento muy repentino de aplicaciones que utilizan sistemas de inteligencia artificial de alto riesgo cuya evaluación está prevista en el Reglamento de Inteligencia Artificial europeo, que fue aprobado el pasado verano, concretamente en su artículo 27.</seg>
+          <seg>¿Cuáles son estos sistemas de inteligencia artificial de alto riesgo? Aquellos que usan datos biométricos, infraestructuras críticas, educación, empleo, acceso a servicios esenciales, entre otros; es decir, ámbitos que se corresponden en gran medida con competencias de la Comunidad de Madrid, que si no están afectados ya por aplicaciones que están en funcionamiento, sin ninguna duda lo van a estar en los próximos años, porque el desarrollo de la inteligencia artificial así lo exigirá. El reglamento europeo, como todos ustedes bien saben, es una normativa que es directamente aplicable y las consecuencias del incumplimiento de este reglamento son bastante graves, inclusive también para las administraciones públicas. Por tanto, señoría, valga esta PCOC para animar al Gobierno a que no se</seg>
+          <seg>entretenga, a que no se duerma en los laureles, a que se ponga las pilas y a que empiece a implementar estos sistemas de evaluación al mismo tiempo que desarrolla las nuevas aplicaciones, que no lo dejen ustedes para la legislatura que viene, porque ello, indudablemente, provocaría una situación de indefensión para los madrileños.</seg>
+          <seg>Por tanto, señoría, le pregunto, como usted sabe, por la valoración del Gobierno sobre el resultado de las evaluaciones de impacto algorítmico llevadas a cabo sobre las aplicaciones que emplean sistemas de inteligencia artificial de alto riesgo por parte de la Comunidad de Madrid durante la presente legislatura. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="19473" />
+          <seg>Muchas gracias, señoría. Para responder la pregunta tiene la palabra, por parte del Gobierno, el director general de Estrategia Digital; adelante.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u10">
+          <pb n="19473" />
+          <seg>Muchísimas gracias. Buenos días y gracias otra vez por darme la oportunidad de venir aquí, que saben que me encanta. Lo primero, gracias por el piropo de la presentación, que me alegra que le gustase.</seg>
+          <seg>Como sabemos, el Reglamento de IA, como bien ha mencionado -y tampoco lo voy a repetir porque ha sido perfecto-, tiene una entrada escalonada que finalizará en 2026; lo que está en vigor desde 2024 son esos casos que se consideran, digamos, prohibidos; entonces esos ya, descartados. Luego, entraremos en el quid de la cuestión -y ahora me meteré más a ello-, pero, por responder directamente a la pregunta, nosotros no utilizamos a día de hoy algoritmos en los casos reconocidos como alto impacto. Entonces, en ese sentido la respuesta sería que no estamos usando ese tipo de algoritmos y por lo tanto no haría falta continuar con la respuesta. Pero por matizar un poco, lo que quería comentar es que nosotros ahora mismo, por el tema de protección de datos, por así decirlo, cuando trabajamos en nube, lo que hacemos es esa evaluación de impacto. Lo digo porque esa forma de trabajar la vamos a escalar, al trabajar con IA ya estamos usando lo mismo, pese a, como digo, no tener casos de alto impacto, porque, por ejemplo, en los de salud que estaba comentando no tenemos ninguno de alto impacto como tal y los que tenemos de riesgo medio siempre están supervisados por los profesionales. Entonces, lo que quería decir es que hacemos ese análisis de impacto cuando por ejemplo trabajamos en nube y se ponen las medidas necesarias para que el riesgo baje. Luego siempre desplegamos desarrollos con riesgo bajo, porque ya hemos implementado las medidas que hacen falta. No se vende como foto porque realmente es una gestión que tenemos que hacer del día a día, y efectivamente quizá no sea la más sexy, pero lo hacemos con rigor. Eso es un poco lo que nos está ayudando a hacer esa adopción progresiva de IA; tenemos todos los casos que estamos utilizando censados y, como le digo, siempre con las medidas oportunas. Pero ahora mismo, a día de hoy, no tenemos ningún caso de alto riesgo.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="19473" />
+          <seg>Muchas gracias. Para réplica, le queda un minuto; señoría de Más Madrid, tiene la palabra.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.replica" xml:id="u12">
+          <pb n="19473" />
+          <seg>Muchas gracias, señor presidente; y muchas gracias, señor director general, por sus aclaraciones. Le tengo que reconocer que me sorprende la aseveración de que</seg>
+          <seg>en estos momentos no está empleándose en las aplicaciones que ustedes han puesto en marcha ningún sistema de algoritmos de alto riesgo o de alto impacto, como usted ha planteado, porque la enumeración que establece el Reglamento de Inteligencia Artificial europeo es bastante extensiva y prácticamente - diría yo- la mayor parte de las administraciones públicas en estos momentos deben estar utilizando uno de estos sistemas de algoritmo. Otra cosa es que o bien no sean conscientes, o bien, como usted ha dicho, como consecuencia de esa entrada escalonada de las obligaciones propias del reglamento, en estos momentos no se esté incumpliendo el reglamento por no haber pasado estas evaluaciones. Pero que se están empleando estos sistemas, ¡vaya!, lo daba por hecho. Le preguntaría, en cualquier caso, si esa aseveración que usted hace responde a una evaluación propia que ustedes han hecho de los sistemas algorítmicos que se están empleando o responde a una evaluación externa; es decir, que hay alguna institución que ha dicho: Bueno, efectivamente lo que se está utilizando en estos momentos en la Comunidad de Madrid no reúne las características previstas en el reglamento.</seg>
+          <seg>En cualquier caso, le reconozco que es verdad que esa entrada escalonada es así, por tanto, este sería un problema de cara a la legislatura que viene prácticamente o para el final de esta legislatura. Pero creo que es muy importante que el Gobierno entienda la necesidad de secuenciar ambos procesos, el de creación de las aplicaciones y el de implementación de estos sistemas, porque si no se va a generar durante un tiempo un vacío en el que los derechos fundamentales de los madrileños pueden encontrarse en una situación de vulnerabilidad.</seg>
+          <seg>Por último -ya termino, señor presidente-, efectivamente esa entrada escalonada es así, inclusive para aquellos sistemas recogidos en el anexo 1 del reglamento, es hasta 36 meses después de la entrada en vigor, o sea que sería hasta un poquito después de la fecha que ha dicho el director general. En cualquier caso, me parece que es una tarea que está pendiente. Muchas gracias, señor presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="19474" />
+          <seg>Muchas gracias, señoría. Para responder en el turno de dúplica, tiene la palabra el representante del Gobierno por dos minutos y treinta segundos.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u14">
+          <pb n="19474" />
+          <seg>En ese sentido, por responderle, las evaluaciones ahora mismo son internas, o sea, nosotros lo que tenemos son censados los casos de IA que estamos trabajando. De momento, a nivel Administración estamos utilizando IA, por ejemplo, para todo el tema de RPA, automatización de tareas, pero no se está usando inteligencia artificial ahora mismo para decidir -que es un poco lo que lo que estábamos comentando antes y son de alto impacto-, para tomar decisiones sobre ciudadanos o si se le da a alguien o se le adjudica una ayuda o no, ese tipo de sistemas no están en marcha; ahora mismo los casos que estamos haciendo son todavía de automatización de tareas y no requieren de eso. Lo que digo es que, independientemente de que sea una tarea que esté a 36 meses vista, nosotros ya estamos trabajando en ese sentido, porque cada vez que desplegamos algo tenemos el mismo marco de trabajo. Entonces sí que hacemos esas evaluaciones de impacto cuando subes a nube, por toda la parte que viene del Reglamento de Protección de Datos, que ya nos obliga a tener una forma de trabajar que es bastante pulcra, en el sentido de revisar el impacto que tiene ese sistema y cómo lo vas a reducir. Entonces, a</seg>
+          <seg>ese respecto, estamos bastante tranquilos. Ahora sí, se va a complementar esta actividad con la Oficina Técnica de Inteligencia Artificial. Eso lo que nos va a permitir es también seguir trabajando en esa estrategia de IA y seguir desarrollando ese marco ético, seguro y responsable que nos permita asegurar que toda la IA que se despliegue en los sistemas públicos venga perfectamente explicada, o sea, que el ciudadano esté bien informado, la explicabilidad de esos algoritmos..., un poco lo que viene a exigir el reglamento europeo. Así que, pese a que entre en vigor en 2026, nosotros ya estamos trabajando en la forma que se nos va a exigir en ese corto plazo. Pero bueno, estoy encantado de seguir este tema porque es un temazo. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="19475" />
+          <seg>Muchas gracias, director general. Finalizada la tramitación de la pregunta, agradecemos su presencia hoy aquí y la información facilitada. Abrimos el segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-438/2025 RGEP.1394. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Cuartero Lorenzo, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Qué valoración hace el Gobierno de la Comunidad de Madrid sobre la solicitud de puesta en marcha de un plan de contingencias para prevenir interrupciones del sistema informático APMadrid? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por la directora general de Salud Digital, doña Nuria Ruiz Hombrebueno, a quien damos la bienvenida y rogamos ocupe su lugar en la mesa. Del referido escrito ha tenido conocimiento la Mesa de la comisión, en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa corresponde a la señora Cuartero Lorenzo, del Grupo Parlamentario Vox en Madrid, si bien por escrito han comunicado que será formulada por la señora Barrero Alba. Señora Barrero, para la formulación de la pregunta, tiene la palabra.</head>
+        <u who="#barrero-alba" ana="#regular #turno.intervencion" xml:id="u16">
+          <pb n="19475" />
+          <seg>Muchas gracias, señor presidente. Buenos días a todos los presentes. Muchas gracias, señora Ruiz, muchas gracias por comparecer. Mi pregunta está en relación con lo sucedido los días 2, 3 y 4 de diciembre, en los que el sistema AP Madrid sufrió una caída y con ello además todas las aplicaciones, como la receta electrónica y como la gestión de incapacidades laborales. Esto afectó a todos los centros de salud, a todos los centros de Atención Primaria de la Comunidad de Madrid, es decir, también incluyo al sistema Horus -que sabe que es donde podemos consultar las historias clínicas de los pacientes-, y, sin embargo, existía conexión a internet en todos estos centros. Estos tres días el problema es que no se dio a ningún centro de salud, a ningún profesional, ningún tipo de explicación de lo que había ocurrido; como mucho, lo que se envió fue un correo electrónico al correo corporativo pidiendo disculpas, pero no se dio ninguna explicación de lo sucedido.</seg>
+          <seg>Quizás en la Consejería de Digitalización no son conscientes de lo que suponen estas caídas del sistema, aunque sean puntuales, pero durante estos tres días fue un verdadero caos. Un verdadero</seg>
+          <seg>caos no solamente para el personal sanitario, es decir, médicos, enfermeras y también los psicólogos y trabajadores sociales, sino para el personal administrativo, pero sobre todo para los pacientes y para sus familias. Insisto, no son conscientes del trabajo en un centro de salud donde existe una escasez importante de personal sanitario y una sobrecarga de trabajo. Pero en especial los grandes perjudicados fueron los ciudadanos, que, como mucho, los que ya estaban citados, se llevaron una receta escrita a mano, pero a ciegas, es decir, no se pudo consultar Horus, con lo cual no se tenían ni los antecedentes ni ningún dato de estos pacientes. Tampoco se podían consultar las analíticas ni las radiografías, no se pudo solicitar ninguna prueba complementaria para los pacientes, no se pudieron poner vacunas, puesto que no se podían registrar. Esto creó un malestar tremendo en los pacientes y los que lo sufrieron, en los que descargaban su frustración fundamentalmente, fue el personal, pero sobre todo el personal administrativo, fue el que más sufrió las descargas y la frustración lógica de los pacientes. Ya digo que quizás lo más llamativo de todo esto es que no se dio ninguna explicación; de hecho, algunos de estos centros se reunieron y decidieron que cerraban todas las agendas y que solo se iban a atender las urgencias y a los pacientes que ya estaban citados.</seg>
+          <seg>Una vez que se recuperó el sistema, muchos centros han tardado no solamente una semana, me consta que hay centros que todavía están recuperándose, intentando ponerse al día de esta caída del sistema informático. Aproximadamente un médico atiende en un centro de salud entre treinta más cuatro pacientes y las citas actuales son de cincuenta para intentar poner al día estos tres días de caída del sistema. Todo esto, además, en una época tan dura como es la época invernal y época de gripe.</seg>
+          <seg>Por todo ello, mi pregunta es qué valoración hace el Gobierno de la Comunidad de Madrid sobre la solicitud que se ha pedido de puesta en marcha de un plan de contingencias para prevenir interrupciones del sistema informático AP Madrid. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="19476" />
+          <seg>Muchas gracias, señora Barrero. Tiene la palabra la representante del Gobierno.</seg>
+        </u>
+        <u who="#directora-general-de-salud-digital-ruiz-hombrebueno" ana="#guest #turno.intervencion" xml:id="u18">
+          <pb n="19476" />
+          <seg>Gracias, señor presidente. Buenos días, señorías. Quería comenzar aclarando que el sistema de AP Madrid finalizó su implantación en el año 2012, como resultado de grandes esfuerzos y trabajos técnicos, funcionales, asistenciales que permitieron unificar todos los sistemas centralizados de historia clínica electrónica de Atención Primaria en una única aplicación regional que fue pionera a nivel nacional. Entre los múltiples beneficios de este aplicativo de historia clínica electrónica de Atención Primaria, podemos destacar la centralización y unificación de los datos y la normalización tanto de la información como de los procesos, lo que ha permitido mantener una atención uniforme desde el punto de vista asistencial en Atención Primaria: centros de salud, consultorios locales, unidades de apoyo como el centro de atención telefónica de Atención Primaria, otros ámbitos como bienestar social, centros ocupacionales, residencias de día, residencias de ancianos AMAS, Centro de Atención Integral a Drogodependientes -los CAID- o las unidades de apoyo covid durante la pandemia.</seg>
+          <seg>Desde el mismo momento de la activación de AP Madrid se lanzó un plan de mejora continua, añadiendo nuevos servicios y funcionalidades o mejorando los existentes para facilitar el trabajo de nuestros profesionales, siempre con una visión regional o centralizada, pero actuando para mejorar la aplicación para cada centro y para cada profesional. Uno de los aspectos fundamentales de este plan de mejora continua siendo la actualización tecnológica, incluyendo medidas de incremento de eficiencia, para lograr una mejor experiencia de uso de nuestros profesionales a pesar de que cada día se generan cientos de miles de registros de información nuevos desde todos los centros de la Comunidad de Madrid. Entre estas actuaciones destacamos, a nivel de arquitectura tecnológica, la creación y escisión del módulo único de prescripción y del sistema ITWeb regional en dos nuevos sistemas integrados, pero externos al ecosistema físico de AP Madrid, lo que supuso una gran mejora en el rendimiento e incrementó la accesibilidad, a nivel de arquitectura física con la actualización de servidores de almacenamiento y procesamiento de datos y a nivel de diseño de nuevos servicios, mediante el uso de una metodología que nos permite crear funcionalidades de continuidad asistencial integradas entre varios sistemas: consulta, programas de cribado, derivación a atención hospitalaria, vacunación -entre otros muchos-, sin la necesidad de incrustar estas funcionalidades dentro de AP Madrid y haciendo que el sistema pueda crecer y escalar correctamente. Actualmente nos encontramos en un proceso de actualización tecnológica constante, con unas necesidades de consumo de infraestructuras excepcional y exponencial, tanto a nivel de servidores como de modelos de desarrollo. Cada día se generan y reciben más datos de historia clínica que deben estar disponibles en menos tiempo y para más profesionales y además accesibles para los ciudadanos.</seg>
+          <seg>Sobre los problemas de rendimiento que se han detectado, si bien es cierto que todo este aumento de necesidades ha podido provocar momentos de lentitud en el acceso a la información con afectación del sistema informático, desde el primer momento han estado trabajando todos los equipos para mejorar el rendimiento de la aplicación, estableciéndose un plan de comunicación estrecho con sanidad, ofreciendo alternativas de acceso a los distintos módulos y elaborando un plan de contingencia. Aunque esta incidencia ha sido puntual, podemos asegurar que en la Dirección General de Salud Digital seguimos trabajando para evitar estas situaciones y, en paralelo, definir una hoja de ruta clara que permitirá adelantarnos a las necesidades de crecimiento y ofreciendo el mejor servicio a nuestros ciudadanos y profesionales, garantizando la estabilidad de los sistemas y escalabilidad de los mismos.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="19477" />
+          <seg>Muchas gracias, directora general. Tiene la palabra la señoría de Vox; le queda un minuto y diez segundos.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.replica" xml:id="u20">
+          <pb n="19477" />
+          <seg>Muchas gracias. Muchas gracias, señora Ruiz, por la explicación del sistema, en el que yo supongo que han hecho un gran esfuerzo, pero le transmito la inquietud de mis compañeros, como médico que soy. Lo que piden es solo una explicación de por qué se cayó el sistema, que evite esa situación tan caótica vivida y que se incluyan una serie de protocolos o alternativas a no tener la posibilidad de realizar recetas electrónicas, consultar historias clínicas o gestionar vacunas. Sin embargo, le voy a decir lo que está ocurriendo: se ha vuelto a producir; incluso ya tengo un listado de centros de salud en los que sé que se ha vuelto a producir. Se están produciendo desde diciembre fallas</seg>
+          <seg>del sistema de vez en cuando, aproximadamente una vez a la semana; la última el 13 de febrero, desde las doce hasta las dos de la tarde estuvo el sistema sin funcionar.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="19478" />
+          <seg>Tiene que ir terminando, por favor.</seg>
+        </u>
+        <u who="#barrero-alba" ana="#regular #turno.replica" xml:id="u22">
+          <pb n="19478" />
+          <seg>Es decir, al final son dos horas de fallo en las que lo que está haciendo el personal sanitario es alargar su jornada laboral para intentar solucionarlo. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="19478" />
+          <seg>Muchas gracias, señoría. Para el turno de dúplica, le queda un minuto y cuarenta segundos; tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-salud-digital-ruiz-hombrebueno" ana="#guest #turno.duplica" xml:id="u24">
+          <pb n="19478" />
+          <seg>Lo primero, aprovecho la réplica para transmitirle que yo soy médico de familia y que he estado veinte años trabajando en centros de salud, con lo que soy plenamente consciente y me hago cargo de todas las implicaciones que supone una lentitud o un problema de acceso al sistema AP Madrid.</seg>
+          <seg>Siendo conscientes de todo esto, en la caída que se produjo en diciembre, desde el primer momento estábamos en contacto con la Consejería de Sanidad, desde el primer momento se desplegaron todos los equipos para poder actuar sobre la incidencia en el menor tiempo posible y se dieron alternativas, que se transmitieron a los centros de salud para poder acceder -sí es así, además está registrado- a los distintos módulos desde fuera de AP Madrid, accediendo desde distintos sitios. Nosotros tenemos el sistema de Cesus, que es el plan de contingencias, y cuando hay una incidencia en cualquier sistema informático de la Comunidad de Madrid en sanidad se registra la incidencia a través de este sistema. Cesus está con nosotros, trabaja para la Dirección General de Salud Digital y tenemos registro de todas las incidencias comunicadas; no tenemos registro de incidencias diarias, ni muchísimo menos, ni semanales, tenemos registro de la incidencia que se produjo el día 13 de febrero, como usted dijo, que fue una cosa totalmente puntual y que no tuvo absolutamente nada que ver con la caída o la lentitud y la degradación del servicio que se produjo en el mes de diciembre y que se solucionó en menos de dos horas. Desde el primer momento existe un plan de contingencia con Sanidad con gabinetes de crisis donde se comunica toda la información y se dan alternativas. A raíz de esa caída que se produjo en diciembre, se ha elaborado un plan específico de contingencia con Atención Primaria para facilitar el trabajo de nuestros profesionales si volviera a ocurrir algo semejante, que esperemos que no sea así, pues se ha producido una caída en catorce años que llevamos utilizando la aplicación.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="19478" />
+          <seg>Tiene que ir terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-salud-digital-ruiz-hombrebueno" ana="#guest #turno.duplica" xml:id="u26">
+          <pb n="19478" />
+          <seg>Nada más.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="19478" />
+          <seg>Muchísimas gracias. Agradecemos a la directora general, finalizada la tramitación de esta pregunta, su presencia hoy en esta comisión y la información facilitada. Abrimos el tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PNL-479/2024 RGEP.28619. Proposición No de Ley del Grupo Parlamentario Socialista, con el siguiente objeto: la Asamblea de Madrid insta al Gobierno de la Comunidad de Madrid a organizar una campaña de ciberseguridad en residencias de mayores y centros de día que contenga los siguientes elementos: • Charlas sobre ciberseguridad en todas las residencias de mayores y centros de día, impartida por expertos y expertas en ciberseguridad y adaptadas a las necesidades de los mayores. • Crear y proporcionar material educativo a los mayores en formato físico y digital, y que estén adaptados a personas con discapacidad visual. • Promover la colaboración con organizaciones de mayores para extender estas charlas y material a aquellos lugares que sean frecuentados por ellos. El debate se realizará de conformidad con lo previsto por el artículo 207 del Reglamento. Antes de pasar a la sustanciación de la iniciativa, les informo de que, dentro del plazo reglamentario previsto por el artículo 206.2, se ha formalizado ante el Registro General de la Asamblea, con número de asiento 4393/25, una enmienda al texto de la PNL por parte del Grupo Parlamentario Popular. Sin más preámbulos, tiene la palabra el señor Rivero Cruz por tiempo máximo de siete minutos.</head>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u28">
+          <pb n="19479" />
+          <seg>Muchas gracias, presidente. Antes de entrar a debatir la PNL, como tenemos una enmienda transaccional, a la que hemos llegado el Grupo Popular y el Grupo Socialista, no sé si quiere hacer un receso de dos minutos para que podamos...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="19479" />
+          <seg>Muchas gracias. Pues vamos a suspender cinco minutos y reanudamos.</seg>
+          <seg>(Se suspende la sesión a las 10 horas y 59 minutos).</seg>
+          <seg>(Se reanuda la sesión a las 11 horas y 6 minutos).</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u30">
+          <pb n="19479" />
+          <seg>Señorías, reanudamos la sesión. A la PNL que estamos tramitando se ha presentado una enmienda transaccional suscrita por los grupos parlamentarios Socialista y Popular, que ha sido admitida por la Mesa. Ahora sí tiene la palabra, señor Rivero Cruz.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u31">
+          <pb n="19479" />
+          <seg>Muchas gracias, presidente. No voy a ocupar todo el tiempo, pero no se dan muchos acuerdos en este Parlamento entre los distintos grupos parlamentarios y quiero agradecer al Grupo Popular la disponibilidad para llegar a un acuerdo en un tema en el que cuando presentamos la PNL entendíamos que podría ser de consenso -creo que el resto de grupos también va a votar a favor-. Si hay pocos acuerdos, hay menos veces en las que se da la unanimidad y yo creo que es importante también que lancemos, aunque sea algunas veces, este mensaje al exterior en cosas importantes.</seg>
+          <seg>La cuestión que venimos a debatir es la formación en materia de digitalización y ciberseguridad de los mayores de la Comunidad de Madrid. Y no entendiendo a las personas mayores como un colectivo o un sector de la población con más debilidad de ningún tipo, sino entendiendo que evidentemente la digitalización ha llegado en una época y que muchas personas mayores no son nativos digitales, como</seg>
+          <seg>podemos ser muchos y muchas de los miembros de esta comisión, y que por tanto necesitan de esa formación por parte de la Administración pública, formación que entendemos que se tiene que dar en los lugares donde mayoritariamente están las personas mayores, que es en las residencias, en los centros de día y también en colaboración con organizaciones de mayores que también tienen sus espacios de decisión, sus espacios de debate y sus espacios de participación.</seg>
+          <seg>Básicamente la PNL le dice tres cosas, aunque es verdad que hay algunas cuestiones que ya se hacen en la Consejería de Digitalización y en la de Familia. Aprovechando que están aquí algunos cargos de la Consejería de Digitalización, me gustaría decirles que trabajaran un poco en la usabilidad de la web de la Comunidad de Madrid, porque es muy complicado encontrar información sobre los distintos programas y las distintas acciones que se hacen en las distintas consejerías. Y entiendo que, si es complicado para el portavoz de Digitalización del Grupo Socialista, para un ciudadano que no esté familiarizado con la propia web es muchísimo más complicado, así que quizás ese sea uno de los retos que tengan que afrontar desde la propia consejería. También el hecho de tener material adaptado a las personas mayores y también a las personas con distintos tipos de discapacidad, ya sea visual, auditiva o del tipo que sea, para que puedan utilizar los dispositivos móviles con seguridad. Y, en tercer lugar, establecer una colaboración con las organizaciones de mayores, porque entendemos que son estas organizaciones las que mejor conocen las necesidades propias de las personas mayores.</seg>
+          <seg>Quiero hacer una especial incidencia -y ya con esto termino- en que para muchas personas mayores que están sobre todo en residencias los dispositivos móviles son la única manera que tienen de tener un contacto habitual y directo con sus familiares o con sus amistades. Por eso, aunque esta PNL pueda parecer igual un tema menor a alguna gente, entendemos que no lo es porque lo que va a hacer, si el Gobierno la cumple, es que estas personas mayores puedan seguir en comunicación con sus familiares, con sus amistades y con sus entornos de una forma mucho más segura y evitando los ataques de ciberseguridad.</seg>
+          <seg>Sin más, agradezco de nuevo al Grupo Popular, pero también al resto de grupos parlamentarios que vayan a votar a favor. La verdad es que no puedo ocultar mi alegría por que esta PNL salga adelante en el día de hoy. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u32">
+          <pb n="19480" />
+          <seg>Muchas gracias, señoría. De parte de esta Mesa también agradecemos el tono; así que es un logro de todos.</seg>
+          <seg>A continuación, corresponde intervenir al grupo enmendante. Por parte del Grupo Parlamentario Popular, tiene la palabra señor Arroyo por un tiempo máximo de siete minutos.</seg>
+        </u>
+        <u who="#arroyo-perea" ana="#regular #turno.intervencion" xml:id="u33">
+          <pb n="19480" />
+          <seg>Muchas gracias, presidente. Señorías, en primer lugar, me gustaría agradecer al Partido Socialista que nos traiga hoy esta proposición, que, sin duda alguna, como ustedes ya saben, a este grupo le ha parecido muy interesante, así que quede constancia de nuestro agradecimiento y esperamos que el resto de grupos apoyen esta propuesta, que viene realmente a reforzar lo que ya está haciendo la Comunidad de Madrid.</seg>
+          <seg>Como ya saben, uno de los ejes de la estrategia del Gobierno de la comunidad es la formación y capacitación de los ciudadanos mediante diversas acciones que ya están empezando a tener resultados positivos. Por mencionar algunas de ellas, los cursos gratuitos en inteligencia artificial para nuestros jóvenes, que tienen una gran acogida, o toda la formación que recoge -y permítanme paralelismo- el Netflix educativo, que conocemos como Madrid Aula Digital.</seg>
+          <seg>Aquí me gustaría detenerme para explicar qué tipo de contenidos están incluidos ya en esta plataforma y que los mayores de 60 años también pueden usar. En esta plataforma podemos distinguir tres claros niveles adaptados a cada ciudadano. Me centraré concretamente en el nivel básico, que es donde podríamos encuadrar la capacitación dirigida a este rango de edad. Por dar algún ejemplo, nuestros mayores ya pueden iniciarse en conocer la ciberseguridad, aprender a utilizar el correo electrónico, detectar estafas, consejos para comprar en internet. Y precisamente el contenido de Madrid Aula Digital ya se está llevando a los centros de mayores y centros de día de esta región. Yo desde aquí les invito a conocer más a fondo la plataforma y a dársela también a conocer a sus conocidos y familiares, porque sinceramente es una buena ayuda y muy enriquecedora. Pero no solo la Comunidad de Madrid tiene esta formación a disposición de nuestros mayores. Como todos ustedes saben, ha sido este Gobierno el que ha acudido a los municipios para dar cursos sobre banca electrónica, prevención de estafas o el uso de Bizum, pero, a más a más, en los propios centros ya se dan ese tipo de charlas y coincidimos con los señores del Partido Socialista en que habría que reforzarlas de alguna manera.</seg>
+          <seg>En la Dirección General de Atención al Mayor y a la Dependencia se articula una oferta de actividades en coordinación con estos centros que incorporan a su programación, por ejemplo a través de un convenio con la Fundación “la Caixa”, módulos de iniciación a la informática, videoconferencias, uso de WhatsApp, trámites por internet, correo electrónico, uso de aplicaciones de transporte tipo Google Maps y otras aplicaciones que facilitan la comunicación y gestiones personales. También está el taller Aprende a usar tu móvil, taller que pretende dar a las personas mayores participantes los conocimientos necesarios para utilizar y aprovechar con seguridad las posibilidades que ofrece el teléfono inteligente en su vida cotidiana. También se viene colaborando con la Policía Nacional y otras entidades bancarias en la promoción de charlas divulgativas y talleres centrados en la seguridad, incluyendo la ciberseguridad, especialmente en materia de compras y contratación de servicios on line.</seg>
+          <seg>Creemos que el enfoque de la propuesta es acertado, sin embargo, pensábamos que había que definir muy bien la manera en la que se encauza la posibilidad de dar esas charlas a nuestros mayores. Evidentemente, no todos los usuarios tienen las mismas capacidades cognitivas en todos los centros residenciales ni todos tienen los mismos intereses ni mucho menos todos disponen de un dispositivo electrónico con el que hacer uso, incluso podría ser que no todos los centros dispongan de una infraestructura de internet gratuito para los usuarios. Además, no hay nadie que los conozca mejor que quien se dedica a acompañarlos cada día. En estos centros ya existe la posibilidad de contactar con la consejería para solicitar estas charlas; es mucho más eficaz que ellos sean los que defiendan las necesidades de los usuarios que hacerlo de una manera masiva y generalizada. Que toda esta propuesta gira alrededor de las necesidades que los técnicos de estos centros detectan hace también que logremos una personalización de esta formación, que sin duda es positiva para los mayores, y también permite</seg>
+          <seg>de una manera más correcta poder evaluar los resultados que tiene, considerar nuevos intereses, la elaboración de materiales informativos o didácticos para personas con algún tipo de discapacidad o que los propios usuarios definan sus preferencia, algo que las direcciones generales ya están haciendo.</seg>
+          <seg>La acción de este Gobierno tiene como tarea fundamental llegar a todos los sectores de la sociedad y, como resultado, tenemos una región líder en muchos de los ámbitos que ya solemos tratar en esta y otras comisiones. Ajustar esta proposición a la realidad de lo que ya está haciendo la comunidad es un buen impulso para reforzar la colaboración con los centros y el bienestar de nuestros mayores. Así que termino, señorías, volviendo a agradecer al Partido Socialista y rogando al resto de los grupos que apoyen esta iniciativa que creemos que es positiva para nuestros mayores y para el futuro de la región. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u34">
+          <pb n="19482" />
+          <seg>Gracias, señoría. Procede seguidamente abrir un turno de intervención de los grupos parlamentarios no autores ni enmendantes por tiempo máximo de siete minutos. Tiene la palabra el señor Pérez Gallardo, de Grupo Parlamentario Vox.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u35">
+          <pb n="19482" />
+          <seg>Muchas gracias, señor presidente, y muchas gracias a los proponentes de la iniciativa. Efectivamente, nosotros también la vamos a apoyar, porque todo aquello que sea cuidar a nuestros mayores lo vemos oportuno e incluso necesario. Hemos visto recientemente una noticia, no sé si fue ayer o hace dos días, sobre una estafa más, que se le hacía a unas pobres ancianas a las que iban a ofrecerles servicios digitales y al final acababan robándoles. Afortunadamente la policía pudo capturar a este individuo, con más de 70.000 euros que había estafado a varios ancianos.</seg>
+          <seg>Esto es una realidad, porque efectivamente las personas mayores de nuestra región, y no solo de nuestra región, sino en general del mundo entero, han nacido y han vivido otra época, el avance tecnológico ha sido muy rápido también, cada vez más en estos últimos..., diría años, pero es que ya vamos casi a meses, que va avanzando de una forma muy rápida y muchas veces estas personas no tienen los conocimientos necesarios para poder utilizar este tipo de herramientas.</seg>
+          <seg>Lo que sí que queremos decir y no queremos dejar pasar esta oportunidad es que, si bien esta formación puede paliar en gran medida esas carencias, no nos podemos olvidar nunca de seguir dando la atención presencial a nuestros mayores en todo lo referido a la Administración. Porque muchas veces también estos cursos o estas charlas van dirigidas a poder utilizar las herramientas informáticas que dan las propias administraciones públicas, para consultas o el médico o demás tipos de cuestiones, y al final vemos que cada vez más, sobre todo desde el covid, no se ha repuesto esa presencialidad, esa atención directa que muchas veces la estamos intentando sustituir por tecnología o por hacerlo todo on line, pero yo creo que es muy importante seguir dando esa atención a nuestras personas mayores y en general a todas las personas que no tengan acceso a la digitalización o que no sea más cómodo. Y, por supuesto, luego también hay que hacer ese esfuerzo en seguir trabajando -yo creo que se está haciendo, pero hay que seguir trabajando en ello- en que estas herramientas digitales cada vez sean más accesibles y que sean más amigables y que definitivamente nos ayuden a hacer la vida más fácil.</seg>
+          <seg>También creemos oportuno que estas charlas, más que sea la propia Comunidad de Madrid quien las dé de facto, siendo ellos mismos los propulsores de estas iniciativas, yo creo que tienen que ser a petición de los propios usuarios o de los propios centros y que incluso cabría preguntarnos si la Comunidad de Madrid realmente tiene que dedicarse ella misma a formar o son cosas que se pueden subcontratar, se pueden dar líneas de subvención a otras entidades; hay muchos modelos.</seg>
+          <seg>Definitivamente nos parece bien esto, vemos acertado cuando se hace y vemos acertado que se siga haciendo y que se siga creciendo en esta línea, por eso también apoyaremos esta iniciativa. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u36">
+          <pb n="19483" />
+          <seg>Gracias, señoría, Tiene la palabra el señor Gómez Perpinyà, del Grupo Parlamentario Más Madrid, por un tiempo máximo de siete minutos.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u37">
+          <pb n="19483" />
+          <seg>Muchas gracias, señor presidente. Señorías, evidentemente no todos los grupos sociales tienen las mismas características y por tanto hay algunos que pueden mostrarse más vulnerables frente a las amenazas digitales. Yo creo que la PNL parte acertadamente de este reconocimiento, que no es otro que el de situar la igualdad como criterio de validez de las políticas públicas. La igualdad entre los madrileños en materia de ciberseguridad nos obliga a poner el acento en quien más necesita de la intervención de la Administración para remover esos obstáculos que a veces condicionan la libertad de los ciudadanos.</seg>
+          <seg>El Partido Socialista presenta una PNL que yo creo que es, evidentemente, muy elemental, pero también necesaria, a la que pienso que difícilmente alguien podría oponerse. De la propuesta inicial, la propuesta que había planteado directamente el Partido Socialista, es verdad que cabría matizar, a modo meramente constructivo, como creo que ha hecho también el Partido Popular, que en el caso de que la iniciativa prosperara y fuera incorporada a la acción de gobierno, los materiales que se ofrecieran evidentemente deberían ser accesibles para todos los usuarios, incluyendo por supuesto a aquellas personas que tienen discapacidad visual, pero también otro tipo de discapacidades. Creo que la propuesta del PP lo mejoraba un poquito y que la propuesta finalmente transaccionada es todavía mejor, porque no invisibiliza esa situación de las personas que tienen diferentes tipos de discapacidades y lo dice de manera muy explícita.</seg>
+          <seg>Respecto del resto, claro, el PP entiende que para que la PNL salga adelante tiene que guardar estricta coherencia con todas las cosas que ha hecho o ha desarrollado el Gobierno anteriormente en este ámbito concreto, porque resulta que el Gobierno siempre tiene que ir dos pasos por delante de cualquier idea que se le pueda ocurrir a alguien en el Parlamento. Habla el PP en su enmienda de continuar con las charlas en ciberseguridad -de hecho, esa palabra, “continuar”, creo que permanece en la transaccional, aunque con una matización que ha introducido el Partido Socialista que me parece francamente conveniente-, pero yo no sé si el modelo de charlas que se han podido hacer en el pasado son exactamente lo mismo a lo que se refería el Partido Socialista en su PNL. En todo caso, señorías del Partido Popular, hay que tener en cuenta algo: las proposiciones no de ley sirven para impulsar políticamente al Gobierno, es decir, para llevarlo de un punto A a un punto B, y si ustedes dicen en su</seg>
+          <seg>enmienda que el Gobierno ya está en el punto B, ciertamente aquí no hay impulso político que valga. Pero se lo he dicho anteriormente, nosotros por supuesto vamos a votar favorablemente. Evidentemente, ustedes pueden hacer ese uso de su derecho a presentar enmienda y entiendo la necesidad, obviamente, del Grupo Socialista de aceptar la enmienda, y además ya les digo que lo van a hacer con nuestro apoyo.</seg>
+          <seg>En cuanto al siguiente cambio que propone el Partido Popular, deducimos que el problema que detectan está en la palabra “crear” en relación con los materiales formativos, y que lo que en realidad quieren hacer simplemente es proporcionar. Entiendo la diferencia semántica, pero me parece que en cierta medida es un poco apostillar por apostillar y me parece que el contenido original respondía perfectamente al sentido que yo creo que ustedes le quieren dar, pero obviamente solo es una humilde opinión, lógicamente ustedes pueden hacer lo que consideren oportuno.</seg>
+          <seg>Por lo demás, yo creo que lo más interesante de la propuesta es precisamente lo que no ha sido controvertido en la negociación entre el Partido Popular y el Partido Socialista, que es la llamada a redoblar los esfuerzos para ir al lugar en el que se encuentran las personas vulnerables a contarles cómo evitar, por ejemplo, ser víctimas de un delito digital. Creo que no es una idea nueva, el Incibe por ejemplo tiene cosas al respecto, pero sí es una idea que merece nuestro apoyo y está muy bien que la hayan traído a esta comisión. Bien es cierto que el planteamiento puede parecer que descarga sobre el usuario la responsabilidad de su propia seguridad. Yo creo que este es un aspecto que convendría matizar. Una cosa es reforzar la formación de los usuarios para hacerles más conscientes de los riesgos y otra que la Administración no asuma su responsabilidad como garante de la seguridad digital. Es decir, creo que es importante no sustituir la seguridad digital por una especie de decálogo de buenas prácticas para mayores, sino que ambas cosas deben operar en términos de complementariedad. En este sentido, creemos que la iniciativa puede estar bien si se ejecuta desde esta perspectiva, incluso yo creo que sería deseable que se hiciera extensiva a otros grupos vulnerables; sé que no era el objeto, pero bien podría ser extensiva a otros grupos vulnerables. Estoy pensando, por ejemplo, en el colectivo de los jóvenes, en el que hay una tipología de ciberdelincuentes que está específicamente destinada a ese público. Recordemos, por ejemplo, aquella campaña que hubo de escaneo del iris en algunos centros comerciales, que era muy sospechosa y que por ejemplo la Comunidad de Madrid no quiso detenerse en ella; me estoy refiriendo a esas recogidas de datos biométricos de jóvenes de familias trabajadoras, organizadas por el creador de ChatGPT, el director de OpenAI, en el centro comercial Plenilunio, a cambio de criptomonedas. La dinámica de aquel negocio consistía en que, si los jóvenes traían a sus amigos para hacer este proceso, recibían a cambio 200 euros en criptomonedas. Es una práctica que está prohibida en otros países de nuestro entorno y sobre la que la Comunidad de Madrid debería detenerse precisamente para preservar la seguridad de un colectivo que puede ser vulnerable en determinados contextos.</seg>
+          <seg>Respecto de que tales objetivos, en el caso que nos ocupa, pueden ser alcanzados de mejor forma a través de la colaboración con organizaciones de mayores, en eso estamos cien por cien de acuerdo, yo creo que eso es incuestionable. El criterio de quienes conocen específicamente la realidad del colectivo en cuestión y sobre todo su perspectiva como afectados por la realidad sobre la que se</seg>
+          <seg>pretende intervenir yo creo que son motivos suficientes para incorporarles a la acción pública en materia de ciberseguridad.</seg>
+          <seg>En definitiva, señorías, quiero dar la enhorabuena al Grupo Parlamentario Socialista por la iniciativa y reiterarles nuestro apoyo, con los matices realizados y por supuesto renunciando a introducir por nuestra parte ningún tipo de enmienda aparente que difumine la autoridad de la iniciativa, que en este caso es del Grupo Socialista. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u38">
+          <pb n="19485" />
+          <seg>Gracias, señoría. A continuación, procedería un turno de réplica por un tiempo máximo de tres minutos por el autor de la PNL. (Pausa.) No quiere, perfecto.</seg>
+          <seg>De conformidad con el Reglamento, pregunto si algún grupo parlamentario se opone la tramitación. (Pausa.) Tampoco. Pues dado que ningún grupo se ha opuesto a la tramitación de la transaccional y considerando consecuentemente retirada la enmienda, pasaríamos a votar la PNL en los términos de la transaccional que se ha presentado. Tenemos 17 señorías presentes, así que comenzamos las votaciones. ¿Votos a favor? (Pausa.) Votos en contra. (Pausa.) ¿Abstenciones? (Pausa.) Muy bien. Pues, señorías, el resultado de la votación ha sido de 17 votos a favor, cero en contra y cero abstenciones. Consecuentemente, queda aprobada la PNL 479/2024 en los términos resultantes del debate.</seg>
+          <seg>Concluida la tramitación de la PNL, pasamos al último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="19485" />
+          <seg>¿Ruegos y preguntas a esta Mesa? (Pausa.) Adelante.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u40">
+          <pb n="19485" />
+          <seg>Señor presidente, lo primero, vuelvo a agradecer el voto de los grupos parlamentarios y, luego, solo quiero dar un humilde consejo, y es que a las personas mayores no les gusta que les llamen nuestros mayores porque los mayores no son de nadie, son personas independientes. Lo digo porque nos lo han dicho en varias ocasiones y simplemente era un consejo para que utilicemos los términos en los que ellas y ellos se sienten cómodos, pero sin ningún tipo de intencionalidad.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="19485" />
+          <seg>Bien. Pues muchísimas gracias. Se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 28 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

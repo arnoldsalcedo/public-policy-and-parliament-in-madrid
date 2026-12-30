@@ -1,0 +1,514 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-02-14-comision-de-mujer-415" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 415, Comisión de Mujer, 2025-02-14 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Mujer</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Mujer, 2025-02-14</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="82" xml:lang="es">82 intervenciones</measure>
+        <measure unit="words" quantity="9932" xml:lang="es">9932 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 415</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-02-14">2025-02-14</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="7">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="7">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="65">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="157">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="82">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Mujer</name>
+          <date when="2025-02-14">2025-02-14</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 31 minutos).</note>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Señorías, buenos días. Se abre la sesión de la Comisión de Mujer del día 14 de febrero. Antes de cumplimentar el orden del día previsto, ruego por favor a los portavoces de los grupos parlamentarios que, de conformidad con lo dispuesto en el artículo 62.2 del Reglamento, comuniquen en su caso las sustituciones existentes. ¿En el Grupo Parlamentario Vox?</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Sí, sustituyo a Belén González. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Muy bien; gracias. ¿En el Grupo Parlamentario Socialista? (Pausa.) Gracias. ¿En el Grupo Parlamentario Más Madrid?</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Sí, va a sustituir el señor Padilla a Jimena González, y Diana Paredes a Marta Carmona. Y, luego, en la Pregunta 4550/24, la intervención la va a hacer Pablo Padilla, y la 6926/24... que decaiga esa pregunta.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>A ver...</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>¿Repito los números?</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Sí. La quinta... ¿cuál es la que quiere que decaiga?</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>La quinta.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Bien.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u10">
+          <seg>La quinta que está en el orden del día actual, porque hemos pedido si se podía cambiar el orden del día para poner...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u11">
+          <seg>¿La 5940/24? Es la quinta...</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u12">
+          <seg>No, es la 6926/24.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u13">
+          <seg>Ah, vale.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u14">
+          <seg>Y lo que habíamos pedido ya con anterioridad era poner en el orden del día la número...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u15">
+          <seg>Sí, bueno, eso lo vemos ahora; gracias. ¿Y por el Grupo Parlamentario Popular?</seg>
+        </u>
+        <u who="#platero-san-roman" ana="#regular #turno.intervencion" xml:id="u16">
+          <seg>Gema Covadonga sustituye a Mónica Lavín.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u17">
+          <seg>Muchas gracias. Gracias, señorías. Como cuestión preliminar, se propone una alteración del orden del día, a solicitud del Grupo Parlamentario Más Madrid, consistente en tramitar como primer punto del día la PCOC 373/25, prevista en el sexto punto del orden del día.</seg>
+          <seg>¿Acepta la comisión esta modificación? (Pausa.) Se acepta por asentimiento. A continuación procedemos a cumplimentar el orden del día con la modificación acordada.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-373/2025 RGEP.1129. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Mariana Paula Arce García, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué medidas ha puesto en marcha el gobierno en la presente legislatura para mejorar la prevención de la violencia machista en la región? Comparece para dar contestación a la pregunta en representación del Gobierno la señora directora general de Mujer, doña Patricia Reyes, a quien damos la bienvenida; ruego que se siente en la tribuna. Les recuerdo que, de conformidad con lo dispuesto en el artículo 196 del Reglamento, el tiempo de tramitación de la pregunta no podrá exceder de diez minutos, disponiendo la diputada de cinco minutos y de otros cinco minutos la directora general. Para formular la pregunta tiene la palabra doña Mariana Paula Arce, diputada de Más Madrid.</head>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u18">
+          <pb n="19263" />
+          <seg>Muchas gracias, presidenta. Buenos días, señora Reyes. La violencia de género es una realidad incuestionable que atraviesa sociedades en todo el mundo. No se trata de una opción ni de una construcción ideológica sino de un hecho respaldado por datos escalofriantes que yo creo que en esta sala conocemos todas.</seg>
+          <seg>Sin embargo, mientras el problema sigue desangrando a nuestra sociedad, surgen en el mundo tendencias políticas que buscan invisibilizarlo y negarlo. Por ejemplo, en Estados Unidos, Trump ha alentado un discurso machista que socava años de avances de derechos de las mujeres. Ya empezó en 2022 recortando el derecho a las mujeres a interrumpir su embarazo, y desde que ha entrado en esta nueva legislatura ha firmado decretos para que las mujeres trans no puedan participar en el deporte ni en el ejército y ha empezado la cruzada antiwoke, arrancando con una purga de los programas de diversidad, igualdad e inclusión. Pero, encima, son tan torpes que han provocado que, por ejemplo, un proyecto científico que contenga las palabras que puedan sugerir diversidad o igualdad sea eliminado, por lo que está afectando incluso a ensayos clínicos debido a que los estudios emplean la palabra “sexo”. ¡Este es el nivel de los libertarios!</seg>
+          <seg>Luego, tenemos la Argentina de Milei, que ha eliminado el término “feminicidio” de las categorías oficiales, ¡como si borrar la palabra hiciera desaparecer la violencia!</seg>
+          <seg>En Italia, Meloni ha impulsado medidas para dificultar el derecho al aborto, obligando a las mujeres a escuchar el latido fetal antes de decidir sobre su propio cuerpo; y aquí la señora Ayuso, en la Comunidad de Madrid, el Partido Popular, al final está abrazando algunas tesis negacionistas. ¿Por qué digo esto? Porque el Gobierno de la Comunidad de Madrid ha reducido a su mínima expresión el presupuesto destinado a esta dirección general, el órgano encargado de coordinar las políticas públicas de prevención y atención de la violencia de género. El presupuesto de 2025 deja de nuevo de manifiesto la falta de interés de este Gobierno de la Comunidad de Madrid en la promoción de la igualdad entre</seg>
+          <seg>mujeres y hombres, la lucha contra la violencia de género y la defensa de los derechos del colectivo LGTBI; son un poco más de 39 millones, y, de esos 39, más de 18 provienen de financiación estatal, porque la Comunidad de Madrid está poniendo solo 20 millones, ¡20 millones de un total de 28.662 millones de euros, que es el presupuesto total!, para que dimensionemos esta cifra. Esperemos que con el nuevo pacto estatal, con el que se va a aumentar el doble la inversión, la Comunidad de Madrid haga el esfuerzo en subir el presupuesto.</seg>
+          <seg>Además hay otra cosa que le quería preguntar, señora Reyes, y es que he estado buscando con esmero en el Portal de Transparencia la estrategia contra la violencia de género de esta legislatura, pero desde 2021 no he encontrado nada. Me han comentado que tenemos una prórroga y también la he estado buscando, sin resultado alguno; sin embargo, sí he encontrado la estrategia para la igualdad de oportunidades de hombres y mujeres. ¿Podría decirme, por favor, cuándo van a sacar esa nueva estrategia? Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="19264" />
+          <seg>Gracias, señoría. Para contestar la pregunta en representación del Gobierno tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u20">
+          <pb n="19264" />
+          <seg>Muchas gracias, presidenta, y muchas gracias, señoría, por su pregunta. Yo no vengo aquí a hacer de opinadora política y una cosa es estar de acuerdo o no con lo woke... Yo particularmente no lo estoy, porque creo que precisamente se han llevado determinadas cuestiones tan al extremo que a quien nos ha hecho daño es a las mujeres, al final, con determinados discursos negacionistas, como los llama usted -que no me gusta utilizar esa palabra-, entre los jóvenes; y creo que ha sido precisamente el péndulo, que ha ido de un lado a otro directamente, y eso yo creo que es lo que ha hecho daño. Y, desde luego, yo no sé de qué habla en cuanto a que el Gobierno de la Comunidad de Madrid tenga ese tipo de discursos, porque para nada es así. La Comunidad de Madrid es la comunidad de toda España que más recursos tiene en materia de asistencia a víctimas de violencia contra la mujer, y cada día van aumentando esos recursos y cada día ponemos en marcha otros nuevos y continuamos con los que funcionan y, si no funcionan, cambiamos.</seg>
+          <seg>Y, entre otras cosas, como vengo a responder a lo que me preguntaba, que era qué hemos hecho para mejorar la prevención, le diré que se han realizado diferentes medidas a través de los puntos municipales del Observatorio Regional de Violencia de Género que creó la Comunidad de Madrid, desde el programa específico de atención para adolescentes víctimas de violencia contra la mujer, y mediante diferentes campañas institucionales. Y ahora le explico todo con detalle en la siguiente intervención.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="19264" />
+          <seg>Muchas gracias, señora directora. En turno de réplica tiene la palabra doña Mariana.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u22">
+          <pb n="19264" />
+          <seg>Perfecto. Lo único, que me gustaría que me contestasen lo de la nueva estrategia contra la violencia de género, porque en serio que me preocupa; la estoy buscando. Es verdad que también me ha llegado, buscando esta información..., porque es verdad que, como soy relativamente nueva, he estado buscando toda la información... Me han dicho que sí que hay una evaluación, porque tampoco he encontrado análisis. Desde 2021 yo no encuentro ningún análisis y en</seg>
+          <seg>la otra estrategia, de igualdad de oportunidades entre hombres y mujeres, sí que lo encuentro, pero en la de violencia de género no. Por eso también va por aquí esta pregunta, porque no sé lo que están haciendo. Porque, al final, nosotros llevamos pidiéndoselo varias veces y ustedes no nos lo han proporcionado, y yo creo que esto al final es una falta de respeto a la oposición y a las madrileñas.</seg>
+          <seg>Porque, además, la estrategia contra la violencia de género presenta multitud de deficiencias. Yo estoy de acuerdo con que tenemos una red municipal potente, pero lo que no hay es presupuesto. Si ponen solo 20 millones, no es presupuesto; lo sabemos.</seg>
+          <seg>Entonces, en esa propia evaluación de la estrategia que yo creo que nos han ocultado, se hace mucho hincapié en la necesidad de incorporar más recursos habitacionales para las mujeres víctimas de violencia de género. No hemos visto ningún avance. También nos gustaría saber por qué se ha reducido la previsión de mujeres que serán atendidas en los puntos del observatorio, aunque los datos no paran de incrementarse.</seg>
+          <seg>Por otro lado, nos gustaría saber cómo quieren acabar con la violencia machista cuando están totalmente en contra de la prevención y sensibilización, que es la única herramienta que tenemos para reducir las desigualdades existentes y para prevenir las situaciones de violencia que sufrimos las mujeres. Se ha reducido el número de acciones de sensibilización y formación en materia de igualdad para colectivos vulnerables, esos que precisamente en la evaluación han querido esconder en un cajón. Se ha hecho mucho hincapié en la falta de políticas por parte del Gobierno y dirigidas.</seg>
+          <seg>¡Y qué puedo decir de la sensibilización en el ámbito educativo! Han desmantelado en cuatro años la práctica totalidad de las acciones que realizaban -¡a ver cómo me explica esto!-, pasando de 4.700 acciones en 2022 a tan solo 30 que recoge el presupuesto de 2025 en los centros educativos. La verdad es que me gustaría que me explicase cuándo tienen pensado sacar esta estrategia, antes de que se acabe la legislatura, por favor, o si al final van a seguir abandonando a las mujeres madrileñas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="19265" />
+          <seg>Muchas gracias, señoría. Señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u24">
+          <pb n="19265" />
+          <seg>Desde luego, usted... (Palabras que no se perciben al no estar encendido el micrófono).</seg>
+          <seg>Ya lo he dicho en diferentes ocasiones: hay un plan director de toda la consejería, porque se llegó a esa decisión, y con directrices para cada una de las direcciones generales. En breve se publicará. No lo sé porque se lleva a través de la Dirección General de Innovación, pero estamos trabajando en ello y, por supuesto, tenemos nuestra propia estrategia.</seg>
+          <seg>Sí le diré que, respecto a lo de las acciones de sensibilización, no es que se hayan eliminado, es que se ha cambiado la manera de hacerlo; eso también lo he explicado en diferentes ocasiones que he acudido aquí, a la comisión. Y le diré: usted sabrá que en la Comunidad de Madrid contamos -y lo ha dicho, lo ha reconocido- con una amplia red de recursos para asistir y acompañar a las víctimas,</seg>
+          <seg>además, por supuesto, de muchísimos recursos que además atienden todas las formas de violencia contra la mujer: violencia sexual, trata, etcétera.</seg>
+          <seg>Contamos con una estructura básica que digamos que es el esqueleto, que lo crea la ley de la Comunidad de Madrid, que fue una de las más avanzadas -la ley de 2005-, que son los puntos municipales -nada de puntos violeta- del Observatorio Regional de Violencia de Género. En cada municipio hay un equipo multidisciplinar que atiende y asiste a las víctimas, y no solo hacen eso. Eso es lo que hemos cambiado -y lo entronco con la pregunta que me hace- en los últimos convenios. Aparte de asistir y atender, acompañar a las víctimas, también lo que hacen es otro tipo de labores que consisten precisamente en prevención. En los nuevos convenios suscritos el año pasado se establece una medida estructural y que dice...; por eso no es que se eliminen las acciones de sensibilización, es que toman una forma diferente. Estos convenios dicen que la dedicación de estas profesionales -que le aseguro que son unas profesionales maravillosas, con muchísima experiencia-, el 10 por ciento de su jornada lo van a dedicar a las tareas de prevención y concienciación en sus respectivos municipios. Con esta medida lo que se pretende es acercar, a través de las profesionales de los puntos y a las propias profesionales -porque son todas mujeres-, a las víctimas, no solo a las víctimas que acuden al mismo sino también a toda la población en general: a los jóvenes, a los mayores y a los trabajadores públicos del municipio también, y se hará -se está haciendo- impartiendo charlas y talleres en colegios, institutos, casas de juventud, centros de mayores, residencias, charlas de formación y concienciación a trabajadores municipales.</seg>
+          <seg>Consideramos importante además que haya una figura de referencia en cada municipio en todo lo que tiene que ver con la lucha contra la violencia sobre la mujer, y creemos que estos puntos y estas profesionales son esa referencia. Entre otras cosas, lo que hacen también -consideramos de importancia- o lo que queremos también que hagan es formar a los profesionales de los equipos directivos, de los equipos docentes de los colegios e institutos de los municipios.</seg>
+          <seg>Por otro lado, centrándonos también en la prevención, tenemos un programa específico de atención a adolescentes víctimas de violencia contra la mujer en sus relaciones de pareja o expareja. En el marco de este programa acabamos de editar y distribuir muchísimos folletos y carteles que creo que he traído aquí; estos son los folletos, los acabamos de editar el año pasado. Se han distribuido estos folletos y carteles -le digo las cifras-: 19.650 carteles y 17.900 folletos a 393 institutos públicos de Enseñanza Secundaria, 13.400 carteles y 8.700 folletos a 269 centros de Atención Primaria, 350 carteles y 2.100 folletos a siete juzgados de menores...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="19266" />
+          <seg>Señora directora, ha consumido su tiempo.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u26">
+          <pb n="19266" />
+          <seg>... a todos los puntos municipales, a los centros no residenciales, etcétera. Me gustaría seguir contándole todo lo que hacemos, pero, bueno, será en la siguiente, porque me imagino que me volverán a preguntar algo parecido. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="19267" />
+          <seg>Muchas gracias, señora directora. Dispone de quince segundos si quiere consumirlos.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u28">
+          <pb n="19267" />
+          <seg>A ver, le vuelvo a repetir: no aparece ni la prórroga en el Portal de Transparencia. Y lo que está diciendo de que son las trabajadoras las que se tienen que encargar..., ¡bastante trabajo tienen ya como para que encima les pongan esa carga extra! Nosotras hemos hablado con ellas y, realmente, sí, con la lista de espera que tienen los puntos..., o sea, tienen una red muy buena pero con una lista de espera brutal... (Rumores.) Sí, haciendo trampas es muy fácil reducir... (Rumores.) No, no, en algunos no, ¡en todos!</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="19267" />
+          <seg>Muchas gracias, señora diputada; ha terminado su intervención. Pasamos al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-4530/2024 RGEP.18018. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Silvia Monterrubio Hernando, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas se van a poner en marcha por parte del Gobierno Regional para prevenir y abordar la feminización de la pobreza? Para formular la pregunta tiene la palabra doña Silvia.</head>
+        <u who="#monterrubio-hernando" ana="#regular #turno.intervencion" xml:id="u30">
+          <pb n="19267" />
+          <seg>Gracias, presidenta. Señora Reyes, sabemos que la nueva estrategia de igualdad está en fase de desarrollo; ya ha preguntado la diputada de Más Madrid. Es cierto que ustedes, en lugar de elaborarla, han decidido encargársela a una empresa privada, pero supongo que, en esas labores de seguimiento y coordinación que le competen, nos podrá adelantar algo, y nos gustaría saber concretamente qué medidas van a poner en marcha para abordar la feminización de la pobreza, porque convendrá conmigo, señora Reyes, en que las políticas que ustedes han venido desarrollando hasta ahora no solo se han mostrado bastante ineficaces, sino que han venido a perpetuar el ciclo de pobreza y desigualdad que sufren miles de mujeres en esta región. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="19267" />
+          <seg>Gracias, señora diputada. Tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u32">
+          <pb n="19267" />
+          <seg>Gracias, señoría. Empiezo contestándole a lo que dice: ¡que no se ha encargado a una empresa privada! ¿Usted sabe a quién ha encargado su Gobierno, el Gobierno de Pedro Sánchez, su estrategia? ¡Salen a licitación pública para labores de asesoramiento! No lo tengo aquí, desafortunadamente, porque no sabía que iban a seguir con la estrategia, porque eran otras preguntas, pero se lo ha encargado a una UTE compuesta por una asesoría y Mujeres Progresistas, ¡y por mucho mucho dinero! Ya se lo diré en la siguiente vez. Esto se hace así en todas las Administraciones públicas; deberían informarse un poco.</seg>
+          <seg>Yo le voy a hablar de lo que me pregunta también, la feminización de la pobreza. Creo que, antes de responder, es importante tener la foto, es decir, analizar cuál es la situación en la que se</seg>
+          <seg>encuentra España y la Comunidad de Madrid respecto a la pobreza en general y, después, ver cómo esta afecta a las mujeres, que históricamente la han sufrido y la sufren en mayor medida.</seg>
+          <seg>De acuerdo con el informe Estado de la pobreza 2024, realizado por la plataforma europea de entidades sociales que luchan contra la pobreza y la exclusión social de los países de la Unión Europea, financiado precisamente por el Ministerio -de su Gobierno- de Derechos Sociales, Consumo y Agenda 2030, se señala que la Comunidad de Madrid presenta resultados positivos en los principales indicadores de pobreza y exclusión social. Madrid cuenta con la segunda menor tasa de pobreza, un 12,9 por ciento. Además, los datos de Madrid han bajado el último año, el pasado 2024. Madrid es la tercera región con menos proporción de población en riesgo de pobreza y en exclusión; solo por delante de Madrid están Navarra y el País Vasco. Desde 2005 a 2024, en Madrid se ha reducido la tasa Arope 1,5 puntos, y una cuestión a destacar, importante, es que, en la Comunidad de Madrid, la mayor parte de la reducción de la tasa Arope se puede atribuir precisamente al descenso que se produce entre las mujeres, que solo este pasado año disminuye 1,5 puntos, hasta el 19,8 por ciento; desde 2021 a 2024 ha caído en 3 puntos. También la tasa de pobreza en Madrid del pasado año es la más baja de la serie histórica madrileña respecto a la anterior; y, si nos comparamos con otras comunidades autónomas, encontramos que Madrid es la segunda tasa de pobreza más baja, solo por delante está el País Vasco. Y ahora continúo contando.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="19268" />
+          <seg>Gracias, señora directora. Tiene la palabra doña Silvia para...</seg>
+        </u>
+        <u who="#monterrubio-hernando" ana="#regular #turno.replica" xml:id="u34">
+          <pb n="19268" />
+          <seg>Gracias, presidenta. Señora Reyes, no me ha contestado usted a cuáles son las medidas. Usted misma ha dado los datos: 1 de cada 5 mujeres en esta región vive en riesgo de pobreza y eso me parece lo suficientemente serio como para tomarlo bastante en cuenta, y evidencia que lo que necesitamos es un enfoque integral, que aborde las múltiples dimensiones que afectan a la pobreza de las mujeres, que asuman su responsabilidad y se comprometan a implementar medidas efectivas que garanticen la igualdad de oportunidades para todas las mujeres, sin dejarnos a ninguna atrás; y para esto es imprescindible abordar la feminización de la pobreza, porque nunca acabaremos con la desigualdad mientras no acabemos con la pobreza. De hecho -y usted lo sabe-, de los diversos factores que influyen en el riesgo de pobreza, el más determinante ha resultado ser precisamente el género, porque tenemos más dificultades para el acceso laboral; cuando lo hacemos, lo hacemos a puestos de peor calidad, a sectores más precarizados precisamente por estar más feminizados; tenemos muchísimas más dificultades para permanecer en los empleos y, sobre todo, para promocionar laboralmente, y esto hace que tengamos menor protección social ahora y menor protección social en el futuro, con pensiones de jubilación bastante más bajas.</seg>
+          <seg>De hecho, las brechas se disparan en dos periodos muy concretos de nuestro ciclo vital, que son precisamente la jubilación y la maternidad, porque en esta región, y por mucho que ustedes se empeñen en su estrategia de natalidad, ser madre sigue siendo toda una aventura y, además, un importante factor de riesgo para la pobreza; y si hay un rostro de la pobreza en esta región es precisamente el de las madres solteras, a las que ustedes tienen absolutamente abandonadas, a pesar de que más de la mitad no consiguen llegar a fin de mes.</seg>
+          <seg>Así que, por mucho que usted se centre en compararnos con otras regiones, no me ha dado ni una sola medida para abordar la pobreza de esas mujeres de nuestra región, 1 de cada 5. Y necesitamos políticas que promuevan la igualdad salarial, que faciliten el acceso a la vivienda y a la formación, a la promoción profesional, que garanticen los servicios de atención a la infancia y el cuidado a la dependencia, porque la conciliación, si no hay una corresponsabilidad, se ha demostrado que solo perjudica a las mujeres, y esa corresponsabilidad no solo afecta al entorno familiar o a las parejas, afecta muy directamente a las Administraciones; y ustedes, como Administración, están haciendo una verdadera dejación de funciones en proporcionar esos servicios y esos recursos que necesitaríamos para garantizar esa verdadera igualdad para las mujeres. Gracias. Si me puede decir alguna medida, se lo agradecería.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="19269" />
+          <seg>Muchas gracias, señora Monterrubio. Tiene la palabra, directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u36">
+          <pb n="19269" />
+          <seg>Le puedo decir muchas medidas, pero antes tengo que contestar a lo que ha dicho. Y yo le he dado los datos. Son datos, datos de organismos oficiales financiados por el Gobierno de la nación. Los datos en Madrid están mucho mejor; ¡será por algo, digo yo!, será porque hay medidas.</seg>
+          <seg>Y, en cuanto a las madres solteras, las mujeres solteras, ¿qué pasa?, ¿que se las excluye de la estrategia de natalidad? Ustedes siguen con sus mantras, que son absolutamente falsos.</seg>
+          <seg>También es importante conocer el contexto nacional, y yo le digo: estamos con los peores datos de pobreza. Ustedes, que tanto presumen de lo social... El problema es que gestionan mal. En la Comunidad de Madrid intentamos hacerlo de otra manera y por eso los resultados están mucho mejor que la media nacional, y la Comunidad de Madrid siempre estamos en cabeza de todas las comunidades autónomas, ¡será por algo!, será porque se están poniendo en marcha medidas que funcionan.</seg>
+          <seg>Entre otras cosas, ¿se acuerdan de cuando gobernaba Mariano Rajoy y le decían que la pobreza infantil era un escándalo? Por poner un ejemplo... Además busqué todas las notas de prensa que salían. Se creó el Comisionado de Pobreza Infantil. “Mariano Rajoy, acuérdate de que tú también fuiste un niño”, decían ustedes. ¡Pues que se acuerde Pedro Sánchez! ¡Se lo podrían decir al presidente de su partido! Porque ahora ¿saben en cuánto están las tasas de pobreza infantil? Aquí era un 29, y estaban mal, por supuesto; pero ahora están casi en el 35 por ciento. Somos el peor país de Europa ¡y eso sí que es patético, eso sí que es terrible!, y ustedes han puesto en marcha nuevos organismos supuestamente para combatirlo que no funcionan; nosotros, en cambio, ponemos en marcha medidas que generan riqueza y que están funcionando para las mujeres, para todos y para las mujeres.</seg>
+          <seg>Le diré que, en cualquier caso, nosotros vamos a seguir trabajando con todas las medidas, que yo las he explicado muchas veces aquí y creo que usted conoce: con todos esos convenios que tenemos con las entidades locales, que cada vez están mejor dotados, porque creemos que es la mejor manera de llegar a toda la población madrileña, a través de la Administración más cercana; con el programa GEA, mujeres rurales, que tenemos; con la línea de subvenciones que se puso en marcha el</seg>
+          <seg>año pasado por primera vez para mujeres vulnerables; con el programa Corresponsables, que es del Ministerio de Igualdad pero que desarrollamos todas las comunidades autónomas; con nuestros convenios con la Cámara de Comercio...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="19270" />
+          <seg>Señora directora, tiene que ir terminando.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u38">
+          <pb n="19270" />
+          <seg>Además de varios recursos que vamos a poner en marcha este año, que, si me da tiempo -luego creo que tengo otra pregunta parecida-, puedo explicarlo. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="19270" />
+          <seg>Muchas gracias, señora directora general. Tiene la palabra la diputada del Partido Socialista.</seg>
+        </u>
+        <u who="#monterrubio-hernando" ana="#regular #turno.replica" xml:id="u40">
+          <pb n="19270" />
+          <seg>Gracias, presidenta. Mire, señora Reyes, es cierto que la situación ha mejorado, y ha mejorado gracias precisamente al escudo social que ha puesto en marcha el Gobierno de la nación. La situación de las mujeres ha mejorado gracias a la reforma laboral, a la que ustedes se opusieron; a la subida del salario mínimo interprofesional, a la que ustedes se han venido oponiendo y que ha beneficiado principalmente a las mujeres, que eran y somos las que peores salarios teníamos; a la aprobación del ingreso mínimo vital, que son la mayor parte perceptoras; o a la subida de las pensiones, a la que ustedes estaban que si se oponían, que si no, y al complemento de brecha de las pensiones, que ha beneficiado principalmente -insisto- a las mujeres.</seg>
+          <seg>Entonces, ¡claro que los datos mejoran!, pero no precisamente gracias a sus esfuerzos. De hecho, según un informe bastante reciente, se muestra que en las transferencias que la Administración del Estado hace para el control de las tasas de pobreza, precisamente la Comunidad de Madrid es la región que ocupa el último lugar en la fuerza con que esas transferencias consiguen reducir la pobreza, y la realidad es que ustedes hacen bastante poco para paliar la situación de las mujeres. Una de las mayores dificultades, por ejemplo, es el acceso a la vivienda, y ustedes, de ese medio millón de personas que están dejando sin que puedan beneficiarse de unos precios de la vivienda más bajos, muchas de ellas serían mujeres.</seg>
+          <seg>Entonces, entre sus discursos cuasi negacionistas y sus propuestas generalistas -de las pocas que nos ha dado-, la realidad es que esta región sigue a la cabeza en desigualdad territorial y general y que las mujeres seguimos soportando mayores tasas de pobreza. Y esto no es casualidad, señora Reyes, es el resultado de decisiones políticas, sus decisiones políticas, y de que lleven años ignorando las necesidades específicas que tenemos las mujeres, porque el punto de partida no es el mismo y porque nuestra situación no es la misma porque las cargas que soportamos no son las mismas.</seg>
+          <seg>Así que, señora Reyes, termino como empezaba: la feminización de la pobreza en nuestra región es el claro reflejo de la falta de compromiso del Partido Popular en esta región con la dignidad, la igualdad, el progreso y el bienestar de las mujeres.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="19270" />
+          <seg>Señoría, ha concluido su tiempo.</seg>
+        </u>
+        <u who="#monterrubio-hernando" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="19271" />
+          <seg>Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="19271" />
+          <seg>Bien; muchas gracias, señoría. Me solicita la directora general contestar; ¿ustedes lo consideran oportuno? (Pausa.) ¿No quieren? Vale, muy bien. (Rumores.) Vale. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-4550/2024 RGEP.18082. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Jimena González Gómez, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué medidas va a adoptar el Gobierno de la Comunidad de Madrid para favorecer la sensibilización de hombres jóvenes en materia de igualdad de género en la región? Creo que la va a hacer el señor Padilla... Pues comparece la directora general para dar contestación a la pregunta, y para formular la pregunta tiene la palabra el señor Padilla.</head>
+        <u who="#padilla-estrada" ana="#regular #turno.intervencion" xml:id="u44">
+          <pb n="19271" />
+          <seg>Muchas gracias. Buenos días. Queríamos saber qué tipo de mensaje cree que está enviando el Gobierno de la Comunidad de Madrid cuando jalea y aplaude a un hombre que acosó sexualmente a mujeres e hizo abuso de poder, como Plácido Domingo, que aún da nombre a un colegio en el barrio de Arganzuela. Queremos saber qué mensaje está dando el Gobierno de la Comunidad de Madrid cuando insulta, día sí, día también, al feminismo llamando malcriadas a las feministas, diciendo que son chiringuitos o que se promueve el odio al hombre. Y quería saber qué mensaje cree que está dando a los hombres cuando recortan sistemáticamente el presupuesto en materia de violencia de género y de igualdad. En definitiva, con esos discursos, ¿usted cree que están sensibilizando a los hombres jóvenes para que sean una parte activa en el camino hacia la igualdad? Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="19271" />
+          <seg>Muchas gracias, señoría. Tiene la palabra, señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u46">
+          <pb n="19271" />
+          <seg>Muchas gracias, señoría. Luego, contaré las medidas, pero lo que más me llama la atención es que lo diga usted, que pertenece a un partido, el partido de Íñigo Errejón, al que le taparon todo lo que estaba haciendo durante mucho tiempo. Además estaba ahí sentada..., la portavoz de Mujer era precisamente la que estaba tapando todo eso; por eso me llama muchísimo la atención. Y, por cierto, el Gobierno, el Ministerio de Igualdad, hace poco ha dado unos premios en materia de igualdad y se los ha dado a dos hombres que no habían sido condenados pero habían sido denunciados por violencia de género; no sé si eso a usted le parece bien o no.</seg>
+          <seg>Y lo de Plácido Domingo... Yo no sé de quién habla; yo no me he pronunciado sobre Plácido Domingo. En cualquier caso, también soy partidaria de que se diferencie siempre la obra de la persona. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="19271" />
+          <seg>Muchas gracias, señora directora. Tiene la palabra el señor Padilla.</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="19272" />
+          <seg>Directora general, le había hecho una pregunta; cuando quiera... (Rumores.) No, le he hecho una pregunta: que si cree que, con esos mensajes, ustedes están sensibilizando a la población más joven.</seg>
+          <seg>Mire, ustedes..., la presidenta de la Comunidad de Madrid jaleó y alentó a Plácido Domingo cuando había unas investigaciones, que se demostraron que él había acosado sexualmente, de mujeres. La diferencia entre eso y lo que se ha hecho en mi organización con Íñigo Errejón creo que todo el mundo la conoce.</seg>
+          <seg>En cualquier caso, todo el mundo sabe que hay un proyecto empresarial e ideológico cuyo único objetivo es tumbar los avances que ha habido en materia de igualdad entre hombres y mujeres en los últimos años. Es un proyecto que cabalga a lomos de un algoritmo que propaga la misoginia, monetiza el odio y fomenta la división entre hombres y mujeres, genera unas expectativas de género inalcanzables para hombres y para mujeres y recupera unos modelos tradicionales tanto de ser un hombre como de ser una mujer que nosotros, desde luego, no queremos que vuelvan a tener en nuestra sociedad.</seg>
+          <seg>Usted sabe que hay una segregación entre los medios, las redes y los contenidos que consumen los hombres y las mujeres, especialmente los chicos y las chicas más jóvenes; entonces, le pregunto, a ver si ahora tiene a bien contestarme: ¿qué estrategias políticas o planes específicos dirigidos a hombres jóvenes tiene en marcha el Gobierno de la Comunidad de Madrid para llegar a ellos? Yo no sé si sus políticas están llegando a los hombres jóvenes, y si consiguen llegar a los hombres jóvenes, para difundir y transmitir los valores de la igualdad, nuevos modelos de masculinidad... Yo creo que tenemos que aspirar a que los hombres formemos, formen parte del trabajo por la igualdad, y para eso hace falta que haya modelos de masculinidad que apuesten por cortocircuitar el machismo y romper las inercias de la violencia machista; entonces, es una pregunta clara y evidente: ¿qué políticas específicas dirigidas a hombres jóvenes ha puesto en marcha su Gobierno? Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="19272" />
+          <seg>Gracias, señoría. Señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u50">
+          <pb n="19272" />
+          <seg>Muchas gracias. Señoría, es muy difícil contarle..., porque yo cuento cada vez que vengo aquí las medidas que se están haciendo, pero es muy difícil hablar con ustedes, porque da igual lo que yo diga. Les estoy hablando de medidas, les estoy hablando de datos como con la portavoz del Partido Socialista, y ustedes niegan esos datos. Les estoy diciendo que la Comunidad de Madrid, respecto a la igualdad, a la situación de las mujeres, está mejor que los datos nacionales, muchísimo mejor; en cuanto a pobreza, también, ¡y da igual!, ustedes siguen con sus mantras y sus consignas. Usted está negando..., me está diciendo que no hacemos nada, que somos negacionistas, ¡pero los negacionistas son ustedes!, que niegan los datos. Esa es la única realidad.</seg>
+          <seg>En cualquier caso, bueno, me voy a centrar, porque tengo aquí bastante para explicarle, porque ¡por supuesto que hacemos!, porque la Consejería de Familia, Juventud y Asuntos Sociales, en la que está integrada la Dirección General de la Mujer y hay una Dirección General de la Juventud, tiene</seg>
+          <seg>como prioritaria la atención a los jóvenes y también la prevención y sensibilización frente a determinados discursos, porque no sé cómo llamarlos, pero bueno... Está comprometida, digamos, con las relaciones igualitarias y con el buen trato, y en la lucha contra la violencia de género.</seg>
+          <seg>El trabajo de intervención además y de prevención, cuando hablamos de jóvenes, siempre van de la mano. Nos preocupan esos datos que hay, los datos que señalan que en los últimos años ha aumentado la violencia contra la mujer, y especialmente la violencia sexual, que también es debido a que, afortunadamente, cada vez más mujeres denuncian. Pero es verdad que existe, hay más violencia sexual; los datos están ahí. La Comunidad de Madrid también le digo que no es la que peor está en estos datos, pero, bueno, los datos son terribles y hay que trabajar para evitarlo.</seg>
+          <seg>Y, para abordar todo esto, vuelvo a hablar de los convenios que tenemos con las entidades locales. Todos los recursos frente a la violencia contra la mujer..., hay específicos también para la violencia sexual. La Comunidad de Madrid es la que tiene más recursos para víctimas de violencia sexual. Y también, por supuesto, con campañas institucionales concretas, con programas específicos y con formación a profesionales, que se hace desde la Dirección General de Igualdad, tanto a profesionales del ámbito público como a jueces. También lo hacemos desde la dirección general cuando así lo solicitan, porque debe ser así y lo tiene que solicitar el CGPJ; también realizamos esa formación.</seg>
+          <seg>En cuanto a los convenios, hay una parte muy importante que tiene que ver con esas acciones de sensibilización y promoción de la igualdad. No me voy a repetir porque, como lo he explicado un poco antes... También el programa Corresponsables, del Ministerio de Igualdad, pero que gestionamos desde las comunidades autónomas, tiene una parte importante para sensibilizar a jóvenes y a hombres en todo lo que tiene que ver con la corresponsabilidad.</seg>
+          <seg>Mire, en el año 2021, la primera edición, firmamos 38 convenios. En el año 2022 firmamos casi el doble: fueron 66 convenios; en 2023, 83, y en 2024, 120. En todos estos años se han cuatriplicado estos datos. Y firmar un convenio no significa que se firma y ya está, por supuesto. Desde la dirección general mantenemos conversaciones con los responsables de los ayuntamientos y estamos en contacto y sabemos los programas que se están desarrollando, los aprobamos, llevamos un seguimiento, etcétera.</seg>
+          <seg>En cuanto a las campañas institucionales, se ha realizado...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="19273" />
+          <seg>Señora directora, le queda medio minuto, si quiere utilizarlo para el final.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u52">
+          <pb n="19273" />
+          <seg>Bueno. Voy a destacar alguna. Una que se ha realizado en los dos últimos años, que tiene que ver con la igualdad laboral de las mujeres, fomentando referentes de mujeres emprendedoras y líderes. También hemos hecho otra campaña que tiene que ver con el impacto negativo para los jóvenes que pueden tener las redes sociales; otra alertando sobre la sumisión química; de prevención de violencia sexual; el programa específico que le digo que tenemos de atención para adolescentes, y luego, también, por supuesto, esa</seg>
+          <seg>formación para profesionales. Y le adelanto también que en la actualidad estamos en conversaciones con diferentes entidades...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="19274" />
+          <seg>Señora directora, ha consumido su tiempo.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u54">
+          <pb n="19274" />
+          <seg>Que trabajan para alertar frente a la trata con fines de explotación sexual que se produce a través de las redes utilizando a muchos hombres jóvenes, además -que es algo terrible y lamentable-, como proxenetas, induciéndoles a que sean proxenetas. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="19274" />
+          <seg>Muchas gracias, señora directora. Yo siento cortarle porque tiene mucho que decir, pero ha consumido su tiempo; gracias. Señoría...</seg>
+        </u>
+        <u who="#padilla-estrada" ana="#regular #turno.replica" xml:id="u56">
+          <pb n="19274" />
+          <seg>Muchas gracias. Señora directora general, le preguntaba por medidas para sensibilizar a hombres jóvenes, y yo entiendo que ha traído su intervención preparada. Me ha acusado de hablar de negacionismo; no he dicho nada de negacionismo. No ha dicho ni una medida. Es que no ha dicho ninguna medida. Es que todas las medidas que ha dicho, yo lo siento mucho, podrían haber sido la respuesta de cualquier pregunta relacionada con las políticas dirigidas a la igualdad. Usted sabrá, como directora general, que las políticas tienen diferentes públicos objetivos. Cuando usted me dice “acompañamiento a víctimas de violencia machista”, eso no es una medida dirigida a hombres jóvenes; yo lo siento mucho. O sea, ojalá hubiera venido aquí y hubiera dicho: “tenemos políticas específicas dirigidas a los hombres”. ¡Pero es que no ha dicho ninguna! Mire, es muy curioso, ¿no? Porque Ayuso dice, por un lado, que el feminismo odia a los hombres, que no nos preocupamos por los hombres; y cuando nos ponemos a hablar de los problemas específicos de los hombres, ustedes se revuelven, se enfurruñan y se enfadan.</seg>
+          <seg>Miren, hace unos días, el secretario de Estado de Sanidad organizó unas jornadas relativas a la masculinidad y a los hombres, a los efectos que tiene la masculinidad hegemónica en la salud de muchos hombres, y digamos que la derecha se ha vuelto... le ha molestado un poco, ¿no? Incluso, ayer mismo, la consejera de Políticas Sociales hablaba mal de un artículo con bastante más rigor científico que cualquier cosa que haya hecho ella.</seg>
+          <seg>Nosotros hemos traído a esta Cámara iniciativas para abordar la siniestralidad laboral, que ustedes saben que afecta más a los hombres; para mejorar los hábitos no saludables y la reducción del consumo de drogas, que sabe que afecta más a los hombres; para vincular la masculinidad a valores positivos, generando orgullo, y para hacer frente al abandono escolar, que ustedes saben que afecta más a los hombres. ¿Sabe lo que ustedes han votado siempre a estas medidas? Han votado que no, porque a ustedes no les importa lo que les pasa a los hombres, igual que no les importa lo que les pasa a las mujeres. Ustedes tienen una mirada estrecha de cómo tienen que ser las relaciones entre hombres y mujeres; entonces, les molesta cuando nosotros decimos que el feminismo no solo va a hablar de las penurias y de las dificultades y de las buenas vidas que pueden tener las mujeres, sino que también va a hablar del papel importante y relevante que tenemos que tener los hombres en ese proceso de transformación.</seg>
+          <seg>Entonces, yo solo le pido una cosa, y le pido que aplique una perspectiva integral de género en sus políticas. No solo hablen de las mujeres sino que también incorporen aquellos elementos que a los hombres, por nuestros condicionantes de género, también nos afectan. Voy a seguir preguntando sobre esta cuestión y espero que en la próxima ocasión pueda tener medidas concretas que traer aquí. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="19275" />
+          <seg>Muchas gracias, señoría. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-4634/2024 RGEP.18500. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Isabel Sofía Cadórniga Varela, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: qué medidas se ha adoptado en esta legislatura con el objeto de impulsar el liderazgo femenino a puestos directivos en empresas madrileñas. Para formular la pregunta tiene la palabra doña Isabel Sofía Cadórniga, diputada del Grupo Parlamentario Socialista.</head>
+        <u who="#cadorniga-varela" ana="#regular #turno.intervencion" xml:id="u58">
+          <pb n="19275" />
+          <seg>Muchas gracias, presidenta. Gracias, directora general, por estar una mañana más en esta comisión. El Partido Socialista es el partido referente en la igualdad y en la defensa de los derechos de las mujeres en España. Eliminar la violencia contra las mujeres es primordial.</seg>
+          <seg>Junto a este gravísimo problema estructural, tenemos que combatir la precariedad laboral y salarial, la segregación ocupacional y la falta de medidas que permitan una conciliación corresponsable. Por todo lo anteriormente expuesto, le pregunto qué medidas se están tomando en esta comunidad autónoma para impulsar el liderazgo femenino a puestos directivos en empresas de esta comunidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="19275" />
+          <seg>Gracias, señoría. Tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u60">
+          <pb n="19275" />
+          <seg>Muchas gracias. Señoría, le voy a dar los datos, como antes, pero me gustaría que no negaran los datos y que no digan que yo no hablo de medidas. Una cosa es que no les gusten las medidas a ustedes, pero lo cierto es que las medidas que se están implantando desde la Comunidad de Madrid están dando buenos resultados, porque los datos oficiales así lo dicen, y es de lo que le hablaba.</seg>
+          <seg>Y aquí, como en la anterior pregunta que me ha hecho su compañera, creo que es importante tener la foto, y la Comunidad de Madrid ha pasado de un 14,4 por ciento de paro femenino en 2020 a un 8,7 por ciento el último trimestre de 2024; ha disminuido en 6 puntos. A día de hoy, la tasa está prácticamente igualada, un 8,77 por ciento en las mujeres y un 8,39 por ciento en los hombres, mientras</seg>
+          <seg>que en la media nacional -nacional, del Gobierno de la nación, del Gobierno de Sánchez-, para las mujeres, la tasa es del 11,83 y para los hombres, de un 9,53.</seg>
+          <seg>Madrid tiene la mejor tasa de actividad laboral también -hablábamos de la tasa de paro; ahora, de la de actividad laboral-: un 76,3 por ciento para la mujer; en el hombre es de un 81,9 por ciento. Y también, en Madrid existe la menor diferencia entre sexos en cuanto a la tasa de actividad laboral, según el Observatorio -y le digo los sitios donde está publicado- de la Mujer Trabajadora de la Mutua Universal. El mayor incremento de empleo en el último trimestre de 2024 a nivel nacional -y, con ello, lo que afecta a las mujeres- se dio en nuestra comunidad, la Comunidad de Madrid.</seg>
+          <seg>También somos la comunidad que tiene menos contratos temporales y a tiempo parcial femeninos, para las mujeres, si bien es cierto que todavía hay diferencia, bastante diferencia, entre mujeres y hombres, un 17 por ciento en mujeres frente a un 6 por ciento de hombres. Además, esto no quiere decir que las mujeres quieran estar a tiempo parcial o con contratos temporales, porque precisamente la mutua hace una encuesta y dice que las mujeres no tienen contratos indefinidos porque no los encuentran o porque tienen responsabilidades familiares.</seg>
+          <seg>En cuanto a los datos de mujeres en puestos de dirección, nos encontramos en un porcentaje muy bajo -hay que reconocerlo; a nivel nacional es así-, del 34,06 por ciento de mujeres frente al 65,99 por ciento de hombres, si bien la formación superior de las mujeres es mayor, no en determinadas carreras -las tecnológicas, ya saben-; por ello, es evidente que todavía queda mucho por hacer -y lo reconozco- a nivel nacional y en la Comunidad de Madrid. Vamos a continuar trabajando para que las mujeres puedan llegar donde se merecen y donde quieran llegar, a puestos directivos si así tienen la capacidad. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="19276" />
+          <seg>Muchas gracias, señora directora. Tiene la palabra en turno de dúplica la señoría del Grupo Parlamentario Socialista.</seg>
+        </u>
+        <u who="#cadorniga-varela" ana="#regular #turno.replica" xml:id="u62">
+          <pb n="19276" />
+          <seg>Muchas gracias, presidenta. Señora Reyes, no me ha hablado absolutamente de ninguna medida para impulsar el liderazgo femenino a puestos directivos en empresas madrileñas; cero. (La Sra. DIRECTORA GENERAL DE LA MUJER: Tengo otra intervención.) Usted no ha hablado de las demandas de transparencia hacia las empresas madrileñas en materia de igualdad de oportunidades, algo que ustedes deberían propiciar. Tampoco ha hablado de realizar encuestas permanentes en empresas de la Comunidad de Madrid sobre la valoración de los puestos de trabajo y sobre las RPT, porque es un dato importante. No tienen un control exhaustivo de las empresas que están comprometidas o no comprometidas con la igualdad de oportunidades y que velan por cumplir la ley de paridad. Tampoco hacen un seguimiento de las empresas de más de 50 trabajadores, que, como ustedes saben, están obligadas a tener un plan de igualdad, entre otras cosas, para poder optar a contratos del sector público, que muchas veces ustedes también lo han omitido. No nos ha hablado de qué protocolos aconsejan a estas empresas para fomentar la igualdad; tampoco de qué medidas adoptan sobre la evaluación de méritos y currículo desde la Comunidad de Madrid para fomentar la igualdad de oportunidades; tampoco nos han dicho qué control ejercen sobre las empresas para que el</seg>
+          <seg>liderazgo femenino se distribuya de una manera equilibrada en puntos en los que puedan las mujeres optar a puestos de verdadera influencia.</seg>
+          <seg>Y es que Madrid es la única autonomía donde la presencia de mujeres en cargos directivos no ha crecido. El camino hacia la equidad se consolida en todo el país. Y le puedo, además, hablar de comunidades autónomas concretas, como la valenciana, que asciende, o como la canaria, que asciende, o como la gallega -algunas de las que ustedes gobiernan-, y en la Comunidad de Madrid estamos en un oasis. Pero además de estar en un oasis, de estar totalmente parados, ustedes no promocionan un cambio de mentalidad en la sociedad madrileña para que las empresas avancen en liderazgos femeninos. Y gracias al Gobierno de España, de sensibilización, y a los avances normativos, como es la Ley Orgánica 2/2024, de 1 de agosto, de representación paritaria y presencia equilibrada de mujeres y hombres, como a la demanda de transparencia hacia las compañías en materia de igualdad de género, a nivel nacional, sí que estamos avanzando. Por ello, yo le pido desde el Grupo Parlamentario Socialista que la señora Ayuso se mentalice de que los avances nunca son permanentes y que este oasis en el que nos encontramos es grave.</seg>
+          <seg>También le pedimos a la señora Ayuso que tenga actualizada la Estrategia madrileña de Igualdad de Oportunidades de la Comunidad de Madrid y que se hagan evaluaciones permanentes, porque ustedes no hacen ningún tipo de evaluación. Sabemos que la han sacado a concurso público el 23 de agosto; vamos tarde y ustedes lo saben. La Comunidad de Madrid no se ha dotado de recursos. No existe un asesoramiento especializado en materias como la conciliación y la corresponsabilidad y no existe prevención y gestión de la violencia de género en el ámbito laboral ni ninguna medida sobre la comunicación no sexista como elemento clave para el logro de la igualdad real y efectiva en el desarrollo empresarial.</seg>
+          <seg>Si comparamos los datos del INE a nivel nacional, en altos cargos de la Administración general del Estado, estamos en un 42 por ciento, mientras en los cargos en la Administración autonómica, estamos a 4 puntos menos, y es un dato muy, muy malo. En la Comunidad de Madrid, como le decía, no se ha crecido. Convendrá con nosotros en que tener caducada la estrategia es grave, en que carecer de evaluaciones es muy grave, y también le pediríamos que la señora Ayuso dejase de frivolizar con la paridad. Porque le comento, textual: la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, ridiculiza la ley de paridad que patrocina el Gobierno de Pedro Sánchez; y cuando nombró a las tres titulares -de lo que me alegro mucho-, a las tres consejeras, a Fátima matute, a Ana Dávila y a Rocío Albert, ella reconocía hace unos meses que le había costado encontrar perfiles femeninos, y esto es un insulto a todas las mujeres y a toda la comunidad.</seg>
+          <seg>La brecha salarial en la Comunidad de Madrid en el año 2023 era de 22,6, y en 2024, de 23,2, con lo cual los datos que usted ha reflejado hoy no son reales en ningún caso y, además, no nos ha dado ninguna medida.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="19277" />
+          <seg>Muchas gracias, señoría; ha finalizado su tiempo.</seg>
+        </u>
+        <u who="#cadorniga-varela" ana="#regular #turno.replica" xml:id="u64">
+          <pb n="19277" />
+          <seg>Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="19278" />
+          <seg>Gracias. Señora directora general, le quedan dos minutos y medio.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u66">
+          <pb n="19278" />
+          <seg>Muchas gracias. Ustedes quieren que les responda, ¡pero tendré también que responder a sus puntualizaciones! A ver, siguen dando ustedes datos falsos. Los planes de igualdad son obligatorios para las empresas y ha dicho usted que la Comunidad de Madrid lo obvia en las licitaciones públicas. Por supuesto que no hace eso la Comunidad de Madrid. (Rumores.) No hace eso porque es obligatorio. (La Sra. CADÓRNIGA VARELA: ¡Hombre, claro! ¡Claro!) Entonces, no diga usted falsedades; se lo pido por favor. (Rumores.) En cualquier caso, también, la presidenta Isabel Díaz Ayuso no ironiza sobre la paridad o la igualdad: ironiza sobre la ley de Pedro Sánchez, sobre una ley. Porque ustedes hacen leyes; crean organismos que no sirven para nada, como el Comisionado de la Pobreza Infantil, de la que hablaba... Estamos en los peores datos históricos en España en cuanto a pobreza infantil. Por no hablarle de leyes que han hecho ustedes como la ley de libertad sexual, que lo que ha hecho ha sido soltar violadores. Entonces, lo que ha hecho la presidenta ha sido ironizar sobre determinadas leyes y determinadas cosas que hacen ustedes que no funcionan; es lo único que ha hecho.</seg>
+          <seg>En cualquier caso, yo le voy a hablar de lo que hacemos en la Comunidad de Madrid. Vuelvo a repetir: los convenios de colaboración con las entidades públicas son básicos para llegar a todas las mujeres y a todos los ciudadanos de la Comunidad de Madrid. Esos convenios tienen, entre otras cosas... Usted me hablaba en concreto de las mujeres directivas. Pues yo le digo: tienen servicios de apoyo al empleo de mujeres que contemplan todo lo que tiene que ver con el liderazgo femenino, para que las mujeres puedan acceder a esos puestos.</seg>
+          <seg>Planes de igualdad... decían que no hacíamos nada. Tenemos un convenio con la Cámara de Comercio para impulsar los planes de igualdad. También hemos elaborado hace poco una guía para que cumplan todas las entidades locales y tengan también su plan de igualdad, porque hay algunas socialistas que no cumplen. No sé si usted ha tenido a bien mirarlo, pero hay algunos ayuntamientos socialistas que no cumplen. Hemos hecho una guía para que cumplan todos los ayuntamientos de la Comunidad de Madrid.</seg>
+          <seg>Dentro de esos convenios, hay un servicio específico de apoyo al empleo en igualdad, destinado a mujeres; servicio de apoyo a empleo también a las empresas, dentro de estos convenios con los municipios.</seg>
+          <seg>En esta legislatura se ha puesto en marcha, dentro de la Dirección General de la Mujer, el programa de emprendimiento en igualdad, que va a celebrar este año 2025 su tercera edición. El objeto del programa es el desarrollo de actuaciones dirigidas a acelerar proyectos empresariales y profesionales de mujeres o que impulsan la igualdad de oportunidades en la sociedad.</seg>
+          <seg>Además de este programa, hemos participado también financiando la XI Jornada de Buen Gobierno Corporativo, un espacio dedicado a profundizar y debatir sobre los consejos de administración, en la que se presenta un informe anual sobre la presencia de mujeres en las esferas directivas.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="19279" />
+          <seg>Señora directora, tiene que ir acabando.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u68">
+          <pb n="19279" />
+          <seg>Se realizó junto a WomenCEO. Los premios Mujer Hoy... Y también le digo que en el año 2025 vamos a poner en marcha -está en licitación- el programa Mujer de la Comunidad de Madrid, que va a contar con un equipo multidisciplinar y, entre otras cosas, va a incluir todo lo que tiene... bueno, ya se lo explicaré en la siguiente, que me miran mal.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="19279" />
+          <seg>Señora directora, lo lamento mucho pero ha consumido su tiempo; gracias. (Rumores.) Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-5940/2024 RGEP.23172. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Ana María Velasco Vidal-Abarca, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿De qué modo se lleva a cabo la coordinación entre la Comunidad de Madrid y el Gobierno de la Nación en la lucha contra la violencia de género? Comparece asimismo la directora general, doña Patricia Reyes, y para formular la pregunta tiene la palabra doña Ana María Velasco Vidal-Abarca, diputada del Grupo Parlamentario Vox.</head>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.intervencion" xml:id="u70">
+          <pb n="19279" />
+          <seg>Muchas gracias, señora presidenta. Muchas gracias, señora Reyes. La Delegación del Gobierno contra la Violencia de Género tiene en vigor una serie de protocolos de coordinación en el ámbito autonómico. Yo le voy a poner algunos ejemplos: en Andalucía, el protocolo marco de coordinación institucional para mejorar la actuación ante la violencia de género; en Aragón, el protocolo de coordinación interinstitucional para la prevención de la violencia de género y atención a las víctimas; en Baleares, protocolo interinstitucional de las Islas Baleares de detección, prevención y atención de la violencia machista y en casos de ataques sexuales, y así, con diferentes matices, en otras comunidades como Asturias, Canarias, Cantabria, Castilla-La Mancha, Castilla y León, Cataluña, Ceuta, Extremadura, Galicia, Melilla, Murcia, Navarra, País Vasco, La Rioja y Valencia. Pero yo no he visto que haya ningún convenio de dicha Delegación contra la Violencia de Género con la Comunidad de Madrid y me gustaría saber si lo tienen ustedes y yo no lo he encontrado o si tienen previsto firmar algún tipo de convenio de este tipo o, por el contrario, no lo hacen porque no comparten ustedes la estrategia del ministerio contra esta lacra y por esa razón no lo firman.</seg>
+          <seg>Y también le agradecería que nos dijera si considera que reciben ustedes por parte de la Delegación del Gobierno para la Violencia de Género recursos y apoyos suficientes para la ejecución de los programas y proyectos específicos que desarrollan en su dirección general; si tienen una buena interlocución; si participan ustedes en la elaboración de políticas y de planes nacionales, y si están ustedes satisfechos con el grado de colaboración entre ambas Administraciones, o si consideran que podría mejorar y en qué y cómo. En definitiva, la pregunta que tiene usted en su poder, que es de qué</seg>
+          <seg>modo se lleva a cabo la coordinación entre la Comunidad de Madrid y el Gobierno de la nación en la lucha contra la violencia de género. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="19280" />
+          <seg>Gracias, señoría. Para contestar a la pregunta tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u72">
+          <pb n="19280" />
+          <seg>Muchas gracias. Señoría, a la primera pregunta, sí que hay un convenio con la Delegación del Gobierno, firmado con la Comunidad de Madrid. Compartimos todo lo que va incluido en el convenio. Tiene que ver también con las Fuerzas y Cuerpos de Seguridad del Estado, con Justicia, y estamos todos ahí, en ese convenio, y hay muchas cosas que compartimos y otras, otros matices que no compartimos, por supuesto.</seg>
+          <seg>En cualquier caso, sí que me gustaría señalar que la coordinación entre Administraciones es un principio básico a la hora de desarrollar políticas públicas y en el ámbito específico de la lucha contra la violencia de género, aparte de la Delegación de Gobierno, los comités de crisis, etcétera, se recogen otros instrumentos. El instrumento básico en general de todas las consejerías con los ministerios son las conferencias sectoriales; en este caso, la que nos afecta a nosotros es la Conferencia Sectorial de Igualdad, a través de la cual se desarrollan proyectos normativos, se establecen planes específicos de cooperación, etcétera. Si bien en el marco de la Conferencia Sectorial de Igualdad aprobamos todas las comunidades autónomas y el ministerio el plan conjunto en materia de violencia contra las mujeres 2023-2027, que establece un catálogo, al final, las competencias las tienen las comunidades autónomas en esta materia, en los recursos sociales, digamos. Y establecimos un catálogo de acciones mínimas a desarrollar por cada una de las Administraciones públicas. Yo le digo que la Comunidad de Madrid desarrolla y tiene más recursos que otras Administraciones públicas.</seg>
+          <seg>La colaboración, desde luego, no es lo fluida que nos gustaría. Si le parece, ahora le explico un poco por qué no es lo fluida que nos gustaría y por qué no compartimos ciertas cosas que se han hecho.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="19280" />
+          <seg>Muchas gracias, señora directora. Tiene la palabra, señoría.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u74">
+          <pb n="19280" />
+          <seg>Muchas gracias, señora Reyes. La verdad es que comprendo perfectamente que ustedes no compartan ciertos planteamientos del Gobierno a la hora de actuar contra la violencia de género, porque son tan ideológicos, priman tanto los prejuicios sobre la realidad de los datos que es complicado. Lo hemos visto en esta misma comisión ahora, esta mañana, cuando se acusa de una manera absurda a las propias mujeres de no querer defender sus derechos. O sea, las mujeres no van a ir en contra de sus derechos; no tiene sentido.</seg>
+          <seg>La verdad es que no se pueden ocultar ni manipular datos ni interpretarlos en base a criterios subjetivos o ideológicos porque, si se hace así, no se puede prevenir; y en estas cuestiones, que son tan importantes y tan serias, la prevención es fundamental, y actuar en base a criterios objetivos, sin buenismos mal entendidos, sin falsedades y sin triunfalismos injustificados también.</seg>
+          <seg>Y precisamente hace unos días hemos podido escuchar al presidente del Gobierno vanagloriarse del vigésimo aniversario de la ley contra la violencia de género pero, a la vez, ha tenido que proponer 400 nuevas medidas para la renovación del Pacto de Estado contra la Violencia de Género porque no funciona. Lo acaba usted de decir, que la situación de la violencia contra las mujeres ha aumentado, y ha empleado usted el adjetivo terrible. Ha dicho que la situación es terrible. Por lo tanto, si la situación es terrible después de veinte años y el número de crímenes contra las mujeres no ha descendido, evidentemente, es un fracaso absoluto esta ley. Precisamente el día anterior a que interviniera el señor Sánchez con su triunfalismo característico, una mujer que había solicitado protección y medidas de alojamiento fue asesinada en Benalmádena.</seg>
+          <seg>Por lo tanto, yo considero que en la Comunidad de Madrid deben reforzar la lucha contra la violencia de género y coordinarse todo lo posible con el Gobierno de España, pero siempre y cuando se establezcan unas políticas racionales y no ideológicas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="19281" />
+          <seg>Muchas gracias, señoría. Tiene la palabra la señora directora general.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u76">
+          <pb n="19281" />
+          <seg>Muchas gracias, presidenta. Señoría, estoy de acuerdo con usted en que es verdad que la izquierda ha intentado patrimonializar - por decirlo de alguna manera- todo lo que tiene que ver con la igualdad entre mujeres y hombres y la lucha contra la violencia de género, pero lo cierto es que nosotros no vamos a dejar de dar la batalla, no con frases huecas y vacías o consignas sino con el trabajo del día a día, con recursos específicos y trabajando siempre para mejorar desde la experiencia, con los datos; si algo funciona, mantenerlo, y si no funciona, que desaparezca.</seg>
+          <seg>Y sí que es cierto que, luego, en las conferencias sectoriales, el trabajo que se hace es mucho más técnico, pero esto también es lamentable. Por eso le decía que no estamos de acuerdo con determinadas cosas que se están haciendo.</seg>
+          <seg>Hablaba usted del Pacto de Estado que se ha reformado. Curiosamente, el Pacto de Estado... no sé si se aprobará... no sé si es un nuevo Pacto de Estado. Creo que se arrastran medidas. Yo tuve la suerte de participar en el Pacto de Estado de 2017; estaba en el Congreso y participé en la subcomisión de la que salió ese pacto, y le digo que no se está cumpliendo el Pacto de Estado. El Gobierno actual, el Gobierno de izquierdas, no está cumpliendo el Pacto de Estado.</seg>
+          <seg>Hay una necesidad de modificar la Ley 1/2004, la ley de violencia de género, para que recoja todas las formas de violencia contra las mujeres. A eso me refería con el trato, que no estábamos de acuerdo. Desde la Comunidad de Madrid, en todas las conferencias sectoriales lo hemos pedido; no nos han hecho ni caso. También, a través de cartas a la ministra. Y esto es algo que establecía el propio Pacto de Estado: hay que ampliarla. Han preferido hacer otras leyes sectoriales, como la nefasta en algunos casos... bueno, nefasta ley del “solo sí es sí”; porque lo que decía la ley del “solo sí es sí” en la parte de sensibilización, de recursos, etcétera, eso está recogido ya en la ley de violencia de género. Podría haberse ampliado y establecer algunas medidas específicas en lo relativo a violencia sexual. No</seg>
+          <seg>se ha hecho. No está cumpliendo este Gobierno con el Pacto de Estado contra la Violencia de 2017 y tampoco cumple con el Convenio de Estambul, que así lo establece.</seg>
+          <seg>Y no es la única petición importante que se ha hecho desde la Comunidad de Madrid. Hemos mostrado también nuestra preocupación por los cambios registrales relativos al sexo de hombres que aparecen en el sistema VioGén como maltratadores. Nos hemos encontrado con casos así, que incluso reclaman ser atendidos para tener acceso a las ayudas que reciben las mujeres. Hemos pedido que se modifique la ley -que no eliminarla: que se modifique la ley- para únicamente dar una mayor seguridad frente al fraude que se está produciendo, no solamente con casos de maltratadores que se registran como mujeres sino también para el acceso a determinadas pruebas que suponen luego tener un puesto de trabajo.</seg>
+          <seg>También, otro ejemplo más que le doy: el de no atender las demandas de la Comunidad de Madrid relativas a atención a las víctimas de agresiones sexuales. La ley del “solo sí es sí” recoge unas ayudas, pero establece víctimas de primera y de segunda. Se dan diferentes ayudas a las víctimas de violencia sexual que a las víctimas de violencia dentro de la pareja o expareja, que generalmente también son víctimas de violencia sexual. La ley establecía esas ayudas. La ley es de 2022 y, a día de hoy, esas ayudas todavía no se han podido poner en marcha porque la propia norma decía que tenía que desarrollarse en conferencia sectorial para establecer unos mínimos para todas las comunidades autónomas. No lo han hecho. Es más, la ministra nos envió una carta a las comunidades autónomas diciendo que las pusiéramos en marcha, cuando esto no podía ser así hasta no tener el acuerdo de conferencia sectorial. Finalmente se ha hecho, se está trabajando en la conferencia sectorial, pero vamos...</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="19282" />
+          <seg>Señora directora, tiene que finalizar.</seg>
+        </u>
+        <u who="#directora-general-de-la-mujer-reyes-rivera" ana="#guest #turno.duplica" xml:id="u78">
+          <pb n="19282" />
+          <seg>Los trabajos van lentísimos y no se pone en marcha, con lo cual esto está generando un caos que a quien nos afecta, al final, es a las comunidades autónomas y, sobre todo, a las víctimas.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="19282" />
+          <seg>Muchas gracias, señora directora. (Rumores.) Le quedan cinco segundos, señoría.</seg>
+        </u>
+        <u who="#velasco-vidal-abarca" ana="#regular #turno.replica" xml:id="u80">
+          <pb n="19282" />
+          <seg>Bueno. Simplemente, la constatación de que la colaboración no es buena entre las dos Administraciones; está claro. Así que espero que puedan ustedes hacer lo que puedan a pesar del Gobierno de la nación. Gracias.</seg>
+        </u>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="19282" />
+          <seg>Muchas gracias, señoría. Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidenta-comision-de-mujer" ana="#chair #turno.intervencion" xml:id="u82">
+          <pb n="19283" />
+          <seg>(Pausa.) Bien, pues, no habiendo más asuntos que tratar, se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 33 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

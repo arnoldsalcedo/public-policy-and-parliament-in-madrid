@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-10-21-comision-de-digitalizacion-606" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 606, Comisión de Digitalización, 2025-10-21 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Digitalización</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Digitalización, 2025-10-21</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="38" xml:lang="es">38 intervenciones</measure>
+        <measure unit="words" quantity="5404" xml:lang="es">5404 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 606</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-10-21">2025-10-21</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="5">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="5">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="36">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="77">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="38">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Digitalización</name>
+          <date when="2025-10-21">2025-10-21</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 32 minutos).</note>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, señorías. Damos comienzo a la sesión de la comisión prevista para el día de hoy. Como cuestión previa, solicito a los grupos que comuniquen las sustituciones. El Grupo Parlamentario Vox. (Pausa.) El Grupo Parlamentario Socialista. (Pausa.) Grupo Parlamentario Más Madrid. (Pausa.) Grupo Parlamentario Popular. (Pausa).</seg>
+          <seg>Como segunda cuestión previa, les comunico que en la noche de ayer el señor Pérez Gallardo, portavoz del Grupo Parlamentario Vox en Madrid, solicitó formalmente la retirada de la PCOC 2813/25, que figura como punto primero del orden del día, a tenor de lo previsto en el artículo 107.3 del Reglamento. La formalización de dicha solicitud comporta el decaimiento y archivo de la iniciativa sin ulteriores trámites. Sin otras cuestiones, abordamos el punto que figura como segundo en el orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-4390/2025 RGEP.19109. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Javier Pérez Gallardo, diputado del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Ha supuesto algún ahorro para los presupuestos de la Comunidad de Madrid el uso de la IA en la administración pública? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por la consejera delegada de la Agencia para la Administración Digital, doña Elena Liria Fernández, a quien damos la bienvenida y rogamos que se incorpore a la mesa. (Pausa.) Buenos días, bienvenida. Del referido escrito ha tenido conocimiento la Mesa de la comisión en cumplimiento de lo previsto en el artículo 196.2 del Reglamento. La pregunta se tramitará de conformidad con lo establecido en el artículo 196.1 del Reglamento. La iniciativa corresponde al señor Pérez Gallardo, del Grupo Parlamentario Vox, quien tiene la palabra.</head>
+        <u who="#perez-gallardo" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Muchas gracias, señor presidente. Muchas gracias, señora directora general de la Agencia para la Administración Digital de la Comunidad de Madrid. En primer lugar, le pido perdón por la confusión con la otra pregunta, que iba a formular una compañera mía, no nos hemos coordinado bien y la traeremos a otra nueva sesión de la comisión, porque, realmente, creemos que es una pregunta interesante, incluso hoy podía haber sido bueno, con lo que pasó ayer con Amazon no solamente son los cortes de luz los que pueden suponer ese riesgo.</seg>
+          <seg>Vayamos a la pregunta. Le pregunto si los programas de desarrollo de la inteligencia artificial en la Administración pública de la Comunidad de Madrid están suponiendo un ahorro económico para los Presupuestos Generales de la Comunidad de Madrid. Hay muchos estudios que dicen que el uso de la inteligencia artificial, por supuesto, puede dar mayor productividad, ahorrar tiempos o dar mejor servicio. Yo no le pregunto por esto, le pregunto si esta inversión -según dicen ustedes y según ha dicho varias veces en rueda de prensa el consejero de Digitalización-, con más de cien proyectos desplegados</seg>
+          <seg>de inteligencia artificial, está suponiendo un ahorro para los presupuestos de la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u3">
+          <pb n="27603" />
+          <seg>Muchas gracias, señoría. Tiene la palabra para contestar la representante del Gobierno.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.intervencion" xml:id="u4">
+          <pb n="27603" />
+          <seg>Buenos días, muchísimas gracias. La aplicación de la inteligencia artificial en la Administración de la Comunidad de Madrid siempre presenta beneficios para la Administración y para los ciudadanos y presupone siempre también un ahorro en horas, tanto para ciudadanos como para la Administración. El ahorro es en todos los ámbitos de la Comunidad de Madrid, por ejemplo, en Cuenta Digital, con el uso de la inteligencia artificial, estamos facilitando que los ciudadanos ahorren tiempo en la tramitación de las solicitudes, completando los trámites en mucho menos tiempo que si lo rellenasen todo completamente a mano. Además, Cuenta Digital también ofrece aquellos servicios más afines a los ciudadanos y a sus preferencias y necesidades, en función de la aplicación de lo que es inteligencia artificial.</seg>
+          <seg>Al final, por tanto, el ciudadano percibe una Administración más cercana y personalizada, el ciudadano se beneficia de que el buscador de Cuenta Digital está basado en inteligencia artificial, lo que le permite ahorrar tiempos y encontrar con mayor facilidad aquellos servicios que necesita de una manera ágil y rápida.</seg>
+          <seg>En lo que llamamos back office, lo que llamamos la administración, también estamos empleando inteligencia artificial y robótica y en el ámbito de justicia, donde el Buscador 360 permite a jueces y magistrados encontrar con mayor facilidad la información; estamos hablando de 90 millones de documentos que se pueden buscar en un año gracias al Buscador 360. En 2024 tenemos una estimación de ahorro de unas 10.400 horas en tiempo de empleados de Justicia. En robótica estamos hablando de más de 76.000 horas en 2024 gracias a estas tecnologías.</seg>
+          <seg>Al final, la aplicación de inteligencia artificial en los procesos administrativos implica ahorro en horas y en tiempo para ciudadanos, que eso lo puedes medir en todo lo que se refiere a costes y también un importante ahorro en horas de empleados públicos para poder dedicarse a trabajos de mayor valor añadido. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u5">
+          <pb n="27603" />
+          <seg>Muchas gracias, consejera delegada. Tiene la palabra por tiempo de tres minutos todavía el portavoz de Vox.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.replica" xml:id="u6">
+          <pb n="27603" />
+          <seg>No le había preguntado por eso. Soy muy consciente de que esos ahorros existen, están y bienvenidos sean. Es más, creo que todo el esfuerzo que hagamos en ese sentido es poco. Le estoy preguntando si ha supuesto un ahorro en los Presupuestos. O preguntado de otra manera, ¿tienen desplegado algún proyecto de inteligencia artificial que directamente suponga un ahorro en gasto operativo? Hay veces que una empresa pública, una Administración pública, una empresa privada, una organización, etcétera, hace una inversión para funcionar mejor, eso yo lo</seg>
+          <seg>comparto, pero no es lo que le estoy preguntando. Lo que le pregunto es si tienen en proceso, con uso de inteligencia artificial en el tema de la digitalización algo que lo que haga sea reducir, ahorrar en los Presupuestos de la Comunidad de Madrid. Porque la realidad, al menos lo que percibe este grupo parlamentario, es que las Administraciones públicas recaudan más año tras año, año tras año tienen más presupuesto, pero no vemos que año tras año se mejoren los servicios en la proporción de lo que sube el presupuesto y esto va a estallar. No solamente va a estallar, sino que muchos organismos europeos están diciendo que el nivel de gasto político y el nivel de gasto que están teniendo las Administraciones públicas, que mucho se basa en la deuda y en un nivel de impuestos cada vez más alto, es inasumible, y que la solución pasa por la reducción de ese gasto. Yo creo que la reducción de ese gasto no tiene por qué significar dejar de prestar servicio sino en ser cada vez más eficientes y óptimos en la prestación de esos servicios, y creo que la inteligencia artificial y la digitalización son una herramienta estupenda que nos permite, y hay estudios en muchas empresas y organizaciones que dicen que al meter procesos de automatización en sus operativas están llegando a tener ese ahorro real en el presupuesto.</seg>
+          <seg>Efectivamente, si se ahorra en horas de trabajadores, esos trabajadores al final hacen otras cosas, no tiene por qué suponer un ahorro de presupuesto. Es más, muchas veces incluso simplemente es un gasto más, porque es la inversión que se hace en el propio proyecto. Oye, que es una inversión buena porque hemos conseguido un ahorro en tiempo de horas y esto significa mejor servicio y todo ello. Pero no le estoy preguntando por eso, le estoy preguntando por si realmente fuéramos capaces de llegar un año, ahora que nos acercamos a los presupuestos, y poder decir: oye, este año los presupuestos van a ser menos, incluso con menos gasto vamos a ser capaces de dar más servicio. ¿Podremos llegar a decir eso en la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="27604" />
+          <seg>Muchas gracias, señoría. Tiene la palabra la representante del Gobierno. Le quedan tres minutos.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u8">
+          <pb n="27604" />
+          <seg>Bueno, yo creo que le he dado números y le puedo dar todavía más números del ROI y del ahorro que está suponiendo el uso de la digitalización, la inteligencia artificial y la robótica. Nosotros todavía no entendemos el uso de la inteligencia artificial como una sustitución de personas. Por ahora, lo estamos planteando siempre como una ayuda, una herramienta que permite ser más ágil y eficiente en la Administración y acompañar a los empleados públicos. Con lo cual, tampoco podemos medirlo todavía solamente como un beneficio económico, como usted plantea, o como un ahorro de presupuesto, sino que estamos midiéndolo como beneficio para el ciudadano. Estamos dando más servicios digitales con el mismo presupuesto, lo que ya supone un ahorro indirecto dentro de lo que es el Presupuesto.</seg>
+          <seg>Estamos hablando de ahorro de horas para poder ser más eficiente, la Administración tarda menos en resolver sus procedimientos administrativos y en ofrecer los servicios a los ciudadanos, con lo cual hay un ahorro embebido, que no necesariamente tiene que traducirse en presupuestos, sino que</seg>
+          <seg>realmente estamos ofreciendo más servicios con el mismo presupuesto, con lo que estamos dando más eficiencia y mejor servicio con mayor calidad a los ciudadanos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="27605" />
+          <seg>Muchas gracias, consejera delegada. Tiene la palabra el portavoz de Vox, cuarenta segundos le quedan.</seg>
+        </u>
+        <u who="#perez-gallardo" ana="#regular #turno.replica" xml:id="u10">
+          <pb n="27605" />
+          <seg>Me doy por contestado, es decir que no. Es decir, que no está suponiendo un ahorro presupuestal, está suponiendo un ahorro indirecto en otras cuestiones, pero no presupuestario. Ese ahorro presupuestario no solamente se puede conseguir con Capítulo Primero, Personal, hay mucho ahorro presupuestario fuera de ese capítulo, que se puede también conseguir con el uso de inteligencia artificial. Nosotros por lo menos así lo consideramos. Y consideramos que la Comunidad de Madrid se equivoca si no lo encamina o si no utiliza estas herramientas en esta dirección, porque realmente creo que el gran reto es poder reducir los presupuestos de la Comunidad de Madrid, sobre todo, en muchas cuestiones sin que el servicio salga perjudicado.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="27605" />
+          <seg>Muchas gracias, señoría. Tiene la palabra la representante del Gobierno, un minuto cuarenta segundos le quedan.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u12">
+          <pb n="27605" />
+          <seg>Creo que es una forma muy negativa de ver las cosas, para mí la inteligencia artificial claramente le ha ahorrado a la Comunidad de Madrid. Creo que en esta misma comisión le he trasladado ahorros por la digitalización de más de diez millones de horas de trabajo en el ámbito de justicia, más de 86.224 kilos de papel y más de 60.148 toneladas de CO2. Y si quiere valoraciones económicas, que es verdad que no se trasladan tal cual, al Presupuesto, pero sí en beneficios para el ciudadano, en mejores servicios y mayor eficiencia de la Administración. Estamos hablando de que, en la Administración Pública, en Justicia, por ejemplo, hablamos de millones de euros, más de 167 millones de euros; más de 1.000 millones de euros si hablamos de ahorros para los profesionales del sector de la justicia, que se ahorran en desplazamiento y en horas de trabajo. Ahorro económico para ciudadanos en desplazamiento y horas de su vida de más de 6 millones de euros. Yo creo que son diferentes maneras de medir las cosas. Nosotros con el mismo Presupuesto estamos dando mejores servicios, mayores ahorros para la población y mejor calidad de los servicios públicos para la ciudadanía y para las empresas madrileñas.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="27605" />
+          <seg>Muchas gracias, consejera delegada. Finalizada la tramitación de la pregunta, agradecemos su presencia hoy aquí en la sesión y la información facilitada, esperamos tenerla nuevamente por aquí. Abrimos el tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-4833/2025 RGEP.20764. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Bernardo Llorente, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué protocolos de seguridad específicos protegen la plataforma 'EducaMadrid' y los datos de más de un millón de alumnos y docentes? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por el director general de Estrategia Digital, don Ignacio Azorín González, a quien agradecemos su presencia, damos la bienvenida y solicitamos que se incorpore a la mesa. (Pausa.) Del referido escrito ha tenido conocimiento la Mesa de la comisión en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa corresponde a la señora Bernardo Llorente, del Grupo Parlamentario Socialista. Tiene la palabra.</head>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u14">
+          <pb n="27606" />
+          <seg>Sí, buenos días, y gracias, presidente. Director general, la pregunta está ya hecha: ¿qué protocolos de seguridad específicos protege la plataforma EducaMadrid y los datos de más de un millón de alumnos y docentes?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="27606" />
+          <seg>Muchas gracias, señoría. Tiene la palabra el representante del Gobierno.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u16">
+          <pb n="27606" />
+          <seg>Millones de gracias, buenos días a todos. Muchísimas gracias, sobre todo, porque la pregunta es de un tema que no se suele tratar, que es EducaMadrid, que es esa gran herramienta que tenemos en la Comunidad de Madrid.</seg>
+          <seg>Justo la semana pasada en Consejo de Gobierno se autorizó esa inversión de 3,9 millones de euros para modernizar y reforzar la ciberseguridad de la plataforma EducaMadrid. Que, como bien decía, da soporte básicamente a todos los alumnos y profesores. Y entonces lo que buscábamos era pues eso, mejorar la protección y del servicio que estamos dando. Así que la pregunta es perfecta y en tiempo, además, muy oportuna. EducaMadrid, primero, ¿qué es?, importante por contextualizar. Pues, es esa herramienta desarrollada por la Comunidad de Madrid que proporciona todas las herramientas tecnológicas en el aula, o las virtuales, correo electrónico, mensajería instantánea y todos los recursos de aprendizaje que necesitan los centros públicos. Y, entonces, esa modernización que seguimos invirtiendo, pues, es parte de esa estrategia más amplia para centralizar y proteger esos sistemas digitales.</seg>
+          <seg>Entonces, un paso atrás, creo que los últimos cuatro años han sido esenciales para la transformación de EducaMadrid, sobre todo, en materia de ciberseguridad, de una protección muy reactiva gracias a la inversión en ella, que sea proactiva. Entonces, ¿qué hemos hecho? Pues, un poco el viaje, simplemente, por dar algunos apuntes, en 2021, empezábamos con las cosas más fundamentales de cortafuegos, limpiezas de correo, protección de anti-DDoS, back up, actualizaciones periódicas de servidores y aplicativos. Pero en 2022 es cuando se crea el equipo de ciberseguridad y entonces se ha ido invirtiendo para certificar la plataforma en el Esquema Nacional de Seguridad a nivel medio en 2023, y, a su pregunta, establecer todos esos protocolos operativos creando esos comités de seguridad. Se han procedimentado todos los accesos, los cambios, la gestión de identidades, garantizar toda la trazabilidad y el control. Esto nos ha permitido, junto con el rediseño del CPD, que es la inversión que se anunciaba. Pues segmentar las redes críticas, optimizar los back up, reducir la superficie de</seg>
+          <seg>exposición mediante el cierre de servicios inseguros, toda la protección de DNS, y muchos y muchos palabros de ciberseguros que no hace falta mencionar.</seg>
+          <seg>Así que, en ese sentido, toda esa parte técnica, insisto, en definición de protocolos, se ha pasado de algo reactivo a algo proactivo, la verdad que tenemos un equipazo de Ciber y de EducaMadrid, que hay que poner en valor, así que aprovecho la pregunta para hacerlo si me están escuchando. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="27607" />
+          <seg>Muchas gracias, director general. Tiene la palabra la señora portavoz del Partido Socialista.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="27607" />
+          <seg>Si esta pregunta la hubiera hecho el Partido Popular hubiera sido normal, porque normalmente se hacen estas preguntas cuando ustedes sacan alguna noticia, pero esta pregunta ya estaba registrada desde hace tiempo, y si estaba registrada desde hace tiempo sería por algo, y seguramente sería por la noticia que salió en prensa que decía que la Comunidad de Madrid moderniza la plataforma EducaMadrid para protegerla de los ciberataques. Efectivamente necesitaba una protección. ¿Por qué? Porque no había o porque la protección que había no era la suficiente como para proteger todos esos datos de más de un millón, como he dicho, de alumnos y docentes. Con lo cual, efectivamente, esta pregunta viene al caso.</seg>
+          <seg>Hace unos años estuve de portavoz de Educación, y sí que es verdad que con este tema teníamos bastantes problemas y creo que los diputados y diputadas de cualquiera de los grupos parlamentarios lo recuerdan, y no los teníamos solamente en EducaMadrid sino también en el resto de las aplicaciones, como raíces que sigue teniendo sus problemas, de los que hablaremos ya en un futuro.</seg>
+          <seg>La plataforma EducaMadrid, que gestiona los datos de más de un millón de alumnos y docentes, presenta fallos recurrentes, de disponibilidad y rendimiento, que son de sobra conocidos por la comunidad educativa. Y estas incidencias, a menudo atribuidas a los problemas técnicos, generan bastantes dudas, y dudas fundadas sobre la solidez de su infraestructura y su resiliencia frente a las amenazas reales que hay hoy en día. Y por eso le voy a poner una batería de preguntas, que me gustaría que contestara.</seg>
+          <seg>Además de los problemas técnicos declarados, ¿cuántos incidentes de ciberseguridad ha registrado y mitigado la plataforma EducaMadrid en los últimos veinticuatro meses? Y, por otro lado, no sé si se compromete en algún momento a publicar un informe anual, estaría bien, de la ciberseguridad accesible que hay para todas las familias dentro de esta plataforma.</seg>
+          <seg>Mire, los continuos fallos de conectividad evidencian una infraestructura débil. ¿Qué inversiones concretas se han realizado en los últimos dos años para fortalecer la arquitectura de EducaMadrid, incrementar su ancho de banda y garantizar su continuidad ante picos de uso de ciberataques? Y no me refiero al dineral que a lo largo de estos últimos años y en Presupuestos los hemos visto que se han gastado ustedes en la plataforma EducaMadrid, sino precisamente en la actualización que parece ser que ahora ya se han dado cuenta que se necesita.</seg>
+          <seg>Luego, por otro lado, dado cómo está el servicio, me gustaría saber si ha habido alguna auditoría externa que haya evaluado la seguridad de EducaMadrid en los últimos tres años. Y, bueno, ante la evidencia de la fragilidad de este de este del sistema, ¿qué protocolo de actuación y comunicación está activando para el caso de un ciberataque exitoso de gran escala que utiliza la plataforma durante días? ¿Están preparados? ¿Está preparada la consejería en todos los centros con planes alternativos para no poder paralizar, en este caso, los temas de educación, sobre todo la para los docentes y también, claro, para los alumnos?</seg>
+          <seg>Mire, director general, aquí ha habido, y ustedes saben, muchísimos problemas, y ahora mismo en las AMPA, que son los representantes de las familias en los centros educativos, tienen esa inseguridad. Y sí que es verdad que ellos mismos preguntan dónde están los datos y si los datos de sus hijos, de sus familias y de sus de sus cosas educativas que tienen que trascender en estas plataformas están seguras.</seg>
+          <seg>Entonces, bueno, pues, felicitamos la iniciativa de que en la plataforma EducaMadrid ahora mismo se haya hecho una previsión para los ciberataques, pero sí que nos gustaría que nos dijera y que nos claramente y sinceramente qué es lo que ha pasado en estos años para que tengan que hacer ahora esta inversión urgente. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="27608" />
+          <seg>Muchas gracias, señoría. Tiene la palabra para contestar el representante del Gobierno. Dos minutos y medio le quedan.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="27608" />
+          <seg>Muchas gracias, presidente. La inversión no es urgente. Ha sido una transformación paulatina desde el año 2021, como le venía presentando, desde la creación del equipo de ciberseguridad en 2022 hasta ahora, y ahora seguimos apostando por ella. Al final, con la evolución de la tecnología, los malos se vuelven cada vez más malos y se vuelven cada vez más creativos. Pero eso, desde mi punto de vista, es más divertido porque nos hace a nosotros también estar actualizándonos todo el rato e ir actualizando todos esos protocolos.</seg>
+          <seg>Primero, una de las cosas que comentaba usted, el tema de auditoría, como estamos certificados contra el Esquema Nacional de Seguridad, pues eso nos obliga a auditorías externas. Entonces ahí básicamente te hacen un examen, te hacen una radiografía y te dicen aquí está siendo un poco malo, aquí estás siendo un paquete, esto lo estás haciendo bien, esto necesitas actualizarlo y esto lo estás haciendo genial, continúa. Los elementos que se lanzaron en esa auditoría, que se reconocieron en esa auditoría, se elevan al comité de seguridad y ahí es cuando implantamos todas las cuestiones que plantea la auditoría para que nos certifiquen. Entonces, ahora estamos certificados, y en el viaje estamos ahora certificándonos contra la NIS 2; estamos adaptando todo a la nueva normativa. Es decir, que ha sido una constante evolución.</seg>
+          <seg>Luego, como comentaba, por no eludirlo, cuando habla de fallos recurrentes, no son de EducaMadrid en sí mismo, porque EducaMadrid, por ejemplo, funcionó durante el apagón, incluso aunque no se utilizase, por supuesto, pero estuvo operativo durante el apagón. Mientras el otro día</seg>
+          <seg>estaba caído AWS, EducaMadrid siguió dando servicio. El último ciberataque, que yo recuerdo de EducaMadrid, me parece que fue no sé si el año pasado al aplicativo de WordPress de las páginas web que publica los centros, o sea, que no hay ningún tipo de información sensible, se pudo mitigar sin ningún tipo de problema y se parcheó y fuera.</seg>
+          <seg>En cuanto al último fallo que tuvo EducaMadrid, no de ciberseguridad en sí mismo, de disponibilidad, fue por una actualización de un firewall, pero, bueno, que es el día a día, al final, se actualizó el firewall, se cayó EducaMadrid y lo que se hizo es dar marcha atrás y en cuestión de hora y media ya estaba de vuelta al servicio. Es decir, que la infraestructura TIC hay que seguir mimándola todo el rato e invirtiendo en ella, y hay que asumir que también las cosas a veces se rompen, pero eso no quiere decir que el producto sea malo. Es decir, un programa que se cae no se convierte en malísima, un EducaMadrid que se cae una vez cada 1.300 años es muy buen producto.</seg>
+          <seg>Tenemos un compromiso firme, los pasos que hemos estado dando han sido siempre muy contra la auditoria que nos han ido planteando. Y en ese sentido, estoy superorgulloso del trabajo que se hace en el equipo, simplemente remarcar que no ha sido una inversión urgente sino una apuesta continuada en el tiempo. De hecho, es positivo, porque la Comunidad de Madrid ha invertido todavía más en una herramienta que viene de las tripas de la Comunidad de Madrid desde 2003. Así que es una cuestión de orgullo y creo que lo estamos haciendo bien. ¿Que se puede hacer mejor? Pues sí, obviamente, se puede seguir mejorando y en eso su labor de hacernos esas preguntas también nos ayuda.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="27609" />
+          <seg>Tiene que ir terminando, por favor.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u22">
+          <pb n="27609" />
+          <seg>Termino, presidente. Muchísimas gracias. Pueden estar todas las familias tranquilas, que sus datos dentro de EducaMadrid están superprotegidos.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="27609" />
+          <seg>Muchas gracias. Le comunico que ha consumido todo el tiempo. Portavoz del Partido Socialista, le quedan cuarenta segundos.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="27609" />
+          <seg>Nada, muy breve. Pues nada, recojo el guante y pediremos esas auditorías externas que se han hecho para tener toda la información. Y, bueno, yo creo que, aparte de ser divertidas y tal, hombre, un titular como el 80 por ciento de los centros educativos han sufrido un ciberataque en el año 2024. Hombre, yo creo que muy divertido no es. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="27609" />
+          <seg>Muchas gracias, señoría. Finalizada la tramitación de la pregunta, abrimos el cuarto punto que figura en el orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-1925/2025 RGEP.6859. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Samuel Escudero León, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué planes está desarrollando el Gobierno de la Comunidad de Madrid para que la transición digital sea inclusiva para todos los madrileños? Pregunta que también será respondida por el director general de Estrategia Digital, don Ignacio Azorín González. La iniciativa corresponde al señor Escudero León del Grupo Parlamentario de Más Madrid, si bien se ha comunicado esta presidencia, que será formulada por la señora San Martín Fabro. Señora San Martín, tiene la palabra.</head>
+        <u who="#san-martin-fabro" ana="#regular #turno.intervencion" xml:id="u26">
+          <pb n="27610" />
+          <seg>Hola, buenos días, muchas gracias por estar aquí, señor Azorín. La brecha digital es un vector de exclusión social que afecta especialmente a las personas más vulnerables y una transición digital que no es inclusiva, no es una transición es una expulsión programada a miles de ciudadanos de los servicios públicos. Y por ello mi pregunta es muy sencilla y directa: más allá de las cifras de los cursos iniciados, ¿qué plan específico con objetivos medibles y un presupuesto claro tiene este Gobierno para garantizar que la digitalización forzosa de la Administración no deje atrás a las familias con bajos recursos, a las personas mayores o a las personas con discapacidad que no pueden seguir el ritmo de sus propias políticas?</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="27610" />
+          <seg>Muchas gracias, señoría. Tiene la palabra el representante del Gobierno.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u28">
+          <pb n="27610" />
+          <seg>Bueno, muy buenos días otra vez. Muchísimas gracias por su pregunta, señoría. La pregunta es muy relevante también, al final, a nivel titular, como quien dice. Tenemos varios proyectos dentro de lo que es la Dirección de Estrategia Digital, luego, obviamente, la infinidad de iniciativas que hay dentro del Gobierno autonómico construyen sobre las mismas. Tenemos el gran proyecto formativo en habilidades digitales, que es el que comentamos siempre, que vertebra toda la actividad de inclusión a través de la formación, que es Madrid Hola Digital, apoyado en los centros de capacitación digital, eso por un lado.</seg>
+          <seg>Luego, por otro, por ejemplo, en las aulas hemos puesto a disposición de todos los alumnos dispositivos de préstamo para que ninguno pueda sentirse excluido y siempre puedan tener acceso a la tecnología que puedan utilizar para estudiar. Y, por otro, toda la parte de Administración digital que lo que estamos haciendo es adaptar todo a lenguaje claro, haciendo, como comentaba antes mi compañera, la consejera delegada, accesible a todos los ciudadanos toda la parte de tramitación, y ahí la inteligencia artificial nos está ayudando una barbaridad, sobre todo en la personalización del servicio y en reducir esas barreras de entrada que posiblemente pueda haber, siempre apoyados también en las acciones del 012 y de todos esos vehículos y aulas itinerantes que tenemos para dar cobertura a todos los ciudadanos, estén donde estén. Así que, sobre esas cosas, encantado de elaborar. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="27610" />
+          <seg>Muchas gracias, director general. Tiene la palabra la señoría de Más Madrid.</seg>
+        </u>
+        <u who="#san-martin-fabro" ana="#regular #turno.replica" xml:id="u30">
+          <pb n="27610" />
+          <seg>Aparte de estos cursos que se están planeando, en el apoyo a la conectividad digital en la Comunidad de Madrid había una justificación en la memoria que decía</seg>
+          <seg>que había una baja tasa de solicitudes y que no existían unas zonas de actuación elegibles. Y esto es una clara señal de una mala planificación y de una comunicación mala de las ayudas. Prometieron el bono digital para 10.632 familias vulnerables y ¿cuántas familias las recibieron? 118. Pero lo que es peor, prometieron mejorar la conexión a internet a 1.401 edificios de barrios que lo necesitaban. ¿Y cuántos lo han hecho? Dos. Eso no es un éxito, eso es una vergüenza. Y yo me pregunto: ¿asumen la responsabilidad por no haber logrado ejecutar ni siquiera el 2 por ciento de su programa estrella de conectividad financiado por los fondos del plan de recuperación y qué gestiones proactivas ha realizado para adaptar estas ayudas y hacerlas viables en Madrid? Y quisiera saber también cómo diseñan una política como esta sin ni siquiera hacer un buen diagnóstico que informe sobre cuántas familias tienen esa necesidad, qué perfil tiene y en qué municipios están.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="27611" />
+          <seg>Muchas gracias, señoría. Tiene la palabra el representante del Gobierno para contestar.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="27611" />
+          <seg>Muchas gracias. Señoría, creo que en su respuesta falta contexto. En ese sentido, lo primero que lanzamos a principios de 2024 en la parte de formación fueron unos cursos itinerantes en materia de ciberseguridad, que nos permitieron saber cómo funcionaban las formaciones en los distintos pueblos y, sobre todo, también la logística, porque muchas veces nos encontrábamos en cursos de menor tamaño, con complejidades para encontrar una ubicación o para dinamizar a la gente y que viniese, que a veces venían tres personas. Entonces, ese tipo de cosas las hicimos con un pequeño piloto itinerante que nos permitió ese aprendizaje. Y luego, después de eso, ya sacamos el proyecto Aula Digital junto con la parte de red de centros. Ahí ya encontramos los emplazamientos y ya aprendimos esa logística y esa técnica, distribuida obviamente por áreas territoriales dentro de la Comunidad de Madrid para maximizar el valor que traen sus cursos.</seg>
+          <seg>Entonces, se aprendió a través de un piloto y luego de esos aprendizajes se implementaron y se ejecutaron. Prueba de ello es que ya ha cogido fuerza y ya va solo prácticamente el proyecto de formación Aula Digital. Y ahí he de recordar que el objetivo es llegar a los 78.000 ciudadanos formados en habilidades digitales para junio del 26.</seg>
+          <seg>Y, luego, en cuanto a la otra componente que mencionaba, el tema de conectividad, efectivamente, el componente 15 no ha dado de sí lo que se esperaba, es un plan financiado con fondos MRR, es decir, con fondos finalistas, sobre los que el Estado de dice, en este caso la Secretaría de Telecomunicaciones, cómo lo tienen que sacar; es decir, que yo no tengo ahí margen de maniobra para modificar nada, digamos que simplemente el Estado me dice: pon esto. Yo pongo el sello y se sirve a la población.</seg>
+          <seg>Efectivamente, comparto el diagnóstico que ha hecho, lo que pasa que se ha equivocado de persona. Yo creo que contra quien hay que elevar esa queja, y yo lo he hecho en numerosas ocasiones junto con el resto de las comunidades autónomas, es a la Secretaría de Estado de Telecomunicaciones, que ha montado unas líneas de financiación para materia de conectividad que efectivamente son</seg>
+          <seg>esenciales, pero las ha diseñado desde un despacho, sin conocer la realidad, que es un poco lo que comentábamos hace muchísimo tiempo, cuando hablábamos del café a 80 céntimos del expresidente Zapatero, que al final no saben qué hay en la calle, qué ocurre en la calle y diseñan políticas que son bochornosas y que no tienen funcionamiento.</seg>
+          <seg>Entonces, la realidad es lo que salía la semana pasada, que Seteleco, es decir, el Ministerio de Transformación Digital, ya se plantea devolver 1.000 millones de euros en materia de conectividad a la Unión Europea. Es decir, más obvio que eso, que su política y sus diseños de conectividad han sido erróneos y sin conocer la realidad, pues no hay. Entonces, en ese sentido, comparto la vergüenza y el bochorno, pero la crítica es hacia el Estado, porque, en ese sentido, son los que han diseñado una política totalmente lejana a las necesidades de los ciudadanos.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="27612" />
+          <seg>Muchas gracias, director general. Tiene la palabra señoría. (Pausa.) Le quedan tres minutos.</seg>
+        </u>
+        <u who="#san-martin-fabro" ana="#regular #turno.replica" xml:id="u34">
+          <pb n="27612" />
+          <seg>Con respecto a esto, prometieron 1.401 actuaciones para mejorar el internet en edificios y solo realizaron dos, una ejecución del 0,14 por ciento, que demuestra su incapacidad para gestionar estos fondos. Y ustedes culpan la rigidez de las normas estatales, pero su trabajo era gestionar y negociar en las conferencias sectoriales, no sentarse a esperar.</seg>
+          <seg>Seamos claros, el plan digital de este Gobierno es una fachada que se desmorona al leer sus propios datos. Ese es el contexto en el que le hablo, el de los datos que tenemos de lo que han hecho y de lo que no han hecho.</seg>
+          <seg>El abandono a las familias vulnerables, de las 10.632 familias a las que prometieron un bono digital, solo recibieron 118 y esto es una ejecución del 1,1 por ciento. Su programa estrella de inclusión ha sido un fracaso rotundo, y no ha ayudado a casi nadie. De las 118 actuaciones previstas para conectar polígonos industriales solo ejecutaron 3, un 2,5 por ciento, provocando una parálisis total de esta línea de ayudas que ha fracasado, que ha frenado la mejora de las infraestructuras claves para el empleo.</seg>
+          <seg>Y el maquillaje de la formación. Ustedes presumen de 1.500 ediciones de cursos, pero no dan ni un solo indicador de impacto de las tasas de abandono o si estos cursos sirvieron para algo. Esto no es cerrar la brecha digital, esto es maquillar las estadísticas celebrando la actividad y no celebrando el resultado.</seg>
+          <seg>La creación de un muro digital. Impulsan 2.000 procedimientos administrativos solo por internet, mientras sus planes de inclusión, como hemos visto del 1,1 por ciento, fracasan. Están creando una Administración excluyente que deja afuera a las personas mayores y a las familias con dificultades. 99 de cada 100 familias vulnerables excluidas por su mala gestión de su política de obsesión por una ciudadanía digital, sin un plan de rescate real que está creando una nueva brecha social. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="27612" />
+          <seg>Muchas gracias, señoría. Tiene la palabra, para terminar, el representante del Gobierno.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u36">
+          <pb n="27613" />
+          <seg>Señoría, me ha contestado sin haberme escuchado. Yo insisto, a ver. Habla, por ejemplo, de los datos de formación, por supuesto los tiene en la web, somos transparentes y está el BI puesto en la web, así que lo puede buscar en Aula Digital, en Google, pone Comunidad de Madrid, Aula Digital, Consejería de Digitalización y ahí tiene los datos, así que eso ya puede hacerlo.</seg>
+          <seg>Luego, en cuanto a edificios y bonos, mire, la ejecución nacional está en un 4 por ciento, el Gobierno nacional va a devolver 1.000 millones de euros, e insisto, que las conferencias sectoriales, que me parecen muy bien la propuesta, hay que convocarlas. Si no las convocan, es imposible. En ese sentido, cuando no hay diálogo y el diálogo tiene que venir, en este caso, del ministerio para convocar a las comunidades autónomas, pues no nos queda otra que esperar, como viene usted hijo. Entonces, lo que hemos hecho es que todas las comunidades autónomas hemos firmado una carta, firmamos una carta, solicitando la flexibilización de esos fondos porque los habían diseñado sin tener en cuenta a las comunidades autónomas. La respuesta, pues la seguimos esperando, señoría.</seg>
+          <seg>En ese sentido, que me parece bien, a mi hubiese gustado aprovechar los millones que nos dieron para mejorar la conectividad en edificio, en los bonos, por ejemplo, en el caso de los bonos -y con esto termino-, la oferta me obligaban a sacarla por más precio del que me daba el mercado. Es decir, que si yo me voy a Lowi me van a dar una oferta mejor que si me voy a la oferta del Estado. Entonces, es tal la incongruencia... Y esto lo puede hablar con cualquier técnico. No se tiene que reunir con ningún político de cualquier color político, es una vergüenza como se ha diseñado esa línea de conectividad. La de edificios, la de bonos y la de polígonos. Y de ahí los resultados: 4 por ciento de ejecución nacional y vamos a volver, con la cara larga, 1.000 millones de euros a Bruselas. Muero de la vergüenza. Es una política mal diseñada.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="27613" />
+          <seg>Muchas gracias. Finalizada la iniciativa, agradecemos al director general su presencia en la sesión de hoy y la información facilitada a esta comisión. Abrimos el último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u38">
+          <pb n="27613" />
+          <seg>¿Algún ruego o pregunta que formular a la Mesa? (Pausa.) ¿Ninguna? (Pausa.) ¿No? (Pausa.) Bueno, pues nada, se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 9 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
