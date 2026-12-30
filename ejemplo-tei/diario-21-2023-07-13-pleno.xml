@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2023-07-13-pleno-21" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 21, Pleno, 2023-07-13 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Pleno</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión plenaria, 2023-07-13</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="33" xml:lang="es">33 intervenciones</measure>
+        <measure unit="words" quantity="2429" xml:lang="es">2429 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 21</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2023-07-13">2023-07-13</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="1">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="1">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="121">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="38">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="33">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="plenary" xml:lang="es">Pleno</name>
+          <date when="2023-07-13">2023-07-13</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día 376 377 378 379</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 4 minutos).</note>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenos días, señorías, se abre la sesión y comenzamos con la primera cuestión.</seg>
+          <seg>Minuto de silencio en memoria de las mujeres asesinadas en la Comunidad de Madrid.</seg>
+          <seg>Les informo que la Junta de Portavoces, dando validez a otro acuerdo de la Junta de Portavoces, acordó que hoy hubiera un minuto de silencio por las mujeres asesinadas desde la celebración del último pleno. En concreto, sería en memoria de Vanesa, de María del Carmen y de Mariví, que fueron asesinadas en Móstoles, en Alcalá de Henares y en Daganzo.</seg>
+          <seg>Ayer por la noche recibí una comunicación de que los grupos hoy han llegado al acuerdo unánime de que hubiera un minuto de silencio también en memoria de Miguel Ángel Blanco y de todas las víctimas del terrorismo. Por tanto, observando los precedentes de la última legislatura, vamos a tener un minuto de silencio por ambos propósitos. Ruego a sus señorías que nos pongamos en pie. (Los señores diputados, puestos en pie, guardan un minuto de silencio.) Muchas gracias, señorías.</seg>
+          <seg>Pasamos a la siguiente cuestión, que es la promesa o juramento de los nuevos diputados.</seg>
+          <seg>Promesa o juramento de los Sres. Diputados electos, en sustitución, por renuncia, de los Sres. D. Juan José Murillo Moreno, Dña. Oliva Cristina García Robredo, D. José María Ortiz Claver, Dña. Laura Gutiérrez Barreno, Dña. Patricia-Isaura Reyes Rivera, D. Daniel Rodríguez Asensio, D. Miguel Olite Lumbreras, D. Rafael García González, D. Alberto Tomé González, Dña. Laura Castilla Rodríguez, D. Carlos Daniel Martínez Rodríguez y D. Ramón Cubián Martínez.</seg>
+          <seg>Para dar aplicación al artículo 12.1 c) del Reglamento de la Asamblea, que establece la obligación de prestar en la primera sesión plenaria a que asistan los diputados electos la promesa o juramento de acatamiento de la Constitución y del Estatuto de Autonomía de la Comunidad, ruego a sus señorías que tengan la bondad de ponerse en pie según les vaya nombrando. Empezamos.</seg>
+          <seg>Señora diputada electa doña Ana María Gómez Rodríguez, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#gomez-rodriguez" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>(Palabras que no se perciben.) (Aplausos).</seg>
+          <seg>369</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Sí. Señor diputado electo don Luis María Pelegrina López, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#pelegrina-lopez" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>(Desde los escaños.): Sí, juro. (Aplausos).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>Señor diputado electo don Sergio Brabezo Carballo, ¿prometéis o juráis acatar la Constitución y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#brabezo-carballo" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Sí, juro. (Aplausos).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Señor diputado electo don Enrique Serrano Sánchez-Tembleque, ¿prometéis o juráis acatar la Constitución y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#serrano-sanchez-tembleque" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Sí, juro. (Aplausos).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Señor diputado electo don Álvaro Moraga Valiente, ¿prometéis o juráis acatar la Constitución y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#moraga-valiente" ana="#regular #turno.intervencion" xml:id="u10">
+          <seg>(Palabras que no se perciben.) (Aplausos).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u11">
+          <seg>Señora diputada electa doña Mónica García Molina, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#garcia-molina" ana="#regular #turno.intervencion" xml:id="u12">
+          <seg>(Palabras que no se perciben.) (Aplausos.) (Rumores).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u13">
+          <seg>Por favor, señorías, es un momento solemne. Señor diputado electo don Andrés Navarro Morales, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#navarro-morales" ana="#regular #turno.intervencion" xml:id="u14">
+          <seg>Sí, juro. (Aplausos).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u15">
+          <seg>Señora diputada electa doña Encarnación Rivero Flor, ¿prometéis o juráis acatar la Constitución y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#rivero-flor" ana="#regular #turno.intervencion" xml:id="u16">
+          <seg>Sí, juro. (Aplausos).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u17">
+          <seg>Señor diputado electo don Juan Carlos Carretero Carretero, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#carretero-carretero" ana="#regular #turno.intervencion" xml:id="u18">
+          <seg>Sí, juro. (Aplausos).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u19">
+          <seg>Señor diputado electo don Luis del Olmo Flórez, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#del-olmo-florez" ana="#regular #turno.intervencion" xml:id="u20">
+          <seg>Sí, juro. (Aplausos).</seg>
+          <seg>370</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u21">
+          <seg>Señor diputado electo don Marcos Crespo Hualda, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#crespo-hualda" ana="#regular #turno.intervencion" xml:id="u22">
+          <seg>Sí, juro. (Aplausos).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u23">
+          <seg>Señora diputada electa doña Elena Mantilla García, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#mantilla-garcia" ana="#regular #turno.intervencion" xml:id="u24">
+          <seg>Sí, juro. (Aplausos).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u25">
+          <seg>Señor diputado electo don José Antonio Sánchez Rodríguez, ¿prometéis o juráis acatar la Constitución española y el Estatuto de Autonomía de la Comunidad de Madrid?</seg>
+        </u>
+        <u who="#sanchez-rodriguez" ana="#regular #turno.intervencion" xml:id="u26">
+          <seg>Sí, juro. (Aplausos).</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u27">
+          <seg>En nombre de la Cámara, les doy la bienvenida y la enhorabuena. Pasamos al siguiente punto del orden del día, que se corresponde con una comunicación del Gobierno.</seg>
+          <seg>Decreto 39/2023, de 23 de junio, de la Presidenta de la Comunidad de Madrid, por el que se nombra Consejero de Presidencia, Justicia y Administración Local a D. Miguel Ángel García Martín, en virtud de lo dispuesto en el artículo 10.1 de la Ley 1/1983, de 13 de diciembre, de Gobierno y Administración de la Comunidad de Madrid, se le designa como sustituto de la Presidenta, de acuerdo con lo establecido en el capítulo III del título I de la citada Ley, así como suplente de la misma en los supuestos de ausencia, enfermedad y abstención, de conformidad con los artículos 13 y 23, respectivamente, de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, o inhibición en aplicación del artículo 4 de la Ley 14/1995, de 21 de abril, de Incompatibilidades de Altos Cargos de la Comunidad de Madrid, en relación a lo dispuesto en el artículo 8.2 del Reglamento de Funcionamiento Interno del Consejo de Gobierno y de sus Comisiones, aprobado por el Decreto 210/2003, de 16 de octubre (CG-9(XIII)/2023 RGEP.5107).</seg>
+          <seg>De conformidad con lo dispuesto en el artículo 10.1 de la Ley 1/1983 de Gobierno y Administración de la Comunidad de Madrid, y a los efectos de su comunicación al pleno de la Cámara, procede dar lectura al Decreto 39/2023. Ruego al señor secretario primero que proceda a la lectura del decreto.</seg>
+        </u>
+        <u who="#secretario-primero" ana="#chair #turno.intervencion" xml:id="u28">
+          <seg>“De conformidad con lo establecido en los artículos 17.1 y 22.2 del Estatuto de Autonomía de la Comunidad de Madrid y en los artículos 9 a) y 28 de la Ley 1/1983, de 13 de diciembre, de Gobierno y Administración de la Comunidad de Madrid, dispongo:</seg>
+          <seg>“Primero. Nombrar consejero de Presidencia, Justicia y Administración Local a don Miguel Ángel García Martínez.</seg>
+          <seg>371</seg>
+          <seg>“Segundo. Designar hoy consejero de Presidencia, Justicia y Administración Local, como sustituto de la presidenta, de acuerdo con lo establecido en el Capítulo III, del Título I, de la Ley 1/1983, de 13 de diciembre, de Gobierno y Administración de la Comunidad de Madrid.</seg>
+          <seg>“Tercero. Designar al consejero de Presidencia, Justicia y Administración Local como suplente de la misma en los supuestos de ausencia, enfermedad y abstención, de conformidad con los artículos 13 y 23, respectivamente, de la Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público, o inhibición, en aplicación del artículo 4 de la Ley 14/1995, de 21 de abril, de Incompatibilidades de Altos Cargos de la Comunidad de Madrid, en relación con lo dispuesto en el artículo 8.2 del Reglamento de Funcionamiento Interno del Consejo de Gobierno y de sus Comisiones, aprobado por el Decreto 210/2003, de 16 de octubre.</seg>
+          <seg>“Cuarto. Delegar en el consejero de Presidencia, Justicia y Administración Local la Presidencia de la Comisión de Viceconsejeros y Secretarios Generales Técnicos.</seg>
+          <seg>“Quinto. Designar al consejero de Presidencia, Justicia y Administración Local como portavoz del Gobierno.</seg>
+          <seg>“Sexto. Dar cuenta del presente Decreto a la Asamblea de Madrid y ordenar su publicación en el Boletín Oficial de la Comunidad de Madrid. Dado en Madrid a 23 de junio de 2023”.</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u29">
+          <seg>El pleno toma conocimiento. Pasamos al siguiente punto del orden del día, que corresponde a la designación de los miembros de la Diputación Permanente.</seg>
+          <seg>Designación de miembros en la Diputación Permanente de la Cámara. (RGEP.5437(XIII)/2023, RGEP.5442(XIII)/2023, RGEP.5526(XIII)/2023 y RGEP.5556(XIII)/2023).</seg>
+          <seg>A continuación vamos a proceder a la votación de las propuestas de designación de los miembros de esa Diputación Permanente. La Mesa de la Asamblea, oída la Junta de Portavoces y de conformidad con lo dispuesto en el artículo 80.4 del Reglamento, eleva al pleno la siguiente propuesta de designación de miembros de la Diputación Permanente de la Asamblea según las propuestas que se han recibido de los diferentes grupos parlamentarios. Por parte del secretario segundo se procederá a la lectura de los nombres que los grupos parlamentarios proponen para integrar la Diputación Permanente.</seg>
+        </u>
+        <u who="#secretario-segundo" ana="#chair #turno.intervencion" xml:id="u30">
+          <seg>“A propuesta del Grupo Parlamentario Popular.</seg>
+          <seg>Mesa:</seg>
+          <seg>Presidente. Titular, don Enrique Matías Ossorio Crespo; suplente, don José Antonio Sánchez Serrano.</seg>
+          <seg>372</seg>
+          <seg>Vicepresidenta primera. Titular, doña Ana Belén Millán Arroyo; suplente, vacante por renuncia.</seg>
+          <seg>Secretario Primero. Titular, don Francisco Galeote Perea; suplente, doña Mirina Cortés Ortega.</seg>
+          <seg>Secretaria Tercera. Titular, doña Susana Pérez Quislant; suplente, don Daniel Portero de la Torre.</seg>
+          <seg>Resto de titulares y suplentes:</seg>
+          <seg>Titular, doña Rocío Albert López; suplente, don Carlos González Maestre.</seg>
+          <seg>Titular, doña María del Mar Blanco Garrido; suplente, doña Marta Marbán de Frutos.</seg>
+          <seg>Titular, doña Miriam Bravo Sánchez; suplente, doña Ana Collado Jiménez.</seg>
+          <seg>Titular, don Ignacio Catalá Martínez; suplente, doña Mónica Lavín Moreno-Torres.</seg>
+          <seg>Titular, doña Ana Dávila-Ponce de León Municio; suplente, don Pedro María Corral Corral.</seg>
+          <seg>Titular, doña Isabel Díaz Ayuso; suplente, don José María Arribas del Barrio.</seg>
+          <seg>Titular, don Carlos Díaz-Pache Gosende; suplente, doña Sandra Samboal Ugena.</seg>
+          <seg>Titular, don Francisco Javier Fernández-Lasquetty Blanc; suplente, doña María Mercedes Zarzalejo Carbajo.</seg>
+          <seg>Titular, don Miguel Ángel García Martín; suplente, doña Alma Lucía Ezcurra Almansa.</seg>
+          <seg>Titular, doña María Yolanda Ibarrola de la Fuente; suplente, Álvaro Ballarín Valcárcel.</seg>
+          <seg>Titular, don Miguel López-Valverde Argüeso; suplente, doña Esther Platero San Román.</seg>
+          <seg>Titular, don José Virgilio Menéndez Medrano; suplente, doña Paula Raquel de las Heras Tundidor.</seg>
+          <seg>Titular, don Jesús Moreno García; suplente, don Tomás Pedro Burgos Beteta.</seg>
+          <seg>Titular, don Carlos Novillo Piris; suplente, doña Juana Beatriz Pérez Abraham.</seg>
+          <seg>Titular, don Rafael Núñez Huesca; suplente, doña Alicia Sánchez-Camacho Pérez.</seg>
+          <seg>Titular, don Jorge Rodrigo Domínguez; suplente, don Pablo Posse Praderas.</seg>
+          <seg>Titular, don Enrique Ruiz Escudero; suplente, don Raúl Martín Galán.</seg>
+          <seg>Titular, don Alfonso Carlos Serrano Sánchez-Capuchino; suplente, don Nikolay Yordanov Atanasov.</seg>
+          <seg>373</seg>
+          <seg>Titular, don Ignacio Vázquez Casavilla; suplente, don Jonatan Alberto Arroyo Perea.</seg>
+          <seg>Titular, doña Isabel Vega de la Vara; suplente, don Gustavo Alaín Eustache Soteldo.</seg>
+          <seg>Titular, doña Elisa Adela Vigil González; suplente, don Jorge García Díaz.</seg>
+          <seg>“A propuesta del Grupo Parlamentario Más Madrid.</seg>
+          <seg>Mesa:</seg>
+          <seg>Vicepresidenta segunda. Titular, doña Esther Rodríguez Moreno; suplente, doña María Acín Carrera.</seg>
+          <seg>Resto de Titulares y suplentes:</seg>
+          <seg>Titular, doña Manuela María Bergerot Uncal; suplente, don Alberto Oliver Gómez de la Vega.</seg>
+          <seg>Titular, doña Mónica García Gómez; suplente, doña Carla Delgado Gómez.</seg>
+          <seg>Titular, don Pablo Gómez Perpinyà; suplente, don Héctor Tejero Franco.</seg>
+          <seg>Titular, don Hugo Martínez Abarca; suplente, doña Alicia Torija López.</seg>
+          <seg>Titular, don Javier Padilla Bernáldez; suplente, doña Loreto Arenillas Gómez.</seg>
+          <seg>Titular, don Pablo José Padilla Estrada; suplente, don Jorge Moruno Danzi.</seg>
+          <seg>Titular, doña María Pastor Valdés; suplente, don Antonio Sánchez Domínguez.</seg>
+          <seg>Titular, doña Alodia Pérez Muñoz; suplente, don Alejandro Sánchez Pérez.</seg>
+          <seg>“A propuesta del Grupo Parlamentario Socialista.</seg>
+          <seg>Mesa:</seg>
+          <seg>Vicepresidente tercero. Titular, don Diego Cruz Torrijos; suplente, don Javier Guardiola Arévalo.</seg>
+          <seg>Resto de titulares y suplentes:</seg>
+          <seg>Titular, don Esteban Álvarez León; suplente, don José Carmelo Cepeda García de León.</seg>
+          <seg>Titular, doña Marta Bernardo Llorente; suplente, doña María Tatiana Jiménez Liébana.</seg>
+          <seg>Titular, doña María de los Llanos Castellanos Garijo; suplente, doña María del Mar Mesa Moles.</seg>
+          <seg>Titular, don Jesús Ángel Celada Pérez; suplente, doña Cristina González Álvarez.</seg>
+          <seg>374</seg>
+          <seg>Titular, don Fernando Fernández Lara; suplente, doña Lorena Morales Porro.</seg>
+          <seg>Titular, don Juan Lobato Gandarias; suplente, doña Leticia Lorenzo Brito.</seg>
+          <seg>Titular, doña María del Carmen Mena Romero; suplente, don Rafael Martínez Pérez.</seg>
+          <seg>Titular, don Carlos Moreno Vinués; suplente, doña Manuela Villa Acosta.</seg>
+          <seg>“A propuesta del Grupo Parlamentario Vox en Madrid.</seg>
+          <seg>Mesa:</seg>
+          <seg>Secretario segundo. Titular, don José Ignacio Arias Moreno; suplente, don Jorge Arturo Cutillas Cordón.</seg>
+          <seg>Resto de titulares y suplentes:</seg>
+          <seg>Titular, doña Rocío Monasterio San Martín; suplente, doña Ana María Cuartero Lorenzo.</seg>
+          <seg>Titular, don José Luis Ruiz Bartolomé; suplente, don Íñigo Henríquez de Luna Losada”.</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u31">
+          <seg>Muy bien, muchas gracias. Informo a sus señorías de que, de acuerdo con el artículo 16.4 del Reglamento, se han autorizado dos votaciones telemáticas no simultáneas de dos diputados. Este motivo origina que esta votación, que -aunque algún grupo pudiera pedir que se hiciera por el sistema ordinario- se suele hacer por asentimiento, en este caso, como digo, al haber esos dos votos emitidos a distancia, tengamos que hacerla por el sistema ordinario, y dentro del sistema ordinario no podemos hacerlo por el sistema telemático de votación porque todavía no están asignadas sus señorías a sus escaños; por tanto, tenemos que realizar la votación por el sistema ordinario a mano alzada. Llamo a votación. (Pausa.) Ruego a los servicios de la Cámara que cierren las puertas. Comenzamos la votación. (Pausa.) El resultado de la votación es: 131 diputados presentes; 131 votos a favor y 2 votos telemáticos también a favor. Muchas gracias, señorías. Consecuentemente, queda aprobada la designación de los miembros de la Diputación Permanente de esta Asamblea.</seg>
+          <seg>Pasamos al siguiente punto del orden del día.</seg>
+          <seg>Designación de Senadores en representación de la Comunidad de Madrid. (RGEP.5344(XIII)/2023, RGEP.5443(XIII)/2023, y RGEP.5555(XIII)/2023).</seg>
+          <seg>Se trata de la votación de las propuestas de designación de los senadores en representación de la Comunidad de Madrid. De acuerdo con lo dispuesto en el artículo 225.4 del Reglamento de la Asamblea, se somete a la consideración del pleno de la Cámara la lista definitiva de senadores en representación de la Comunidad de Madrid. De conformidad con el acuerdo adoptado por la Mesa y la Junta de Portavoces en su reunión del pasado día 30 de junio, la lista está conformada por siete</seg>
+          <seg>375</seg>
+          <seg>senadores: cinco a propuesta del Grupo Parlamentario Popular, uno a propuesta del Grupo Parlamentario Socialista y uno a propuesta del Grupo Parlamentario Más Madrid. Por la señora secretaria tercera se procederá a la lectura de la lista de senadores propuestos.</seg>
+        </u>
+        <u who="#secretaria-tercera" ana="#chair #turno.intervencion" xml:id="u32">
+          <seg>“A propuesta del Grupo Parlamentario Popular: doña María del Mar Blanco Garrido, doña Miriam Bravo Sánchez, doña María Yolanda Ibarrola de la Fuente, don Enrique Ruiz Escudero, don Alfonso Carlos Serrano Sánchez-Capuchino.</seg>
+          <seg>“A propuesta del Grupo Parlamentario Más Madrid: doña Carla Delgado Gómez.</seg>
+          <seg>“A propuesta del Grupo Parlamentario Socialista: don Juan Lobato Gandarias”.</seg>
+        </u>
+        <u who="#presidente-pleno" ana="#chair #turno.intervencion" xml:id="u33">
+          <seg>Muy bien, muchas gracias. Por los mismos argumentos que les he señalado antes en relación con la votación de los miembros de la Diputación Permanente, debido a los dos votos telemáticos y a la no asignación de los escaños, la votación en este caso debe ser también por el sistema ordinario a mano alzada; así que iniciamos la votación. (Pausa.) El resultado es el mismo que en la votación anterior: 131 diputados presentes; 131 votos a favor y 2 votos telemáticos también a favor. En consecuencia, queda aprobada la designación de senadores en representación de la Comunidad de Madrid. (Aplausos).</seg>
+          <seg>Muy bien. Señorías, concluido el debate y la votación de los asuntos incluidos en el orden del día, se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 10 horas y 26 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
