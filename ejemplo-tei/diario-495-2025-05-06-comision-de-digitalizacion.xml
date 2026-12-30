@@ -1,0 +1,365 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2025-05-06-comision-de-digitalizacion-495" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 495, Comisión de Digitalización, 2025-05-06 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Digitalización</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Digitalización, 2025-05-06</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="46" xml:lang="es">46 intervenciones</measure>
+        <measure unit="words" quantity="7818" xml:lang="es">7818 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-30">2026-12-30</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 495</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2025-05-06">2025-05-06</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="6">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="6">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="43">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="105">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="46">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Digitalización</name>
+          <date when="2025-05-06">2025-05-06</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 32 minutos).</note>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Señorías, buenos días. Damos comienzo a la sesión de la Comisión de Digitalización del día de hoy. Como cuestión preliminar, solicito a los grupos que, conforme al artículo 64.2, nos comuniquen sus sustituciones. ¿Vox? (Pausa.) Ninguna. ¿Partido Socialista? (Pausa.) ¿Más Madrid? (Pausa.) ¿Partido Popular?</seg>
+        </u>
+        <u who="#navarro-morales" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Buenos días, presidente. Lorenzo Pérez sustituye a Jonatan Arroyo.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Muy bien, lo apuntamos.</seg>
+          <seg>Como cuestión preliminar segunda, conforme a lo convenido en la última Mesa y Portavoces de la comisión, recibido el cumplimiento del acuerdo de la Mesa de la Asamblea del pasado 25 de abril de declaración formal de renuncia por parte de la vicepresidenta de esta comisión, procedería modificar el orden del día de la sesión incluyendo un punto primero para designación de la Vicepresidencia de la comisión, artículo 65.5 del Reglamento, y, consecuentemente, dando una correlación a los asuntos que figuran en el orden del día, conforme a los artículos 107.3, 122.1º y 123 del Reglamento. ¿Asiente la comisión a las modificaciones propuestas? (Pausa.) La comisión asiente.</seg>
+          <seg>Cumplidos los trámites anteriores y en virtud del acuerdo adoptado, abrimos el primer punto del orden del día.</seg>
+          <seg>Designación de la Vicepresidencia de la Comisión (ex art. 65.5 RAM).</seg>
+          <seg>Señorías, en virtud de lo dispuesto en el artículo 65.5 del Reglamento de la Asamblea, las vacantes que se produzcan en las mesas de las comisiones se cubrirán por acuerdo de la comisión, que procederá a designar al diputado que proponga el grupo parlamentario al que perteneciera el integrante de la Mesa. En consecuencia, corresponde al Grupo Parlamentario Más Madrid proponer candidato o candidata a la Vicepresidencia de esta comisión. Con fecha de 23 de abril, número de registro general de entrada parlamentaria 9820, doña Mariana Paula Arce García presentó su renuncia como vicepresidenta de esta comisión. El Grupo Parlamentario Más Madrid, en dicho escrito, propuso como vicepresidente a don Fernando García García. La Mesa de la Asamblea, con fecha de 25 de abril, acordó la renuncia formal y remitió a esta comisión dicho escrito. En atención a todo ello, la comisión tomó conocimiento de la propuesta; ¿asiente a esta designación? (Pausa.) Asienten. Gracias, señorías. Tomado el acuerdo, agradecemos a doña Mariana del trabajo realizado como vicepresidenta y damos la enhorabuena por su designación a don Fernando García García, a quien ruego ocupe el lugar que le corresponde en la Mesa. Bienvenido. Finalmente, les informo de que la designación será comunicada a la Mesa de la Asamblea.</seg>
+          <seg>Finalizado este primer punto, abordamos el segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-6923/2024 RGEP.28239. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo Gómez Perpinyà, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: durante la Comparecencia del Sr. Consejero de Digitalización en la Comisión de Hacienda y Presupuestos el pasado 15 de noviembre afirmó que el gobierno estaba estudiando la puesta en marcha de sistemas para la reutilización del calor residual de los centros de datos radicados en la Comunidad de Madrid, ¿en qué consiste tal estudio? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta sería respondida por el director general de Estrategia Digital, don Ignacio Azorín, a quien agradecemos su presencia, damos la bienvenida y solicitamos que se incorpore a la mesa. Del referido escrito ha tenido conocimiento la Mesa de la comisión, en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. Todas las preguntas se tramitarán con arreglo al artículo 196.1 del Reglamento. La iniciativa corresponde al señor Gómez Perpinyà, del Grupo Parlamentario Más Madrid; tiene la palabra.</head>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u4">
+          <pb n="22608" />
+          <seg>Muchas gracias, señor presidente. Muy buenos días, señor director general. Como sabe, en Más Madrid llevamos mucho tiempo insistiendo sobre la importancia de racionalizar la instalación de centros de datos en la Comunidad de Madrid y particularmente en la mejora de su eficiencia energética.</seg>
+          <seg>En torno a este tema creemos que se expresan tres conflictos. El primero de ellos es relativo al consumo energético. Según proyecciones recientes, el consumo energético de los centros de datos podría duplicarse en el año 2030, alcanzando casi un 4 por ciento del consumo energético global. En segundo lugar, la dependencia energética de la Comunidad de Madrid respecto de otras comunidades autónomas, de las que, según el balance energético desarrollado por su Gobierno, se importa en torno al 98 por ciento de la energía que consumimos. Y, en tercer lugar, la excesiva concentración de los centros de datos de la Comunidad de Madrid, con cerca de un 80 por ciento del total de los centros que en estos momentos prestan servicio en nuestro país. Estos tres conflictos, señoría, a nuestro modo de ver, tienen un mínimo común denominador, y es la insostenibilidad, insostenibilidad social, insostenibilidad medioambiental, insostenibilidad territorial, etcétera, etcétera. Por eso, señoría, hemos sido insistentes con este tema -si me apura, le reconozco que hasta un poco pesados-, tanto que les hemos -creo- arrancado algunos compromisos, aunque sean verbales. Y por esos compromisos le pregunto en el día de hoy, creo que es mi obligación como oposición.</seg>
+          <seg>El portavoz parlamentario del Partido Popular en materia de digitalización dijo durante el debate de nuestra PNL en el pleno -abro comillas-: “Lo haremos nosotros, aunque votaremos en contra de la propuesta de Más Madrid”. Yo en aquel momento, francamente, pensé que al portavoz del Partido Popular le había traicionado el subconsciente, porque creo que era tanto como reconocer que la propuesta de Más Madrid de aprovechamiento del calor de los data centers, a ojo del Partido Popular, en el fondo, aunque fuera muy en el fondo, tenía sentido, pero que por algún motivo inconfesable ciertamente debían rechazarla. Pero no, no era una ocurrencia de un diputado, sino que era esencialmente la línea defendida por el Gobierno de la Comunidad de Madrid. Tras el rechazo de una</seg>
+          <seg>enmienda de Más Madrid a los presupuestos generales de la Comunidad de Madrid, en la que se proponía que la Consejería de Digitalización se dotara de un presupuesto específico para estudiar cuál era la mejor forma de mejorar el aprovechamiento del calor residual de los centros de datos, el consejero de Digitalización afirmó que rechazaban la propuesta porque estaban estudiando la puesta en marcha de sistemas con ese mismo objetivo que pretendíamos alcanzar en Más Madrid con esta enmienda.</seg>
+          <seg>Entonces, señoría, emulando un poco a Isaac Newton, vimos caer la manzana que inspira la hipótesis que paso a explicarle. Da igual lo que propongamos, que el Partido Popular tiene ya escritos los argumentos para el rechazo de las propuestas de Más Madrid. Así que nos vemos obligados a aceptar esta particular forma de hacer política no porque nos parezca que merece respeto, sino porque expresa una correlación de fuerzas en las que ustedes sencillamente tiene más poder que nosotros. Usted me pidió información -recuerdo además que lo hizo en público, por eso lo menciono- acerca de lo que otras regiones europeas hacía con el calor residual de sus centros de datos y yo le remití un modestísimo listado con más de una decena de casos en los que ya se habían puesto en marcha diferentes sistemas de aprovechamiento, desde Helsinki a París, desde Londres a Oslo. Son muchos los ejemplos en los que su Gobierno podría inspirarse para que la industria de los centros de datos avance por la senda que establece la Directiva Europea de Eficiencia Energética. La mayor parte de los líderes europeos, desde luego, están en esta senda y diría que la mayor parte de los líderes mundiales, salvando quizás el caso del inefable presidente de los Estados Unidos de Norteamérica y quizás el señor Putin. Si la manera de que esto salga adelante es que la propuesta nazca única y exclusivamente del Partido Popular en solitario, yo se lo digo desde ya: nosotros no vamos a ser un obstáculo. Fíjese lo que le digo, estamos dispuestos a ofrecerles nuestro apoyo incondicional siempre que su propuesta esté en la senda de lo que hemos reiterado hasta la saciedad: mayor eficiencia energética, menor consumo y mayor igualdad social. Frente a la ambición de salir en la foto, nosotros elegimos el compromiso con Madrid, aunque este no sea quizás reconocido en los tabloides cebados con dinero público por parte de su Gobierno. Pero esto, ya digo, es una nimiedad para un partido que, insisto, refuerza su compromiso con Madrid. Eso sí, señoría, lo que le pido es que espabilen, no vaya a ser que al final ese trumpismo antisocial y anticlimático, lacayo de las grandes corporaciones, que coexiste en el Gobierno de la Comunidad de Madrid con gente como usted, que creo que responde a un paradigma claramente diferente -espero no hacerle un flaco favor con esto-, termine ganando la partida.</seg>
+          <seg>Por tanto, señoría, lo que le pido en el día de hoy sencillamente es que nos diga cuáles son sus planes en esta materia y ponerles un poco las pilas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u5">
+          <pb n="22609" />
+          <seg>Gracias, señoría. Le comunico que ha agotado todo su tiempo. Ahora tiene, para responder, el turno de palabra el representante del Gobierno.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u6">
+          <pb n="22609" />
+          <seg>Perfecto. Muy buenos días y muchas gracias otra vez por la invitación hoy aquí a responder a las preguntas. Lo primero, le doy las gracias por esa lista que compartió, que reconozco que la compartió; muchas gracias por recoger esas iniciativas, modesta o no, que por lo menos contribuye prácticamente a dar soluciones o nuevas perspectivas a potenciales soluciones para la redistribución del calor de los centros de datos.</seg>
+          <seg>Comentaba usted tres conflictos: lo relativo al consumo energético, dependencia energética respecto a otras comunidades autónomas y concentración de centros de datos; luego hablaba de mayor eficiencia, menor consumo y mayor igualdad social. Voy a hacer un poco de repaso de todos y lo que me deje, como no le queda tiempo, luego me engancha, como quien dice.</seg>
+          <seg>Primero, la foto macro. Ahora mismo tenemos 35 centros de datos operativos en la región, que son 204 megavatios de potencia instalada, y 11 en construcción. Luego, a nivel de eficiencia energética, que se mide con un factor que se llama PUE -es decir, que lo más cercano a 1 es lo mejor- , en Madrid tenemos una media de un PUE entre 1,12 y 1,20 en nuestros centros de datos. O sea que realmente lo bueno que tiene Madrid es que los centros de datos que concentra, que ahora mismo son el 54 por ciento de todo el país, son de tecnologías avanzadas que permiten tanto una mejor refrigeración como una mejor utilización de la potencia en los mismos. Cuando hablamos de mejor utilización de la potencia significa que, de toda la potencia que me da Red Eléctrica, o la distribuidora, la mayor parte va a los racks, a los sistemas de IT, y no se desperdicia en el camino -a eso nos referimos con el PUE, en este caso, de 1,12-. Luego, hablaba usted de mayor igualdad social, pero también la inversión que supone, que para eso no hay mejor escalafón social que el reparto de ese dinero en los municipios, las inversiones que se hacen en esos municipios y los empleos tanto directos como indirectos que se generan, y en eso estamos hablando de unos 23.400 millones de euros en los próximos tres años, de los cuales, 8.700 es inversión directa y 14.700 indirecta. Entonces, lo que quería decir con esto es que más o menos nosotros ahora mismo, con el PUE que le comentaba, las instalaciones de IT de los centros de datos en la región consumen entre un 83 y un 89 por ciento de la energía total, que eso es lo positivo. Para que nos hagamos una idea, obviamente con el uso incremental de la IA se va a aumentar también la necesidad de energía, el consumo total de un rack tradicional se divide más o menos en que un 35 por ciento se destina a la refrigeración, 25 a los servidores, 15 por ciento al almacenamiento, 10 por ciento a las redes y el 15 por ciento restante a otros componentes; y un DC de IA más o menos es un 45 por ciento a la refrigeración, 35 por ciento a los servidores, 7 al almacenamiento, 5 a redes y 8 a otros componentes.</seg>
+          <seg>Aquí se abren ya varias... Al final voy a acabar haciendo una tesis y me voy a quedar sin tiempo, presidente, discúlpeme. Lo que estamos viendo es también una presión a nivel europeo para que las empresas reduzcan -esto es una importante derivada- sus emisiones indirectas de alcance 3. Entonces, ¿qué implica ello? Que son todas las emisiones que provienen de la cadena de valor de una compañía y que no están bajo su control. Es decir, que si yo apoyo mis servicios en un centro de datos de la empresa equis, yo le voy a exigir a esa empresa que reduzca sus emisiones, si no, yo no voy a ser cliente, porque si la empresa no reduce sus emisiones, yo voy a incumplir con los requisitos medioambientales que tengo por materia de RSC o por imposición de normativa europea. Luego eso también está ayudando a que las empresas tengan la motivación de monitorizar a tiempo real ese consumo energético y reducirlo lo máximo posible. La IA, contraintuitivamente, dispara el consumo energético, pero al mismo tiempo nos está ayudando a ajustar los tiempos, los picos de demanda a tiempos donde la red se utiliza menos. Entonces, digamos que en la tecnología lo que vemos ahora como un problema nos va a permitir seguro que deje de serlo dentro de poco.</seg>
+          <seg>Luego, otro de los grandes puntos conflictivos que hay en la narrativa pública ahora mismo es el consumo de agua. Al igual que hablaba de PUE para la potencia, está el WUE -con w- para la eficiencia del uso de agua. Es verdad que tenemos referencias, por ejemplo, en centros de datos como el de meta Talavera, que se habla de las piscinas olímpicas, o Amazon, que el otro día veíamos en un titular que pedían -creo- un 48 por ciento más de consumo de agua a la región de Aragón. Ese no es el caso de Madrid. Por ejemplo, me gustaría destacar -aprovecho- que por ejemplo tenemos aquí nuevas infraestructuras como las de Merlin Properties en Getafe -que le invito a investigar-, que tienen un consumo de agua muy muy bajo. ¿Qué significa muy muy bajo? Que ni tan siquiera utilizan agua.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="22611" />
+          <seg>Tienen que ir terminando, por favor.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u8">
+          <pb n="22611" />
+          <seg>Discúlpeme. Entonces estamos viendo cómo se transiciona hacia refrigerantes que no son agua, como puede ser un glicol, por ejemplo. Entonces lo que sí estamos viendo es que yo lleno muchas veces mis sistemas, cargo de agua y uso esa agua reciclada sin que se salga del sistema, o me apoyo en refrigerantes tipo glicol. Esto nos está ayudando también a que desde la propia empresa...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="22611" />
+          <seg>Tiene que terminar, por favor.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u10">
+          <pb n="22611" />
+          <seg>Vale, discúlpame. Luego, en la parte del calor de los centros de datos -que era la pregunta en sí misma, discúlpeme, señoría; estaré encantado de que me plantee otra pregunta- lo que estamos haciendo es investigar cómo podemos incentivar a los municipios, que son quienes en última instancia tienen la sartén por el mango para decidir si instalan o no redes de distribución de calor. Discúlpeme, estoy encantado de comparecer otra vez.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="22611" />
+          <seg>Muchas gracias, señor director general. Finalizada la tramitación de la pregunta, abrimos el tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-1985/2025 RGEP.7105. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Marta Bernardo Llorente, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Cómo se está preparando el Gobierno regional para los desafíos y oportunidades que plantea la Inteligencia Artificial, en términos de competitividad? La consejería comunicó a los servicios de la Cámara que esta pregunta será asimismo respondida por el director general de Estrategia Digital. Del referido escrito ha tenido conocimiento la Mesa de la comisión, en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa corresponde a la señora Bernardo Llorente, del Grupo Parlamentario Socialista; tiene la palabra.</head>
+        <u who="#bernardo-llorente" ana="#regular #turno.intervencion" xml:id="u12">
+          <pb n="22611" />
+          <seg>Gracias, presidente. Creo que hay algo en lo que todos podemos estar de acuerdo, que es que cuanto mayor sea el margen de creatividad, de innovación al</seg>
+          <seg>seleccionar los casos del uso de la inteligencia artificial, mayor será la probabilidad de que se generen ventajas competitivas; entiendo que ahí estamos todos de acuerdo. Por eso queremos hoy que nos informe usted, en este caso, de cómo se está preparando el Gobierno regional para los desafíos y oportunidades que plantea la inteligencia artificial en términos de competitividad.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="22612" />
+          <seg>Gracias, señoría. Para responder, tiene la palabra el representante del Gobierno.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u14">
+          <pb n="22612" />
+          <seg>Muchísimas gracias. La pregunta, como siempre, es muy relevante en ese sentido y me gustaría empezar por la foto macro. Espero no quedarme sin tiempo como me ha pasado antes.</seg>
+          <seg>Ha publicado ahora el AI Index 2024 la Universidad de Stanford y más o menos he sacado unas conclusiones; son 500 páginas, pero he sacado 8 conclusiones que nos van a ayudar a tener la foto de qué está pasando en el mundo de la IA y luego, en consecuencia, qué está haciendo la Comunidad de Madrid. Por un lado -esto casi como curiosidad-, la IA ya supera al humano en varias tareas, no en todas, los modelos actuales vencen a humanos en clasificación de imágenes, razonamiento visual y comprensión del inglés, pero siguen por debajo en matemáticas complejas, razonamiento moral y planificación -aunque entiendo que no por mucho tiempo-.</seg>
+          <seg>Luego -esto sí que es importante-, los grandes modelos, lo que llamamos LLM, son carísimos de entrenar, el GPT-4, por ejemplo, costó 78 millones de dólares solo en cálculo y el Gemini Ultra, 191. Entonces aquí estamos viendo que ya se está acentuando esa brecha entre los grandes actores y el resto.</seg>
+          <seg>Estados Unidos -esto es importante también- lidera la creación de modelos avanzados; estamos hablando de que en 2023 el 61 por ciento de los modelos más relevantes salieron de instituciones estadounidenses, instituciones privadas, no instituciones académicas, y China y la Unión Europea, pese a lo que podamos percibir, están bastante lejos, muy muy lejos en ese sentido. Entonces esto es importante. ¿Por qué? Porque la IA, como usted indicaba, genera más productividad, mejora esa productividad y acorta la brecha entre empleados, pero nuestra ventaja competitiva no va a estar en el desarrollo de IA, porque ese tren está pasado, por así decirlo, pero sí en la aplicación de la misma. Lo comentaba Úrsula von der Leyen hace un par de semanas, la fortaleza de Europa va a estar en cómo se distribuyen esos modelos de IA y cómo se implementan. La IA es cada vez más barata y más accesible, el coste de implementación ha caído de unos 20 dólares a solo 0,07 por millón de tokens, y la ciencia vemos que se acelera gracias a la IA como modelos de AlphaDev o GNoME o AlphaMissense. Independientemente de eso, en la IA generativa la inversión ha crecido por ocho en un año, que eso son en 2023 -insisto en que este informe está publicado ahora de 2024- 25.200 millones de dólares.</seg>
+          <seg>Dicho esto, ¿qué está haciendo la Comunidad de Madrid, que era lo que me estaba preguntando usted, pero creo que era relevante empezar con la foto macro? Primero, efectivamente activamos una línea de subvención de casos de uso, muy enfocada primero a la industria, ahora, eran pymes industriales. ¿Y ahí qué hemos visto? Ahí hemos adjudicado 5,8 millones de euros a 49 empresas,</seg>
+          <seg>es decir, 49 casos de uso diferentes, y hemos recogido aquí algunos ejemplos: optimización de la logística en el sector de la transformación del metal, donde las empresas subvencionadas estaban mejorando con IA la gestión de inventarios, el manejo y transporte de cargas pesadas y la flexibilidad de las rutas de transporte; otro interesante era la planificación y ejecución de procesos médicos complejos, referente a una cirugía por ejemplo, o sistemas de atraque automático para barcos, monitorización en tiempo real de pacientes, supervisión inteligente de robots y apuntamiento preciso en tareas de inspección industrial. Y aquí estamos viendo, por ejemplo, en este caso, que la implementación de la IA está permitiendo reducir costes operativos en un 66 por ciento y, para esta empresa en cuestión, aumento de ventas en un 220 por ciento. Luego, también está la capa interna de la Comunidad de Madrid, o sea, cómo lo vamos a usar a nivel Administración, pero primero quiero enfocarme en las medidas que hay en marcha en el sector exterior, por así decirlo, en las empresas.</seg>
+          <seg>También estamos ayudando, que eso es importante, a las empresas a desarrollar sus MVP, sus productos mínimos viables, porque entendemos que muchas veces tú, como empresa, te metes en LinkedIn y ves un montón de casos de uso y dices: eso a mí me pilla muy lejos. Entonces, es realmente dar una capa de formación y decirles: oye, mira, con los datos que tienes y siendo estas tus operaciones, puedes implementar este modelo, porque lo hemos visto ya en esta institución, esta institución y esta otra. Esto les está permitiendo desarrollar ese piloto. Y luego les ayudamos también a presentar la memoria para la subvención. Entonces eso les ayuda no solo a darse cuenta de que ellos tienen la IA en casa, por así decirlo, sino que también le podemos dar la gasolina para escalar eso.</seg>
+          <seg>Otra propuesta de valor, que a mí -es verdad que a cualquiera con mi sesgo- me parece altamente relevante y la estamos haciendo en colaboración también con Euskadi, es el desarrollo de una plataforma, vía colaboración con IndesIA, para desarrollar no modelos grandes del lenguaje, no los LLM, sino los SML, que son modelos ultradedicados, que me gusta decir que son modelos cortitos y al pie, en ese sentido. Es decir, una aplicación superconcreta de la IA, que yo me voy a meter en mi plataforma y me va a ayudar a predecir compras futuras o me va a ayudar a presentarme a una licitación o me va a ayudar a...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="22613" />
+          <seg>Tiene que ir terminando.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u16">
+          <pb n="22613" />
+          <seg>Han elegido hoy dos temas que me fascinan, discúlpenme. Entonces, esos son los dos elementos que yo creo que están ayudando a las empresas. Dígame ahora usted y le comento en los últimos treinta segunditos... Pues discúlpeme, perdón.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="22613" />
+          <seg>Gracias, señor director general. Se ha quedado ya sin tiempo, así que tiene la palabra, señora Bernardo.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="22613" />
+          <seg>No hay problema, porque podemos hablar en otras ocasiones, pero yo creo que en esta comisión de esto se trata, de traer temas interesantes, de hablar de temas reales y de ver que efectivamente en esta comunidad, independientemente de toda la trifulca que hay siempre, se puede hablar de este tipo de cosas, de lo cual me alegro bastante.</seg>
+          <seg>Es verdad que creemos -o yo creo en concreto- que falta esa estrategia integral por la que yo le preguntaba, porque sí se anunció una estrategia 2024-2026, pero realmente ahora mismo no existe; existen muchos de los casos que usted está diciendo y que nos ha relatado, pero específicamente -yo creo que es una de las cosas que en la primera comparecencia de la que yo hablé- hablaba de retrasos, de retrasos de varios proyectos y varios planes que tenían dentro de su consejería. Le decía que no existía un plan regional muy específico de inteligencia artificial con metas muy claras, evaluables, a diferencia de otras comunidades, que usted ha mencionado una, el País Vasco, que estaban colaborando exactamente en uno de los proyectos, o en el caso de Cataluña, que sí que tienen estrategias más estructuradas con relación a la inteligencia artificial y sobre todo para el tema de competitividad.</seg>
+          <seg>Usted también nos ha dicho aquí que están priorizando el sector privado ante lo público, porque nos ha hablado de todo lo que se está haciendo con diferentes empresas, pero el sector público lo están dejando un poco al lado, y yo creo que es una cosa de la que no se pueden olvidar, porque ustedes están trabajando para lo público, y si en la Administración se puede utilizar la inteligencia artificial creo que será mucho más fácil en un futuro que esas mismas empresas lo puedan tener más accesible. También creemos que los programas de capacitación de la inteligencia artificial no llegan de manera muy equitativa, no todos los municipios, y especialmente en las zonas rurales o los barrios con menos recursos, pueden acceder a ello; falta un poco un enfoque de empleos más vulnerables para trabajar en ellos, no hay suficientes planes, por ejemplo, de reciclaje profesional para trabajadores de sectores amenazados por la automatización. Como muy bien decía antes, efectivamente hay muchos empleos que ya están totalmente desapareciendo en función de la inteligencia artificial.</seg>
+          <seg>Luego, la inteligencia artificial creemos -y volvemos a lo mismo- que en los servicios públicos se está utilizando más como marketing que como realidad, porque, aunque se anuncian proyectos, como en el caso de la sanidad o de la movilidad, muchos de ellos son piloto. Por ejemplo, en la visita que estuvimos haciendo a la agencia nos explicaron alguno de sanidad, pero todavía tampoco sabemos ni nos han evaluado exactamente qué parte de la sociedad o cuántos casos se están utilizando. Creemos que es un poco piloto, pero que no se está utilizando por parte de la sociedad, que es a quien nos tenemos que dirigir y sobre todo por parte de lo público.</seg>
+          <seg>Creemos también que hay poco enfoque en ética y derechos digitales. ¿Por qué? Porque no existe esa regulación regional que garantice la transparencia en los algoritmos y que no se usa en los servicios públicos. Por eso una iniciativa que hemos presentado nosotros -que en un futuro no muy lejano traeremos aquí- es precisamente para un observatorio de algoritmos públicos, que creemos que es bastante interesante. En esto creemos que falta la participación ciudadana, no hay mecanismos claros para que la sociedad o expertos en derechos digitales supervisen esa inteligencia artificial y creemos que es bastante importante. Es una competitividad por tanto desequilibrada. ¿Por qué? Porque está la concentración en la zona de Madrid capital; aunque usted nos ha hablado en concreto de una empresa en Getafe, y también podemos irnos a Alcobendas, pero es verdad que hay más centralización en la capital que en el resto de zonas de la Comunidad de Madrid.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="22614" />
+          <seg>(Palabras que no se perciben al no estar encendido el micrófono).</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u20">
+          <pb n="22615" />
+          <seg>Sí. Y, luego, hay una dependencia bastante grande sobre todo de las multinacionales. Se atrae a grandes empresas, pero no se fomenta suficiente sobre la tecnología en empresas locales, que creemos que es también fundamental porque es un sector en el que la Comunidad de Madrid también crece.</seg>
+          <seg>Me faltarían más cosas de decir, pero le agradezco que nos haya hecho esta disertación y sobre todo nos gustaría que hicieran hincapié en todas las cosas que creemos que faltan en este plan estratégico y que sobre todo impacte a la sociedad, que es lo que necesitamos.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="22615" />
+          <seg>Tiene que ir terminando, por favor.</seg>
+        </u>
+        <u who="#bernardo-llorente" ana="#regular #turno.replica" xml:id="u22">
+          <pb n="22615" />
+          <seg>He terminado. Gracias, presidente.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="22615" />
+          <seg>Gracias, señoría. Finalizada la tramitación de la pregunta, agradecemos al señor director general la información facilitada y su presencia hoy en esta comisión, así que esperemos tenerle pronto nuevamente por aquí.</seg>
+          <seg>Abrimos el cuarto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-5581/2024 RGEP.21726. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Santiago José Rivero Cruz, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas se están poniendo en marcha en materia de digitalización de las distintas consejerías coordinadas por la Consejería de Digitalización? La Consejería de Digitalización comunicó a los servicios de la Cámara que está PCOC será respondida por la consejera delegada de Madrid Digital, doña Elena Liria Fernández, a quien damos la bienvenida y solicitamos que se incorpore a la mesa. Del referido escrito ha tenido conocimiento la Mesa de la comisión, en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa corresponde al señor Rivero Cruz, del Grupo Parlamentario Socialista; tiene la palabra.</head>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u24">
+          <pb n="22615" />
+          <seg>Muchas gracias, presidente. Señora Liria, la verdad es que esperaba que me respondiera el director general; no por menospreciarla a usted, ni muchísimo menos, pero entendemos que las labores de coordinación entre las distintas consejerías deberían partir de un alto cargo más político de la consejería que no de la consejera delegada de la Agencia Madrid Digital, entre otras cosas porque no estamos hablando solo de los sistemas o los servicios que la agencia presta a las diferentes consejerías sino también de una coordinación política en materia de digitalización. Pero bueno, yo le voy a plantear las preguntas que quería plantearle y ya me dirá usted si hay algo que no me puede contestar y le formularemos otras y a ver si el señor Azorín las contesta. (Rumores).</seg>
+          <seg>Lo primero, señora Liria, me gustaría saber cuántas reuniones ha mantenido la Consejería de Digitalización con el resto de consejerías en lo que llevamos de legislatura para coordinar los trabajos</seg>
+          <seg>de digitalización y si hay alguna consejería con la que no ha tenido alguna reunión y con qué consejerías y cuántas ha tenido. Lo segundo, me gustaría saber, al menos grosso modo, los problemas o los proyectos o los temas que se han abordado entre la Consejería de Digitalización y el resto de consejerías.</seg>
+          <seg>Y ya que contesta usted la pregunta, también me gustaría saber si el señor Salamanca o el señor Carrasco han estado presentes en algunas de estas reuniones de coordinación y han tenido acceso a proyectos o datos que el resto de consejerías fueran a externalizar por medio de contratos. También me gustaría saber, si nos lo puede decir, en qué se está usando la inteligencia artificial en el resto de consejerías. Por último, querríamos saber si se está trabajando y cuál es el resultado, si es que lo hay, en la homogenización de programas y sistemas entre consejerías, porque nos comentaban que en el pasado había programas o había sistemas que eran incompatibles entre las distintas consejerías. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="22616" />
+          <seg>Gracias, señoría. Para contestar, tiene la palabra la representante del Gobierno.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.intervencion" xml:id="u26">
+          <pb n="22616" />
+          <seg>Muchas gracias, señor presidente. Buenos días, señorías. Muchísimas gracias por la pregunta; voy a tratar en el breve tiempo del que dispongo de dar respuesta a todo lo que plantean. Como saben, la Consejería de Digitalización es el departamento encargado de la propuesta y ejecución de las políticas de Gobierno en materia de digitalización y en el ámbito de administración digital es la Agencia Madrid Digital la encargada de dar servicio a todas las necesidades de las consejerías en lo que respecta a tecnologías de la información y comunicaciones y en el ámbito de digitalización. Además de todos los proyectos de digitalización, como saben, la agencia tiene una tarea de garantizar todo lo que es el servicio continuo, que tampoco voy a profundizar por falta de tiempo, pero que conlleva mucha labor dentro de la agencia, además de todos los proyectos de digitalización. Y en el ámbito de iniciativas de digitalización, lanzamos el plan estratégico, que está publicado, con cinco ejes, donde se recogen todas las iniciativas de digitalización de las consejerías.</seg>
+          <seg>En el ámbito de la Consejería de Presidencia, Justicia y Administración Local, mantenemos con ellos, al igual que con el resto de consejerías, reuniones periódicas y un trabajo constante de los equipos de Madrid Digital con los equipos de cada una de las consejerías. Trimestralmente establecemos más reuniones dentro de todo lo que es la Consejería de Digitalización, donde está tanto la Dirección General de Estrategia Digital como nuestra viceconsejería y yo como consejera delegada para tener un reporte de todas las iniciativas y un seguimiento de los proyectos que llevamos a cabo. En el ámbito de justicia, insisto, la línea más relevante es el programa de Justicia Digital, la plataforma de administración digital para entidades locales de menos de 20.000 habitantes, trabajos dentro del 012 para integrar los servicios de cuenta digital y también toda la evolución de la web “comunidad.madrid”.</seg>
+          <seg>En el ámbito de la Consejería de Economía, Hacienda y Empleo, toda la parte de evolución de sistemas corporativos, gestión económico-financiera, recursos humanos. Ahí podemos destacar que</seg>
+          <seg>próximamente vamos a lanzar el nuevo sistema de gestión de recursos humanos integrado de la Comunidad de Madrid. Y en el ámbito de economía y empleo trabajamos por la transformación y la digitalización de líneas de ayudas, de subvenciones, tipo la tarifa cero u otro tipo de subvenciones que fomentan el empleo. También acabamos de lanzar la renovación y la evolución del sistema de empleo.</seg>
+          <seg>En la Consejería de Digitalización tenemos los proyectos de Innova, de cuenta digital, que son más de carácter transversal para todas las consejerías y la aplicación también de nuevas tecnologías de robotización e inteligencia artificial para todas las consejerías las lideramos desde Madrid Digital.</seg>
+          <seg>En la Consejería de Educación estamos también trabajando por la evolución constante de los sistemas educativos. También aplicamos todas las normativas y los cambios normativos que aplican a subvenciones y becas.</seg>
+          <seg>En vivienda, exámenes de conductores y virtualización de la tarjeta de transporte.</seg>
+          <seg>En sanidad, conjuntamente con la Dirección General de Salud Digital, que lleva y lidera todas las iniciativas de digitalización, nosotros nos centramos más en la parte de corporativos.</seg>
+          <seg>En medio ambiente también nos encargamos de gestión de residuos, que vamos a lanzar un nuevo sistema -me centro en lo más relevante porque no tengo mucho tiempo-.</seg>
+          <seg>En familia, historia social única y teleasistencia avanzada es el gran proyecto de la consejería.</seg>
+          <seg>Y en cultura, el Portal de Turismo también ha sido uno de los primeros proyectos. Me dejo un poquito de tiempo para poder contestar a la siguiente que me pueda atender.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="22617" />
+          <seg>Muchas gracias, señora consejera delegada. Tiene la palabra el señor Rivero.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u28">
+          <pb n="22617" />
+          <seg>Muchas gracias, presidente. Señora consejera, gracias, pero no me ha contestado mucho; de las cinco preguntas que le he lanzado solo me ha contestado una, grosso modo, de algunos proyectos que están llevando a cabo con el resto de consejerías. Me gustaría saber -entiendo que tendrán los registros- las reuniones que se han producido a tal fin con las distintas consejerías, me gustaría saber los temas que se ha tratado, me gustaría también saber si han tenido algún problema, no en estas reuniones, sino si se han tratado problemas con programas, con sistemas, con temas de seguridad, de ciberseguridad en las distintas consejerías, qué le han trasladado las distintas consejerías sobre necesidades. Y también la pregunta de si el señor Salamanca o el señor Carrasco han estado presentes en alguna de estas reuniones.</seg>
+          <seg>Nos ha dicho que en materia de inteligencia artificial se está utilizando en las distintas consejerías, pero nos gustaría saber en qué se está utilizando exactamente la inteligencia artificial. Entendemos que ustedes tienen conocimiento de para qué se usa en las distintas áreas. Si no tiene tiempo para responder a todas, póngame algunos ejemplos.</seg>
+          <seg>Se me ha quedado un poco corto en materia de cultura, porque en materia de cultura y turismo la digitalización, es decir, los usuarios de la cultura y los turistas, se hace cada vez más online y de manera más digital y creemos que tienen que invertir ustedes más en la digitalización no solo de la consejería, sino también de los portales que ofrece la consejería para fomentar el turismo y la cultura no solo en la ciudad de Madrid, sino también fuera de la M-40. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="22618" />
+          <seg>Gracias, señoría. Tiene la palabra la representante del Gobierno.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u30">
+          <pb n="22618" />
+          <seg>Empiezo por la última pregunta. Hemos puesto en marcha el Portal de Turismo y está en construcción una nueva aplicación de cicloturismo. En materia de bibliotecas, estamos construyendo el nuevo directorio de bibliotecas y se está renovando toda la tecnología RFID de las quince bibliotecas públicas de la Comunidad de Madrid. Próximamente lanzaremos el registro territorial de propiedad intelectual y un nuevo sistema integral de patrimonio histórico.</seg>
+          <seg>Y, por darle respuesta, aunque yo creo que sí le he contestado, en la parte de reuniones mantenemos reuniones constantes, porque yo tengo un equipo dedicado para cada una de las consejerías de la Comunidad de Madrid en todo lo que son necesidades de digitalización. A principios de año tenemos una reunión en la que establecemos el plan de acción con cada una de las consejerías dentro del presupuesto, todo lo que vamos a hacer en materia de evolución de sistemas informáticos, de productos, de todo lo que son nuevos proyectos que se necesitan lanzar y también en todo el ámbito del puesto de trabajo y de infraestructuras y de comunicaciones. Con la viceconsejería, con la consejería y con la Dirección General de Estrategia Digital tenemos reuniones más periódicas, trimestralmente, con cada una de las viceconsejerías, para ver que todo está alineado y que tenemos cubiertas todas las necesidades.</seg>
+          <seg>Respecto a su pregunta sobre Ramiro Salamanca y Antonio Carrasco, no participaban en estas reuniones porque ellos trabajan más a nivel interno, uno era director de servicios jurídicos y la otra parte era más de recursos internos.</seg>
+          <seg>En temas de inteligencia artificial, tenemos más de cinco casos de uso en todo lo que es Comunidad de Madrid. Además, lanzamos un Java analítico, que es para poder reutilizar todas las soluciones de inteligencia artificial que desarrollamos y las podemos extrapolar a distintos ámbitos de la Comunidad de Madrid. Ahí tenemos el Buscador 360 en justicia, también lo tenemos aplicado al ámbito de urbanismo, también lo tenemos aplicado al ámbito de medio ambiente...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="22618" />
+          <seg>Tienen que ir terminando, por favor.</seg>
+        </u>
+        <u who="#consejera-delegada-de-la-agencia-para-la-administracion-digital-de-la-comunidad-de-madrid-liria-fernandez" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="22618" />
+          <seg>También utilizamos inteligencia artificial para hacer más ágil la resolución de ayudas para empresas en la búsqueda de hallazgos dentro</seg>
+          <seg>de las escrituras. Yo creo que estamos utilizando y reutilizando todos los productos que desarrollamos dentro de la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="22619" />
+          <seg>Muchas gracias, consejera delegada. Tiene la palabra; le queda un minuto.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u34">
+          <pb n="22619" />
+          <seg>No lo voy a gastar. Gracias, consejera, pero para trabajar estos dos señores a nivel tan interno bien que estaban presentes en las reuniones del Consejo de Administración de la agencia. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="22619" />
+          <seg>Gracias, señoría. Finalizada la tramitación de la pregunta, agradecemos a la consejera delegada su presencia y la información facilitada en esta comisión. Esperamos tenerla nuevamente por aquí.</seg>
+          <seg>Abrimos el quinto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-1299/2025 RGEP.4098. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Mariana Paula Arce García, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cómo se está garantizando la protección de los datos personales en los algoritmos de inteligencia artificial aplicados a la sanidad pública? La Consejería de Digitalización comunicó a los servicios de la Cámara que esta pregunta será respondida por la directora general de Salud Digital, doña Nuria Ruiz, a quien damos la bienvenida y rogamos ocupe su lugar en la mesa. Del referido escrito ha tenido conocimiento la Mesa de la comisión, en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La iniciativa corresponde a la señora Arce García, del Grupo Parlamentario Más Madrid; tiene la palabra.</head>
+        <u who="#arce-garcia" ana="#regular #turno.intervencion" xml:id="u36">
+          <pb n="22619" />
+          <seg>Buenos días. Gracias, presidente. Directora general, en Más Madrid, como bien conocen, estamos preocupados por cómo se despliega a toda velocidad -es lo que me preocupa a veces- la transformación digital en el ámbito sanitario, que al final está afectando a derechos fundamentales: al derecho a la intimidad, al derecho al consentimiento informado, al derecho a no ser discriminado por un sistema automatizado que ni explica al final las decisiones, y hay que tener mucho cuidado con esto.</seg>
+          <seg>Entonces, al final sabemos que hoy se están utilizando en la Comunidad de Madrid estos modelos de inteligencia artificial, que espero que me aclare, como para decidir qué pruebas se hacen antes -quiero saber si lo están empleando en esto-, qué pacientes son derivados o si se utiliza para realizar diagnósticos o si no se utiliza. Sabemos que en otros espacios sí se están utilizando estos algoritmos para tomar este tipo de decisiones médicas y nos gustaría saber si en la Comunidad de Madrid los están usando y también cómo lo están haciendo, qué mecanismos tiene el Gobierno para</seg>
+          <seg>garantizar que esta inteligencia artificial que están utilizando en sanidad sea transparente y con equidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="22620" />
+          <seg>Gracias, señoría. Para responder, tiene la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-salud-digital-ruiz-hombrebueno" ana="#guest #turno.intervencion" xml:id="u38">
+          <pb n="22620" />
+          <seg>Gracias, señor presidente. Buenos días, señorías. Yo en la pregunta, por el poco espacio de tiempo, me voy a limitar a lo que se ha registrado, que es cómo se está garantizando la protección de los datos personales en los algoritmos de inteligencia artificial que estamos aplicando en la sanidad pública.</seg>
+          <seg>La inteligencia artificial está transformando efectivamente el sector sanitario, pero su uso eficaz y seguro, como bien dice, depende de un marco normativo sólido que garantice un respeto estricto a los derechos de los pacientes. En la Unión Europea, tres normativas clave, como saben, regulan la aplicación de estas tecnologías: el Reglamento Europeo de Inteligencia Artificial, el Reglamento General de Protección de Datos y el Reglamento de Productos Sanitarios. Estas normativas interconectadas establecen un entorno regulatorio integral para la IA en la salud. En resumen, la normativa europea actual en relación con la IA busca promover una innovación responsable protegiendo los derechos de los ciudadanos y asegurando que la IA se utilice de manera ética y segura en todos los sectores. Para que una inteligencia artificial se implemente en la sanidad pública, en concreto en la Comunidad de Madrid, y garantice la protección de los datos personales, debe cumplir con el Reglamento General de Protección de Datos de la Unión Europea, que es uno de los marcos fundamentales en esta materia. Además, en España también se aplica la Ley Orgánica de Protección de Datos Personales y Garantía de los Derechos Digitales, que complementa y refuerza las disposiciones del Reglamento General de Protección de Datos. Cumplir con todos estos reglamentos es fundamental para garantizar la privacidad y la confianza en el uso de la IA en el ámbito sanitario público.</seg>
+          <seg>En la Dirección General de Salud Digital, a través de la Oficina de Seguridad de Sistemas de Información -la OSSI- y en asesoramiento al delegado de Protección de Datos de la Consejería de Sanidad, se efectúa un análisis de viabilidad de aplicativos, un AVA, con carácter previo a la instalación de cualquier software, incluida la inteligencia artificial, en el que se estudia, en el cumplimiento del principio de responsabilidad proactiva y privacidad desde el diseño, la adecuación normativa de cada herramienta en el ámbito de la protección de datos, así como con el Esquema Nacional de Seguridad. Adicionalmente, durante este proceso se realizan estudios adicionales, como evaluaciones de impacto en materia de protección de datos, donde se estudia y analiza la proporcionalidad y necesidad del uso de estos sistemas, comprobando que se utilicen los datos mínimos necesarios para la consecución de los fines que se pretendan en cada herramienta, y siempre realizaremos estas evaluaciones de impacto cuando el sistema o aplicación en cuestión cuente con algoritmos de IA, como tecnologías innovadoras y de reciente creación, y se realicen tratamientos de datos personales relativos a la salud o a gran escala. Del mismo modo, se asegura que se apliquen medidas de seguridad suficientes, como por ejemplo métodos de anonimización o pseudonimización, en aquellos casos en los que no resulte necesario efectuar una identificación directa de los ciudadanos.</seg>
+          <seg>Para finalizar, quería destacar la Orden 60/2024, del 10 de mayo, de la Consejería de Digitalización, por la que se crea y regula la Oficina Técnica de Impulso de la Inteligencia Artificial en la Administración de la Comunidad de Madrid, que, dentro de sus competencias en materia de Gobierno de la inteligencia artificial, asume la función de elaborar recomendaciones relativas a la adopción de medidas para asegurar el cumplimiento de la normativa europea, el establecimiento del marco de inteligencia artificial responsable y los principios de equidad, transparencia y explicabilidad, entre otros.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="22621" />
+          <seg>Muchas gracias, directora general. Tiene la palabra, señoría.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u40">
+          <pb n="22621" />
+          <seg>Muchas gracias por las respuestas; me ha contestado parte de lo que le había preguntado. Entiendo que están cumpliendo la ley de protección de datos, pero realmente la pregunta en el fondo es que la inteligencia artificial no va solo de guardar esos datos como una protección de datos. Cuando hablamos de un modelo de inteligencia artificial, ¿de qué estamos hablando? Al final es un sistema que aprende patrones a partir de datos -en este caso son datos clínicos, es decir, que estamos hablando de un problema- y los utiliza para hacer proyecciones o apoyar decisiones médicas. Por eso le estaba preguntando exactamente en qué lo estaban empleando. ¿En sanidad qué significa esto? Que los algoritmos sugieren diagnósticos, priorizan derivaciones, gestionan agendas e incluso predicen ingresos hospitalarios. Es decir, podemos llegar a este punto, para eso está la inteligencia artificial, que realmente nos podría ayudar a todo esto.</seg>
+          <seg>Pero aquí viene el problema: ¿cómo sabemos si esos modelos funcionan bien con la población real o a la que aplican? Aquí entra el concepto clave de data lake -qué le voy a contar-, un modelo que solo funciona bien si los datos actuales con los que se alimenta se parecen a los datos con los que se ha entrenado. Ese es uno de los primeros pasos. Imaginemos que un sistema fue entrenado, por ejemplo, con pacientes varones jóvenes y se está aplicando a mujeres mayores con enfermedades crónicas. ¿Qué ocurre? Eso no es data lake justamente porque lo estamos entrenando con algo que luego no vamos a aplicar. El concepto, que es verdad que en esta comisión está bien que empecemos a entrar con conceptos técnicos, es el data mismatch, es decir, que lo que puede hacer es crear errores graves. Entonces, el algoritmo deja de reconocer bien los patrones, podemos decir que el algoritmo está roto; bueno, no es que esté roto, es que nunca fue diseñado para esa realidad y por lo tanto hay que tenerlo en cuenta. Entonces, lo que puede pasar es que luego haya una deriva de datos, que también tiene otro nombre técnico, pero vamos a hablarlo ya normal. ¿Y qué puede pasar con los pacientes al final? Que los tratamientos varíen, lo estamos viendo, como pasa, y más en la sanidad madrileña, que hay que decir que es muy potente en estos últimos cambios.</seg>
+          <seg>Entonces, ¿qué mecanismo tiene el Gobierno regional para detectar que ese modelo está desactualizado y puede estar generando decisiones erróneas? Podemos seguir hablando de la explicabilidad que debería regir cualquier sistema que toma decisiones, porque al final ¿qué ocurre? Si no hay trazabilidad, si no hay una evaluación independiente de esos datos, puede ser -porque estamos hablando de tecnología de la salud- que sea todo un poder automático sin un control democrático. Por ejemplo, hay que comparar con otros sistemas; podría comparar con Cataluña, que en el tema también de salud han comenzado a establecer principios de gobernanza algorítmica. Porque usted me ha dicho</seg>
+          <seg>que los tenemos pseudoanonimizados, que los datos están anonimizados, pero no está garantizado y, en cambio, en Cataluña ya han empezado a hacerlo, en Euskadi los modelos predictivos pasan una revisión ética antes de implantarse, también el Ayuntamiento de Barcelona tiene un kit de transparencia algorítmica, así como en otros países, porque es verdad que España en esto está bastante atrasada comparada con otros países, como Finlandia, que ha creado un sistema nacional donde cualquier ciudadano puede consultar cómo se usan sus datos sanitarios, o Francia, que exige la explicabilidad de estos sistemas de la inteligencia artificial en salud como condición legal a su despliegue. Porque es verdad que tenemos un reglamento europeo, pero que se queda corto, y lo dice cualquier... Es verdad que en inteligencia artificial todo se va a quedar corto y creemos que la Comunidad de Madrid, si va a ser el hub, como estamos hablando, de inteligencia artificial, debería ser pionera en esto o, si no pionera, por lo menos encabezar...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="22622" />
+          <seg>Tiene que ir terminando.</seg>
+        </u>
+        <u who="#arce-garcia" ana="#regular #turno.replica" xml:id="u42">
+          <pb n="22622" />
+          <seg>Y yo creo que nos estamos quedando cortos en este registro, porque al final no hay un registro público de algoritmos en uso, no hay evaluaciones del impacto algorítmico en derechos fundamentales y además no tenemos donde se publiquen los criterios técnicos ni los precios ni los resultados de estos modelos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="22622" />
+          <seg>Gracias, señoría. Le informo de que su tiempo ha terminado. Señora representante del Gobierno, le quedan dos minutos; tiene la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-salud-digital-ruiz-hombrebueno" ana="#guest #turno.duplica" xml:id="u44">
+          <pb n="22622" />
+          <seg>Perfecto. Aprovechando la réplica, quería hacer referencia a que hasta el momento ninguna de las aplicaciones analizadas por la Oficina de Seguridad y el Comité Delegado de Protección de Datos que incorporan algoritmos de inteligencia artificial han podido ser calificadas como IA de alto riesgo. Y ello es debido a que estas aplicaciones analizadas consistían y consisten en sistemas de ayuda y soporte al diagnóstico, considerando que no influyen sustancialmente en el resultado de la toma de decisiones que realizan los profesionales sanitarios en los diagnósticos y tratamientos de los pacientes.</seg>
+          <seg>En alguna otra comparecencia he hablado de los modelos que están implantando algunos hospitales públicos. La gran mayoría son sistemas de ayuda al diagnóstico, sobre todo en radiología - todos conocen el caso de Sermas GPT en Atención Primaria-, pero todas estas herramientas están validadas siempre por un profesional y no cambia sustancialmente la decisión que va a tomar. O sea, no está diagnosticando la IA. En una placa de tórax o en un TAC de tórax o en una mamografía puede apuntar a lesiones sospechosas y las prioriza para que pueda ser informadas en otro lugar, pero el diagnóstico no lo va a hacer la IA, es decir, una lesión, evidentemente, se va a llevar su biopsia y va a tener anatomía patológica, no es la IA la que está diagnosticando las lesiones. Entonces no se pueden considerar las que tenemos ahora mismo -la gran mayoría están en modo de pilotaje- de alto riesgo.</seg>
+          <seg>Luego, también tenemos que tener en cuenta que el Reglamento de Inteligencia Artificial establece que los sistemas de IA de alto riesgo deben llevar el marcado CE para acreditar su conformidad con dicho reglamento y así poder circular libremente por el mercado interior. Nada más.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="22623" />
+          <seg>Muchísimas gracias, directora general. Finalizada la tramitación de la pregunta, le agradecemos su presencia hoy, la información facilitada y esperamos tenerla nuevamente por aquí.</seg>
+          <seg>Abrimos el último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u46">
+          <pb n="22623" />
+          <seg>¿Algún ruego o alguna pregunta a la Mesa? (Pausa.) Si no hay nada, se levanta la sesión. Muchas gracias.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas y 21 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
