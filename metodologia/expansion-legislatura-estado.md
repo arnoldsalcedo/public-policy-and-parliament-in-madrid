@@ -1485,3 +1485,33 @@ cátedras UCM con slug demasiado largo pendientes de acortar.
 Traducción al inglés: al final, tras descarga y etiquetado
 completos (73 sesiones con `-en.xml` ya existente; decisión de Rojo
 del 2026-12-29 17:07 CET).
+
+## Tanda 40 (2026-12-30 21:12 CET, revisión programada)
+
+El bucle relanzado en la tanda 39 murió de nuevo nada más arrancar
+(solo llegó a saltar 37 sesiones completas, hasta el Diario 39;
+`expansion.log` parado a las 20:30 CET), sin procesos vivos al
+revisar a las 21:12 CET; descarga ya completa (1.056/1.056 fichas,
+974 PDF, 80 sin transcripción, 2 errores declarados). Relanzado de
+forma reanudable y sin traducción a las 21:13 CET (`setsid nohup`):
+bucle vivo, reconstruyendo el CSV de sesiones. Interrupciones
+acumuladas: 36.
+
+Sin sesiones nuevas que integrar en esta revisión (`integrar_tanda.py
+--dry-run`: 0 nuevas; 656 sesiones en `salida/` local): se mantiene
+lo integrado en la tanda 37, **705 sesiones** (49 Sanidad + 656
+resto), 60.341 turnos, 835 personas, raíz RNG válida de la tanda 37,
+base de datos partida de 705 sesiones / 80 particiones.
+
+Pendiente: 177 sesiones del denominador cerrado de 882 con Diario
+(705 procesadas e integradas contando Sanidad). Ritmo observado en
+el log: 13,3 s/sesión de media (654 sesiones «ok»), es decir
+≈0,7 h puras de proceso para las 177 restantes, sin contar la
+reconstrucción del CSV en cada relanzamiento ni nuevas
+interrupciones. Bloqueo: ninguno formal, pero el bucle muere pocos
+minutos después de cada relanzamiento; sesiones no descargables
+declaradas en la tanda 30 y Diarios de la Comisión de Investigación
+cátedras UCM con slug demasiado largo pendientes de acortar.
+Traducción al inglés: al final, tras descarga y etiquetado
+completos (73 sesiones con `-en.xml` ya existente; decisión de Rojo
+del 2026-12-29 17:07 CET).
