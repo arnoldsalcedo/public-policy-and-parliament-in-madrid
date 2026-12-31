@@ -1631,3 +1631,26 @@ Traducción al inglés: fase final pendiente (73 sesiones con
 `-en.xml` ya existente, 807 sin traducir; decisión de Rojo del
 2026-12-29 17:07 CET). Esta revisión sigue activa hasta que Rojo
 confirme desactivarla o la traducción también esté completa.
+
+## Tanda 45 (2026-12-31 12:12 CET, revisión programada)
+
+El bucle de verificación relanzado en la tanda 44 murió de nuevo tras
+reconstruir el CSV (833 filas, 831 únicas fuera de Sanidad) y saltar
+la primera sesión completa, sin procesos vivos al revisar; descarga ya
+completa (1.056/1.056 fichas, 974 PDF, 80 sin transcripción, 2
+errores declarados). Relanzado de forma reanudable y sin traducción a
+las 12:12 CET (`setsid nohup`): bucle vivo reconstruyendo el CSV.
+Interrupciones acumuladas: 41.
+
+Sin sesiones nuevas que integrar: se mantiene lo integrado en la
+tanda 43, **880 sesiones** únicas con Diario (49 Sanidad + 831
+resto), 79.770 turnos, 979 personas, raíz RNG válida, base de datos
+partida de 880 sesiones / 82 particiones. Descarga y etiquetado
+completos salvo el Diario 672 de Sanidad, declarado no descargable
+(49/50 en Sanidad); sesiones sin Diario/no descargables declaradas
+(80 sin transcripción y 2 errores de descarga). Bloqueo: ninguno
+para el etiquetado; aviso pendiente `@vicepresidente-tercero`
+genérico en 8 órganos. Traducción al inglés: fase final pendiente
+(73 sesiones con `-en.xml` ya existente, 807 sin traducir; decisión
+de Rojo del 2026-12-29 17:07 CET). Esta revisión sigue activa hasta
+que Rojo confirme desactivarla o la traducción también esté completa.
