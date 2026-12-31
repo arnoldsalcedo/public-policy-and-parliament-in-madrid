@@ -1654,3 +1654,31 @@ genérico en 8 órganos. Traducción al inglés: fase final pendiente
 (73 sesiones con `-en.xml` ya existente, 807 sin traducir; decisión
 de Rojo del 2026-12-29 17:07 CET). Esta revisión sigue activa hasta
 que Rojo confirme desactivarla o la traducción también esté completa.
+
+## Tanda 46 (2026-12-31 17:03 CET, orden de Rojo: fusionar PR #1 y procesar los 23 plenos + Diario 672)
+
+PR #1 fusionado (`0b696f6`, documento `CORRECCION-24-PLENOS-FALTANTES.md`):
+23 plenos que el denominador de mediateca no contaba sí tienen Diario
+descargable (en la web oficial el enlace se llama «DD.SS. N», sin la
+palabra «diario»). Causa precisa en local: los 23 PDF ya estaban
+descargados de la mediateca pero con nombre `*_1-mib.pdf`, sin el
+patrón `_xiii-ds-<N>`, y `construir_csv_sesiones.py` los descartaba;
+verificada la cabecera «Número N» de los 23/23 y procesados sin
+traducción (Diarios 93, 108, 118, 292, 301, 393, 543, 555, 569, 659,
+670, 688, 721, 745, 763, 773, 811, 820, 829, 840, 857, 877, 913).
+La descarga automática de `asambleamadrid.es/static/...` sigue dando
+403; no hizo falta.
+
+Diario 672 (Comisión de Sanidad, 02-02-2026) recuperado con navegador
+en vivo: la ficha de mediateca existe pero su adjunto da 404; PDF
+oficial descargado desde el navegador (37 pp., 415 KB), cabecera
+verificada, procesado sin traducción e integrado con sus derivados
+pesados en git como el resto de Sanidad.
+
+Denominador corregido: **904 sesiones** integradas (plenos 101/102,
+Sanidad 50/50), **87.824 turnos**, **996 personas** en el registro,
+raíz RNG válida, 0 `@who` sin registro, base de datos particionada
+regenerada. Pendiente solo el pleno del 17-18-12-2026, sin Diario
+publicado aún (último listado: 919, 15-12-2026). Traducción al inglés
+sigue diferida: 73 sesiones con `-en.xml`, 831 sin traducir. Aviso
+pendiente `@vicepresidente-tercero` genérico en 8 órganos.

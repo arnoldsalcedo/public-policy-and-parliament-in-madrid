@@ -53,12 +53,24 @@ paralelo.
 ## Corpus Comisión de Sanidad, XIII Legislatura
 
 El ejemplo del Diario 737 se amplió a toda la Comisión de Sanidad de la
-XIII Legislatura, desde el 13-06-2023: **49 de 50 sesiones codificadas**
-(2023: 6/6; 2024: 15/15; 2025: 15/15; 2026: 13/14), con 5.014 turnos y
-1.028.666 palabras en `seg`. La única sesión no codificada es la del
-02-02-2026 (Diario 672), no descargable por la vía automática
-(404 en mediateca y 403 en el PDF oficial, declarados); en diciembre
-de 2026 no consta sesión de la Comisión según el buscador oficial.
+XIII Legislatura, desde el 13-06-2023: **50 de 50 sesiones codificadas**
+(2023: 6/6; 2024: 15/15; 2025: 15/15; 2026: 14/14), con 5.123 turnos y
+1.042.437 palabras. La sesión del 02-02-2026 (Diario 672), no
+descargable por la vía automática (404 en el adjunto de mediateca y 403
+en el PDF oficial), se recuperó el 2026-12-31 con navegador en vivo;
+en diciembre de 2026 no consta sesión de la Comisión según el buscador
+oficial.
+
+El corpus se amplió después a toda la XIII Legislatura: **904 sesiones**
+integradas (plenos 101/102 y todas las comisiones con Diario), 87.824
+turnos y 996 personas en el registro, raíz válida y 0 `@who` sin
+registro. Los 23 plenos que faltaban en el denominador de mediateca se
+incorporaron el 2026-12-31 (PR #1 y
+[`CORRECCION-24-PLENOS-FALTANTES.md`](CORRECCION-24-PLENOS-FALTANTES.md);
+los PDF ya estaban descargados con nombre `*_1-mib.pdf` y el CSV los
+descartaba). Solo queda pendiente el pleno del 17-18-12-2026, sin
+Diario publicado aún. Estado y método en
+[`metodologia/expansion-legislatura-estado.md`](metodologia/expansion-legislatura-estado.md).
 
 Cada sesión lleva TEI válido contra `ParlaMint-TEI.rng`, anotación
 lingüística `.ana` válida contra `ParlaMint-TEI.ana.rng`, derivados
@@ -66,7 +78,7 @@ CoNLL-U/vertical y traducción automática al inglés válida contra
 `ParlaMint-TEI.rng`, solo con las condiciones por defecto de
 ParlaMint y sin capas propias nuevas. La raíz
 [`ejemplo-tei/ParlaMint-ES-MAD.xml`](ejemplo-tei/ParlaMint-ES-MAD.xml)
-incluye las 49 sesiones por XInclude en orden cronológico, con 198
+incluye las 904 sesiones por XInclude en orden cronológico, con 996
 registros de persona y ningún `@who` sin registro, válida contra
 `ParlaMint-teiCorpus.rng`. Denominador, método y límites por año en
 [`ejemplo-tei/SESIONES-SANIDAD-LEGISLATURA.md`](ejemplo-tei/SESIONES-SANIDAD-LEGISLATURA.md)
