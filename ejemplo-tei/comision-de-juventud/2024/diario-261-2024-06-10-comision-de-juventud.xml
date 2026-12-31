@@ -1,0 +1,508 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2024-06-10-comision-de-juventud-261" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 261, Comisión de Juventud, 2024-06-10 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Juventud</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Juventud, 2024-06-10</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="86" xml:lang="es">86 intervenciones</measure>
+        <measure unit="words" quantity="9304" xml:lang="es">9304 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-31">2026-12-31</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 261</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2024-06-10">2024-06-10</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="7">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="7">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="74">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="134">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="86">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Juventud</name>
+          <date when="2024-06-10">2024-06-10</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-31">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 15 horas y 34 minutos).</note>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Buenas tardes, señorías. Vamos a dar comienzo a la sesión de la Comisión de Juventud del 10 de junio. Abrimos la sesión preguntando a los portavoces de los grupos las sustituciones que hay en cada grupo. ¿Por parte de Vox?</seg>
+        </u>
+        <u who="#calabuig-martinez" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Sustituyo a la portavoz habitual, doña Isabel Pérez Moñino; Mariano Calabuig.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Muchas gracias. ¿Por parte del Partido Socialista?</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>La pregunta sobre vulnerabilidad de la región la hará el diputado Esteban Álvarez, que ahora vendrá.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u5">
+          <seg>¿Y el señor Esteban Álvarez sustituye a alguien o forma parte de la comisión? (Pausa.) Perdone. ¿Señora Borrás?</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u6">
+          <seg>Ninguna sustitución.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u7">
+          <seg>Muchas gracias. ¿Señores del PP?</seg>
+        </u>
+        <u who="#pasaron-gonzalez" ana="#regular #turno.intervencion" xml:id="u8">
+          <seg>Ninguna sustitución.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u9">
+          <seg>Muchas gracias. Por lo tanto, pasamos al primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-579/2024 RGEP.1875. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Beatriz Borrás Vergel, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cuál será el perfil de los jóvenes que puedan optar a formar parte del cuerpo de Voluntariado Joven de la Comunidad de Madrid? Para su contestación pedimos a la directora general, la señora Castilla, que tome asiento. (Pausa.) Bienvenida de nuevo a su casa. Toma la palabra la señora Borrás.</head>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u10">
+          <seg>Gracias, presidente. Directora general, ¿cuál será el perfil de los jóvenes que puedan optar a formar parte del cuerpo de voluntariado joven de la Comunidad de Madrid? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u11">
+          <seg>Muchas gracias, señora Borrás. Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u12">
+          <seg>Muchas gracias, presidente. Gracias, señoría. Es curiosa la intención que se le da a las preguntas: ¿cuál será el perfil para poder optar a formar parte del cuerpo de voluntariado? Y es con esa misma pregunta con la que</seg>
+          <seg>dejáis clara vuestra obsesión por limitar la libertad de absolutamente todo, ¡hasta del voluntariado!, porque, señoría, como ya he dicho en otras ocasiones aquí, el voluntariado es una actividad loable y generosa, sea quien sea quien la organice. El voluntariado derriba barreras y estereotipos sociales, y su pregunta no puede ser más estereotipada y encorsetada, como todo lo que ustedes pretenden hacer con todo lo bueno que tienen las cosas y, en este caso, con el voluntariado. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="11883" />
+          <seg>Gracias, directora general. Toma la palabra la señora Borrás.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="11883" />
+          <seg>Por novena o décima vez, ¿cuál será el perfil de los jóvenes que puedan optar a formar parte del cuerpo de voluntariado joven de la Comunidad de Madrid? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="11883" />
+          <seg>Gracias, señora Borrás. Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u16">
+          <pb n="11883" />
+          <seg>Muchas gracias, presidente. Como ya he comentado en otras ocasiones, la Comunidad de Madrid lo que hará será promover el voluntariado dentro de sus competencias; lo hará bien, dentro de la Constitución y a la altura de los tiempos. Con esta medida lo que se pretende es promover el voluntariado entre los jóvenes que residen en la Comunidad de Madrid; queremos ser parte activa de este empuje, poniendo a la Administración pública al servicio de los jóvenes, de las personas vulnerables, de las personas con discapacidad, que están pasando un momento difícil, y también de todas las entidades que llevan apoyando tanto tiempo la labor del voluntariado; queremos que aquellos jóvenes que así lo quieran conozcan todas las opciones de voluntariado que se llevan haciendo en la región mucho tiempo, porque en el voluntariado, por ejemplo, los jóvenes que aún no tienen edad de trabajar encuentran una primera experiencia en la vida, se pueden poner en el lugar de otros y sentirse necesarios, y también los mayores jubilados pueden encontrar un remedio a su soledad, se siguen sintiendo útiles y ponen su experiencia a disposición de otros. El voluntariado permite la convivencia intergeneracional y se construye lo que se llama la cohesión social. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="11883" />
+          <seg>Gracias, directora general. Toma la palabra la señora Borrás.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u18">
+          <pb n="11883" />
+          <seg>Gracias, presidente. Comentaba la directora general algo de la intención que teníamos con esta pregunta, y yo creo que la intención que nosotros queremos hoy entender es la de la Comunidad de Madrid a la hora de lanzar el cuerpo de voluntariado joven, como hemos preguntado en numerosas ocasiones, porque podría parecer que quizás lo que quiera la Comunidad de Madrid es eso de conseguir trabajadores públicos de manera gratuita, y, porque no quiero pensar mal, vengo por segunda vez a esta comisión a hacerle esta pregunta.</seg>
+          <seg>Pero, bueno, hablando de trabajadores gratuitos, hace unos meses la señora Ayuso nos dijo que esta iba a ser la legislatura del pleno empleo y, sin embargo, a cierre de 2023 había más desempleo juvenil en la Comunidad de Madrid que la media española. Por este motivo hoy precisamente se ha lanzado el Plan de Empleo Joven; un plan de empleo que se lanza sin escuchar a las organizaciones</seg>
+          <seg>juveniles, sin incorporar las propuestas que lanzan los sindicatos y, obviamente, como viene siendo costumbre, sin consultar a los grupos parlamentarios.</seg>
+          <seg>Hasta veintiuna veces el Gobierno de Ayuso ha denegado a Más Madrid la posibilidad de debatir sobre el Plan de Empleo Joven en la Comisión de Juventud; es más, no nos han invitado ni siquiera a la presentación del propio plan. Ahora que por fin tenemos acceso al documento, lo que vemos es que no aborda en absoluto las necesidades reales de los jóvenes; y me explico. Cuando se intenta resolver un problema, en este caso el desempleo juvenil en la Comunidad de Madrid, uno lo que naturalmente hace es entender qué genera ese problema y a quién le afecta. El desempleo juvenil es mayor en Madrid que la media española porque el Partido Popular ha apostado por un modelo productivo de usar y tirar, por un modelo basado en los servicios y no en la industria -una industria que se ha reducido en Madrid un 12 por ciento en los últimos años por culpa de la falta del apoyo del Gobierno madrileño-; apuestan por el empleo de usar y tirar, ese modelo que ustedes llaman flexible o mal llaman flexible pero que en realidad es inestable. Directora general, no vamos a acabar con el desempleo juvenil ni vamos a tener pleno empleo en Madrid hasta que no cambiemos el modelo productivo de la Comunidad de Madrid, un modelo que ha hecho a miles de madrileños tener que irse fuera de Madrid y fuera de España a buscar trabajo en industria a otros países, ¡que ustedes les han dejado escapar!; eso sí, apuestan por la orientación y la formación.</seg>
+          <seg>Mire, yo desde aquí le reconozco que es necesaria la orientación laboral a los jóvenes, pero el problema del desempleo juvenil no es que los jóvenes no sepan a qué se quieren dedicar. También le reconozco que hay que apostar por mejorar la formación y que la formación sea accesible para todos los jóvenes, pero eso no se soluciona dándoles un curso, eso se soluciona apostando por la educación pública; se soluciona apostando por un modelo de FP pública; se soluciona apostando por la universidad pública y no por la privada, que es lo que ustedes hacen; se soluciona apostando por que todos los jóvenes madrileños que quieran irse de Erasmus puedan hacerlo, y no como ustedes hacen, que venden unas supuestas becas Erasmus que al final nunca llegan, como ha pasado el presente año; se soluciona apostando por el estatuto del becario, que es lo que permite que ningún joven tenga que trabajar gratis, y no como hacen ustedes en el Congreso de los Diputados, que lo único que hacen es sabotearlo.</seg>
+          <seg>Por último, seguro que no se soluciona el desempleo juvenil haciendo que los jóvenes madrileños trabajen gratis, que es lo que quieren hacer realmente con este cuerpo de voluntariado joven. Hay una frase muy conocida en el Partido Popular -se lo mencionaba antes-, que es que no se crean nada que les hayan dicho que es gratis, que es gratuito. Bueno, pues precisamente lo que ustedes están intentando es ahorrar, amortizar puestos de trabajo a través del trabajo gratis de los jóvenes madrileños, y esto es una falta de respeto para la juventud y sobre todo para las personas que necesitan los servicios públicos que ustedes intentan cubrir. Dicen que los voluntarios -o decían en su nota de prensa- tendrán entre 14 y 30 años, serán reclutados por los técnicos que gestionan el Carné Joven autonómico y serían enviados a domicilios y residencias de personas mayores o con discapacidad, así como a comedores sociales -esto lo dicen ustedes en su nota de prensa-; ¿me puede explicar por última vez qué quiere decir acompañamiento? ¿Me puede explicar por última vez cómo puede un joven sin formación específica en la cuestión acompañar en buenas condiciones a personas mayores, a personas</seg>
+          <seg>con discapacidad, a personas con trastorno mental grave? Por última vez, señora Castilla, ¿cuál será el perfil de los jóvenes que puedan optar a formar parte del cuerpo de voluntariado joven de la Comunidad de Madrid? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="11885" />
+          <seg>Muchas gracias, señora Borrás. Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="11885" />
+          <seg>Muchas gracias, presidente. No sé si usted sabe que desde hace ya muchos años hay una red con muchísimas entidades que trabajan por el voluntariado, que acompañan a estos voluntarios y que eso ya está puesto en marcha. De lo que se trata con esta medida es de impulsar que cada vez más jóvenes puedan participar de ese voluntariado, que es loable, necesario, y que muchos jóvenes más puedan participar; pero es bastante gracioso que ustedes hablen de mano de obra gratis, cosa que no es verdad, y más cuando su Ministerio de Interior propone recurrir a ciudadanos voluntarios motivados para lograr la reinserción de peligrosos violadores.</seg>
+          <seg>También entiendo su necesidad absoluta de que haya un perfil de personas voluntarias; el voluntariado viene de que cada uno se da al otro, sin ningún perfil concreto, pero todo lo contrario a lo que ustedes hicieron, por supuesto, en el voluntariado junior que se hizo durante la legislatura de Manuela Carmena, en el que literalmente hacían castings previos en los colegios para seleccionar el grupo de menores voluntarios como fórmula para dar más valor a la acción. Aquí no hay castings, señorías, aquí hay personas voluntarias que quieren participar de esta red de entidades con las que trabajamos mano a mano para impulsar que cada vez más jóvenes puedan participar del voluntariado, que ya se lleva haciendo y que hace mucho bien a los jóvenes. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="11885" />
+          <seg>Muchas gracias, señora directora. Pues pasaríamos al segundo punto del orden del día..., ¿o quieren terminar el tiempo que les queda? (Rumores.) Ya no quedan más turnos; por eso lo digo. (Rumores.) ¡Es que hoy han sido muy breves!, y les agradecemos el detalle. Pasamos al punto segundo.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-2584/2024 RGEP.9191. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas está llevando a cabo el Gobierno de la Comunidad de Madrid para proteger a los y las jóvenes que se encuentran en situación de vulnerabilidad en la región? La pregunta la lleva a cabo el señor Esteban Álvarez; tome la palabra.</head>
+        <u who="#alvarez-leon" ana="#regular #turno.intervencion" xml:id="u22">
+          <pb n="11885" />
+          <seg>Buenas tardes, directora general. La pregunta es: ¿qué medidas está llevando a cabo el Gobierno de la Comunidad de Madrid para proteger a los y las jóvenes que se encuentran en situación de vulnerabilidad en la región? Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="11885" />
+          <seg>Directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u24">
+          <pb n="11886" />
+          <seg>Muchas gracias, presidente. Señoría, la Comunidad de Madrid trabaja para que ningún joven se quede atrás por encontrarse en situación de vulnerabilidad, y, por ello, se llevan a cabo múltiples medidas desde la Dirección General de Juventud, y en concreto tenemos un programa llamado Jóvenes por la Inclusión; en este hay dos áreas: una dirigida a jóvenes con discapacidad procedentes de los centros de Educación Especial y centros ocupacionales, y, por otro lado, aquellas dirigidas a jóvenes en situación de riesgo de exclusión económica que se ofertan en las unidades de formación e inserción laboral. Estas actividades de carácter educativo son gratuitas y tienen distintos contenidos, como piragüismo, senderismo, fotografía o interpretación en el caso de los jóvenes en riesgo de exclusión.</seg>
+          <seg>Además, dentro de las subvenciones a entidades y municipios que financian proyectos de prevención, por un lado, y de actividades de ocio, por otro, encontramos en la orden, dentro del artículo 5 de los proyectos subvencionables, dos apartados: uno de ellos, de jóvenes en dificultad social para aquellos proyectos y actividades dirigidas a fomentar que los jóvenes en riesgo de exclusión se puedan integrar en la vida social, así como fomentar sus intereses proporcionando oportunidades; también en la línea de movilidad internacional y participación europea, en la que se habla de apoyar la participación de los jóvenes en riesgo de exclusión que participen en organizaciones juveniles y en los programas de juventud como Erasmus+ y el Cuerpo Europeo de Solidaridad; también se otorgarán más puntos para aquellos proyectos que se lleven a cabo con estos jóvenes con especial vulnerabilidad.</seg>
+          <seg>Dentro de la Escuela de Animación, que pertenece a la Dirección General de Juventud, se imparte un curso con diploma oficial de educador especializado en infancia y juventud en dificultad social, y se imparte además un curso muy interesante sobre la intervención educativa con jóvenes en centros penitenciarios. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="11886" />
+          <seg>Muchas gracias, directora general. Señor Álvarez, tome la palabra.</seg>
+        </u>
+        <u who="#alvarez-leon" ana="#regular #turno.replica" xml:id="u26">
+          <pb n="11886" />
+          <seg>Muy bien; gracias. Mire, después de un año en esta Cámara, la verdad es que parece que estamos hablando de dos mundos diferentes, no parece la misma comunidad, o esa es la sensación que yo tengo; los datos son totalmente distintos y ajenos. ¿Qué le parece si empezamos a hablar de los valores que defendemos y la sociedad que queremos que sea? Mire, todos los que estamos aquí creo que compartimos la idea de que un Gobierno debe garantizar la oportunidad a todos y a todas de trabajar duro y alcanzar el éxito -en eso estaremos de acuerdo-, todos creemos en la responsabilidad personal y en recompensar el esfuerzo, ¿verdad?; sin embargo, para que eso sea cierto, para que eso sea realidad, necesitamos asegurarnos de que todos y todas tengan al menos la misma situación o las mismas oportunidades de conseguirlo.</seg>
+          <seg>Las medidas actuales del Gobierno de la comunidad no solo son insuficientes, a nuestro juicio, sino que demuestran una falta de visión y de compromiso con nuestros jóvenes, sobre todo con los más vulnerables. Es urgente que el Gobierno tome medidas y adopte políticas efectivas para reducir la desigualdad y garantizar que todos los jóvenes y las jóvenes, independientemente de su origen socioeconómico, tengan las mismas oportunidades. Durante muchos años, el Gobierno del Partido</seg>
+          <seg>Popular ha promovido una versión de la libertad basada en el mercado y la competencia pura y dura; eso ha llevado a un aumento de la desigualdad. La concepción esta que tienen ustedes de la libertad, a nuestro juicio y con todos los respetos, es limitada y excluyente, beneficia a quienes ya tienen ventajas suficientes, dejando atrás a quienes no las tienen; por ello, a nuestro juicio, es cada día más necesario trabajar por la igualdad, al menos en educación, salud y los servicios públicos esenciales.</seg>
+          <seg>A nuestro juicio, también la igualdad debe ser entendida de manera integral, incluyendo oportunidades -la igualdad de oportunidades- y la reducción de las desigualdades estructurales, que en toda sociedad las hay, y en Madrid, por supuesto, también; cada joven debe tener la oportunidad de desarrollar al máximo su potencial y contribuir de manera significativa a nuestra sociedad, y esto no solo beneficia a los individuos, sino que fortalece a familias, -algo muy querido por ustedes, y por nosotros también- y a comunidades, porque una juventud bien preparada y responsable significa un entorno más seguro, cohesionado y próspero. Imagine una sociedad en donde cada joven tenga las mismas oportunidades para acceder a una educación de calidad que permita desarrollar al máximo su potencial, una sociedad donde todas las familias puedan asegurar a sus hijos e hijas acceder a una atención médica adecuada, a una vivienda digna, a un empleo digno...; esto no es solo una cuestión de justicia, sino que es hacer que nuestra comunidad sea más fuerte y más unida. La educación -y uno procede de educación, por lo menos en mi caso- es la piedra angular del sistema; queremos una comunidad donde cada joven, sin importar su origen, tenga acceso a todas las posibilidades para desarrollar al máximo sus capacidades, sin que la situación socioeconómica de su familia, es decir, la cuenta corriente de sus padres, condicione esas posibilidades que puede llegar a conseguir.</seg>
+          <seg>Desde el Partido Socialista nosotros estamos convencidos de que debemos asegurar a los jóvenes la igualdad en las condiciones y oportunidades para desarrollar todo esto que le acabo de decir; no se trata de dar ventajas injustas, sino de garantizar que la competencia que debe haber sea justa y equitativa, y para eso hay que tomar medidas sociales, yo creo que mucho más avanzadas que las que se están haciendo. La política de vivienda del Partido Popular es otro ejemplo de la indiferencia hacia los jóvenes más desfavorecidos, y es que las ayudas para el alquiler, cuando llegan, son una gota en el océano; no hay una estrategia clave para abordar la crisis habitacional que afecta a miles de jóvenes en nuestra comunidad, y, en lugar de invertir en viviendas sociales, se prefieren políticas que benefician a especuladores y no a los ciudadanos que realmente lo necesitan.</seg>
+          <seg>En el ámbito económico, la brecha entre ricos y pobres se ha ensanchado; necesitamos empleos dignos y bien remunerados. Es necesario también potenciar las formas de democracia participativa de los jóvenes y las jóvenes que involucren a todos en la construcción de una sociedad común, y es fundamental insistir en dos conceptos básicos: la ética y la solidaridad. La solidaridad entre individuos para apoyar a los más vulnerables, y eso debe ser función primordial de un Gobierno; y la ética para conseguir que esa equidad y esa justicia social se puedan conseguir.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="11887" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#alvarez-leon" ana="#regular #turno.replica" xml:id="u28">
+          <pb n="11888" />
+          <seg>Mire, por acabar ya, nosotros creemos que invertir en nuestros jóvenes no solo es justo, equilibrado, beneficioso para toda la sociedad, sino que además asegura la riqueza y la prosperidad para todos; por eso nos preocupa mucho qué está ocurriendo con los jóvenes más vulnerables en la Comunidad de Madrid. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="11888" />
+          <seg>Gracias, señor Álvarez. Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u30">
+          <pb n="11888" />
+          <seg>Muchas gracias, presidente. Señoría, me sorprende cuando es la Comunidad de Madrid la comunidad autónoma que más jóvenes atrae de toda España, con bastante diferencia; será a lo mejor porque aquí hay una gran cantidad de oportunidades; cuando aquí hay una educación de calidad, una educación plural que da oportunidades a todo el mundo; cuando aquí hay una FP Dual excelente, con unas salidas profesionales que no se encuentran prácticamente en ninguna comunidad autónoma; cuando -ahora hablaré- los jóvenes se independizan y tenemos mejores datos, por lo que nuestros planes están funcionando a pesar de vuestra ley de vivienda; cuando tenemos una sanidad inigualable, que es la mejor en Europa, es para todos, funciona y va bien... Entonces, el discurso que ha hecho lo comparto, creo que es lo que se hace en la Comunidad de Madrid, aquí se hacen unos programas y unos proyectos pensados para todos los jóvenes, vengan de donde vengan, y, por supuesto, para que ninguno de los jóvenes se quede atrás.</seg>
+          <seg>Igualdad, por supuesto, y mucha más igualdad ante la ley, que es por lo que se rige el Gobierno de la Comunidad de Madrid y no ante otras cosas. Y, bueno, voy a poner algunos de los ejemplos que llevamos a cabo no solo dentro de la Dirección General de Juventud sino fuera, en otras consejerías, como la apuesta firme por la enseñanza libre, plural y de calidad, con un sistema de becas que garantice la igualdad de oportunidades y premie, por supuesto, el esfuerzo; también se potencia el servicio de adicciones tecnológicas, que es un referente a nivel europeo, que se acaba de ampliar a tres municipios más; en Sanidad, no solo se atiende, por supuesto, de una manera excelente con los mejores profesionales, sino que se hacen planes específicos para los jóvenes, como, por ejemplo, el plan de educación afectivo-sexual para prevenir enfermedades de transmisión sexual a la edad que se debe realizar, y previene también las conductas de riesgo; contamos con 27 pisos tutelados para jóvenes de entre 18 y 21 años en grave riesgo de exclusión social; también se ha impulsado un proyecto dirigido a jóvenes de 18 a 29 años que se encuentran en abandono educativo temprano; justo esta mañana se ha presentado en la Comunidad de Madrid el Plan de Empleo Joven, que es el más ambicioso de toda España, y, dentro de las 50 medidas que se llevan a cabo, hay dos específicas para los jóvenes en situación de vulnerabilidad: una, la nueva línea de ayudas para jóvenes con rentas bajas de 1.500 euros a través de cheques o bonos...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="11888" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u32">
+          <pb n="11888" />
+          <seg>..., de forma que, tras el proceso de orientación, por supuesto también necesario, puedan cursar la formación adecuada, y la otra medida es el primer programa de incentivos, de 360 euros al mes, para que los jóvenes</seg>
+          <seg>desempleados sin estudios puedan formarse y puedan tener una buena inserción laboral. Estas son solo algunas de las muchas medidas que llevamos a cabo para mejorar la vida de los jóvenes, y más de aquellos que nos necesitan. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="11889" />
+          <seg>Gracias, directora general. Pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-3447/2024 RGEP.12577. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Beatriz Borrás Vergel, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: medidas para promover la emancipación juvenil en la Comunidad de Madrid. Toma la palabra la señora Borrás.</head>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u34">
+          <pb n="11889" />
+          <seg>Gracias, presidente. Por responder a lo último de la anterior intervención, para hacer voluntariado no hay que hacer ningún casting, ¿vale? O sea, no se asuste, no hay que hacer ningún casting, pero, cuando tú quieres ayudar a una persona con discapacidad o a una persona con un trastorno mental grave...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="11889" />
+          <seg>Señora Borrás...</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u36">
+          <pb n="11889" />
+          <seg>..., como mínimo, espero que la Comunidad de Madrid, que promueve el voluntariado juvenil, lo haga con personas con formación específica para ello, porque estamos hablando de personas que tienen unos problemas muy graves y con quien no puede estar cualquier joven de la Comunidad de Madrid; es necesario que haya una formación específica y que se verifique si son personas cualificadas para acompañar a estas personas. Ya está; perdone.</seg>
+          <seg>Dicho esto, le pregunto por las medidas para promover la emancipación juvenil en la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="11889" />
+          <seg>Gracias, señora Borrás. Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u38">
+          <pb n="11889" />
+          <seg>Gracias, presidente. Gracias, señoría. Respondiéndote a lo del voluntariado, no sé si conoce el plan de formación para voluntarios que ya viene existiendo en la Comunidad de Madrid y que, por supuesto, forma parte del plan que lleva a cabo y que está presente en todos los voluntariados que se llevan a cabo.</seg>
+          <seg>Volviendo a la pregunta que ahora nos ocupa, desde la última vez que respondí explicando las medidas que lleva a cabo el Gobierno de la Comunidad de Madrid en materia de vivienda se ha producido algún cambio, y es que el Consejo de Juventud de la Comunidad de Madrid ha sacado el informe del Observatorio de Emancipación de la región y los resultados de este informe aprueban que las medidas que se están llevando a cabo funcionan, y funcionan porque la tasa de emancipación en el primer semestre de 2023 ha aumentado 1,58 puntos respecto a este mismo periodo en 2022. Y, si nos</seg>
+          <seg>vamos a la emancipación por franjas, tenemos que, efectivamente, un 4,2 por ciento de los jóvenes de entre 16 y 24 años se han emancipado y un 37,9 por ciento entre los 25 y los 29 años, por lo que se ha aumentado 1,2 puntos en la primera franja y 2,1 puntos en la segunda respecto a 2022; esto significa que la tasa de emancipación de la Comunidad de Madrid se ha incrementado cuatro veces más que la media española respecto a 2022, por lo que los planes de la Comunidad de Madrid funcionan, porque dan seguridad jurídica, están a la altura de nuestros tiempos y se hacen pensando en la realidad tanto del propietario como de las personas que están buscando casa. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="11890" />
+          <seg>Señora Borrás, tome la palabra.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u40">
+          <pb n="11890" />
+          <seg>La verdad es que yo celebro que la tasa de emancipación juvenil haya crecido. Claro, ahora me pregunto: si la tasa de emancipación juvenil antes era más baja y eso era culpa de la ley de vivienda, ahora que ha crecido también será culpa de la ley de vivienda estatal, ¿no? En cualquier caso, me gustaría saber cuáles son los planes, cuáles son las medidas específicas de la Comunidad de Madrid para seguir aumentando la emancipación juvenil en la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="11890" />
+          <seg>Gracias, señora Borrás. Directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u42">
+          <pb n="11890" />
+          <seg>Pues sí, efectivamente se mantienen todos los planes que ya se vienen contando. Es la cuarta vez que se hace esta pregunta, y también la directora general de Vivienda ha respondido en varias ocasiones; así que le voy a comentar cómo se han continuado dando pasos para mejorar los planes ya existentes, que, por supuesto, son los que hacen que funcione y que aumente la emancipación en Madrid y no lo haga en otras comunidades autónomas, como, por ejemplo, Cataluña, que comentaré posteriormente.</seg>
+          <seg>Además de los programas de mejora, como el programa Mi Primera Vivienda, que facilita el acceso a una hipoteca a los madrileños que superen los 35 años, que ahora se ha ampliado la financiación del 95 al cien por cien de la hipoteca y se ha incrementado también el límite de edad hasta los 40 años, además de extender el beneficio a las familias numerosas y monoparentales, también para movilizar los pisos desactualizados la Comunidad de Madrid pondrá en contacto a los futuros arrendatarios con empresas rehabilitadoras acreditadas para que aquellas viviendas vacías se puedan poner en alquiler.</seg>
+          <seg>Por otro lado, se le suma el plan Alquila Comparte, que ofrece seguridad jurídica a aquellos propietarios que quieran arrendar pisos por habitaciones. Se ha creado una nueva línea de ayudas con cargo al Programa de Inversión Regional para impulsar la obtención municipal de suelo y que se puedan levantar inmuebles de obra nueva o destinados a su renovación en localidades de menos de 2.000 habitantes para así revitalizar las pequeñas poblaciones, dando oportunidad a las familias para que allí se instalen. O la deducción en el IRPF para contrarrestar la subida de los tipos de interés en los préstamos hipotecarios por residencia habitual y hasta tres bonificaciones acumulables para quienes trasladen su residencia a un municipio de menos de 200 habitantes. O también la deducción de 100 euros para los propietarios que formalicen nuevos contratos de arrendamiento de inmuebles en desuso</seg>
+          <seg>al menos un año. Estas son algunas de las medidas que se añaden a todos los planes previos, muchos específicos para jóvenes que ya hemos contado otras ocasiones. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="11891" />
+          <seg>Gracias, directora general. Señora Borrás.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u44">
+          <pb n="11891" />
+          <seg>Gracias, presidente. Directora general, nos ha dicho usted muchas veces -y también lo dijo su consejero de Vivienda- que el problema de la emancipación juvenil en España es la ley de vivienda del actual Gobierno. Yo lo que he hecho ha sido un ejercicio de ver exactamente en qué consiste cada medida que es de obligado cumplimiento por las comunidades autónomas y las que no, y le voy a mencionar algunas, porque son muchas. Mire, las medidas que son obligatorias de la ley de vivienda para toda España, algunas de ellas son: prohibición de cobrar comisiones inmobiliarias a los inquilinos, que yo entiendo que en esto estaremos todos de acuerdo, en que un inquilino no tiene que pagar la comisión inmobiliaria, que eso lo tiene que hacer el que alquila el piso; la prohibición de vender suelo público reservado a vivienda protegida, que creo que también tiene sentido y nadie quiere regalar nuestro suelo público..., bueno, excepto el PP de Madrid; la definición de gran tenedor, que se coloca en diez pisos, que yo creo que es algo coherente, o sea, si tienes diez pisos ya se te puede considerar gran tenedor, y la desgravación fiscal del 50 por ciento para propietarios que alquilan sus pisos. Yo entiendo que con esto la Comunidad de Madrid está de acuerdo. ¿Qué medidas son de aplicación voluntaria por las comunidades autónomas? La declaración de zonas de mercado tensionado, que aquí, en la Comunidad de Madrid, no quieren declarar ninguna zona como mercado tensionado; la planificación para ir hacia un parque mínimo de vivienda del 20 por ciento, que tampoco quieren hacerlo; y la regulación de los precios, que efectivamente tampoco quieren hacerlo, hasta tal punto que han recurrido la propia ley.</seg>
+          <seg>Y yo lo que sigo sin entender es..., claro, ustedes siempre nos dicen que el problema es la regulación de precios, que eso es lo que va a hacer, dentro de la ley de vivienda, que los jóvenes no se puedan emancipar. Nuestros jóvenes no se pueden emancipar porque la ley de vivienda del Gobierno quiere topar los precios, y eso hace que haya menos oferta y..., bla, bla, bla. Vale, imaginemos que eso es así, ¡si es que eso no se está aplicando en la Comunidad de Madrid!, ¡es que eso no está sucediendo en la Comunidad de Madrid!, no están aplicando la regulación del precio del alquiler, no están aplicando la regulación de las zonas tensionadas...; entonces, bueno, me gustaría entender cómo pueden justificar que su consejero de Vivienda o que usted misma digan que el problema de la emancipación juvenil tiene que ver con la ley de vivienda y, por extensión, como también han dicho muchas veces, con la regulación de los precios, cuando en realidad eso no está ocurriendo en la Comunidad de Madrid.</seg>
+          <seg>Como usted decía, el Observatorio de Emancipación del Consejo de la Juventud ha ofrecido el dato de que ahora ya 17 de cada 100 jóvenes pueden irse de casa de sus padres. A mí me parece que, bueno, se puede celebrar que ha aumentado -yo eso se lo reconozco-, pero me parece insuficiente, y esto lo he repetido en numerosas ocasiones. Vivimos en la región más rica, vivimos en el centro de España, donde se acumulan muchísimos recursos económicos, empresariales..., y, sin embargo, solo 17 de cada 100 jóvenes se están pudiendo ir de casa. Y sus planes, que son planes que, por cierto, llevan años diseñando e implantando, no están funcionando; no están funcionando porque solo 17 de</seg>
+          <seg>cada 100 jóvenes se pueden ir de casa de sus padres aquí, en la Comunidad de Madrid, la comunidad más rica.</seg>
+          <seg>En fin, a mí también me gustaría entender -a ver si en su siguiente intervención puede explicármelo- lo de la solución del libre mercado, porque también es algo que ustedes recurrentemente mencionan. Se supone, bajo su dogma neoliberal, que, cuando el mercado de la vivienda no está intervenido, que yo creo que eso además es algo que en el fondo todos sabemos que siempre está intervenido, otra cosa es que lo intervengamos desde lo público con un fin común o que lo intervengan los fondos buitre con un fin privado, a mí me gustaría entender cómo, si ustedes llevan treinta años siendo quienes tienen básicamente el monopolio del mercado de la vivienda en la Comunidad de Madrid, cómo en treinta años, con el libre mercado y dejando que el mercado de la vivienda sea libre, podemos tener estos datos de emancipación; ¿cómo puede ser?, o sea, ¿qué es lo que está pasando? Llevamos treinta años sin regular los precios del alquiler, que es lo que ustedes critican; llevamos treinta años dejando que el mercado sea libre...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="11892" />
+          <seg>Vaya terminando.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u46">
+          <pb n="11892" />
+          <seg>¿Qué?</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="11892" />
+          <seg>Que vaya terminando.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u48">
+          <pb n="11892" />
+          <seg>¡Ah!, perdón. Y, sin embargo, la tasa de emancipación juvenil es una vergüenza. Yo solo quiero intentar entender eso. Decirle que hace poco trajimos aquí a una persona de la ciudad de Viena, donde la edad media de emancipación son los 25 años, frente a los 30 de la Comunidad de Madrid, que nos dio dos claves: inversión en vivienda pública, inversión real, no la de la Comunidad de Madrid de prometer 2.500 y al final ser 100, y topar los precios del alquiler. Si queremos aumentar la emancipación juvenil en la Comunidad de Madrid...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="11892" />
+          <seg>Señora Borrás, por favor.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u50">
+          <pb n="11892" />
+          <seg>..., yo creo que hay que fijarse en lo que ocurre en ciudades donde la tasa de emancipación juvenil es menor.</seg>
+          <seg>Y una última pregunta para cerrar. Me gustaría saber a cuántos jóvenes llega el plan Mi Primera Vivienda. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="11892" />
+          <seg>Gracias, señora Borrás. Señora directora general, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u52">
+          <pb n="11892" />
+          <seg>Muchas gracias. Pues, efectivamente, no aplicamos gran parte de la ley de vivienda y por eso aumenta la tasa de emancipación en Madrid, no como en otras comunidades autónomas. Además, el plan Vive es un ejemplo dentro y fuera de la Comunidad de Madrid; así lo dicen los expertos, y recientemente otras comunidades autónomas están utilizando esta fórmula público-privada pionera y que funciona, y no solo se están fijando en España sino en otros países de la Unión Europea.</seg>
+          <seg>Efectivamente, lo que funciona se demuestra en los datos, y es que más jóvenes se pueden independizar en Madrid por esa ayuda para que haya más viviendas en el mercado, tanto con medidas público-privadas como garantizando y dando seguridad jurídica para fomentar que las casas no estén vacías, que es todo lo contrario a lo que produce la ley de vivienda, porque, cuando se aplica una ley de vivienda que solo aporta desprotección al que tiene que poner su vivienda en alquiler, lo que ocurre es que hay una retirada de un millar de anuncios de alquiler, como ha ocurrido en Cataluña, cayendo la oferta en un 20 por ciento cuando se cumplen dos meses de la entrada en vigor del control de precios, por lo que en la Comunidad de Madrid seguiremos trabajando en esta línea, fomentando nuestros planes de vivienda joven con precios asequibles y con esta colaboración público-privada tan necesaria para que cada vez más jóvenes, como estamos viendo, que la tendencia va aumentando, se puedan emancipar. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="11893" />
+          <seg>Muchas gracias, directora general. Pasamos al punto cuarto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-3480/2024 RGEP.12689. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Samuel Escudero León, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué planes tiene el Gobierno de la Comunidad de Madrid para la juventud gitana? La pregunta la formula el señor Escudero León.</head>
+        <u who="#escudero-leon" ana="#regular #turno.intervencion" xml:id="u54">
+          <pb n="11893" />
+          <seg>Muy buenas. Bueno, la población gitana es joven, ¡y le aseguro que no es moco de pavo!; hablamos de que alrededor del 60 por ciento de la población gitana en España es menor de 30 años. Y cuando cruzamos este dato, que seguramente desconocían, con la realidad de la juventud de esta comunidad, donde ser joven es indudablemente un factor de vulnerabilidad, sabiendo que la Comunidad de Madrid lleva tres años sin plan de inclusión de la población gitana, el que dejaba mucho que desear, y que según la Comunidad de Madrid hasta dentro de un año o así ni siquiera podrán iniciar a idear el nuevo plan, le pregunto al Gobierno de la Comunidad de Madrid qué planes tiene para la juventud gitana.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="11893" />
+          <seg>Muchas gracias, señor Escudero. Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u56">
+          <pb n="11893" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Bueno, que usted diga que ser joven en Madrid es ser vulnerable me parece bastante atrevido; pero, bueno, ya se les respondió hace unas semanas en la Comisión de Familia y Asuntos Sociales que, efectivamente, la Comunidad de Madrid está llevando a cabo un estudio riguroso y metodológicamente significativo que describa la situación real de los gitanos en la región, porque es desde la realidad desde donde se piensa en los mejores planes posibles para los problemas reales que se viven. Este estudio se llevará a cabo en 400 hogares y tendrá en cuenta la edad, por lo que se verá reflejado el cambio generacional que se ha producido en los últimos años, y los gitanos, como parte</seg>
+          <seg>integrante de la población madrileña, también han vivido estos cambios, y esto hará que tengamos la posibilidad de ver cuáles son los problemas reales y hacer un plan adaptado tanto a los jóvenes gitanos, que son una mayoría, como bien dices, y pensar la perspectiva mejor para trabajar con ellos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="11894" />
+          <seg>Gracias, señora Castilla. Señor Escudero.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u58">
+          <pb n="11894" />
+          <seg>O sea, la población gitana en España lleva seiscientos años ¿y no me sabe decir ninguna medida concreta?, ¿tiene que esperar al nuevo plan? ¿En serio no sabe decirme ninguna medida concreta? De ese plan, del que ya ha hablado, hasta que acabe septiembre ¿no puede nombrarme nada? Pues no se preocupe, que le voy a dar yo datos. Mire, si hay algo que hay que tener en estos sitios es rigor. Miren, vamos a volver a cruzar datos. La población en España tiene una media, según el Instituto Nacional de Estadística, de 1,2 hijos por familia; la población gitana en España, 3,18 por familia. Mientras que en la población española se encuentra una pirámide de población invertida, la población gitana concentra su mayor parte en menores de 35 años, jóvenes con sus especificidades, su interseccionalidad -término que espero que conozcan-... La juventud gitana necesita medidas concretas, directas, que mejoren su situación económica, social, laboral, cultural, participativa...; así que le vuelvo a preguntar: ¿qué planes específicos tiene la Comunidad de Madrid para la juventud gitana?</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="11894" />
+          <seg>Gracias, señor Escudero. Señora Castilla, tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u60">
+          <pb n="11894" />
+          <seg>Muchas gracias. Que se esté realizando un estudio actualizado, como ustedes piden para muchas otras cosas -no creo que la población gitana no haya cambiado nada en los últimos seiscientos años-, no significa que no se continúe trabajando con los jóvenes gitanos; es más, se trabaja de la mano de las asociaciones que conocen el pueblo gitano, desde donde parten los proyectos, y muchos de ellos se llevan a cabo gracias a subvenciones del IRPF y van destinados de forma directa a jóvenes y a niños gitanos.</seg>
+          <seg>Voy a poner alguno de los ejemplos, que son muchos los proyectos que se llevan a cabo de manera específica: por ejemplo, la Fundación Secretariado Gitano realiza el programa de atención socioeducativa y de necesidades básicas a menores de familias gitanas, y el programa de promoción social, educativa y laboral para la población gitana; la Asociación Unión Romaní Madrid realiza una prevención del absentismo y abandono escolar en la población gitana y en los colectivos vulnerables; la Asociación La Frontera Social realiza itinerarios integrados de inserción sociolaboral para jóvenes gitanos; y hay otras destinadas a la inserción laboral, como pueden ser Bardorí, formación integral para la promoción y acompañamiento social de la mujer gitana, o educación básica para mujeres gitanas y punto de información sanitario. En fin, son algunos de los 22 proyectos que se destinaron en el IRPF a la población gitana por un total de 2,3 millones de euros.</seg>
+          <seg>Pero es que no solo nos debemos quedar con los proyectos específicos para la población gitana, porque en la Comunidad de Madrid contamos con los mejores servicios públicos para todos, para que nadie se quede atrás. Todos los programas destinados a los jóvenes, por supuesto, se hacen teniendo en cuenta a todos los jóvenes, y, por lo tanto, también se hacen para los jóvenes gitanos. La</seg>
+          <seg>mezcla entre todos los que vivimos en Madrid es parte de nuestra esencia; la mejor educación, el mejor transporte y los planes de ocio asequibles para los jóvenes hacen que todo esté a disposición de todos los madrileños. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="11895" />
+          <seg>Adelante, señor Escudero.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u62">
+          <pb n="11895" />
+          <seg>Gracias. Agradezco de verdad que me haya podido nombrar tres o cuatro programas hacia las personas gitanas, que no hacia la juventud, que me ha explicado cosas de absentismo escolar; una cosa es infancia, adolescencia, y otra cosa es juventud. He preguntado por juventud, no por infancia ni adolescencia, pero, bueno, ha nombrado uno -creo- sobre juventud, referido todo a inserción laboral.</seg>
+          <seg>Vamos a hablar de empleo. La población gitana tiene una mayor dificultad para continuar estudios posobligatorios; ¡eso es juventud! Gran parte empiezan su actividad laboral antes que la población mayoritaria en trabajos precarios, trabajos sin contratos, de economía sumergida... Uno de los grandes ejemplos son los mercados municipales; los mercados municipales, en gran parte, están sosteniendo a la población gitana, mucha de ella juvenil, ¡y estos datos son imprescindibles! Por ejemplo, ¿me puede nombrar programas de emprendimiento para la juventud gitana? Y entiéndame cuando le digo “programa de emprendimiento”. La tasa de emprendimiento de la juventud gitana es más del doble que la de la población española, o sea, alrededor del 16 por ciento, y la tasa de emprendimiento de la población gitana es del 36 por ciento; estamos hablando de 1 de cada 3.</seg>
+          <seg>Y, cuando le pregunto por planes de la Comunidad de Madrid hacia la juventud gitana, se trata de eso, no solo de programas asistencialistas. La juventud gitana también es un sector de la población al que cuidar e impulsar con programas que favorezcan el emprendimiento; por ejemplo, aun siendo 1 de cada 3 personas gitanas autónoma, nos enfrentamos a un gran problema de pobreza digital, de brecha digital. Les dejo propuestas, ¡hay trabajo que hacer!, en especial hoy, que la señora Ayuso ha sacado el plan de empleo. En ese Plan de Empleo Juvenil ¿se contempla alguna medida hacia la población gitana específica?, sabiendo que el pueblo gitano tiene muchas especificidades; no lo sé, pero bueno. Sin embargo, en la Comunidad de Madrid, el anterior plan, en el plan estratégico nacional, donde la participación... (Pausa.) Se me ha ido todo; disculpe.</seg>
+          <seg>Es curioso que en los programas y en los planes estratégicos, en los marcos europeos, en el plan estratégico europeo, se recoge la participación como uno de los ejes principales, pero la Comunidad de Madrid siempre se olvida de la participación de la población gitana dentro de sus ejes y de sus planes. En la estrategia nacional, en el marco nacional, uno de los ejes principales hacia la población gitana es la participación, pero la Comunidad de Madrid siempre se olvida de ese punto; ¡a ver si van a tener algún problema con que participen ciertas personas!, no lo sé, o en general en que se participe. Bueno, sean coherentes, adhiéranse a los marcos europeos, y sobre todo a los marcos nacionales, que están ahí, y, al igual que muchas otras comunidades autónomas que tienen un gran porcentaje de población gitana, adapten estos a las circunstancias específicas de cada comunidad; utilicen la mesa de diálogo que se ha nombrado, donde participa Unión Romaní, Fundación Secretariado Gitano, Alboreá, Barró, y</seg>
+          <seg>todas estas entidades; aprovechen los recursos que tienen, ¡aprovechen los recursos que tienen!, como es la mesa de diálogo; pregúntenles a esas asociaciones, a esas entidades, que seguro que se ha contado para el plan de empleo de la señora Ayuso con todas estas entidades, que tienen mucho, ¡pero mucho!, de lo que hablar de la juventud del pueblo gitano. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="11896" />
+          <seg>Muchas gracias, señor Escudero. Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u64">
+          <pb n="11896" />
+          <seg>Muchas gracias, presidente. Señoría, yo me pregunto: ¿hay jóvenes gitanos y jóvenes? ¡No lo entiendo! La mayoría de los proyectos... (Rumores.) Evidentemente, dentro de los jóvenes hay jóvenes gitanos, hay jóvenes que no son gitanos, hay jóvenes de muchos tipos, y todos los programas y proyectos que se llevan a cabo dentro de la Comunidad de Madrid van destinados hacia todos los jóvenes. Si hay programas de emprendimiento para jóvenes, para los jóvenes gitanos, por supuesto que pueden estar para ellos, igual que están para el resto de los jóvenes de la Comunidad de Madrid. ¿Que hay programas específicos, para los jóvenes gitanos en específico? ¡Por supuesto!, y muchos de ellos de inserción sociolaboral, como usted está diciendo, que es necesario. Se hacen los programas para los problemas específicos y reales de la juventud gitana y también se añaden a todos los programas que se hacen y se llevan a cabo para todos los jóvenes, incluyendo los gitanos.</seg>
+          <seg>Por supuesto también se usa la mesa de diálogo, que se reunieron, de hecho, en abril -se lo comunicó el director general Ayres-, igual que la Dirección General de Juventud participa en el Observatorio contra el Racismo y la Xenofobia, que el primer observatorio que se abrió en toda España fue aquí, en la Comunidad de Madrid...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="11896" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u66">
+          <pb n="11896" />
+          <seg>..., y una de las entidades que participa es una entidad de mujeres gitanas, con la que, por supuesto, nos reunimos hace dos semanas, y ella trasladó todos los problemas que cree que existen en la Comunidad de Madrid. Así que creo que está fuera de la realidad que usted diga que no hay programas específicos, que no se escucha a la población gitana y que la mayoría de los proyectos que se llevan a cabo son para todos los jóvenes, por supuesto incluyendo a los gitanos, como no puede ser de otra manera. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="11896" />
+          <seg>Muchas gracias, directora general. Pasamos al quinto punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-3753/2024 RGEP.13447. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué acciones de coordinación está llevando a cabo la Dirección General de Juventud con la Consejería de Sanidad para mejorar la salud mental de los y las jóvenes de la región? Para contestar sigue nuestra directora general aquí y toma la palabra la señora Bonmati.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u68">
+          <pb n="11897" />
+          <seg>Buenas tardes, directora general. En la anterior Comisión de Juventud usted nos indicó que desde la Dirección General de Juventud se realizan un sinfín de acciones conjuntas con las diferentes consejerías de la Comunidad de Madrid para coordinar todas aquellas políticas que afectan a la juventud en la región; en este sentido, me gustaría hacerle dos preguntas: en primer lugar, qué valoración hacen desde su dirección general sobre la salud mental de los y las jóvenes en la Comunidad de Madrid, y, en segundo lugar, me gustaría que me indicara qué medida han puesto en marcha este año de legislatura que haya supuesto una mejora significativa en este ámbito. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="11897" />
+          <seg>Gracias, señora Bonmati. Toma la palabra la señora Castilla.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u70">
+          <pb n="11897" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Efectivamente, la coordinación entre las direcciones generales y el Gobierno de la Comunidad de Madrid es constante y se da de manera concreta con algunos de los proyectos que se llevan a cabo, como, por ejemplo, el Plan Regional de Drogas de la Comunidad de Madrid, que la presidenta anunció el pasado pleno, o con programas de prevención que se llevan a cabo desde varias consejerías, así como en los organismos específicos, como es la Mesa de Coordinación de Juventud, en la que, por supuesto, Sanidad participa a través de su vocal, que es la directora general de Salud Pública. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="11897" />
+          <seg>Gracias, directora general. Señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u72">
+          <pb n="11897" />
+          <seg>Bueno, en su primera intervención -bastante escueta- debo decir que una vez más su compromiso es solo de palabra, y de repetirlas, sin aportar más recursos y seriedad, simplemente se vuelven huecas. Del año 2021 al año 2022, el número de suicidios de mujeres jóvenes aumentó un 122 por ciento y el pasado año las autolesiones han aumentado un 224 por ciento entre las mujeres jóvenes. La depresión, la ansiedad, la soledad no deseada, los trastornos de conducta alimentaria y sobre la propia imagen están aumentando significativamente en los últimos años, especialmente tras la pandemia, y este es un tema en el que entendemos que deberían ponerse a trabajar en serio desde todos los ámbitos de su Gobierno y que debería ser clave desde su dirección general; sin embargo, por más que lo intentamos, no encontramos acciones que supongan un cambio determinante ante este serio problema, y es que ni tan siquiera encontramos un compromiso claro para afrontarlo.</seg>
+          <seg>¿Qué valoración hace del teléfono de ayuda psicológica que han puesto en marcha para casos de intentos de suicidio, consumo de tóxicos y violencias, que solo atiende llamadas de 13 a 22 horas?, ¿le parece esto una medida seria y rigurosa para abordar situaciones críticas? ¿Qué valoración hacen de los servicios de Salud Mental?, ¿cree que cuentan con el número de profesionales sanitarios suficientes para ofrecer una atención de calidad? Muestra de ello -y también se lo volvemos a decir- es que incluyen descuentos para ir al psicólogo a través del Carné Joven, pero esta medida evidencia cuál</seg>
+          <seg>es su modelo en relación con la salud mental: asumir que, quien pueda pagársela, que se la pague, y, quien no, ¡pues que se esfuerce un poquito más!</seg>
+          <seg>En consecuencia, ustedes apuestan por un modelo de migajas que degrada la asistencia, renegando de su responsabilidad como Gobierno; son ustedes los que deben garantizar una atención psicológica de calidad en centros públicos, porque la salud mental es parte fundamental del derecho a la salud en general. Tienen la Atención Primaria en un estado de maltrato sistematizado que imposibilita que realicen cualquier tipo de labor comunitaria que tienen encomendada, ¡y lo saben!; tienen los servicios de prevención y salud pública castigados a la irrelevancia y los servicios de Salud Mental en un colapso absoluto.... Nuevamente les recriminamos esta situación; una situación que, si bien se afana por negar en sus declaraciones, quedan reconocidas por la propia consejería en su Plan Estratégico de Salud Mental y Adicciones de la Comunidad de Madrid. En definitiva, su política de prevención es inexistente, su política de atención es insuficiente, y hasta su política de identificación es una quimera.</seg>
+          <seg>Hace apenas unos días pudimos debatir en el pleno de esta Asamblea cuáles son las medidas que llevan a cabo en el ámbito del bienestar de la salud mental dentro del ámbito escolar, y lo volvemos a decir aquí hoy: según una encuesta realizada por la Asociación de Directores de Centros Educativos, existen 17 expedientes de riesgo de suicidio y conductas autolíticas por año y centro -es un dato terrible, y creo que nos debería preocupar absolutamente a todos-, y, como pusimos en evidencia, desde la consejería no ofrecen ningún tipo de asesoramiento ni acompañamiento a los centros educativos, ¡ninguno!, solo ofrecen un correo electrónico y un teléfono al que llamar, pero no tienen equipos completos para dar una respuesta y dejan a todos los centros educativos y al profesorado a los pies de los caballos. ¿No tienen ustedes ningún tipo de compromiso con este problema tan serio?</seg>
+          <seg>En conclusión, ustedes no han puesto en marcha ni una sola medida que contribuya a mejorar la calidad emocional y afectiva de la juventud en la región, solo saben aprobar sucesivos programas que quedan en poco más que un titular porque ni los dotan adecuadamente para su desarrollo ni realizan la labor de coordinación y gestión necesaria para que sean eficaces. Y de establecer políticas realmente ambiciosas desde su Gobierno que contribuyan a mejorar el bienestar emocional en un contexto más global, con medidas específicas para jóvenes en empleo, educación, vivienda, ocio, cultura..., ¡pues ya ni hablamos! Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u73">
+          <pb n="11898" />
+          <seg>Muchas gracias, señora Bonmati. Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u74">
+          <pb n="11898" />
+          <seg>Muchas gracias, presidente. Pues, efectivamente, hablar de salud mental es algo muy abstracto, y si hablamos de mejorar la salud mental es porque ya existe un problema detectado, y ahí es cuando entra el servicio de psiquiatría. Mire, en la Comunidad de Madrid tenemos una de las mejores redes de salud mental pública, con los mejores profesionales y la mejor formación; además, debido al aumento de enfermedades de salud mental que se ha producido en la población infantojuvenil, como bien explicaba, en los últimos años, la Comunidad de Madrid ha sabido adelantarse y se han llevado a cabo una infinidad de programas que dan respuesta a esta situación. Para ello se ha aumentado el número de profesionales</seg>
+          <seg>y los recursos asistenciales destinados a este segmento de edad; desde 2018 contamos con casi 700 profesionales más; hemos creado cinco nuevos hospitales de día, con una calidad excepcional, y hemos abierto dos unidades de hospitalización breve solo para adolescentes; además, el Plan de Salud Mental 2022-2024, dotado con 45 millones de euros, nos ha permitido reforzar los equipos de atención infantojuvenil de los centros de salud mental, potenciar los programas de continuidad y los tratamientos intensivos comunitarios, sin olvidarse de la puesta en marcha de los programas de salud mental perinatal y de hospitalización domiciliaria, con 14 nuevas unidades; también los 21 equipos de prevención de suicidio, que son pioneros aquí, en la Comunidad de Madrid, y que están siendo un ejemplo del buen trabajo que están haciendo en todos los dispositivos que se están llevando a cabo. Nuestro objetivo, por supuesto, es seguir incrementando estos recursos para que la atención de la salud mental de la población infantojuvenil garantice una buena transición a la edad adulta y que cada vez sea mayor la accesibilidad por razones geográficas. Y, como ya he contado, aparte de los equipos de prevención del suicidio, que hacen un trabajo excelente, se ha llevado a cabo el Plan de Prevención del Suicidio de la Comunidad de Madrid 2022-2026, en el que hay proyectos que se destinan específicamente a esta población infantojuvenil, con la detección de cuadros depresivos en esta franja etaria y la prevención de situaciones de acoso escolar, con el maravilloso trabajo que hace la Inspección de Educación en los colegios.</seg>
+          <seg>Efectivamente, también vamos a dar la batalla contra las drogas. Aparte de con el Plan Regional de Drogas, vamos a hacer desde la Dirección General de Juventud, en coordinación con Salud Pública y la Dirección General de FP y Secundaria, unos talleres de prevención de consumo de cannabis, que están bien dotados y van a llegar a 700 talleres en este tercer trimestre, contando que llegaremos a 21.000 alumnos. También vamos a continuar, por supuesto, mejorando el servicio de asistencia psicológica para jóvenes, haciéndolo más grande; es un gran proyecto, que por supuesto funciona, pero no está dentro de la red de psiquiatría como tal porque es un servicio sobre todo de prevención y de acompañamiento, que es pionero también en otras comunidades autónomas y hace una atención excepcional, con psicólogos especializados en situaciones de crisis, que atienden a muchos de los jóvenes y previenen que esos jóvenes puedan llegar a la red de Salud Mental. También queremos seguir fomentando el ocio saludable, que haga que los jóvenes puedan disfrutar de su tiempo libre, que tengan oportunidades de poder llevar a cabo eso que más les ilusiona, que conozcan y estén con otras personas, y esto -que no se etiquete como tal- es una de las mejores prevenciones que existen. Así que desde todos los ámbitos de la Comunidad de Madrid, que están absolutamente coordinados y trabajamos de la mano, se están haciendo una infinidad de actuaciones, pasando por todas las fases, desde la prevención, con los cursos de prevención de consumo de drogas y muchos cursos de prevención que se llevan a cabo en los colegios, hasta la intervención cuando el problema se ha detectado, pero, desde luego, con lo que no se combaten los problemas de salud mental...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u75">
+          <pb n="11899" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u76">
+          <pb n="11899" />
+          <seg>... es con la falta de rigor con la que habló la comisionada de Salud Mental del Ministerio de Sanidad, diciendo que se trata de poder prescribir, por ejemplo, asociaciones feministas en lugar de sertralina, o un sindicato en lugar</seg>
+          <seg>de Lorazepam...; ¡esto es una auténtica barbaridad!, al igual que un absoluto desconocimiento de lo que se viene haciendo en la red de Salud Mental pública de la Comunidad de Madrid, y es que aquí las enfermeras han jugado un papel esencial, porque desde hace muchos años -la señora ministra no está descubriendo la rueda- las enfermeras hacen un trabajo comunitario excelente y con el rigor necesario, acompañando a los pacientes, que pueden apoyarse en diferentes actividades que se realizan en las zonas donde viven.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u77">
+          <pb n="11900" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u78">
+          <pb n="11900" />
+          <seg>¿Ahora también a los pacientes de salud mental se les va a tratar como a un rebaño, prescribiendo si tienen que ir a un sindicato o a una asociación sí y a otra no? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u79">
+          <pb n="11900" />
+          <seg>Gracias, directora general. Señora Bonmati, le quedan treinta segundos.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u80">
+          <pb n="11900" />
+          <seg>Bueno, a mí me gustaría saber si estos talleres que acaba de anunciar que se van a hacer sobre cannabis, que nos parece muy positivo, van a ampliarlos también a otras drogas, porque, sinceramente, ¡su posición en materia de drogas es francamente cinismo en estado puro!; o sea, ¿realmente sería incluirlo también sobre el tabaquismo y sobre el alcohol? Sobre esto no tienen ningún tipo de problema ustedes, porque para ustedes no es un problema de salud pública; mientras -y vuelvo a lo mismo- les dé un rédito electoral...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u81">
+          <pb n="11900" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u82">
+          <pb n="11900" />
+          <seg>..., ¡gran compromiso el suyo!, repito, ¡gran compromiso el suyo!</seg>
+          <seg>En último lugar, lo digo también por lo que se estaba hablando, no creen que haya que hacer, por ejemplo, medidas específicas para jóvenes gitanos, pero, en cambio, sí creen que haya que hacer medidas específicas para aquellos jóvenes que tienen una situación económica privilegiada; de hecho, lo confunden hasta el punto en que creen que es la única juventud existente.</seg>
+          <seg>Y un último comentario: sí, esas enfermeras que ustedes maltratan sistemáticamente y que, por cierto, también son los sindicatos los que las defienden; y, sí, la figura de los sindicatos entiendo que para ustedes sea incómoda...</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u83">
+          <pb n="11900" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u84">
+          <pb n="11900" />
+          <seg>..., pero realmente son organizaciones que vertebran socialmente esta sociedad y a las que les debemos el avance de derechos conquistados; así que lo lamento mucho.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u85">
+          <pb n="11900" />
+          <seg>Gracias, señora Bonmati. Pasaríamos al sexto y último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u86">
+          <pb n="11901" />
+          <seg>(Pausa.) Pues únicamente decirles que muchísimas gracias a todos por su asistencia y su colaboración, y gracias al letrado por su asistencia en esta comisión. Llegamos a la última sesión del periodo de sesiones; por lo tanto, nos veremos en el resto de las comisiones durante este mes y nos volveremos a ver en la siguiente jornada de sesión. Muchísimas gracias a todos.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 16 horas y 34 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

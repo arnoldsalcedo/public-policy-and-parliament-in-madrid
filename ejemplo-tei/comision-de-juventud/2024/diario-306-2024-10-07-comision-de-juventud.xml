@@ -1,0 +1,526 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2024-10-07-comision-de-juventud-306" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 306, Comisión de Juventud, 2024-10-07 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Juventud</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Juventud, 2024-10-07</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="72" xml:lang="es">72 intervenciones</measure>
+        <measure unit="words" quantity="11960" xml:lang="es">11960 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-31">2026-12-31</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 306</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2024-10-07">2024-10-07</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="8">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="8">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="69">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="182">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="72">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Juventud</name>
+          <date when="2024-10-07">2024-10-07</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-31">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 15 horas y 31 minutos).</note>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Comenzamos la sesión de la Comisión de Juventud del 7 de septiembre. Esta presidencia, en virtud de lo dispuesto en el artículo 107.3 del Reglamento de la Cámara, propone una alteración en el orden del día, consistente en la elección de la vicepresidencia de la comisión al haber quedado vacante dicho puesto en la Mesa de la comisión. ¿Acepta la comisión la referida propuesta? (Pausa.) Pasamos, por tanto, al primer punto del orden del día.</seg>
+          <seg>Elección de la vicepresidencia.</seg>
+          <seg>El pasado día 24 de septiembre de 2024 se presentó escrito del excelentísimo señor don Juan Lobato Gandarias, portavoz del Grupo Parlamentario Socialista, dirigido a la Mesa de la Cámara, comunicando que causa baja de la comisión don Santiago Rivero Cruz y es alta don Juan José Marcano Dasilva, solicitando asimismo, al haber quedado vacante la vicepresidencia de la comisión, que se realicen las gestiones oportunas para la sustitución de la vicepresidencia. La Mesa de la Cámara, en su reunión del 27 de septiembre de 2024, ha acordado la toma de conocimiento y, de acuerdo con lo dispuesto por el artículo 64.2 del Reglamento de la Asamblea, la declaración formal de la sustitución, ordenando su publicación en el Boletín Oficial de la Asamblea y dando traslado a la Comisión de Juventud.</seg>
+          <seg>En virtud de lo dispuesto en el artículo 65.5 del Reglamento de la Asamblea de Madrid, las vacantes que se produzcan en las mesas de las comisiones durante la legislatura se cubrirán por acuerdo de la comisión, que procederá a designar al diputado que proponga el grupo parlamentario al que pertenece el integrante de la Mesa; de la cobertura de las vacantes de las mesas de las comisiones se dará cuenta por estas a la Mesa de la Asamblea, que las declarará formalmente. La designación tendrá lugar dentro del mes siguiente de la producción de la vacante o al comienzo del siguiente periodo de sesiones si aquella se hubiese producido una vez concluida la anterior. En consecuencia, pregunto al portavoz del Grupo Parlamentario Socialista a quién proponen como vicepresidente de la comisión.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>A Juanjo Marcano.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>Queda, por tanto, aprobada la propuesta por asentimiento del diputado Juan José Marcano Dasilva, y puede ocupar usted su puesto en la mesa. (Pausa.) Enhorabuena y bienvenido a la comisión; no se va a aburrir. Segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-4943/2024 RGEP.19911. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Beatriz Borrás Vergel, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué medidas se están llevando a cabo para proteger a la juventud que se encuentran en situación de vulnerabilidad en la Comunidad de Madrid? Para la contestación, permítanme que llame a que se siente a don Ignacio Ayres, director general de Servicios Sociales e Integración de la Comunidad de Madrid. (Pausa.) Señor Borrás, tiene la palabra.</head>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u4">
+          <pb n="13980" />
+          <seg>Hará la pregunta mi compañero Samuel Escudero.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u5">
+          <pb n="13980" />
+          <seg>Don Samuel, tome la palabra.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u6">
+          <pb n="13980" />
+          <seg>Buenas tardes a todos y todas las presentes. Sabemos que Madrid es la comunidad de las oportunidades y la prosperidad, si bien es así, también es la comunidad con mayor desigualdad de España si tenemos en cuenta a las personas jóvenes en riesgo de exclusión social, a la juventud que se encuentra bajo el umbral de la pobreza o a los jóvenes que pasan hambre, a pesar de los informes y de los estudios que alarman de la urgencia para abordar la exclusión social juvenil.</seg>
+          <seg>Le pregunto por ciertos grupos en concreto y, sobre todo, qué medidas establecen hacia estos grupos determinados de la juventud vulnerable, entre ellos para las personas con menos recursos económicos, personas racializadas, personas con discapacidad, jóvenes en situación de calle, así como por problemáticas que afectan más a la juventud vulnerable, como la falta de acceso a la vivienda; el acceso a la educación accesible, pública y de calidad; la falta de acceso a programas y profesionales especializados en salud mental y problemas de adicciones, especialmente, ludopatía y juegos de azar, a los que las personas más vulnerables son más susceptibles; y, por último, por la participación social y política de la juventud vulnerable. Espero que me pueda responder a las cuestiones en concreto y, sobre todo, a la forma en la que se evalúa la efectividad de esas políticas públicas. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="13980" />
+          <seg>Muchas gracias, señoría. Director general, le recuerdo que dispone de cinco minutos para contestar en diferentes turnos.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.intervencion" xml:id="u8">
+          <pb n="13980" />
+          <seg>Muchas gracias, presidente. Señoría, medidas hay muchas, porque esta dirección general, como sabe, tiene varias competencias. Entonces, puedo desagregarle ahora mismo algunas de ellas, como ejemplo, de las distintas políticas que se aplican desde esta dirección general.</seg>
+          <seg>Podemos empezar por el proyecto Primera Experiencia Profesional, que se puso en marcha para favorecer la integración laboral de jóvenes en situación de vulnerabilidad. Una actividad realizada con el pilotaje de un modelo de acompañamiento para mejorar la empleabilidad juvenil y el retorno educativo de personas jóvenes en situación de vulnerabilidad a través de un modelo innovador que dará respuesta a un actual problema que a todos nos preocupa; el modelo está basado en el acompañamiento individual, intensivo e integral, ofreciendo servicios de inmersión monitorizada a jóvenes entre 18 y 29 años en situación de abandono educativo temprano, es decir, sin haber completado la segunda etapa de Educación Secundaria, y se estima que su alcance y difusión llegó a 50.000 personas a través de diversos dispositivos, de ellos, 2.241 manifestaron su interés en el proyecto, 760 consintieron formalmente su participación y de los 400 que fueron requeridos por el proyecto finalmente intervinieron</seg>
+          <seg>en el mismo 421. El resultado ha superado todas las expectativas, que se presentaron hace poco. Y la tasa de inserción laboral ha sido del 79,59 por ciento, más de 20 puntos por encima de las tasas habituales, y la estimación es que tras la finalización este año 2024 lleguemos a unas tasas finales del 75 por ciento. Con lo cual, el piloto ahora se ha convertido en un convenio por importe de 1,3 millones de euros con la entidad Pinardi, que la Comunidad de Madrid financiará y que fue firmado precisamente la semana pasada por la consejera Ana Dávila.</seg>
+          <seg>Otro ejemplo sería el diagnóstico sobre la población gitana de la Comunidad de Madrid, que ya hemos tratado en otra comisión y que tiene también un estudio en marcha actualizado que está en su fase final de ejecución y que aportará las futuras actuaciones para facilitar la inclusión de la ciudadanía de la población objeto del estudio con una perspectiva multidimensional y teniendo en cuenta pilares básicos de la educación y el empleo, especialmente, en la población joven, que es lo que tratamos hoy.</seg>
+          <seg>También nos encontramos, por ejemplo, con los CEPI, dentro de las competencias de esta dirección general, donde se hace un trabajo muy importante con los jóvenes ya que desarrollan actuaciones que promueven la convivencia, el conocimiento, el acercamiento entre la población autóctona y el inmigrante de la Comunidad de Madrid con el fin último de facilitar la integración social y la lucha contra la exclusión. Estos centros, que ofrecen programación de cursos, talleres y servicios, se renuevan periódicamente, están abiertos al conjunto de la población madrileña y tienen carácter gratuito, entre ellos tenemos empleo, español, formación laboral, idiomas, informática, integración, el curso de nacionalidad y los talleres de nacionalidad, entre otros. En lo que va de año llevamos casi 1.000 jóvenes que han participado en los mismos.</seg>
+          <seg>Podemos seguir con los proyectos financiados por la Comunidad de Madrid a través de las subvenciones del 0,7 del IRPF. Entre los que se encuentran ahora mismo en ejecución del año 2024, tenemos 10 proyectos en la sublínea C1, con un importe cercano a los 4 millones de euros, y otros 27 en la sublínea G1, con otros 5 millones de euros, o sea, casi 10 millones de euros y casi 40 proyectos.</seg>
+          <seg>Podríamos seguir también con los pisos de autonomía del servicio de acompañamiento educativo y alojamiento para jóvenes de 18 a 21 años que están en grave riesgo de exclusión procedentes del sistema de protección de la Comunidad de Madrid; ahí se trata de un servicio que pone en valor la coordinación necesaria entre las direcciones generales competentes en la materia de infancia y servicios sociales y 13 entidades del tercer sector, todas ellas especializadas en este ámbito de protección.</seg>
+          <seg>Ahora mismo, los datos que reflejan este servicio, entre el 1 de enero del 23, que empezamos esta coordinación, y abril del 24, son hasta la fecha 327 jóvenes con 122 salidas autónomas, cerca del 60 por ciento de los que han accedido al servicio. En resumen, que cumplimos con ese compromiso del Gobierno de la Comunidad de Madrid de la emancipación y el acompañamiento de los jóvenes tutelados.</seg>
+          <seg>En definitiva, como puede ver, son muchas las medidas e intentamos llegar a todos los ámbitos que usted ha mencionado anteriormente. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="13982" />
+          <seg>Muchas gracias, director general. Toma la palabra el señor Escudero.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u10">
+          <pb n="13982" />
+          <seg>Bueno, gracias por responder, entiendo que he preguntado por muchos temas. Me ha respondido sobre empleo, juventud gitana, los CEPI y pisos de autonomía. Me gustaría que me concretase un poco más sobre medidas específicas. Supongo que en treinta años de gobierno que lleva el Partido Popular han tenido tiempo de realizar las medidas que se han valorado como éxito. No estoy hablando de un nuevo problema en el que se está empezando a actuar, porque muchas de las condiciones sociales y económicas han existido durante mucho tiempo, antes de que existiera la Comunidad de Madrid, pero sé que la Comunidad de Madrid lleva trabajando en ellas muchísimos años.</seg>
+          <seg>Le voy a hacer preguntas más concretas a las que no me ha podido contestar, por ejemplo, sobre la salud mental y la juventud vulnerable, la ludopatía y juegos de azar, jóvenes sin hogar y soledad juvenil. Y la última que me interesa realmente es sobre la participación social y política y la representación de la juventud vulnerable. Espero que, habiéndole concretado más, pueda responderme.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="13982" />
+          <seg>Muchas gracias, señor Escudero. Toma la palabra el director general.</seg>
+        </u>
+        <u who="#director-general-de-servicios-sociales-e-integracion-ayres-janeiro" ana="#guest #turno.duplica" xml:id="u12">
+          <pb n="13982" />
+          <seg>A ver, si dispusiera de treinta minutos, pues sí, podría concretarle todas las cosas, pero, claro, es que dispongo de cinco minutos escasos. Entonces, en materia de salud mental, pues, entre todos esos proyectos que le he mencionado, pues, esta semana precisamente nos reuníamos con la Federación de Salud Mental, a la que financiamos el año pasado cuatro proyectos por un importe de 400.000 -le hablo de memoria-.</seg>
+          <seg>También esta semana se celebró la primera reunión de seguimiento del Plan de Prevención del Suicidio de la Comunidad de Madrid, y empezamos a financiar este año, desde esta dirección general en particular, con 2 millones de euros a través de los convenios de atención social primaria, ese plan para la difusión a través de las entidades locales.</seg>
+          <seg>En cuanto a las personas sin hogar, estamos haciendo todo un desarrollo de las políticas de personas sin hogar con los modelos de housing first y similar, y hemos conseguido desarrollar más plazas que hasta ahora nunca había habido en la Comunidad de Madrid, con lo cual estamos trabajando también en esas materias.</seg>
+          <seg>Pero, vamos, me es imposible concretarle o detallarle mucho más todas esas medidas, porque no es viable. Y yo creo que con esto ya se me han acabado los cinco minutos, lamentablemente.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="13982" />
+          <seg>Eso le iba a comentar, señor Ayres; ha terminado su tiempo. (Pausa.) Dos minutos cuarenta y nueve, señoría.</seg>
+        </u>
+        <u who="#escudero-leon" ana="#regular #turno.replica" xml:id="u14">
+          <pb n="13982" />
+          <seg>Me hablado del housing first, entre los requisitos estaba estar tres años en situación de calle, si no me equivoco, dentro de los requisitos propios de la Comunidad de</seg>
+          <seg>Madrid. Creo que tres años es una cosa excesiva, creo que un año si pertenecías a lugares que ya estuvieran acompañados por la Comunidad de Madrid.</seg>
+          <seg>Nosotros creemos clave luchar contra la vulnerabilidad. Siendo conscientes de que las personas vulnerables deben enfrentar varios retos dentro de la educación, como el barrio en el que vivas, que, seguramente, limitará la calidad de la educación a la que tendrás acceso; o no tener un espacio donde puedas estudiar; o tener que levantarte una o dos horas antes si estudias ciertas formaciones o carreras que no son frecuentes en ciertos barrios o zonas con mayores porcentajes de personas que sí los estudian.</seg>
+          <seg>La falta de acceso a vivienda, si quieres ser independiente y vivir solo, acabas teniendo que depender de tu pareja o tus amigos o desconocidos con los que compartir una habitación o una vivienda. Una de las mayores independencias, como es tener una vivienda, en la Comunidad de Madrid te hace ser dependiente.</seg>
+          <seg>Como ha dicho, las personas más vulnerables tienen mayor porcentaje de sufrir problemas de salud mental, personas que también tienen menor acceso a estos profesionales de la salud mental.</seg>
+          <seg>La Comunidad de Madrid negocia a costa de ciertos derechos como es el de la vivienda, a la vez que se trata de un negocio, que no se convierte en un derecho al menos que seas un fondo buitre o grandes fondos de inversión. Un lujo que para un joven de Caño Roto o una joven de Alcorcón es bastante complicado.</seg>
+          <seg>Entiendo que en la Comunidad de Madrid tu código postal condiciona también mucho la calidad educativa a la que vas a tener acceso. Sumo a todo ello el problema de las casas de apuestas, sobre lo que no me ha podido decir nada, y lo que sumo a la falta de centros especializados y recursos de profesionales de salud mental, lo que contribuye, perturba y acrecienta los problemas de salud mental. Todo ello nos demuestra sobre todo que debemos conocer las evaluaciones, es decir, cómo evalúan esas políticas públicas y si son efectivas. Creo que muchas de ellas fallan en el seguimiento y evaluación, lo que hace perpetuar en muchos casos las situaciones de vulnerabilidad que sufren estas personas.</seg>
+          <seg>Espero tener otro momento para poder preguntar y volver a tener una comparecencia parecida para poder tener una conversación un poco más larga.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="13983" />
+          <seg>Muchas gracias, señor Escudero. Muchas gracias, señor Ayres, por su comparecencia. Pedimos a la directora general de Juventud de la Comunidad de Madrid, doña Laura Castilla, que acceda a la mesa. (Pausa.) Pasamos al tercer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-4946/2024 RGEP.19917. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Beatriz Borrás Vergel, diputada del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Cuáles son las prioridades de la Comunidad de Madrid para mejorar la vida de la juventud madrileña? Tome la palabra, señora Borrás.</head>
+        <u who="#borras-vergel" ana="#regular #turno.intervencion" xml:id="u16">
+          <pb n="13984" />
+          <seg>Gracias, presidente. Bueno, buenas tardes, directora general; espero que haya tenido un buen verano. Como es principio de curso, quería preguntarle simplemente cuáles son las prioridades de la Comunidad de Madrid para mejorar la vida de la juventud madrileña. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="13984" />
+          <seg>Gracias, señora Borrás. Toma la palabra la señora Castilla.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u18">
+          <pb n="13984" />
+          <seg>Muchas gracias, presidente. Buenas tardes, señorías. Espero que usted también haya tenido un buen verano.</seg>
+          <seg>He de decirle que las prioridades del Gobierno de la Comunidad de Madrid y de la presidenta Isabel Díaz Ayuso son que cada joven madrileño pueda llevar a cabo su proyecto vital en libertad e igualdad de oportunidades. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="13984" />
+          <seg>Gracias, señora Castilla. Señora Borrás, su turno.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u20">
+          <pb n="13984" />
+          <seg>Gracias, presidente. Bueno, quizás podamos ir un paso hacia atrás. Como directora general de Juventud de la Comunidad de Madrid, ¿cuáles cree usted que son los principales problemas de la juventud madrileña precisamente para que puedan realizar ese proyecto de vida que mencionaba y cómo con sus políticas van a mejorar su vida? Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="13984" />
+          <seg>Gracias, señora Borrás. Señora Castilla.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u22">
+          <pb n="13984" />
+          <seg>Muchas gracias, presidente. Pues efectivamente son muchas las políticas que tenemos que llevar a cabo en el Gobierno de la Comunidad de Madrid para buscar y conseguir, como se viene haciendo desde hace ya muchos años, estas políticas y estos proyectos vitales en libertad.</seg>
+          <seg>Para empezar, me gustaría hablar de las drogas como una de las mayores amenazas para la libertad de los jóvenes, problemas que ustedes están banalizando y creo que en especial, últimamente, con las regulaciones que están haciendo con el cannabis medicinal en los hospitales. No sé si son conscientes del atropello y el daño que están haciendo en los jóvenes cuando regulan y blanquean una droga en un hospital, el lugar donde se sana y donde se tiene que tratar a las personas. Banalizar este problema va a traer muchos daños a la juventud y es por eso por lo que ustedes tienen unas políticas muy hipócritas, porque no solo no hablan de las drogas y las banalizan y las blanqueas, sino que se ponen detrás de las pancartas de la salud mental y el bienestar emocional, y se les olvida hablar de que las drogas están detrás de muchos de los problemas que conlleva a una enfermedad mental.</seg>
+          <seg>Es por eso por lo que desde la Comunidad de Madrid vamos a poner en marcha un plan regional contra las drogas, en el cual no solo vamos a hacer prevención a los jóvenes desde edad temprana, sino que también hablaremos y trataremos de los derivados del cannabis, como es el CBD, para evitar la banalización que se está haciendo desde el Ministerio de Sanidad. Son otras muchas las</seg>
+          <seg>medidas que se llevan a cabo para que en Madrid se viva en libertad y sin agravios, como es una educación exigente, libre, plural y de calidad, y como lo es también una cultura como ocio alternativo para los más jóvenes. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u23">
+          <pb n="13985" />
+          <seg>Gracias, directora general. Toma la palabra la señora Borras.</seg>
+        </u>
+        <u who="#borras-vergel" ana="#regular #turno.replica" xml:id="u24">
+          <pb n="13985" />
+          <seg>Gracias, presidente. Bueno, en primer lugar, directora general, me parece curioso y, sobre todo, hipócrita, que venga a hablar del problema de las drogas, mientras el Gobierno de Ayuso, ustedes mismos, hicieron una campaña electoral promoviendo el consumo. Ninguna lección vamos a recibir nosotros, Más Madrid, de gente que ha llegado a donde está promoviendo el consumo en los bares y el consumo de cañas durante campaña electoral.</seg>
+          <seg>Dicho esto, mire, directora general, durante todo el curso pasado hablamos de muchos temas relacionados con los jóvenes madrileños; hablamos mucho, pero absolutamente nada de lo que hablamos, reclamamos o debatimos aquí tuvo impacto en las políticas de la Dirección General de Juventud.</seg>
+          <seg>Otra cosa que hemos hecho es reunirnos con muchas entidades juveniles de la Comunidad de Madrid. Yo entiendo que a ustedes esto les incomode porque incluso quieren quitar la financiación al Consejo de la Juventud. Vamos, quieren cerrarlo por la puerta de atrás, ahogarles, dejarles sin ningún recurso para que así terminen cerrando.</seg>
+          <seg>Somos plenamente conscientes de que su voluntad política es acabar con las asociaciones juveniles en la Comunidad de Madrid, porque les señalan qué cosas hacen mal y ustedes no quieren escuchar una realidad que les incomoda, pero a mí, la verdad, es que me da exactamente igual lo que a ustedes les incomode.</seg>
+          <seg>Me encantaría poder venir aquí y plantearles propuestas o tener un debate riguroso, pero como ustedes no atienden a razones y tampoco quieren escuchar a los jóvenes que, de verdad, lo están pasando mal, ya venimos nosotros para explicarles un poquito.</seg>
+          <seg>Mire, a los jóvenes madrileños lo que les cabrea de verdad es no poder estudiar lo que quieren, porque el Gobierno de Ayuso está privatizando la educación pública. Lo que les quema es quedarse sin plaza de FP después de todo un año estudiando, 50.000 alumnos, 50.000 jóvenes madrileños se han quedado sin plaza en la FP pública, porque ustedes solo quieren enviar más negocio a los centros privados. Lo que les cabrea es vivir en la comunidad donde estudiar es más caro de toda España, que pagan las tasas universitarias más altas de todo el país, precisamente porque ustedes no quieren invertir en educación pública; por cierto, ni en educación pública, ni en ciencia ni en investigación, porque tienen a los jóvenes doctorando absolutamente precarizados.</seg>
+          <seg>Otra cosa que quema mucho, directora general, son las lecciones, precisamente, que reciben de quien no ha sufrido jamás la precariedad. Lo que les cabrea es que la señora Ayuso venga a hablar de esfuerzo o de meritocracia de los jóvenes, que tienen que trabajar todo el año para poder pagarse</seg>
+          <seg>los estudios. Lo que les harta sobremanera, directora general, es que ayer mismo la señora Ayuso se atreviese a decir que lo que quieren los jóvenes es una subvención, una paguita, mientras saben que el primer trabajo que ella tuvo fue, literalmente, un chiringuito de Esperanza Aguirre, donde cobraba 4.200 euros al mes. ¿Saben qué más les da rabia? Trabajar sin cobrar, tener que hacer 200 prácticas sin ver un euro, porque el Partido Popular, que debería representar los intereses de los jóvenes y no los de las empresas, sigue votando en contra del estatuto del becario.</seg>
+          <seg>Pero, mire, ya sé que ustedes esto no lo entenderán, porque no lo han vivido en su vida y no tienen ni un ápice de empatía, pero lo que, de verdad, les quema por dentro es tener un salario miserable y seguir sin cobrar las horas extra, mientras otros, a quien ustedes protegen, y a los que no quieren hacerles una sola inspección laboral, se llevan el valor de su trabajo a manos llenas.</seg>
+          <seg>Pero, sobre todo, sobre todas las cosas, lo que realmente les jode es tener que trabajar a destajo y aun así quedarse sin dinero el día 1 de cada mes para pagar el alquiler. Para colmo, ayer la señora Ayuso se río en su cara y volvió a decir que el problema es que a los jóvenes de ahora les gusta viajar.</seg>
+          <seg>Miren, señorías, que el problema no es el festival al que te vas en verano ni irte cinco días a la playa, después de todo un año trabajando, si es que puedes. El problema es que pagamos una millonada de alquiler todos los meses, porque ustedes prefieren que se enriquezcan especuladores y rentistas, que a veces son, incluso, ustedes mismos, antes que conseguir que los jóvenes madrileños se puedan emancipar o, llegado el caso, formar una familia. El problema es que no quieran desmantelar los pisos turísticos-ilegales en Madrid, pisos que ustedes permiten y que están echando de los barrios a jóvenes y familias, porque ustedes lo único que quieren es el enriquecimiento de los grandes tenedores y de los fondos buitre. El problema es que ustedes ya no tienen ninguna legitimidad para hablar a los jóvenes y mucho menos para hablar de vivienda, que prometieron en campaña electoral 25.000 viviendas, y cinco años después no han entregado ni 500.</seg>
+          <seg>Señorías del PP, yo ya no sé cómo decírselo, he venido aquí ya mil veces con datos, con testimonios, he traído a organizaciones juveniles, si quieren les cuento hasta mi vida. Pero es que ustedes siguen negando la mayor, que están lastrando el futuro de la juventud madrileña, que no les están permitiendo poder elegir su futuro ni vivir en condiciones dignas. Con sus políticas están lastrando las oportunidades de tener un futuro o formar una familia, si es lo que quisieran.</seg>
+          <seg>Una vez más, señora directora general, si es que le queda tiempo, dígame qué va a hacer como directora general de Juventud para solucionar todos estos problemas de los jóvenes madrileños. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u25">
+          <pb n="13986" />
+          <seg>Muchas gracias, señora Borrás. Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u26">
+          <pb n="13986" />
+          <seg>Muchas gracias, presidente. Es sorprendente su discurso con una pretendida superioridad moral. Dibuja usted una juventud que poco se parece, realmente, a la de la Comunidad de Madrid.</seg>
+          <seg>Me viene usted a decir que se reúne con todas las entidades y dice que las entidades juveniles no están a gusto. Pues, mire, hemos acabado ya las subvenciones y hemos aumentado en un 50 por ciento las solicitudes de entidades a estas subvenciones. Tan mal no lo estaremos haciendo cuando hay muchas entidades juveniles que quieren trabajar de la mano con nosotros y haciendo los proyectos.</seg>
+          <seg>Bien, me viene a hablar de FP, que parece que lo hace en todas partes, no sé si es que a usted lo único que le importa es poner el foco y señalar a una Formación Profesional y a unos jóvenes que deciden cada vez más hacer una Formación Profesional, porque usted bien sabe que la Formación Profesional en la Comunidad de Madrid es excelente, es exigente, y que tiene muy buenas salidas y, por eso, cada vez más, los jóvenes eligen hacer esta Formación Profesional para poder tener un futuro mejor.</seg>
+          <seg>Deje de manipular las cifras y deje de manipularlo todo, porque, al final, sus políticas, que lo que hacen es poner el foco en la FP, a los únicos que hace daño es a aquellos jóvenes que optan por la Formación Profesional.</seg>
+          <seg>Que usted, justo usted, me venga a hablar de empleo juvenil cuando tenemos la tasa de desempleo más alta, somos el país con la peor tasa de desempleo de toda la Unión Europea; cuando hay una ministra que no para de maquillar las cifras de desempleo juvenil y no hace absolutamente nada por mejorar el empleo juvenil en este país, y no solo en la comunidad autónoma, estamos hablando de España, que tiene muchas comunidades autónomas.</seg>
+          <seg>Ustedes hablan de intervencionismo en el empleo... (Rumores.) Tampoco le importa lo que le digo, porque para qué me va a escuchar usted a mí, ni tampoco es el momento para que me responda mientras yo estoy hablando. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u27">
+          <pb n="13987" />
+          <seg>Señoría, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u28">
+          <pb n="13987" />
+          <seg>Yo la he dejado hablar y la he escuchado y la estoy intentando responder, pero su respeto tanto hacia esta Comisión de Juventud, como hacia las políticas y hacia lo que importa a los jóvenes, es realmente poco, y se evidencia en su comportamiento.</seg>
+          <seg>Pero, bien, mientras tanto nosotros continuaremos haciendo políticas de juventud que estén ajustadas a la realidad, que no quieran a una juventud, efectivamente, subvencionada, ni en la que se esté poniendo siempre el dedo, como si fuéramos víctimas de algo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u29">
+          <pb n="13987" />
+          <seg>Gracias, señora directora; le pedimos, por favor, que deje el asiento a la siguiente directora general y la vemos en dos preguntas más. (Pausa.) Para sustanciar la siguiente pregunta solicitamos a doña Alejandra Serrano, directora general de Atención a Personas con Discapacidad, que tome asiento. (Pausa.) Le damos la bienvenida, aunque usted conoce bien la casa; es un placer tenerla en nuestra comisión.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>PCOC-5002/2024 RGEP.20076. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué acciones de coordinación está llevando a cabo la Dirección General de Juventud con las diferentes Consejerías para garantizar las oportunidades de los y las jóvenes en situación de discapacidad? Tiene la palabra la señora Bonmati García, diputada del Grupo Parlamentario Popular..., perdón, del Grupo Parlamentario Socialista; tome la palabra.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u30">
+          <pb n="13988" />
+          <seg>Venimos demasiado relajados del verano. (Pausa.) Buenas tardes, señora directora general. Espero que tanto usted, como el resto de diputados y diputadas hayan pasado un buen verano y hayan venido con las pilas cargadas para enfrentar este nuevo curso político.</seg>
+          <seg>Me gustaría que mis primeras palabras sean para dar la bienvenida al equipo de Juventud y a esta comisión al diputado Juanjo Marcano, y también quiero agradecer a mi compañero Santiago Rivero todo el trabajo que ha desarrollado en esta comisión, ha sido un placer coincidir con él y le deseo éxitos en su nuevo cometido.</seg>
+          <seg>Ahora sí, señora directora general, me gustaría saber qué acciones de coordinación está llevando a cabo la Dirección General de Discapacidad con las diferentes consejerías para garantizar las oportunidades de los jóvenes en situación de discapacidad.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u31">
+          <pb n="13988" />
+          <seg>Muchas gracias, señora Bonmati. Toma la palabra la señora Serrano.</seg>
+        </u>
+        <u who="#directora-general-de-atencion-a-personas-con-discapacidad-serrano-fernandez" ana="#guest #turno.intervencion" xml:id="u32">
+          <pb n="13988" />
+          <seg>Muchísimas gracias, presidente. Buenas tardes, señorías. Señora Bonmati, tengo que decir que es un placer volver aquí, a la Asamblea de Madrid, a la casa de todos los madrileños, estoy encantada de participar en esta Comisión de Juventud, que me permitan que diga que a ver se me pega algo y vuelvo a mis épocas jóvenes.</seg>
+          <seg>Bueno, el Gobierno presidido por Isabel Díaz Ayuso se comprometió desde el primer día a trabajar sin descanso por mejorar la vida de las personas con discapacidad y, por supuesto, por los jóvenes, por los jóvenes con discapacidad. Como bien saben, además, la discapacidad y la juventud son bastante transversales en cualquier Gobierno, por eso, además, respondo yo a esta pregunta, porque entiendo que tiene que ver con la discapacidad, con los jóvenes con discapacidad.</seg>
+          <seg>Así, en el último año se han realizado numerosas acciones que se han traducido en más plazas, más servicios, más recursos, en mejoras para agilizar los procesos de valoración y más tecnología que facilite sus vidas. Iniciativas a las que se suman las del resto de direcciones generales y consejerías, por supuestos, especialmente con medidas de impacto en transporte, educación, justicia o empleo. Medidas que van a mejorar la vida de los jóvenes con discapacidad en la Comunidad de Madrid.</seg>
+          <seg>Me gustaría hacer una especial referencia a la creación o constitución de la comisión sociosanitaria, que hace muy poquito que se ha formado, que es un hito, sin duda, que reforzará acciones en estos ámbitos entre las dos consejerías.</seg>
+          <seg>Cabe, además, destacar los casi 100 millones de euros de incentivos a la contratación de ayudas para más de 18.000 personas con discapacidad. Tengo que decir que sigue siendo un reto, no solamente para la dirección general sino para todo el Gobierno de la Comunidad de Madrid, queda muchísimo por hacer, por eso tenemos claro que no queremos que nadie se quede atrás y mucho menos por ser joven con discapacidad.</seg>
+          <seg>Un reto que, como he dicho con anterioridad es transversal a todo el Gobierno, así tendremos un transporte público adaptado. Se han convertido a lectura fácil catorce trámites administrativos, para hacerlos más sencillos. La regulación de la figura del facilitador, para prestarles apoyo en las sedes judiciales. La eliminación, de todas las leyes y reglamentos, de los términos peyorativos para referirse a las personas con discapacidad. Y en el ámbito social no hemos dejado de avanzar.</seg>
+          <seg>De hecho, en este último año hemos dado un gran paso en la puesta en marcha del nuevo modelo Madrid de Atención Social, que tantas veces ha puesto de manifiesto mi consejera Ana Dávila. Un modelo revolucionario centrado en la persona y que promueve la integración social y laboral de las personas con discapacidad. Así hemos ampliado nuestra red de discapacidad que ha superado las 28.000 plazas, dando respuesta a diversas necesidades también de los jóvenes. El presupuesto para los centros de atención a la discapacidad ha subido un 53 por ciento. Un camino, sin duda, hacia su mejor calidad de vida, en el que también proponemos las unidades de convivencia y la figura del asistente personal, que es una petición histórica.</seg>
+          <seg>Queremos que todos los jóvenes con discapacidad sean lo más independientes posibles, y un elemento esencial es formar parte del mercado laboral. Somos una de las regiones con la tasa de empleo de personas con discapacidad más alta, por encima del 40 por ciento. A lo que se une la labor que realizamos a través de los 70 recursos específicos que tenemos en toda la región dirigidos a proporcionar herramientas que les permiten adquirir destrezas y desarrollar competencias para la obtención y mantenimiento de un empleo. Más de 1.400 personas participan en ellos con una inversión de 14 millones de euros, son 63 centros ocupacionales, cuatro servicios de inserción sociolaboral a los que se unirán uno más el próximo año dedicado en exclusiva a personas con autismo y tres aulas de apoyo a la intermediación sociolaboral. La última de ellas, además, abierta en el mes de septiembre. Todo ello supone un paso más en la visión que compartimos de ser referentes en excelencia e innovación, ofreciendo soluciones en todos los ámbitos de la discapacidad, generando valor a la sociedad y a las empresas con acciones que permiten generar empleo de calidad.</seg>
+          <seg>Para finalizar, quiero insistir en que vamos a seguir garantizando que los jóvenes con discapacidad mantengan la garantía de acceso a todos los recursos de forma plena y en igualdad de condiciones al resto de los ciudadanos. Esto solo puede lograrse si continuamos apostando por un sistema de apoyos y su correspondiente dotación de medios y recursos, fomentando la formación y el</seg>
+          <seg>acceso al mercado laboral y asegurar que los jóvenes con discapacidad estén presentes en todos los ámbitos de la sociedad, con todas las garantías y sin obstáculos, ya sea en el área de la educación, del empleo, del judicial y sanitario, así como en el deporte y el ocio. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u33">
+          <pb n="13990" />
+          <seg>Muchas gracias, directora general. Toma la palabra la señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u34">
+          <pb n="13990" />
+          <seg>Bueno, es evidente que usted no es la directora general de Juventud. Pero me reitero en la pregunta registrada, me gustaría saber qué acciones de coordinación está llevando a cabo la Dirección General de Juventud para garantizar las oportunidades de los jóvenes en situación de discapacidad. Ya que una de las competencias de la Dirección General de Juventud es la coordinación de las políticas públicas de juventud. No sé si usted puede decirme de qué manera ha participado la directora general de Juventud a lo largo de este año en la configuración de estas políticas.</seg>
+          <seg>Además, me gustaría trasladarle alguna de las cuestiones que le preocupan al Partido Socialista, así como algunas preguntas. Si bien en las universidades existen oficinas de discapacidad que asesoran al conjunto de los estudiantes que se encuentran en esta situación, esta ayuda y asesoramiento no existe en otras etapas educativas, como son la Educación Primaria, la Secundaria y la Formación Profesional. ¿Van a hacer algo al respecto? La educación es la piedra angular de la garantía de oportunidades y conocemos que estos alumnos y alumnas requieren de medidas que faciliten su aprendizaje en las aulas.</seg>
+          <seg>Otra cuestión que nos preocupa es la dificultad que tienen muchas personas jóvenes con discapacidad a la hora de acceder a un empleo. A lo largo del recientemente aprobado Plan de Empleo Joven solo aparece una medida dirigida especialmente a abordar esta problemática, y es -leo textualmente-: “los jóvenes que acuden a la red de oficinas de empleo pueden encontrarse en situación de interseccionalidad, lo que supone que su correcta inserción laboral requiera de la intervención de otros servicios. Para ello, se establecerán relaciones de coordinación, principalmente con distintas Administraciones con competencias en materia de juventud, garantizando así su atención de forma integral.”</seg>
+          <seg>Sinceramente, mucho tiempo no le dedicaron a pensar con qué medidas se puede mejorar la vida de estos jóvenes ni su formación ni empleabilidad. Los jóvenes con discapacidad deben enfrentarse a dificultades adicionales para su incorporación al mercado laboral, como son los prejuicios y estereotipos, las oportunidades formativas o la adaptación a su puesto de trabajo, y ustedes de esto no han dicho ni una sola palabra.</seg>
+          <seg>Por cierto, me gustaría señalar a la señora Castilla, que está en la sala, que su dirección general no tuvo el decoro parlamentario de invitar a ningún miembro de ningún partido de la oposición que formamos esta Comisión de Juventud a la presentación del Plan de Empleo Joven. Es una manera peculiar, la suya, de ejercer la lealtad institucional que se le presupone.</seg>
+          <seg>Estas dificultades para acceder a un empleo de calidad repercuten directamente sobre las posibilidades para desarrollar las aspiraciones vitales de estos jóvenes. La precarización laboral y los</seg>
+          <seg>bajos salarios impiden que puedan emanciparse, más aún cuando deben hacer frente en muchos casos a otros gastos que garantizan su autonomía personal.</seg>
+          <seg>Los precios de la vivienda en Madrid son inasumibles para el conjunto de la juventud, una situación que se convierte en una entelequia cuando estas viviendas, además, deben ser viviendas adaptadas a sus necesidades. Y, por favor, no me vayan a sacar a pasear de nuevo el plan Vive, porque, si bien, cumple con el requisito legal de reserva a personas con discapacidad, no han cambiado en el pliego las condiciones ni requisitos para estas personas que van a acceder a la ayuda y, por tanto, rigen las generales. Ya hemos denunciado en otras comisiones que no es cierto que este plan favorezca la emancipación de los jóvenes menores de 35 años a precios asequibles, porque pone unos requisitos económicos que son inasumibles para la inmensa mayoría de la juventud madrileña.</seg>
+          <seg>El ocio, el deporte, el tiempo libre y la cultura son elementos esenciales para el desarrollo físico y emocional de todos los seres humanos. ¿Tienen medidas concretas para personas jóvenes con discapacidad que puedan disfrutar de una vida plena? ¿Pueden acceder libremente a la mayoría de la oferta cultural en Madrid? ¿Tienen, por ejemplo, aseos adaptados para estos jóvenes en los principales festivales de Madrid? ¿Existen cambiadores inclusivos para que sus acompañantes o asistentes personales puedan ayudarles y pueden estos acompañantes disfrutar también del festival sin tener que pagar un precio adicional? ¿En materia de deporte, existe algún tipo de plan aparte del Activa Tu Capacidad?</seg>
+          <seg>Por cierto, para que todos estos jóvenes con discapacidad puedan beneficiarse de ayudas es necesario que la Administración pública se lo acredite y difícilmente van a poder hacerlo cuando las listas de Atención Temprana, así como las de reconocimiento, se encuentran absolutamente colapsadas.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u35">
+          <pb n="13991" />
+          <seg>Gracias, señora Bonmati. Doña Alejandra Serrano, la informo de que le queda medio minuto; tome la palabra.</seg>
+        </u>
+        <u who="#directora-general-de-atencion-a-personas-con-discapacidad-serrano-fernandez" ana="#guest #turno.duplica" xml:id="u36">
+          <pb n="13991" />
+          <seg>Gracias, presidente. Muchas gracias, señora Bonmati. Es evidente que usted no quería que compareciera yo hoy aquí a contestar la pregunta, quería que compareciera la directora general de Juventud que está aquí. Por tanto, yo vengo a representar a la Dirección General de Discapacidad, pero es evidente que usted viene por otros asuntos. Pero, bueno, yo estoy encantada de contestarla en la medida de mis posibilidades.</seg>
+          <seg>Me gustaría decir que la directora general de Juventud realiza una fantástica labor no solamente de coordinación sino dentro de su materia con las personas con discapacidad y sin que tengan discapacidad, y no solamente ella sino todos los directores generales, porque, como le he dicho la discapacidad es algo muy transversal no solamente a la consejería sino a todas las demás. Por tanto, tengo que aprovechar desde aquí para felicitar, por la gran labor que realiza, a la directora general, Laura Castilla en este caso. Insisto, y no solamente en labores de coordinación sino de implicación con los jóvenes con discapacidad como todo el equipo de la consejería.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u37">
+          <pb n="13992" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-atencion-a-personas-con-discapacidad-serrano-fernandez" ana="#guest #turno.duplica" xml:id="u38">
+          <pb n="13992" />
+          <seg>Por último, me gustaría que volviera a escuchar mi intervención, porque no he parado de hablar de empleo, cosa que usted no paraba de recriminar. Por tanto, en la intervención le he dicho que somos la región con mayor tasa de empleabilidad de toda España, lo que es un punto bastante importante.</seg>
+          <seg>Para matizar, las listas de espera de Atención Temprana no están colapsadas; no sé a qué listas se refiere. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u39">
+          <pb n="13992" />
+          <seg>Gracias, doña Alejandra Serrano, directora general de Atención a Personas con Discapacidad de la Comunidad de Madrid; esperamos verla muy pronto de nuevo por aquí. Muchas gracias, Alejandra.</seg>
+          <seg>Para el siguiente punto del orden del día pedimos a doña Patricia Reyes, directora general de Igualdad de la Comunidad de Madrid, que ocupe su asiento en la mesa para contestar a la siguiente pregunta. (Pausa.) Le damos la bienvenida de nuevo a esta comisión.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-5">
+        <head>PCOC-5013/2024 RGEP.20087. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué acciones de coordinación está llevando a cabo la Dirección General de Juventud con el resto de Consejerías para combatir la violencia de género entre la juventud madrileña? Tome la palabra, señora Bonmati.</head>
+        <u who="#bonmati-garcia" ana="#regular #turno.intervencion" xml:id="u40">
+          <pb n="13992" />
+          <seg>Bueno, buenas tardes de nuevo. Como en el anterior punto, soy consciente de que usted no es la directora general de Juventud, pero voy a referirme a la pregunta tal y como está registrada, me gustaría saber qué acciones de coordinación ha hecho la Dirección General de Juventud para contribuir a las políticas para la prevención de la violencia de género. Y me gustaría que, más allá de las felicitaciones que, seguro, estoy convencida le va a hacer a la directora general de Juventud, nos pueda concretar y materializar qué ha aportado la Dirección General de Juventud a su materia. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u41">
+          <pb n="13992" />
+          <seg>Muchas gracias, señora Bonmati. Tome la palabra, directora general.</seg>
+        </u>
+        <u who="#directora-general-de-igualdad-reyes-rivera" ana="#guest #turno.intervencion" xml:id="u42">
+          <pb n="13992" />
+          <seg>Buenas tardes, muchísimas gracias. Muchísimas gracias, señora Bonmati. Antes de nada, con todo el respeto se lo digo, yo creo que existe un error de concepto en la pregunta que usted ha formulado, porque, como usted ha dicho, va dirigida a la directora de Juventud, pero yo creo que debería estar dirigida a la Dirección General de Igualdad, teniendo en cuenta que muchas de nuestras competencias son transversales, y se ha decidido</seg>
+          <seg>que venga yo, la directora de Igualdad, porque el Real Decreto 241/2023, de Consejo de Gobierno, por el que se establece la estructura orgánica de la consejería, dice que las competencias de atención integral a víctimas y de prevención de la violencia de género dependen de la Dirección General de Igualdad. Y, por supuesto, me uno a las felicitaciones hacia mi compañera la señora Castilla, ¡cómo no!, porque está haciendo un trabajo estupendo.</seg>
+          <seg>Debo decir que nos coordinamos prácticamente todas las consejerías en la Comunidad de Madrid, en especial desde la Dirección General de Igualdad con la de Presidencia, Justicia y Administración Local. Como saben, existe un Observatorio Regional de Violencia de Género del que es presidente el consejero de Presidencia y es vicepresidenta, en este caso nuestra consejera, por supuesto con la de Educación, con la de Sanidad y, ¡cómo no nos vamos a coordinar con las direcciones generales que están dentro de nuestra propia consejería! Nos reunimos prácticamente todas las semanas y el trato es fluido y continuo. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u43">
+          <pb n="13993" />
+          <seg>Muchas gracias, señora directora general. Toma la palabra la señora Bonmati.</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u44">
+          <pb n="13993" />
+          <seg>Bueno, creo que no existe ningún error, porque según el Decreto 76/2023, del 5 de julio, del Consejo de Gobierno, se establece que la primera competencia de la Dirección General de Juventud es la coordinación de las políticas de juventud. Yo entiendo lo que usted quiere decir, el problema es que igual esto lo debería de hablar con la Asamblea y con la Mesa de la Asamblea, específicamente, porque el Partido Popular con su mayoría absoluta, tumban sistemáticamente las preguntas que hacemos la oposición.</seg>
+          <seg>Bien, yo entiendo que hace un año estaba usted aquí, contestó incluso a una pregunta mía, luego cerraron el grifo, a partir de ahí vino la directora general y como entiendo que ahora no es capaz de contestar a este tipo de áreas, cuando se supone que su competencia es la coordinación, pues nos envían al resto de los directores generales, que en cualquier caso encantada de volver a coincidir con usted.</seg>
+          <seg>Mire, la estrategia madrileña contra la violencia de género lleva desactualizada desde el año 2021; es decir, llevan tres años sin una estrategia específica para abordar un tema tan dramático como es la lucha contra este tipo de violencia. Lo mismo podemos decir de la estrategia madrileña contra la trata de seres humanos con fines de explotación sexual y de la estrategia de igualdad entre mujeres y hombres. Esto en el marco general, pero tampoco he sido capaz de encontrar ninguna campaña actual dirigida a combatir la violencia de género entre la juventud madrileña. Seguro que usted puede sacarme de mi error en el siguiente turno.</seg>
+          <seg>La última campaña que he conseguido encontrar fue la de hace ya más de dos años bajo el título de Se llama sumisión química y es delito. Desde entonces, nada y, por cierto, una campaña en la que estuvieron muy poco afortunados, ya que centraba su mensaje en términos de responsabilidad en la víctima y no en el agresor. Así que lo único bueno que hicieron fue acertar con el título de la campaña.</seg>
+          <seg>Pero, le diré más, en teoría, tienen en marcha un programa de atención a adolescentes víctimas de violencia de género. Y le digo en teoría porque este programa no parece reflejado en ningún sitio, salvo en la web de la Comunidad de Madrid, y aun existiendo, permítame que le diga que es extremadamente generoso denominarlo programa de atención, ya que consiste únicamente en una campaña que lanzaron hace diez años y una relación de tres teléfonos y un email de contacto, por cierto, uno de ellos de la Fundación ANAR, así que ni siquiera ustedes se encargan de atender a la totalidad de las mujeres jóvenes en esta situación ni a sus familias.</seg>
+          <seg>Creo que más allá de nuestras diferencias ideológicas, y siempre que uno no sea un negacionista, podemos coincidir en que la educación es el mejor instrumento para combatir la violencia de género. El año pasado, también por estas fechas, traje esta comisión esta misma pregunta y quería comprobar la evolución de los programas de prevención y sensibilización de la violencia de género en los centros educativos. Ya entonces denuncié que de las 4.740 acciones que ustedes planificaron para el año 2022, realizaron la friolera de 42. Era realmente difícil superar una gestión tan nefasta, pero sencillamente lo han conseguido. Según los datos de la intervención general de la Comunidad de Madrid, de las 4.740 acciones que ustedes presupuestaron el año pasado, han hecho 13, ¡13 de 4.740 programas! Se están superando sinceramente en su ineptitud. Con estos datos solo hay dos opciones posibles, o a ustedes la lucha contra la violencia de género no les importa nada en absoluto, o son ustedes más que unos pésimos gestores. ¿Están satisfechos con estos datos? Pues, tal y como yo lo veo, o se trata de incapacidad o se trata de irresponsabilidad. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u45">
+          <pb n="13994" />
+          <seg>Muchas gracias, señora Bonmati. Toma la palabra doña Patricia Reyes.</seg>
+        </u>
+        <u who="#directora-general-de-igualdad-reyes-rivera" ana="#guest #turno.duplica" xml:id="u46">
+          <pb n="13994" />
+          <seg>Muchas gracias, presidente. Lejos de entrar a los insultos que usted ha proferido, le voy a decir que lo que son una vergüenza son los discursos que hacen ustedes desde el Partido Socialista. El que ha hecho usted ahora mismo, que no entiendo de dónde salen todas esas acciones que dice que no se han realizado, le voy a explicar un poco. (Rumores.) Permítame, porque encima que tengo poco tiempo, le voy a explicar yo un poco todo lo que hacemos. Pero es una vergüenza el discurso que hace usted y el discurso que hace la ministra de su partido, la ministra del Partido Socialista, Ana Redondo, que el otro día dio una rueda de prensa diciendo que la Comunidad de Madrid ha desmantelado el sistema de asistencia a víctimas de violencia de género. Y discúlpeme, es una vergüenza, no por lo que hagamos nosotros, porque nos da un poco igual, es una vergüenza por el mensaje que lanzan ustedes a las víctimas de violencia de género diciéndoles que no tienen ningún recurso cuando es absolutamente falso.</seg>
+          <seg>Le voy a decir cómo trabajamos desde la Comunidad de Madrid. Trabajamos en dos ámbitos, por un lado, la prevención, y hacemos campañas, campañas que a ustedes no les gusta que hagamos nosotros, pues lo puedo entender, pero las vamos a seguir haciendo, porque nosotros creemos que funcionan y tenemos el respaldo de la sociedad civil que nos está diciendo que son buenas campañas. A usted no le gustan, porque siempre están con las mismas frases hechas: “se pone en el centro la víctima”. No sé, son todo frases de pancartas y yo creo que principalmente ese es el problema, porque los datos que hay actualmente nos preocupan muchísimo.</seg>
+          <seg>Llevamos cuatro años durante los que ha aumentado la violencia de género por discursos como el que tiene usted, que utilizan la igualdad y la violencia de género para lanzar los trastos a la cabeza al adversario político y lo que están haciendo es muy poco responsable, se lo digo de verdad, porque la Comunidad de Madrid durante estos últimos años ha aumentado los recursos en materia de violencia de género en las campañas de prevención.</seg>
+          <seg>Por supuesto, también la Consejería de Educación, la de Sanidad tienen planes específicos de educación afectivo-sexual. Nosotros contamos con un centro dependiente la Dirección General de Igualdad, siempre en colaboración con la Dirección General de la Juventud. Tenemos una unidad de atención integral y especializada para adolescentes víctimas de violencia contra la mujer en sus relaciones de pareja -creo que debería estudiar un poco los recursos que hay, porque parece que no tiene conocimiento-; este recurso atendió, desde mediados de 2023 hasta septiembre de 2024 a 182 adolescentes, todas ellas menores de 18 años. Tenemos cuatro centros para mujeres jóvenes con plazas residenciales; mujeres jóvenes que sufren violencia de género y también violencia intrafamiliar, porque a veces van unidos esos dos tipos de violencia. Son mujeres adolescentes que tienen graves problemas y que están mucho tiempo en estos centros, porque lo necesitan, porque son violencias antiguas que deben ser tratadas durante mucho tiempo.</seg>
+          <seg>Entre 2023 y 2024, en el espacio de tiempo que le decía, han sido atendidas en estos centros 86 jóvenes. Estamos trabajando -antes hablaba la directora general de Discapacidad, porque es verdad que dentro de nuestra consejería muchas áreas son transversales- en un nuevo centro específico para mujeres víctimas de violencia de género con discapacidad intelectual, que esto no lo tiene, yo creo, ninguna otra comunidad autónoma.</seg>
+          <seg>No puedo contarle con detalle todo lo que se trata, pero tenemos en la Comunidad de Madrid, porque la violencia sexual ha crecido entre los jóvenes de manera alarmante, tres centros de violencia sexual, que el otro día la ministra dio datos completamente erróneos. Tenemos el Cimascam, que es un centro de día que funciona desde el año 2019, que ha atendido en a un total de 300 mujeres menores de 25 años, en el espacio de tiempo que le decía. Tenemos un centro de crisis 24 horas para atender a estas víctimas que ha atendido en el mismo espacio de tiempo a un total de 149 mujeres menores de 25 años, y un nuevo centro que se acaba de poner en marcha, de crisis, 24 horas, también con plazas residenciales.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u47">
+          <pb n="13995" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#directora-general-de-igualdad-reyes-rivera" ana="#guest #turno.duplica" xml:id="u48">
+          <pb n="13995" />
+          <seg>Le diría también todas las mujeres jóvenes que son atendidas en el resto de la red de recursos, pero no tengo tiempo. Gracias.</seg>
+          <seg>El Sr. PRESIDENTE Muchas gracias, doña Patricia Reyes. Señora Bonmati, le queda un minuto veinticinco segundos. La Sra. BONMATI GARCÍA: Muy bien. En primer lugar, yo no la he insultado, simplemente... (Rumores.) No, no he dicho miente.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u49">
+          <pb n="13996" />
+          <seg>¡Por favor!</seg>
+        </u>
+        <u who="#bonmati-garcia" ana="#regular #turno.replica" xml:id="u50">
+          <pb n="13996" />
+          <seg>Simplemente la actitud de la gestión, no lo he personalizado, porque es algo que cuido especialmente en mis intervenciones, eso en primer lugar.</seg>
+          <seg>En segundo, se pregunta de dónde me saco los datos. Pues mire, se lo voy a decir concretamente de la página 987 de la Cuenta General de la Comunidad de Madrid, y puede acceder a ella a través de la página de la Intervención General. Lo digo por poner los detallitos.</seg>
+          <seg>Y ahora dice: no se desmantelan. No desmantelan ustedes las políticas, muy bien, el CIASI, el Centro de Atención Psicoterapéutica en Violencia Infantil y Adolescente está externalizado, y se encarga de llevarlo una ONG. El proyecto piloto de la Casa de los Niños está también externalizado y gestionado por otra ONG, y, por cierto, ambos proyectos financiados a cargo de los fondos europeos, esos a los que su partido político votó en contra de que llegaran a España, porque Pedro Sánchez es un rojo peligroso. El Cimascam, al que usted ha hecho alusión, Centro de Atención Integral a Mujeres Víctimas de Violencia Sexual está externalizado, y su gestión está a cargo, en este caso, de una fundación. Y lo mismo cabe decir de un sinfín de contratos, como el de promoción de la salud y prevención de las mujeres en situación de explotación sexual, del servicio de acompañamiento de las actuaciones sanitarias con mujeres víctimas de explotación sexual o los cursos para combatir este tipo de violencia. En definitiva, abandonen esa frivolidad tan peligrosa de su discurso. Muchas gracias. (Rumores).</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u51">
+          <pb n="13996" />
+          <seg>No se puede, señora directora. Muchas gracias, señora Bonmati. Señora directora, muchísimas gracias de nuevo por asistir a nuestra comisión y espero verla en otras próximas contestando como siempre. Para la siguiente pregunta pedimos de nuevo que tome asiento la directora general de Juventud. Y para formularla, tome asiento, señor Marcano. (Pausa.) Pasamos a la siguiente pregunta.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-6">
+        <head>PCOC-5014/2024 RGEP.20088. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Sara Bonmati García, diputada del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Qué medidas está llevando a cabo el Gobierno regional para combatir los mensajes de odio entre la población joven de la región? La pregunta la va a realizar don Juan José Marcando Dasilva como diputado del Grupo Parlamentario Socialista; cuando quiera, tome la palabra.</head>
+        <u who="#marcano-dasilva" ana="#regular #turno.intervencion" xml:id="u52">
+          <pb n="13996" />
+          <seg>Buenas tardes. Muchas gracias a todos y a todas por la bienvenida y la acogida. Diariamente asistimos a un constante bombardeo de mensajes que presentan a las personas inmigrantes como una amenaza para la sociedad. Especialmente estos mensajes se ceban con niños, con niñas, con jóvenes que se encuentran en especial situación de vulnerabilidad, puesto que no están acompañados por ningún progenitor ni por los tutores. También estos mensajes</seg>
+          <seg>se centran en las personas racializadas, contra personas del colectivo LGTBI, y se observa un aumento de los mensajes machistas; nos gustaría saber qué medidas está llevando a cabo el Gobierno regional, a través de la dirección general, para combatir los mensajes de odio entre la población de la región. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u53">
+          <pb n="13997" />
+          <seg>Muchas gracias, señor Marcano. Toma la palabra la señora Castilla.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u54">
+          <pb n="13997" />
+          <seg>Muchas gracias, presidente. Bienvenido, señoría, a la Comisión de Juventud. El Gobierno de la Comunidad de Madrid, como ya he explicado antes, trabaja para que cada persona pueda construir su proyecto de vida en libertad, porque lo que no vamos a consentir es que continúen tratando de dividirnos siempre entre víctimas y victimarios, los que odian y los odiados; es lo que hacen ustedes enfrentando a los hombres contra las mujeres, a los ricos con los pobres, a los jóvenes y los ancianos, a los heterosexuales y a los homosexuales, e incluso a los inmigrantes con los que no lo son, y en esto último coinciden ustedes con las señorías de Vox.</seg>
+          <seg>Ustedes para su proyecto político necesitan, en este caso, una juventud victimizada, es su forma de sentirse poderosos sobre lo supuestamente oprimidos, pero la realidad es muy distinta. Los jóvenes ni son ni quieren ser víctimas de nada ni de nadie. En este Gobierno apostamos por la persona y su intimidad, porque la vida se viva con respeto y valentía y porque en aquellos casos, en los que se cometan delitos contra otra persona esté siempre el Poder Judicial como garantía de igualdad ante la ley, y, por supuesto, la labor de las Fuerzas y Cuerpos de Seguridad del Estado, que trabajan día a día para protegernos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u55">
+          <pb n="13997" />
+          <seg>Gracias, señora Castilla. Tome la palabra, señor Marcano.</seg>
+        </u>
+        <u who="#marcano-dasilva" ana="#regular #turno.replica" xml:id="u56">
+          <pb n="13997" />
+          <seg>Muchas gracias, directora general, por responder o por no responder. Mire, la primera reflexión que yo quiero hacer es evidente, yo soy migrante, yo soy una persona inmigrante y yo no voy de víctima de nada, ni soy el problema de nadie, ni pretendo serlo. Pero, mire, si usted habla con cualquier psicólogo, le va a decir una cosa fundamental: para poder solucionar un problema el primer paso es reconocer que existe el problema, ese es el 50 por ciento de la solución de cualquier problema. Y no se trata de que exista un panorama zombi en la sociedad, se trata de tomarse en serio el trabajo de los observatorios y actuar ante la proliferación de mensajes de odio que vemos y oímos en todas partes; eso es innegable. La mayor parte de estos mensajes de odio se vierten en redes sociales y van dirigidos hacia menores de edad no acompañados, que recordemos son niños, niñas, jóvenes, en especial situación de vulnerabilidad, ya que no están protegidos ni por sus padres ni por tutores legales; estos mensajes van también contra personas del colectivo LGTBI, del que también formo parte, y ha habido también un aumento significativo de los mensajes machistas.</seg>
+          <seg>El Observatorio Español del Racismo y la Xenofobia advierte del alarmante aumento de este tipo de mensajes que envenenan la convivencia pacífica, impostan un discurso irreal de conflicto y ponen en la diana del odio a personas muy vulnerables. Por cierto, la Comunidad de Madrid debería</seg>
+          <seg>actualizar los datos del Observatorio de Migración, porque el último informe publicado, al menos el que he visto en la web, data del año 2021.</seg>
+          <seg>Varias organizaciones, a través de estudios e informes, alertan sobre el aumento y proliferación de mensajes de odio en general y, particularmente, hacia menores de edad migrantes en redes sociales. Se estima que más del 52 por ciento de los mensajes dirigidos a menores de edad migrantes contienen mensajes con lenguaje agresivos hacia ellos, por lo que nos gustaría saber qué acciones concretas se están llevando a cabo o se van a realizar desde esta dirección general para prevenir y combatir los mensajes de odio. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u57">
+          <pb n="13998" />
+          <seg>Gracias, señor Marcano. Toma la palabra la señora Castilla.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u58">
+          <pb n="13998" />
+          <seg>Muchas gracias, presidente. A pesar de que usted dice que no hablan de una situación zombi en la Comunidad de Madrid, sí que es una constante esta colectivización y esta lucha entre los vulnerables y los que no. Y la realidad es que esta región apuesta para que cada uno viva a su manera, sin meternos en las vidas íntimas de nadie, y la realidad en la calle es muy diferente. Justo, además, ahora, este sábado ha empezado la celebración de la Hispanidad, y se ve que en nuestras calles hay un mestizaje, que es la forma que nos hemos dado de vivir todos estos años. Somos personas que, efectivamente, venimos de distintos orígenes, religiones e ideologías, pero que nos une un mismo idioma a 600 millones de personas y así se está viendo en nuestras calles estos días.</seg>
+          <seg>Además, efectivamente, somos un Gobierno que integra, acoge y da oportunidades a todos los jóvenes en igualdad de oportunidades y, por supuesto, también a los menores que llegan huyendo de sus países en busca de una vida mejor. Pero usted está en otra cosa y en poner el dedo en esos menores, porque, en realidad, lo que no quieren es que estén en los municipios que ustedes gobiernan.</seg>
+          <seg>Y tiene gracia que venga precisamente alguien del Partido Socialista a hablar en esta comisión sobre mensajes de odio. Ustedes, que han estado meses buscando la fórmula precisa para amnistiar a los únicos en España que son xenófobos y racistas, prácticamente, no les queda nadie, que odie a España, sin amnistiar o indultar. Aunque la semana pasada descubrimos que su siguiente paso es darles una victoria en diferido a los que sí que eran victimarios sobre sus víctimas. El pacto por la ley de seguridad ciudadana con Bildu es un insulto a las Fuerzas y Cuerpos de Seguridad del Estado, que velan porque en España se cumpla la ley y el orden; es un insulto a los que velan porque esos mensajes de odio, de los que ustedes tanto se quejan, no proliferen. Mientras tanto, desde la Comunidad de Madrid defenderemos el Estado de derecho y el cumplimiento de nuestra Constitución como la verdadera base contra cualquier delito que pueda amenazar la libertad de los ciudadanos.</seg>
+          <seg>Y, dentro de nuestras competencias, lo que sí podemos hacer es enseñar desde el colegio este respeto hacia la ley que nos hemos dado, hacia las minorías y hacia uno mismo. Por eso, en este curso, se ha modificado el currículo de Geografía e Historia para introducir los siguientes contenidos, la libertad y la igualdad ante la ley; la protección de la infancia en España y en el mundo; el tráfico de personas y la esclavitud sexual; las violaciones como arma de guerra; el respeto a la mujer y a las</seg>
+          <seg>minorías y en el mundo; el narcotráfico y el crimen organizado; los delitos en las redes; el fanatismo; las sectas y el terrorismo; las mafias y las bandas juveniles violentas.</seg>
+          <seg>En fin, la formación de los jóvenes ha de ser integral, en el amor, empezando por el amor propio y en libertad, porque para ustedes se puede odiar pero con permiso de la izquierda. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u59">
+          <pb n="13999" />
+          <seg>Gracias, señora Castilla. Señor Marcano, tome la palabra.</seg>
+        </u>
+        <u who="#marcano-dasilva" ana="#regular #turno.replica" xml:id="u60">
+          <pb n="13999" />
+          <seg>Muchas gracias, señor presidente. La verdad es que no tenía el placer de conocerla; no la había escuchado, yo no sé qué tiene qué ver en esto la Ley de Amnistía, porque yo he circunscrito una pregunta muy concreta a su campo de actuación, por remontarnos, si nos empezamos a remontar, su partido no apoyó la Constitución esa de la que alardea ahora mismo usted, o sea, por empezar por ahí. (Rumores.) Yo he escuchado pacientemente. Si usted circunscribe su discurso a lo que se está tratando en esta comisión, seguro que hablamos de eso, pero, si usted quiere ir más allá políticamente o está haciendo puntos con su presidenta para lo que sea en el futuro, ahí me va a encontrar y de frente, ¿vale?</seg>
+          <seg>Luego, ya que no hay propuestas ni respuestas concreta a estos temas, vamos a ser propositivos, porque para eso venimos a esta comisión, a proponer cosas y a buscar soluciones a problemas que los hay, aunque nieguen la mayor, los hay existentes; por tanto, yo le pediría a esta dirección general que se activen campañas y programas en lo que nosotros estamos dispuestos a colaborar, y me imagino que aquí, salvo la gente de Vox, todos estaremos remando en la misma dirección, que vayan dirigidos a eliminar estos mensajes de odio, porque ocurre en la población, en el metro, en el Cercanías, en la calle, en el autobús, ocurren, ¡hay mensajes de odio! Le pediría también que en todas las instituciones se tomen acciones para combatir todos aquellos mensajes que tengan como motivación el racismo, la xenofobia, la islamofobia, el antisemitismo o mensajes contra las personas gitanas o contra el colectivo LGTBI, que siempre son los grupos más afectados por estos mensajes de odio.</seg>
+          <seg>Creo que también debemos apelar a la responsabilidad de las plataformas digitales para que mejoren sus mecanismos de retirada de contenidos, una propuesta en concreto, ya que menos de la mitad de los mensajes calificados como mensajes de odio acaban siendo borrados. Esto se traduce en que mucho odio sigue circulando libremente por las plataformas.</seg>
+          <seg>Para asegurar la inclusión social, la prosperidad y la convivencia pacífica de todos, porque de eso se trata, esto no va de tú más o yo menos, ni de tú odias más o yo odio menos. No, existe en la población un problema real que tiene que ver con los mensajes de odio.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u61">
+          <pb n="13999" />
+          <seg>Vaya terminando, por favor.</seg>
+        </u>
+        <u who="#marcano-dasilva" ana="#regular #turno.replica" xml:id="u62">
+          <pb n="13999" />
+          <seg>Acabo ya. Para proteger a la población en general de estos mensajes de odio, yo creo que debemos ponernos todos como servidores públicos al servicio de eso,</seg>
+          <seg>pero la Comunidad de Madrid, como Gobierno de todas y de todos los madrileños, debería estar en ello en general. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u63">
+          <pb n="14000" />
+          <seg>Gracias, señor Marcano. Pasamos a la siguiente pregunta.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-7">
+        <head>PCOC-5445/2024 RGEP.21264. Pregunta de Respuesta Oral en Comisión, a iniciativa de la Sra. D.ª Isabel Pérez Moñino-Aranda, diputada del Grupo Parlamentario Vox en Madrid, al Gobierno, con el siguiente objeto: ¿Qué políticas en materia de ocio juvenil está llevando a cabo el Gobierno de la Comunidad de Madrid? Adelante, señoría.</head>
+        <u who="#perez-monino-aranda" ana="#regular #turno.intervencion" xml:id="u64">
+          <pb n="14000" />
+          <seg>Muchas gracias, presidente. Buenas tardes, directora general. Desde el Grupo Parlamentario Vox le queremos preguntar qué políticas en materia de ocio juvenil está llevando a cabo el Gobierno de la Comunidad de Madrid. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u65">
+          <pb n="14000" />
+          <seg>Gracias, señora Pérez. Toma la palabra la directora general.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.intervencion" xml:id="u66">
+          <pb n="14000" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Como bien sabe, la Comunidad de Madrid está llena de alternativas de ocio donde la oferta cultural, gastronómica y de deporte es muy amplia. También contamos con la riqueza de nuestro patrimonio natural, con orografías muy diferentes y diversos pueblos con mucho encanto, es por ello por lo que desde la Comunidad de Madrid colaboramos en el fomento de las actividades ayudando a que sean más asequibles para los jóvenes y con programas de actividades propios a los que se suman los proyectos que se llevan a cabo desde los municipios de la región, con los que trabajamos de la mano y apoyamos. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u67">
+          <pb n="14000" />
+          <seg>Gracias, señora Castilla. Señora Pérez, tome la palabra.</seg>
+        </u>
+        <u who="#perez-monino-aranda" ana="#regular #turno.replica" xml:id="u68">
+          <pb n="14000" />
+          <seg>Gracias, directora general. Para preparar esta pregunta he accedido, para actualizar la información que ya tenía, a los contenidos de la página web de la Comunidad de Madrid, relativos a toda la información relacionada con las actividades de tiempo libre dirigidas a la población joven de nuestra región, y he encontrado tres cuestiones. Propuestas de ocio, que desde algunos ayuntamientos se ofrecen a la población joven de la Comunidad de Madrid, por ejemplo, actividades en Velilla de San Antonio, en Alcobendas, en Las Rozas de Madrid. Me sorprende que solo se refleje la programación de algunos municipios y que falten otros municipios. Por ejemplo, un joven de Leganés, que accede a la página de ocio de la Comunidad de Madrid, desconoce la oferta de ocio que hay en su municipio, porque no está reflejada en la página web. También he encontrado actividades ofrecidas a los centros educativos de la Comunidad de Madrid, así como actividades de ocio y tiempo libre en entidades privadas o promocionadas por asociaciones, como conciertos, rutas a caballo, etcétera.</seg>
+          <seg>La primera pregunta que me suscita todo esto es si es bueno o beneficioso que la Administración pública intervenga de forma tan directa en el ocio de los jóvenes de nuestra región. Si algún día la izquierda gobierna la Comunidad de Madrid, ustedes, señorías del Partido Popular, habrán dejado los mimbres para que esa intervención esté justificada, porque hoy ustedes también la están fomentando.</seg>
+          <seg>El Grupo Parlamentario Vox cree en los jóvenes, en su capacidad, en su esfuerzo, en su libertad, pero también en su responsabilidad, creemos en sus familias, en los valores y principios que les aportan, conforme a sus convicciones, sin necesidad de que un burócrata les diga lo que debe o no debe hacer. Nos preocupa más que puedan emanciparse y formar una familia, si lo desean, antes de que les den un bono para ir al cine a ver las películas de Almodóvar. Nos preocupa más que las Administraciones aborden los problemas de salud mental que actualmente sufre la población joven madrileña, antes de invitarles a consumir alcohol en las fiestas de partidos con responsabilidad de gobierno. Nos preocupa la soledad de esos padres que en la madrugada de los fines de semana está esperando que sus hijos vuelvan a casa de la fiesta de los bajos de Azca, sin haberse cruzado con esos que dicen que son tan españoles, como Abascal y que te dan una puñalada por un reloj. Nos preocupa, no tanto las actividades promocionadas con dinero público por las distintas concejalías de los distintos ayuntamientos de nuestro región, en las que el protagonista no es el joven, es el político de turno, que los jóvenes puedan elegir donde vivir, y que, vivan donde vivan, tengan acceso a unas instalaciones deportivas y adecuadas, que puedan disfrutar de entornos seguros y realizarse como personas libres, alejadas del adoctrinamiento cultural y el intervencionismo de la Administración pública.</seg>
+          <seg>La segunda pregunta que me suscita es por qué desde la Comunidad de Madrid, con el Carné Joven, se privilegia a unas empresas frente a otras y a unos ciudadanos frente a otros, que, cumpliendo los requisitos, no han realizado la burocracia exigida para obtener el Carné Joven, por falta de tiempo, o porque simplemente no quieren ceder sus datos personales a la Administración pública. ¿Por qué motivo, por ejemplo, se facilitan descuentos para espectáculos o museos determinados solo a jóvenes que tengan físicamente la tarjeta y no a todos los jóvenes de la región menores de 31 años y que cumplan los requisitos?</seg>
+          <seg>En Vox defendemos la libertad de cada persona, no creemos en los colectivos, confiamos en la juventud y el mejor regalo que se les puede dar es que se puedan realizar como personas, estudiar, formarse y encontrar un empleo que les permita disfrutar de sus hobbies, al margen de la intervención pública. Los jóvenes no necesitan saber, porque ya lo saben de sobra, que existe la posibilidad de viajar, de comer en restaurantes con sus amigos, o la posibilidad de ir a musicales o a teatros. Existen ya descuentos en distintos restaurantes, sin distinción de edad, y hay descuentos, que ya se ofrecen, en teatros, enseñando, por ejemplo, el DNI o el carné de estudiante.</seg>
+          <seg>Si ustedes quieren tener ese carnet para los jóvenes que lo soliciten debería estar centrado de forma mucho más importante, o así lo consideramos desde el Grupo Parlamentario Vox, en la formación; en el trabajo; en cómo funciona una nómina; en qué impuestos deben tener en cuenta en el día a día; en cómo pueden acceder a una vivienda; en conocer los transportes de que disponen para</seg>
+          <seg>moverse por la Comunidad de Madrid; en por qué no estar más centrados, por ejemplo, en favorecer el consumo en los locales de su barrio, de su municipio, en el comercio local, que acerquen al joven a sus vecinos.</seg>
+          <seg>En definitiva, un carné que sirva de contrapeso cultural a lo que ya tienen fuera de la Administración pública, que, lejos de ser transformadora, es seguidista de un sistema muy alejado de las familias, muy alejado de los proyectos comunes y más centrado en un individualismo mal entendido. La comunidad, la familia y el barrio es abandonada en estos carnés, que sirven a las élites y no a las necesidades de los jóvenes. Hay que pensar en ellos, de verdad, y siendo negativo el paternalismo público, si existe, al menos que no sea para premiar el actual sistema de trabajar solo para sobrevivir y no para formar una familia. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u69">
+          <pb n="14002" />
+          <seg>Muchas gracias, doña Isabel Pérez. Toma la palabra la señora Castilla.</seg>
+        </u>
+        <u who="#directora-general-de-juventud-castilla-rodriguez" ana="#guest #turno.duplica" xml:id="u70">
+          <pb n="14002" />
+          <seg>Muchas gracias, presidente. Gracias, señoría. Lo que usted entonces pretende es que no se fomente el ocio entre los jóvenes y eliminar una realidad que es evidente entre los jóvenes de la Comunidad de Madrid y de cualquier otra comunidad autónoma.</seg>
+          <seg>Es decir, efectivamente, en el Gobierno de la Comunidad de Madrid existen políticas específicas para jóvenes para los temas de los que usted ha hablado. Hay políticas específicas en empleo, hay políticas específicas de vivienda, hay políticas específicas en los servicios sociales, en discapacidad, en igualdad, y, luego, además, efectivamente, hay políticas específicas para fomentar el ocio, tanto en los colegios, para que jóvenes puedan descubrir alternativas de ocio, ya sea en materia de deporte, como cultural, que, a lo mejor, en sus casas no pueden disfrutar. Y, por supuesto, vamos a seguir disfrutando el Carné Joven, que viniendo de usted me sorprenden sus palabras, porque, es una colaboración público-privada, que lleva funcionando muchos años, y que funciona muy bien, sin dejar ninguna empresa fuera. El Carné Joven es un programa abierto a todas las empresas que quieran colaborar y que quieran ofrecer sus descuentos para todos los jóvenes de manera gratuita. No estamos colectivizando absolutamente nada ni se está premiando el individualismos frente a la familia, que son cosas que usted ha dicho, y que no son la realidad de un carné que ofrece: primero, alternativas culturales que, en Madrid son muchas, y que se aglutinan en un mismo carné para poder tener todas las ofertas en un mismo lugar, y, luego, además, una parte importante del programa del Carné Joven es que en todos los municipios haya algún local del municipio que oferte unos descuentos para los jóvenes de esos municipios. Si usted mira la lista de las ofertas que se ofrecen, verá que eso se hace por regiones y para que no todos los descuentos se queden en el centro de Madrid, que, evidentemente, hay muchos más que en el resto, pero siempre intentamos un equilibrio.</seg>
+          <seg>Efectivamente, creo que una cosa no quita a la otra, es decir, no vamos a dejar de fomentar los campos de voluntariado durante las campañas de verano para que los jóvenes puedan salir al extranjero a conocer otros lugares, igual que fomentamos que aquí, en la propia Comunidad de Madrid, se hagan también campos de voluntariado y que sean las entidades y los municipios los que también</seg>
+          <seg>formen sus proyectos de campos de voluntariado. Vamos a continuar fomentando los campamentos de verano para jóvenes entre 12 y 17 años. Vamos a continuar con el programa, que ya le he explicado, de las actividades que ofrecemos a los colegios para que puedan seguir yendo al cine, a ver obras de teatro, al ballet español de la Comunidad de Madrid. Todo eso forma parte de la vida de cada uno y desde la Administración pública tenemos que favorecer que los jóvenes puedan, primero, conocer todo lo que existe y, segundo, hacerlo de manera asequible.</seg>
+          <seg>También vamos a continuar colaborando con cultura para fomentar que no solo los jóvenes puedan entrar en el ocio, sino que sean los jóvenes los que puedan formar parte, en este caso, de Radar Joven, de los conciertos para dar la oportunidad a músicos emergentes que toquen en las salas en vivo de Madrid. Al igual que vamos a seguir fomentando los conciertos en las plazas, no solo del centro de Madrid sino de todos los municipios, como es Sesión Vermut.</seg>
+          <seg>Son muchas las políticas que tenemos para que se pueda disfrutar del ocio, ya sea en el centro; en los municipios, en las instalaciones que tenemos en el norte de la sierra de Madrid, nuestros albergues. Vamos también a seguir fomentando los locales de ensayo de Metrónomo, con diez salas - que le animo que vaya y las vea- para que los jóvenes que se quieran dedicar a la música puedan ensayar allí. Y vamos a seguir fomentando también la escuela pública de animación de la que usted no ha hablado, pero dentro de la Dirección General de Juventud se da formación no reglada formando a jóvenes, como monitores de ocio y tiempo libre y como coordinadores de ocio y tiempo libre, que es una salida maravillosa de empleo para todos los jóvenes que a la vez están estudiando. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u71">
+          <pb n="14003" />
+          <seg>Muchas gracias, directora general. Gracias por contestar a todas las preguntas y asistir, de nuevo, a la Comisión.</seg>
+          <seg>Pasamos al siguiente punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-8">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-juventud" ana="#chair #turno.intervencion" xml:id="u72">
+          <pb n="14003" />
+          <seg>(Pausa.) Pues, sin más, cerramos la sesión. Muchas gracias a todos.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 16 horas y 45 minutos).</note>
+      </div>
+    </body>
+  </text>
+</TEI>

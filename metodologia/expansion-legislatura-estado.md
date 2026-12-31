@@ -1574,3 +1574,39 @@ Investigación cátedras UCM con slug demasiado largo pendientes de
 acortar. Traducción al inglés: al final, tras descarga y etiquetado
 completos (73 sesiones con `-en.xml` ya existente; decisión de Rojo
 del 2026-12-29 17:07 CET).
+
+## Tanda 43 (2026-12-31 11:59 CET, revisión adelantada a petición de Rojo)
+
+El bucle relanzado en la tanda 42 murió con el reemplazo de la VM
+(11:03 CET), sin procesos vivos al revisar; descarga ya completa
+(1.056/1.056 fichas, 974 PDF, 80 sin transcripción, 2 errores
+declarados). Relanzado de forma reanudable y sin traducción a las
+11:15 CET (`setsid nohup`): bucle vivo durante toda la revisión,
+saltando las sesiones completas y procesando las pendientes desde el
+Diario 166. Interrupciones acumuladas: 39.
+
+Integrada la tanda 43: 136 sesiones (Diarios 166-296 con huecos en
+tres bloques, más las 7 de la Comisión de Investigación cátedras UCM
+—Diarios 308, 345, 357, 378, 390, 411 y 422— procesadas con slug
+corto `comision-de-investigacion-catedras-ucm` porque el slug completo
+superaba el límite de nombre de fichero, Errno 36), solo ligero en
+`ejemplo-tei/<organo>/<año>/` (TEI, -meta, .registry; derivados
+pesados .ana/.conllu/.vert en local para release por órgano). Raíz
+reconstruida con `--incluir-organos` y validada RNG: **880 sesiones**
+(49 Sanidad + 831 resto), 79.770 turnos, 979 personas, 0 @who sin
+registro. Base de datos partida regenerada: 880 sesiones, 82
+particiones.
+
+Denominador corregido: el CSV de sesiones tiene 833 filas pero 2
+duplicadas (Diarios 23 y 253), así que las sesiones únicas con Diario
+fuera de Sanidad son 831, y el total único es 880 (831 + 49 Sanidad),
+no 882. Con esta tanda quedan procesadas e integradas las 880: el
+etiquetado de la legislatura está completo salvo el Diario 672 de
+Sanidad, declarado no descargable (49/50 en Sanidad). El bucle sigue
+vivo terminando la pasada de verificación (saltando completas); al
+llegar al final escribirá FIN en `expansion.log`. Aviso pendiente en
+la raíz: `@vicepresidente-tercero` genérico usado en 8 órganos, casi
+seguro personas distintas; renombrar en el conversor antes de dar por
+bueno el registro. Traducción al inglés: fase final, tras descarga y
+etiquetado completos (73 sesiones con `-en.xml` ya existente;
+decisión de Rojo del 2026-12-29 17:07 CET).

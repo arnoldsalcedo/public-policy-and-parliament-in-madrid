@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ParlaMint-ES-MAD_2024-05-21-comision-de-digitalizacion-241" xml:lang="es" ana="#parla.sitting">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="es">Diario de Sesiones núm. 241, Comisión de Digitalización, 2024-05-21 (XIII Legislatura) — codificación TEI Parla-CLARIN</title>
+        <title type="sub" xml:lang="es">Asamblea de Madrid, Comisión de Digitalización</title>
+        <meeting ana="#parla.sitting" corresp="#asamblea-madrid" xml:lang="es">Sesión de la Comisión de Digitalización, 2024-05-21</meeting>
+        <meeting ana="#parla.term" corresp="#asamblea-madrid" n="XIII" xml:lang="es">XIII Legislatura</meeting>
+      </titleStmt>
+      <editionStmt>
+        <edition>1.0</edition>
+      </editionStmt>
+      <extent>
+        <measure unit="speeches" quantity="22" xml:lang="es">22 intervenciones</measure>
+        <measure unit="words" quantity="3768" xml:lang="es">3768 palabras</measure>
+      </extent>
+      <publicationStmt>
+        <publisher xml:lang="es">
+          <orgName xml:lang="es">Public Policy and Parliament in Madrid</orgName>
+        </publisher>
+        <idno type="URI">https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid</idno>
+        <availability status="free">
+          <licence>http://creativecommons.org/licenses/by/4.0/</licence>
+          <p xml:lang="es">Texto oficial del Diario de Sesiones de la Asamblea de Madrid; codificación TEI según Parla-CLARIN/ParlaMint, licencia CC BY 4.0 con atribución.</p>
+        </availability>
+        <date when="2026-12-31">2026-12-31</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title xml:lang="es">Diario de Sesiones de la Asamblea de Madrid núm. 241</title>
+          <publisher xml:lang="es">
+            <orgName xml:lang="es">Asamblea de Madrid</orgName>
+          </publisher>
+          <idno type="URI">https://mediateca.asambleamadrid.es/</idno>
+          <date when="2024-05-21">2024-05-21</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p xml:lang="es">Componente de sesión TEI válido contra ParlaMint-TEI.rng. Un debateSection por punto del orden del día y un u por turno literal, con @who enlazando a la persona y @ana con su rol (#chair presidencia, #guest compareciente, #regular resto) y su tipo de turno según la secuencia de pregunta oral (#turno.intervencion formulación/respuesta y presidencia, #turno.replica turnos posteriores de quien pregunta, #turno.duplica turnos posteriores de quien comparece). Las listas de personas y organizaciones van en la cabecera de la raíz teiCorpus, no en el componente, según ParlaMint. La grabación de la mediateca consta en sourceDesc/recordingStmt; un turno solo lleva @source con start= cuando su tiempo de inicio está verificado (--tiempos-turnos), nunca estimado.</p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0">
+          <tagUsage gi="TEI" occurs="1">TEI</tagUsage>
+          <tagUsage gi="availability" occurs="1">availability</tagUsage>
+          <tagUsage gi="bibl" occurs="1">bibl</tagUsage>
+          <tagUsage gi="body" occurs="1">body</tagUsage>
+          <tagUsage gi="change" occurs="1">change</tagUsage>
+          <tagUsage gi="date" occurs="3">date</tagUsage>
+          <tagUsage gi="div" occurs="4">div</tagUsage>
+          <tagUsage gi="edition" occurs="1">edition</tagUsage>
+          <tagUsage gi="editionStmt" occurs="1">editionStmt</tagUsage>
+          <tagUsage gi="encodingDesc" occurs="1">encodingDesc</tagUsage>
+          <tagUsage gi="extent" occurs="1">extent</tagUsage>
+          <tagUsage gi="fileDesc" occurs="1">fileDesc</tagUsage>
+          <tagUsage gi="head" occurs="4">head</tagUsage>
+          <tagUsage gi="idno" occurs="2">idno</tagUsage>
+          <tagUsage gi="licence" occurs="1">licence</tagUsage>
+          <tagUsage gi="measure" occurs="2">measure</tagUsage>
+          <tagUsage gi="meeting" occurs="2">meeting</tagUsage>
+          <tagUsage gi="name" occurs="2">name</tagUsage>
+          <tagUsage gi="namespace" occurs="1">namespace</tagUsage>
+          <tagUsage gi="note" occurs="2">note</tagUsage>
+          <tagUsage gi="orgName" occurs="2">orgName</tagUsage>
+          <tagUsage gi="p" occurs="2">p</tagUsage>
+          <tagUsage gi="pb" occurs="18">pb</tagUsage>
+          <tagUsage gi="profileDesc" occurs="1">profileDesc</tagUsage>
+          <tagUsage gi="projectDesc" occurs="1">projectDesc</tagUsage>
+          <tagUsage gi="publicationStmt" occurs="1">publicationStmt</tagUsage>
+          <tagUsage gi="publisher" occurs="2">publisher</tagUsage>
+          <tagUsage gi="revisionDesc" occurs="1">revisionDesc</tagUsage>
+          <tagUsage gi="seg" occurs="46">seg</tagUsage>
+          <tagUsage gi="setting" occurs="1">setting</tagUsage>
+          <tagUsage gi="settingDesc" occurs="1">settingDesc</tagUsage>
+          <tagUsage gi="sourceDesc" occurs="1">sourceDesc</tagUsage>
+          <tagUsage gi="tagUsage" occurs="39">tagUsage</tagUsage>
+          <tagUsage gi="tagsDecl" occurs="1">tagsDecl</tagUsage>
+          <tagUsage gi="teiHeader" occurs="1">teiHeader</tagUsage>
+          <tagUsage gi="text" occurs="1">text</tagUsage>
+          <tagUsage gi="title" occurs="3">title</tagUsage>
+          <tagUsage gi="titleStmt" occurs="1">titleStmt</tagUsage>
+          <tagUsage gi="u" occurs="22">u</tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <settingDesc>
+        <setting>
+          <name type="parliament" xml:lang="es">Asamblea de Madrid</name>
+          <name type="committee" xml:lang="es">Comisión de Digitalización</name>
+          <date when="2024-05-21">2024-05-21</date>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-31">Conversión del Diario a TEI con convertir_diario_tei.py; tipo de turno (intervención/réplica/dúplica) codificado en @ana según la secuencia de pregunta oral; encabezados de compareciente con cargo largo reconocidos aunque se partan entre líneas, ruegos y preguntas en sección propia y pie editorial fuera del texto, sin tocar el texto literal; grabación de la mediateca en recordingStmt y alineación por turno solo con tiempos verificados; validado contra ParlaMint-TEI.rng.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text ana="#parla.sitting" xml:lang="es">
+    <body>
+      <div type="debateSection" xml:id="debate-1">
+        <head>Apertura y orden del día</head>
+        <note type="transcriber">(Se abre la sesión a las 10 horas y 34 minutos).</note>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u1">
+          <seg>Señorías, buenos días. Damos comienzo a la sesión de la Comisión de Digitalización del día de hoy. Como cuestión preliminar, solicito a los grupos que, conforme al Reglamento, comuniquen las sustituciones de diputados para esta sesión. ¿Por Vox? (Pausa.) ¿Partido Socialista?</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u2">
+          <seg>Sí, mi compañera Tatiana sustituye a Cepeda.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u3">
+          <seg>¿Más Madrid? (Pausa.) ¿Partido Popular? (Pausa.) Gracias, señorías. Como cuestión preliminar segunda, de conformidad con el artículo 107.3 del Reglamento de la Asamblea, por parte del Grupo Parlamentario Vox en Madrid se ha formalizado ante los servicios de la Cámara, con fecha 9 de mayo, la solicitud de la retirada de la PCOC 1418/24 y de la PCOC 1890/24, lo cual comporta el decaimiento de la iniciativa sin ulteriores trámites. Por consiguiente, el orden del día, a raíz de dichos cambios, quedaría numerado del modo siguiente: punto 1, la PCOC 1348/24; punto 2, la PCOC 1743/24, y en el punto 3 tendríamos los ruegos y preguntas. De conformidad con lo previsto por los artículos 122 y 123 del Reglamento de la Asamblea, pregunto: ¿toma conocimiento y asiente la comisión esta modificación? (Pausa.) Pues pasamos al primer punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-2">
+        <head>PCOC-1348/2024 RGEP.4448. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Santiago José Rivero Cruz, diputado del Grupo Parlamentario Socialista, al Gobierno, con el siguiente objeto: ¿Cómo valora las actuaciones de apoyo a entidades locales en materia de modernización, innovación y transformación digital que se están llevando a cabo desde la Consejería de Digitalización? La Consejería de Digitalización comunicó a los servicios de la Cámara el pasado 14 de mayo que esta PCOC será respondida por el director general de Estrategia Digital, don Ignacio Azorín González, a quien le agradecemos su presencia, damos la bienvenida y solicitamos que se incorpore a la mesa. Del referido escrito ha tenido conocimiento la Mesa de la comisión, en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La pregunta será tramitada de conformidad con lo establecido en el artículo 196.1 del Reglamento, y la iniciativa corresponde al señor Rivero Cruz, del Grupo Parlamentario Socialista, que tiene la palabra para formular la pregunta.</head>
+        <u who="#rivero-cruz" ana="#regular #turno.intervencion" xml:id="u4">
+          <seg>Muchas gracias, señor presidente. Señor director general, gracias por acompañarnos de nuevo en la comisión. La pregunta que le vamos a plantear hoy sigue a otra que le planteábamos hace algunas comisiones en relación con el soporte y la estrategia que está siguiendo la Consejería de Digitalización en apoyo a las entidades locales, sobre todo a las que tienen menos recursos y menos población. Ustedes enviaron el día 12 de diciembre una encuesta a los municipios para saber las necesidades que tenían en materia de digitalización y demás. En esa encuesta ustedes pautaban cuatro apartados en los que se iba a estructurar ese estudio que estaban haciendo, o que iban a hacer, desde la consejería: primero, un análisis de la situación; luego, un diagnóstico; un diseño del nuevo</seg>
+          <seg>modelo de servicio y, por último, el nuevo Plan de Acción de Digitalización para Entidades Locales. A mí me gustaría saber, primero, en qué punto se encuentra este proceso. Entiendo que los ayuntamientos ya respondieron a esta encuesta, y me gustaría saber también cuántos ayuntamientos respondieron; si respondieron todos, o si falta alguno por hacerlo.</seg>
+          <seg>Por otra parte, sabemos que los ordenadores que ustedes proporcionaron a las entidades locales han llegado ya, pero en la pregunta que le hice, también sobre este tema, solicitaba saber si, más allá de los equipos, iban ustedes a proporcionar otra serie de servicios que son muy apreciados por los ayuntamientos, como puede ser ayuda a la digitalización del padrón, de los trámites para llegar a una Administración más digital y, también, por supuesto, formación a los vecinos y a las vecinas para que puedan utilizar los trámites, porque de nada sirve tener una Administración electrónica excelente sin que exista formación en estos municipios, sobre todo municipios pequeños, municipios rurales, donde la edad media es bastante elevada y, por tanto, la educación digital de los vecinos es más baja que la de una persona que haya nacido en un entorno digital. Me gustaría saber si están haciendo también algo a este respecto. Creo que en la pregunta me comentó que estos ordenadores venían por fondos europeos; si no es así, ¿me lo puede indicar? Y, más allá de estos ordenadores, me gustaría también saber qué va a aportar el Gobierno de la Comunidad de Madrid de fondos propios, no de fondos europeos, es decir, qué va a aportar el Gobierno de la Comunidad de Madrid, la Consejería de Digitalización, para lograr todos estos objetivos que se planteaban en esta encuesta y en el futuro plan, que entiendo que todavía no tienen hecho. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u5">
+          <pb n="10935" />
+          <seg>Muchas gracias, señor Rivero. Tiene la palabra el señor representante del Gobierno.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u6">
+          <pb n="10935" />
+          <seg>Buenos días a todos. Señoría, dudaba, a la hora de enfocar esta pregunta, si la valoración del apoyo a las entidades locales en materia de modernización, innovación y transformación digital abarcaba la transformación que depende del Estado y del ministerio del señor Escrivá o la que depende del Gobierno de la Comunidad de Madrid. Si hablamos de la que depende del Gobierno de la presidenta Isabel Díaz Ayuso, la modernización y transformación de los municipios no va como una moto, va como un cohete, pero un cohete de los buenos, un USAF X-15, que va a seis veces la velocidad del sonido, con motores XRL- 99; así que la valoramos positivamente.</seg>
+          <seg>Como sabrán, y como ha indicado su señoría, hay varias encuestas. Respecto a la que usted hace referencia, hemos hablado con 141 municipios, de 144, de menos de 20.000 habitantes, para entender sus necesidades, que luego hemos complementado con las visitas que ha hecho el consejero puntualmente a más de 90 municipios, y con estas consultorías realizadas, con ese diagnóstico que hemos hecho y con el análisis de Madrid Digital, que también se comentó, estamos en disposición de presentar esa estrategia para la transformación digital de los municipios.</seg>
+          <seg>Los objetivos, clarísimos: establecer la hoja de ruta para la puesta en marcha del nuevo modelo de servicios, disponer de un modelo racional y sostenible de Administración local e identificar y</seg>
+          <seg>definir los recursos necesarios para llevar a cabo el modelo. Con esto, ahora disponemos de un mapa de servicios prestados, ejes tractores y, sobre todo, gobernanza e instrumentalización del modelo de servicios a prestar a dichas entidades locales de menos de 20.000 habitantes.</seg>
+          <seg>El plan, que comunicaremos a la mayor brevedad posible, lo estamos enfocando alrededor de los siguientes ejes: plataforma de Administración electrónica, herramientas de gestión municipal básica, infraestructuras de red, ciberseguridad, puestos de trabajo, integración con herramientas corporativas y, por supuesto, formación y comunicación.</seg>
+          <seg>Estos meses, desde que lanzamos las encuestas y la consultoría, los hemos dedicado a conocer las actuaciones que debemos poner en marcha y que podemos absorber y sostener presupuestariamente con fondos propios. Desde la dirección general seguiremos gestionando esa relación con los municipios, estableciendo su estrategia y apoyando operativamente los servicios, que se proveerán desde Madrid Digital o mediante otros vehículos según el tipo de proyecto. Algunos elementos de dicho plan ya los hemos empezado a pilotar, como son los componentes de digitalización de archivo, donde estamos, por ejemplo, ensayando el visor y la implementación de IDentifica.</seg>
+          <seg>He de decir, aunque hoy no está aquí el señor Cepeda, que los cursos, que el otro día tachaba de humo, hoy son relevantes. Efectivamente, estamos haciendo cursos para la tramitación en línea de la población adulta para que en esta transición nadie se quede atrás, porque la máxima de este Gobierno y, por ende, de la presidenta Isabel Díaz Ayuso, es esa, que nadie se quede atrás.</seg>
+          <seg>Y, en cuanto a su duda, los ordenadores vienen de fondos propios, por supuesto. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u7">
+          <pb n="10936" />
+          <seg>Muchas gracias al representante del Gobierno. Señor Rivero, tiene la palabra; dos minutos y diez segundos le quedan.</seg>
+        </u>
+        <u who="#rivero-cruz" ana="#regular #turno.replica" xml:id="u8">
+          <pb n="10936" />
+          <seg>Muchas gracias, director general. Entenderá que, cuando el Gobierno de la Comunidad de Madrid lleva treinta años sacando planes en diversas áreas que nunca se ejecutan, que nunca se evalúan, tengamos la sensación de que a veces los planes que ustedes sacan son humo. Yo no dudo de su profesionalidad, de lo que creo he dejado constancia en varias comisiones, pero también entenderá que, si a ese cohete que usted dice que va tan bien no le ponen el combustible necesario, poco va a despegar, y ese combustible en política se llama presupuesto, ese combustible en política se llama dinero, dinero que pagan los ciudadanos y, por tanto, que tiene que revertir, evidentemente, en la ciudadanía. Esa es una de las preguntas que yo le he hecho.</seg>
+          <seg>Respecto a la duda que ha comentado al principio, aquí estamos en la Comunidad de Madrid. Mis compañeros en el Congreso harán las preguntas que consideren pertinentes al Gobierno, y ustedes, como grupo político, tienen también la oportunidad de hacerlo, pero, como he dicho en muchas ocasiones, a mí me eligen los ciudadanos de la Comunidad de Madrid y, por tanto, yo me ocupo de lo que hace el Gobierno de la Comunidad de Madrid.</seg>
+          <seg>En segundo lugar, me gustaría saber cuánto han presupuestado para este plan que van a sacar próximamente, por lo que le decía, porque sin el combustible necesario el plan va a fallar. ¿Este plan estaba previsto en los presupuestos que ustedes presentaron en diciembre, o tienen que hacer movimientos? Lo pregunto porque no lo sé.</seg>
+          <seg>Por último, me gustaría que, si pudiera, nos diera alguna fecha. Tampoco tiene que ser una fecha exacta, pero nos quedan un par de meses, o tres contando el verano. ¿Cuándo tienen previsto presentar este plan y cuándo tienen previsto empezar a ejecutarlo? Lo pregunto porque, dentro de que su consejería es nueva en el Gobierno de la Comunidad de Madrid, llevamos ya prácticamente un año de legislatura -el tiempo pasa rápido en política- y, como oposición, vamos a exigir que se empiecen a ver resultados. Creo que como grupo político hemos sido responsables y le hemos dado a esta consejería el margen suficiente para que empiece a desarrollar proyectos, pero ya estamos en una etapa en la que, si no se empiezan a ejecutar los proyectos y a ver resultados, comprenderá usted que los programas nos parezcan humo. Muchas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u9">
+          <pb n="10937" />
+          <seg>Gracias, señoría. Para el cierre de turno tiene la palabra el señor representante del Gobierno.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u10">
+          <pb n="10937" />
+          <seg>Los resultados son que solo hay tres comunidades autónomas que igualen o superen ligeramente el PIB per cápita de la Unión Europea, que son Madrid, País Vasco y Navarra. En el resto de regiones españoles la renta por habitante es muy inferior a esa media. Es decir, creo que la Comunidad de Madrid se está entregando en los nueve meses que llevamos.</seg>
+          <seg>En cuanto a toda la parte de comunicación del plan y demás, lo vamos a poner a su disposición en cuanto esté. Ahora estamos viendo cómo estructurarlo y cómo instrumentalizarlo; me refiero a que, identificadas las necesidades, ahora tenemos que saber: ¿vamos a poner en marcha una oficina técnica que monte unos acuerdos marco a los que se puedan adherir los ayuntamientos? ¿Vamos, una vez identificadas estas necesidades, a salir por procedimientos abiertos? Hemos identificado esos escenarios, que ahora están en la mesa de la consejería, para decidir y ponerlos en marcha.</seg>
+          <seg>Presupuestariamente, como comentaba usted, no estaban pintados inicialmente en el presupuesto que se dibujó en julio del año pasado. Ahora, lo que sí hay es presupuesto para poner en marcha la primera fase de ese plan; es decir, estamos viendo un plan, que se comunicará cuando corresponda, a varios años vista, y cuyas acciones pintadas para este año sí se pueden ejecutar con fondos propios tal y como está configurado el presupuesto. Y creo que no habrá más dudas, porque ha estado bastante claro. Muchísimas gracias. Cualquier cosa, estoy abierto a más.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u11">
+          <pb n="10937" />
+          <seg>Muchas gracias, señor director general. Concluida la tramitación de la pregunta pasamos al segundo punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-3">
+        <head>PCOC-1743/2024 RGEP.5750. Pregunta de Respuesta Oral en Comisión, a iniciativa del Sr. D. Pablo Gómez Perpinyà, diputado del Grupo Parlamentario Más Madrid, al Gobierno, con el siguiente objeto: ¿Qué políticas pondrá en marcha el Gobierno en 2024 haciendo uso de herramientas de Inteligencia Artificial? La Consejería de Digitalización, en la comunicación a la que hice referencia en el punto previo, trasladó a los servicios de la Cámara que esta PCOC será respondida asimismo por el director general de Estrategia Digital, don Ignacio Azorín González; del referido escrito ha dado conocimiento la Mesa de la comisión, en cumplimiento de lo previsto por el artículo 196.2 del Reglamento. La pregunta se tramitará de conformidad con lo establecido por el artículo 196.1 del Reglamento. La iniciativa corresponde al señor Gómez Perpinyà, del Grupo Parlamentario Más Madrid; consecuentemente, señor Gómez, para la formulación de la pregunta tiene la palabra.</head>
+        <u who="#gomez-perpinya" ana="#regular #turno.intervencion" xml:id="u12">
+          <pb n="10938" />
+          <seg>Muchas gracias, señor presidente. Buenos días, señor director general. Soy consciente de que es la segunda vez que pregunto por este tema en los últimos meses, pero ya le adelanto que no tengo intención de que sea la última, y me consta que no tendrá inconveniente. Entre la última pregunta que le hice y esta pregunta, OpenAI ha lanzado GPT-40, que incorpora procesamiento intermodal y multiplica las aplicaciones de esa tecnología. Eso significa que, aunque ya sabíamos que esto va rápido, va muy rápido, y, sin embargo, en el caso del Gobierno de la Comunidad de Madrid estamos asistiendo a un ritmo trotón -no quiero que nadie se enfade-. Vemos un poquito de escasez en la ambición, y no lo entendemos. Me niego a pensar que ustedes no hayan avanzado en nada. Yo les veo a ustedes cuando vienen aquí, a la comisión, y, la verdad, tengo que reconocer que les considero gente aplicada, si bien también tengo que decir que gente que trabaja para un gobierno equivocado, pero no les veo mano sobre mano; sin embargo, lo único que trasciende son una serie de anuncios enlatados en los que Ayuso anuncia la creación de oficinas, institutos y demás estructuras que llevan el subtítulo de inteligencia artificial, pero que, al poco tiempo, desaparecen como si fueran vapor de agua. No voy a decir humo, porque ya digo que no quiero que nadie se moleste, pero es verdad que la sensación, señor director general, es un poco confusa. ¿Qué diferencia hay entre el anuncio del 12 de abril de creación de una oficina para impulsar la inteligencia artificial y el anuncio del instituto de inteligencia artificial el 27 de septiembre, que volvió a ser anunciado el 19 de abril? Yo quiero pensar que no es mala fe, sino simplemente improvisación, pero me interesa saber qué hay más allá de esos anuncios enlatados que venden modernidad, pero modernidad de AliExpress. La pregunta es bien sencilla: más allá de la escenificación política, que entiendo perfectamente, ¿qué políticas va a poner en marcha el Gobierno en 2024 haciendo usos de las herramientas de inteligencia artificial? Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u13">
+          <pb n="10938" />
+          <seg>Gracias, señoría. Tiene la palabra para responder el señor director general.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.intervencion" xml:id="u14">
+          <pb n="10938" />
+          <seg>Muchísimas gracias. Ritmo trotón, trotón, tampoco. Yo creo que somos la comunidad líder en cuanto a la aplicación de la inteligencia artificial y voy a dar datos concretos para despejar cualquier duda. Primero, ya se ha</seg>
+          <seg>anunciado que se ha estado trabajando en unas líneas de subvención para casos de uso de inteligencia artificial para las pymes de toda la cadena de valor industrial. Creo que ese es un valor, y estamos hablando de 7,6 millones de euros que pondrá a disposición de las pymes madrileñas la Comunidad de Madrid. Por supuesto, esto irá acompañado de una cantidad para ayudas a pymes para la formación de sus empleados en el uso de la IA en entornos industriales, y en formación estamos hablando de 2,2 millones. Y luego, por supuesto, esto acompañado de un convenio con IndesIA, que es una asociación de inteligencia artificial en la que se está trabajando. Esto va a permitir que las pymes industriales de Madrid puedan disponer e implementar casos de uso, es decir, tangibilizar, digamos, la revolución que supone la inteligencia artificial, que después de internet es la gran revolución que está en marcha; por tanto, es algo muy concreto que la comunidad va a poner a disposición de las pymes madrileñas.</seg>
+          <seg>Por otro lado, estamos hablando de varias iniciativas, porque se puso también en marcha el clúster de inteligencia artificial, como han podido ver en medios de comunicación, y ahí ya hemos visto que el objetivo es dinamizar y traccionar todo lo que es el sistema de IA juntando a las empresas grandes con las empresas pequeñitas para resolver retos que comparte la Administración. A través del modelo recogido en el convenio, que está publicado en el Portal de Transparencia, que es un modelo de hackathon, se presentan esos retos para que los resuelvan las empresas madrileñas en aplicaciones de inteligencia artificial. Y luego, por supuesto, está la oficina técnica que comentaba usted anteriormente; esa oficina técnica viene a ser la gobernanza del dato para tener ese dato de calidad debidamente etiquetado y que sea seguro, capta los casos de uso que tiene cada consejería en cuanto a inteligencia artificial y evalúa su beneficio y el esfuerzo que suponen para luego lanzarlos en un entorno de preproducción, o sea, lo que se llama una landing zone, para ver si son efectivos, si no son efectivos, y, si lo son y demuestran ese beneficio y, como decía antes, ese dato está gobernado y seguro, desplegarlo en la comunidad.</seg>
+          <seg>Yo creo que son tres propuestas muy concretas, tres propuestas que ya están en marcha, y tres propuestas que ya están aquí, por lo que están entregando ya valor. Así que yo diría que no es una modernidad de AliExpress, si no volvería a mi cohete X-15 con motores XLR-99. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u15">
+          <pb n="10939" />
+          <seg>Muchas gracias, señor director general. Tiene la palabra el señor Gómez Perpinyà por dos minutos y treinta segundos.</seg>
+        </u>
+        <u who="#gomez-perpinya" ana="#regular #turno.replica" xml:id="u16">
+          <pb n="10939" />
+          <seg>Gracias, señor director general. Valoro su amor propio; es indudable que, si uno no habla bien de lo que uno hace, nadie lo va a hacer, y eso está bien; sin embargo, me llama poderosamente la atención que la primera función anunciada de esta oficina de inteligencia artificial -lo digo por los propios documentos a los que hemos podido tener acceso- sea precisamente definir cuál va a ser su propia estrategia. Lo normal en cualquier Administración pública es que el Gobierno defina un rumbo y que el resto de los organismos subordinados lo desarrollen. El Gobierno no puede subcontratar su posición institucional, que es precisamente la de gobernar, porque si no alguien podría pensar que el Gobierno no sabe hacia dónde tenemos que ir. Del mismo modo, un clúster de IA -y nosotros no estamos en desacuerdo con el modelo y lo hemos defendido en otros casos- no puede sustituir a la acción gubernamental, que debe ser la que defina, como digo, el horizonte.</seg>
+          <seg>Luego, efectivamente, vayan ustedes a buscar el apoyo del sector privado, pidan ideas, promuevan sinergias, pero sin olvidarse, como usted bien ha dicho, de las pequeñas y de las medianas empresas. Yo me alegro de las subvenciones que ha anunciado en el día de hoy, pero las pequeñas y las medianas empresas no son Microsoft, IBM o la mayor parte de las empresas que protagonizaron las mesas del debate de la primera sesión pública que tuvo aquel clúster; no son esas empresas las que representan la realidad de la mayor parte de las empresas de la Comunidad de Madrid, por más que estas compañías -y lo entiendo, y no se lo critico en este sentido- resulten más vistosas para el Gobierno a la hora de presentar su proyecto.</seg>
+          <seg>El Consejo de Ministros aprobó la semana pasada, como bien sabrán, la estrategia de inteligencia artificial 2024, que incluye cifras de inversión asociadas a cada una de las ocho líneas de trabajo que recoge. Yo creo que es un hito importante, y no para el Gobierno de España solamente, sino para todas las Administraciones interesadas en implementar tecnología de inteligencia artificial. El consejero de Digitalización de la Comunidad de Madrid únicamente se ha detenido en este hecho para señalar lo siguiente respecto a una de las medidas previstas: “El Gobierno intervencionista aumenta su obsesión con Madrid. Las empresas son libres de ubicarse donde consideren, según sus criterios”. Yo creo que es inquietante -y con esto voy terminando- que el Gobierno de la primera región económica del país, como usted bien ha dicho antes, y sede de la mayor parte de los centros de datos, en lugar de dar un paso al frente e intentar liderar el cambio hacia modelos más sostenibles, se limite a venderlo como una amenaza. A mí me gustaría creer que el Gobierno de la Comunidad de Madrid va a reflexionar -y termino ya, señor presidente, que sé que me he pasado del tiempo- e intentar, en la medida de lo posible, poner las diferencias políticas al margen y cooperar con el Estado, al menos en un asunto que va a ser decisivo para saber si la Comunidad de Madrid va a poner liderar esta carrera en los próximos años. Gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u17">
+          <pb n="10940" />
+          <seg>Gracias, señoría. Tiene el turno para contestar el señor representante del Gobierno.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u18">
+          <pb n="10940" />
+          <seg>Muchísimas gracias, señoría. Haciendo alusión a lo que comentaba, lo que no es sostenible es que el ministro Escrivá se gaste 80 millones en construir su propio centro de datos para la Seguridad Social, en Soria, de 1,5 megavatios; por cierto, por esa cantidad, ya que le gusta el modelo de AliExpress, se podrían haber comprado uno de 8 megavatios.</seg>
+          <seg>Luego, en cuanto al modelo de sostenibilidad, por ejemplo, leía este fin de semana -es verdad que quizá no tenía otra cosa que hacer- un estudio del BBVA que comentaba que el Gobierno de España, endeudado en más de un cien por cien del PIB, va a tener que plantear un plan de reducción del déficit de hasta 3 puntos, equiparable al del PP de los años 2012 a 2017 -estoy leyendo titulares-. Desde este punto de vista, yo creo que las acciones que estamos planteando son siempre sostenibles.</seg>
+          <seg>Y no es cuestión de amor propio, es una cuestión de reconocimiento del trabajo que está poniendo en marcha la Consejería de Digitalización como apuesta personal de la presidenta.</seg>
+          <seg>Por cierto, respecto a las mesas redondas a las que hacía referencia, la primera es verdad que era de grandes multinacionales, pero la segunda y la tercera no lo eran; no obstante, entiendo que esas coincidían con la hora de la comida y, entonces, su informador quizá no les prestase tanta atención.</seg>
+          <seg>Los clústeres y las líneas de subvención a pymes no sustituyen, por supuesto, a la acción gubernamental. Nosotros tenemos una acción de gobierno, una visión de inteligencia artificial dentro de la Administración, y esa es la que se está enarbolando alrededor de la oficina técnica de inteligencia artificial, que, como decía, para que lo entendamos, es una especie de observatorio que recoge los requerimientos de las distintas consejerías, y nosotros priorizamos. Va a ser como un gestor de proyectos. Nos van a entrar todos los requerimientos, vamos a ver qué tiene sentido y qué no, y vamos a ponerlo en marcha. Y eso, por supuesto, desde la acción gubernamental. Otra cosa son los fondos que pongamos a disposición de las empresas y del tejido empresarial para que aumenten su productividad y su competitividad, pero no sustituyen, como muy bien ha dicho, a la acción gubernamental, con la que, por supuesto, estamos teniendo mucho cuidado y la estamos mimando, y creo que, en ese sentido, la Comunidad de Madrid es líder en cuanto al uso de la inteligencia artificial.</seg>
+          <seg>Y otra cosa que quería comentar es que somos tan líderes...</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u19">
+          <pb n="10941" />
+          <seg>Tiene que ir terminando, por favor.</seg>
+        </u>
+        <u who="#director-general-de-estrategia-digital-azorin-gonzalez" ana="#guest #turno.duplica" xml:id="u20">
+          <pb n="10941" />
+          <seg>Discúlpeme, presidente. Somos tan líderes que, cuando hablamos de casos de uso de la inteligencia artificial, como puede ser el de enfermedades raras, se monta la marimorena; entonces, también hay que ser consecuente con eso. Estamos liderando, y yo creo que, estamos liderando de tal manera que nos traen aquí para explicárselo. Así que estoy supercontento no por una cuestión de amor propio sino de auténtico respeto hacia lo que está haciendo el consejero de Digitalización en este sentido. Muchísimas gracias.</seg>
+        </u>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u21">
+          <pb n="10941" />
+          <seg>Gracias, señor director general. Finalizada la tramitación de la iniciativa, agradecemos al director general su presencia en la mañana de hoy y las explicaciones dadas a esta comisión en esta sesión. Y abrimos el último punto del orden del día.</seg>
+        </u>
+      </div>
+      <div type="debateSection" xml:id="debate-4">
+        <head>Ruegos y preguntas</head>
+        <u who="#presidente-comision-de-digitalizacion" ana="#chair #turno.intervencion" xml:id="u22">
+          <pb n="10941" />
+          <seg>(Pausa.) Nada. Pues se levanta la sesión.</seg>
+        </u>
+        <note type="transcriber">(Se levanta la sesión a las 11 horas).</note>
+      </div>
+    </body>
+  </text>
+</TEI>
