@@ -50,62 +50,119 @@ anotación lingüística .ana válida contra `ParlaMint-TEI.ana.rng` (508 frases
 `analisis_intervencion_parlamentaria` no se altera por este proyecto
 paralelo.
 
-## Corpus Comisión de Sanidad, XIII Legislatura
+## Corpus TEI de la XIII Legislatura
 
-El ejemplo del Diario 737 se amplió a toda la Comisión de Sanidad de la
-XIII Legislatura, desde el 13-06-2023: **50 de 50 sesiones codificadas**
-(2023: 6/6; 2024: 15/15; 2025: 15/15; 2026: 14/14), con 5.123 turnos y
-1.042.437 palabras. La sesión del 02-02-2026 (Diario 672), no
-descargable por la vía automática (404 en el adjunto de mediateca y 403
-en el PDF oficial), se recuperó el 2026-12-31 con navegador en vivo;
-en diciembre de 2026 no consta sesión de la Comisión según el buscador
-oficial.
-
-El corpus se amplió después a toda la XIII Legislatura: **904 sesiones**
-integradas (plenos 101/102 y todas las comisiones con Diario), 87.824
-turnos y 996 personas en el registro, raíz válida y 0 `@who` sin
-registro. Los 23 plenos que faltaban en el denominador de mediateca se
-incorporaron el 2026-12-31 (PR #1 y
-[`CORRECCION-24-PLENOS-FALTANTES.md`](CORRECCION-24-PLENOS-FALTANTES.md);
-los PDF ya estaban descargados con nombre `*_1-mib.pdf` y el CSV los
-descartaba). Solo queda pendiente el pleno del 17-18-12-2026, sin
-Diario publicado aún. Estado y método en
-[`metodologia/expansion-legislatura-estado.md`](metodologia/expansion-legislatura-estado.md).
-
-Cada sesión lleva TEI válido contra `ParlaMint-TEI.rng`, anotación
-lingüística `.ana` válida contra `ParlaMint-TEI.ana.rng`, derivados
-CoNLL-U/vertical y traducción automática al inglés válida contra
-`ParlaMint-TEI.rng`, solo con las condiciones por defecto de
-ParlaMint y sin capas propias nuevas. La raíz
+Corpus Parla-CLARIN/ParlaMint de la Asamblea de Madrid desde el
+13-06-2023, en [`ejemplo-tei/`](ejemplo-tei/README.md): **904 sesiones**
+integradas, **87.824 turnos**, 19.073.956 palabras y **996 personas**
+en el registro, raíz
 [`ejemplo-tei/ParlaMint-ES-MAD.xml`](ejemplo-tei/ParlaMint-ES-MAD.xml)
-incluye las 904 sesiones por XInclude en orden cronológico, con 996
-registros de persona y ningún `@who` sin registro, válida contra
-`ParlaMint-teiCorpus.rng`. Denominador, método y límites por año en
-[`ejemplo-tei/SESIONES-SANIDAD-LEGISLATURA.md`](ejemplo-tei/SESIONES-SANIDAD-LEGISLATURA.md)
-y en los documentos `SESIONES-SANIDAD-2023/2024/2025/2026.md`.
+válida contra `ParlaMint-teiCorpus.rng`, cada sesión válida contra
+`ParlaMint-TEI.rng` y **0 `@who` sin registro**. Solo con las
+condiciones por defecto de ParlaMint, sin capas propias nuevas en el
+corpus; la escala de veredictos y demás capas de análisis son
+metodología propia, no de CLARIN/ParlaMint.
 
-Los ficheros de sesión del corpus viven en
-`ejemplo-tei/<organo>/<año>/` (mismo slug que la base de datos
-particionada; reorganización del 2026-12-30 porque GitHub trunca la
-lista web a 1.000 ficheros por carpeta), con raíz, esquemas, scripts e
-informes en la raíz de `ejemplo-tei/`.
+### Cobertura por órgano
 
-Informes derivados del corpus, en `ejemplo-tei/` (PDF y DOCX editable,
-con CSV de codificación auditable cuando aplica):
+Denominador: sesiones con Diario de Sesiones publicado. Plenos
+**101/102** y Comisión de Sanidad **50/50** (2023: 6/6; 2024: 15/15;
+2025: 15/15; 2026: 14/14); el resto de comisiones, todas las sesiones
+con Diario localizadas en la enumeración de mediateca. Sesiones y
+turnos integrados por órgano:
+
+| Órgano | Sesiones | Turnos |
+|---|---:|---:|
+| Pleno | 101 | 27.077 |
+| Comisión de Presupuestos y Hacienda | 90 | 7.084 |
+| Comisión de Familia y Asuntos Sociales | 54 | 4.091 |
+| Comisión de Medio Ambiente, Agricultura e Interior | 53 | 4.678 |
+| Comisión de Turismo y Deporte | 53 | 2.143 |
+| Comisión de Cultura | 52 | 4.162 |
+| Comisión de Educación, Ciencia y Universidades | 52 | 3.448 |
+| Comisión de Digitalización | 52 | 2.687 |
+| Comisión de Presidencia, Justicia y Administración Local | 51 | 3.030 |
+| Comisión de Sanidad | 50 | 5.123 |
+| Comisión de Vivienda, Transportes e Infraestructuras | 48 | 4.013 |
+| Comisión de Economía y Empleo | 45 | 3.348 |
+| Comisión para las Políticas Integrales de la Discapacidad | 29 | 1.414 |
+| Comisión de Radio Televisión Madrid | 28 | 2.255 |
+| Comisión de Juventud | 28 | 1.986 |
+| Comisión de Vigilancia de las Contrataciones | 28 | 1.833 |
+| Comisión de Mujer | 26 | 2.242 |
+| Comisión de Participación | 20 | 216 |
+| Comisiones de estudio e investigación (5) | 41 | 6.970 |
+| Comisión de Estatuto de Autonomía, Reglamento y Estatuto del Diputado | 3 | 24 |
+| **Total** | **904** | **87.824** |
+
+Los 23 plenos que faltaban en el denominador inicial de mediateca se
+incorporaron el 2026-12-31 (PR #1 y
+[`CORRECCION-24-PLENOS-FALTANTES.md`](CORRECCION-24-PLENOS-FALTANTES.md)):
+sus PDF ya estaban descargados con nombre `*_1-mib.pdf` y el
+constructor del CSV los descartaba. La sesión de Sanidad del
+02-02-2026 (Diario 672), no descargable por la vía automática (404 en
+el adjunto de mediateca y 403 en el PDF oficial), se recuperó el
+2026-12-31 con navegador en vivo.
+
+### Cómo consultar el corpus
+
+- **Base de datos particionada** (vía recomendada para agentes y
+  consultas): [`base-datos/`](base-datos/README.md), un registro por
+  turno partido por órgano y año en
+  `base-datos/<organo>/turnos-<año>.tsv`, con índice maestro
+  [`base-datos/indice.tsv`](base-datos/indice.tsv) y una fila por
+  sesión en [`base-datos/sesiones.tsv`](base-datos/sesiones.tsv),
+  cuyas columnas `tei`/`tei_en` apuntan al XML de cada sesión. Lee
+  primero el índice y abre solo las particiones necesarias.
+- **TEI por sesión**: `ejemplo-tei/<organo>/<año>/diario-<N>-<fecha>-<organo>.xml`
+  (mismo slug que la base particionada), con `-meta.tsv` y `.registry`
+  junto a cada sesión; raíz, esquemas, scripts e informes en la raíz
+  de `ejemplo-tei/`.
+- **Derivados lingüísticos pesados** (`.ana.xml`, `.conllu`, `.vert`):
+  assets de release por órgano en
+  https://github.com/arnoldsalcedo/public-policy-and-parliament-in-madrid/releases/tag/derivados-v1
+  (los de Sanidad se conservan también en git). La anotación `.ana`
+  es válida contra `ParlaMint-TEI.ana.rng`.
+- **Traducción al inglés**: automática con OPUS-MT a nivel de frase,
+  válida contra `ParlaMint-TEI.rng`; solo **73 sesiones** tienen
+  `-en.xml` y **831 están pendientes** (traducción diferida al final
+  del etiquetado, aún sin lanzar).
+
+### Método, límites y pendientes
+
+Método y estado por tanda en
+[`metodologia/expansion-legislatura-estado.md`](metodologia/expansion-legislatura-estado.md);
+trazabilidad, scripts y logs en [`metodologia/`](metodologia/README.md).
+Denominador y límites de Sanidad por año en
+[`ejemplo-tei/SESIONES-SANIDAD-LEGISLATURA.md`](ejemplo-tei/SESIONES-SANIDAD-LEGISLATURA.md).
+
+Límites declarados:
+
+- **Pendiente el pleno del 17-18-12-2026**: sin Diario publicado aún
+  (último listado el 2026-12-31: Diario 919, 15-12-2026). Es la
+  única sesión con Diario esperado que falta (plenos 101/102).
+- Las sesiones sin Diario/transcripción en mediateca no se codifican
+  desde crónica ni subtítulos; quedan declaradas en el estado.
+- **Aviso abierto**: `@vicepresidente-tercero` genérico usado en 8
+  órganos, casi seguro personas distintas; pendiente renombrarlo en
+  el conversor antes de dar por bueno ese registro.
+- El sexo de parte de las personas del registro se asignó por nombre
+  de pila desde la mediateca, pendiente de verificación oficial.
+- La traducción al inglés es automática y parcial (73/904); no usarla
+  como texto oficial.
+
+Informes derivados del corpus de Sanidad, en `ejemplo-tei/` (PDF y
+DOCX editable, con CSV de codificación auditable cuando aplica):
 
 - `informe-tematicas-grupo-sanidad-2026.pdf` — temáticas por grupo, 2026.
 - `informe-listas-espera-sanidad-2026.pdf` — listas de espera y causa raíz según grupo, 2026.
 - `informe-valores-grupo-sanidad-2026.pdf` — valores por grupo (seis fundamentos, dos polos), 2026.
 - `informe-comision-sanidad-legislatura.pdf` — temáticas por grupo en la legislatura, con radar temático.
 - `informe-origen-posicionamientos-legislatura.pdf` — nacionalidad/origen como causa raíz y posicionamientos sobre aborto, eutanasia y financiación pública, legislatura.
+- `informe-prioridad-nacional-legislatura.pdf` — «prioridad nacional» en la legislatura.
 
-Base de datos etiquetada consolidada, un registro por turno (5.014 turnos con orador, grupo, tipo de turno, texto literal y etiquetas ya codificadas): [`base-datos/`](base-datos/README.md) (`turnos.tsv` / `turnos.csv`).
-
-Trazabilidad en [`metodologia/`](metodologia/README.md): estrategia,
-enlaces, scripts usados y logs de validación. La skill
-`analisis_intervencion_parlamentaria` no se altera por este proyecto
-paralelo; la escala de veredictos y demás capas de análisis son
-metodología propia, no de CLARIN/ParlaMint.
+La skill `analisis_intervencion_parlamentaria` no se altera por este
+proyecto paralelo.
 
 ## Procedencia
 
