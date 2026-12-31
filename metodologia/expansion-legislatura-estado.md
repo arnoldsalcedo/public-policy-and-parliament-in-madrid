@@ -1515,3 +1515,33 @@ cátedras UCM con slug demasiado largo pendientes de acortar.
 Traducción al inglés: al final, tras descarga y etiquetado
 completos (73 sesiones con `-en.xml` ya existente; decisión de Rojo
 del 2026-12-29 17:07 CET).
+
+## Tanda 41 (2026-12-31 09:57 CET, revisión programada)
+
+El bucle murió de nuevo tras completar el Diario 165 (el 166 quedó a
+medias y se apartó para reprocesarlo; `expansion.log` parado a las
+08:16 CET en 151/833 de la pasada), sin procesos vivos al revisar;
+descarga ya completa (1.056/1.056 fichas, 974 PDF, 80 sin
+transcripción, 2 errores declarados). Relanzado de forma reanudable
+y sin traducción a las 09:59 CET (`setsid nohup`): bucle vivo,
+reconstruyendo el CSV de sesiones. Interrupciones acumuladas: 37.
+
+Integrada la tanda 41: 39 sesiones (Diarios 125-165 con huecos, sin
+traducción), solo ligero en `ejemplo-tei/<organo>/<año>/` (TEI,
+-meta, .registry; derivados pesados .ana/.conllu/.vert en local para
+release por órgano). Raíz reconstruida con `--incluir-organos` y
+validada RNG: **744 sesiones** (49 Sanidad + 695 resto), 63.812
+turnos, 857 personas, 0 @who sin registro. Base de datos partida
+regenerada: 744 sesiones, 80 particiones.
+
+Pendiente: 138 sesiones del denominador cerrado de 882 con Diario
+(744 procesadas e integradas contando Sanidad). Ritmo observado:
+13,3 s/sesión de media, es decir ≈0,5 h puras de proceso para las
+138 restantes, sin contar reconstrucción del CSV en cada
+relanzamiento ni nuevas interrupciones. Bloqueo: ninguno formal,
+pero el bucle muere tras cada relanzamiento; sesiones no
+descargables declaradas en la tanda 30 y Diarios de la Comisión de
+Investigación cátedras UCM con slug demasiado largo pendientes de
+acortar. Traducción al inglés: al final, tras descarga y etiquetado
+completos (73 sesiones con `-en.xml` ya existente; decisión de Rojo
+del 2026-12-29 17:07 CET).
